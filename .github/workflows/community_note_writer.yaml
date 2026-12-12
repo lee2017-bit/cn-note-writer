@@ -1,24 +1,32 @@
-name: Starter AI Note Writer
+name: Note Writer
 
 on:
   # Run by hand from the Actions tab: Actions > Starter AI Note Writer > Run workflow
   workflow_dispatch:
     inputs:
       num_posts:
-        description: "Number of posts to process"
+        description: "Posts per feed page"
+        default: "50"
+      pages:
+        description: "Feed pages to read (deeper = older posts; useful in test mode)"
+        default: "1"
+      max_process:
+        description: "Max posts researched with Grok this run"
+        default: "20"
+      max_submit:
+        description: "Max notes submitted this run"
         default: "10"
       concurrency:
-        description: "Number of posts to process at a time"
-        default: "1"
+        description: "Posts processed at a time"
+        default: "4"
       dry_run:
         description: "Write notes but do not submit them"
         type: boolean
         default: false
 
-  # Uncomment the two lines below to run on a schedule. This example runs every 6 hours (UTC).
-  # Every run costs X API and xAI credits, so pick a schedule you can afford.
+  # Turned on only after admission and the owner's OK on spend caps. Every 3 hours at :17 (UTC).
   #schedule:
-  #  - cron: "0 */6 * * *"
+  #  - cron: "17 */3 * * *"
 
 # Never run two copies of the writer at the same time
 concurrency:
@@ -37,6 +45,14 @@ jobs:
 
       - name: Install the project
         run: uv sync --locked
+
+      # Spend ledger and already-seen posts persist between runs in the Actions cache.
+      - name: Restore writer state
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: writer-state-${{ github.run_id }}
+          restore-keys: writer-state-
 
       - name: Install xurl
         run: |
@@ -62,19 +78,40 @@ jobs:
 
       - name: Run the writer
         run: |
-          ARGS="--num-posts ${NUM_POSTS} --concurrency ${CONCURRENCY}"
+          ARGS="--num-posts ${NUM_POSTS} --pages ${PAGES} --max-process ${MAX_PROCESS} --max-submit ${MAX_SUBMIT} --concurrency ${CONCURRENCY}"
           if [ "${DRY_RUN}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           uv run src/main.py $ARGS
         env:
           # Scheduled runs have no inputs, so they use the defaults after ||
-          NUM_POSTS: ${{ inputs.num_posts || '10' }}
-          CONCURRENCY: ${{ inputs.concurrency || '1' }}
+          NUM_POSTS: ${{ inputs.num_posts || '50' }}
+          PAGES: ${{ inputs.pages || '1' }}
+          MAX_PROCESS: ${{ inputs.max_process || '20' }}
+          MAX_SUBMIT: ${{ inputs.max_submit || '10' }}
+          CONCURRENCY: ${{ inputs.concurrency || '4' }}
+          # Spend caps. Nebius auto-charges a card at zero balance, so these caps are the safety net.
+          LLM_DAILY_CAP_USD: ${{ vars.LLM_DAILY_CAP_USD || '1.5' }}
+          LLM_TOTAL_CAP_USD: ${{ vars.LLM_TOTAL_CAP_USD || '40' }}
+          ASKNEWS_MAX_CALLS: ${{ vars.ASKNEWS_MAX_CALLS || '150' }}
+          TAVILY_DAILY_MAX: ${{ vars.TAVILY_DAILY_MAX || '120' }}
+          X_TOTAL_CAP_USD: ${{ vars.X_TOTAL_CAP_USD || '450' }}
+          MIN_CLAIM_OPINION: ${{ vars.MIN_CLAIM_OPINION || '0' }}
+          TEST_MAX_PER_DAY: ${{ vars.TEST_MAX_PER_DAY || '80' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
           # Secret, stored under Settings > Secrets and variables > Actions > Secrets
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          NEBIUS_API_KEY: ${{ secrets.NEBIUS_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
+          SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'ab' }}
           # Variable, stored under Settings > Secrets and variables > Actions > Variables.
           # Leave it unset (or "true") until X admits your writer, then set it to "false".
           TEST_MODE: ${{ vars.TEST_MODE || 'true' }}
+
+      - name: Save writer state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: writer-state-${{ github.run_id }}
 
       # OAuth 2.0 refresh tokens are single-use: when xurl refreshes the 2-hour access token,
       # X returns a new refresh token and the old one stops working. Save the new

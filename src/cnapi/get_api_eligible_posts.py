@@ -7,7 +7,7 @@ from data_models import Media, Post, PostWithContext
 
 
 def _fetch_posts_eligible_for_notes(
-    max_results: int = 2, test_mode: bool = True
+    max_results: int = 2, test_mode: bool = True, pagination_token: str = ""
 ) -> dict:
     """
     Fetch posts eligible for notes by calling the Community Notes API.
@@ -22,10 +22,12 @@ def _fetch_posts_eligible_for_notes(
         "/2/notes/search/posts_eligible_for_notes"
         f"?test_mode={'true' if test_mode else 'false'}"
         f"&max_results={max_results}"
-        "&tweet.fields=author_id,created_at,referenced_tweets,media_metadata,note_tweet,note_request_suggestions,suggested_source_links_with_counts"
+        "&tweet.fields=author_id,created_at,referenced_tweets,media_metadata,note_tweet,note_request_suggestions,suggested_source_links_with_counts,possibly_sensitive,lang"
         "&expansions=attachments.media_keys,referenced_tweets.id,referenced_tweets.id.attachments.media_keys"
         "&media.fields=alt_text,duration_ms,height,media_key,preview_image_url,public_metrics,type,url,width,variants"
     )
+    if pagination_token:
+        path += f"&pagination_token={pagination_token}"
     cmd = [
         "xurl",
         path,
@@ -54,6 +56,8 @@ def _parse_individual_post(item: Dict, media_by_key: Dict[str, Dict]) -> Post:
         ),
         text=text,
         media=media_objs,
+        possibly_sensitive=bool(item.get("possibly_sensitive", False)),
+        lang=item.get("lang"),
     )
     return post
 
@@ -123,15 +127,19 @@ def _parse_posts_eligible_response(resp: Dict) -> List[PostWithContext]:
 
 
 def get_posts_eligible_for_notes(
-    max_results: int = 2, test_mode: bool = True
+    max_results: int = 2, test_mode: bool = True, max_pages: int = 1
 ) -> List[PostWithContext]:
     """
-    Get posts eligible for notes by calling the Community Notes API.
+    Get posts eligible for notes by calling the Community Notes API, following
+    pagination for up to `max_pages` pages (deeper pages = older posts, useful in test mode).
     For more details, see: https://docs.x.com/x-api/community-notes/introduction
-
-    Returns:
-        A list of `Post` objects.
     """
-    return _parse_posts_eligible_response(
-        _fetch_posts_eligible_for_notes(max_results, test_mode)
-    )
+    posts: List[PostWithContext] = []
+    token = ""
+    for _ in range(max(1, max_pages)):
+        resp = _fetch_posts_eligible_for_notes(max_results, test_mode, token)
+        posts.extend(_parse_posts_eligible_response(resp))
+        token = (resp.get("meta") or {}).get("next_token") or ""
+        if not token:
+            break
+    return posts

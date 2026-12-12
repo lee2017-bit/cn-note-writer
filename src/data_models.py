@@ -42,6 +42,8 @@ class Post(BaseModel):
     created_at: datetime
     text: str
     media: List[Media]
+    possibly_sensitive: bool = False
+    lang: Optional[str] = None
 
 
 class PostWithContext(BaseModel):
@@ -57,6 +59,9 @@ class PostWithContext(BaseModel):
 
 class NoteResult(BaseModel):
     note: Optional[ProposedMisleadingNote] = None
+    cost_usd: float = 0.0
+    backend: Optional[str] = None
+    search_calls: int = 0
     refusal: Optional[str] = None
     error: Optional[str] = None
     post: Optional[PostWithContext] = None

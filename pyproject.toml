@@ -6,6 +6,7 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
 dependencies = [
+    "asknews>=0.17.0",
     "dotenv>=0.9.9",
     "pre-commit>=4.2.0",
     "pydantic>=2.11.7",

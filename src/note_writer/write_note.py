@@ -1,122 +1,179 @@
+"""
+Two-step writer on an open-weight model (bonus-eligible):
+  1. triage: is there a specific checkable claim? sensitive? -> up to 2 search queries
+  2. search (Tavily or AskNews) + Wikipedia + fetch top pages -> decide and write the note,
+     citing only URLs we actually fetched.
+"""
+
+import os
+from typing import Dict, List
+
 from data_models import MisleadingTag, NoteResult, PostWithContext, ProposedMisleadingNote
-from note_writer.llm_util import get_grok_search_json_response
+from guard import extract_urls
+from note_writer.llm_util import chat_json
+from research import backend_for, fetch_page_text, search, trust_score, trusted_search, wikipedia_search
 
 NO_NOTE_NEEDED = "NO NOTE NEEDED"
 NOT_ENOUGH_EVIDENCE = "NOT ENOUGH EVIDENCE"
+SKIP_SENSITIVE = "SKIP SENSITIVE"
+TAGS = [t.value for t in MisleadingTag]
 
-NOTE_RESPONSE_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "decision": {"type": "string", "enum": ["WRITE NOTE", NO_NOTE_NEEDED, NOT_ENOUGH_EVIDENCE]},
-        "note_text": {"type": "string"},
-        "misleading_tags": {
-            "type": "array",
-            "items": {"type": "string", "enum": [tag.value for tag in MisleadingTag]},
-        },
-    },
-    "required": ["decision", "note_text", "misleading_tags"],
-    "additionalProperties": False,
-}
+TRIAGE_SYSTEM = f"""You screen X posts for a Community Notes writer. Answer with a JSON object only:
+{{"decision": "RESEARCH" | "{NO_NOTE_NEEDED}" | "{SKIP_SENSITIVE}" | "{NOT_ENOUGH_EVIDENCE}",
+  "claim": "<the single most important checkable factual claim, one sentence>",
+  "queries": ["<web search query 1>", "<optional query 2>"]}}
+- "{NO_NOTE_NEEDED}": opinion, prediction, obvious joke/satire, or no specific checkable factual claim.
+- "{SKIP_SENSITIVE}": suicide/self-harm, sexual content, minors, graphic violence or casualties of an ongoing
+  tragedy, a private (non-public) individual, or medical treatment decisions.
+- "{NOT_ENOUGH_EVIDENCE}": the claim can only be judged by looking at the attached image/video.
+- "RESEARCH": otherwise. Queries should find authoritative evidence about the claim (names, dates, numbers),
+  not repeat the post's framing."""
 
-
-def _get_prompt_for_note_writing(post_with_context_description: str):
-    return f"""Below will be a post on X. Do research on the post using web search and X search to determine if \
-the post is potentially misleading. Use X search to look up the post by its Post ID, \
-including any images or video in it, and any quoted or replied-to post by its Post ID. \
-If the post is misleading and needs a community note, \
-then your decision should be "WRITE NOTE" and note_text should be the proposed community note itself. \
-If the post is not misleading, or does not contain any concrete fact-checkable claims, or there \
-is not strong enough evidence to write a well-supported \
-community note, then do not write a note, and instead set decision to "{NO_NOTE_NEEDED}" or \
-"{NOT_ENOUGH_EVIDENCE}".
-
-If a note is justified, then please write \
-a very good community note, which is concise (at most 280 characters), interesting and clear to read, \
-contains no unnecessary words, is backed by very solid evidence from sources that would be most likely \
-to be found trustworthy by people on both sides of the political spectrum (citing URL(s)), and is \
-written in a way that would be most likely to be found trustworthy by people on both sides of the \
-political spectrum. \
-
-The answer MUST be short, like a post on X (280 characters maximum, not counting URLs). \
-The note should not include any sort of wasted characters e.g. [Source] when listing a URL. Just state the URL directly in the text. \
-Each note MUST include at least one URL/link source. Nothing else counts as a source other than a URL/link. \
-Each note MUST NOT use any hashtags (#). Keep a professional tone with no hashtags, emojis, etc. \
-
-If the post does not need a community note (either because the original post is not misleading, \
-or does not contain any concrete fact-checkable claims, \
-then your decision should simply be "{NO_NOTE_NEEDED}".
-
-If the post may need a community note, but you weren't able to find enough concrete evidence to \
-write an ironclad community note, then your decision should be \
-"{NOT_ENOUGH_EVIDENCE}".
-
-If you are writing a note, don't preface it with anything like "Community Note:". Just write the note.
-
-If you are writing a note, also identify which of the following misleading_tags apply to the post and note. \
-You may choose as many tags as apply, but you must choose at least one:
-- "factual_error":  # the post contains a factual error
-- "manipulated_media":  # the post contains manipulated/fake/out-of-context media
-- "outdated_information":  # the post contains outdated information
-- "missing_important_context":  # the post is missing important context
-- "disputed_claim_as_fact":  # including unverified claims
-- "misinterpreted_satire":  # the post is satire that may likely be misinterpreted as fact
-- "other":  # the post contains other misleading reasons
-
-If you are not writing a note, set note_text to an empty string and misleading_tags to an empty list.
-
-Post:
-
-    {post_with_context_description}
-    """
+WRITE_SYSTEM = f"""You write Community Notes on X. Notes are shown only when people who usually disagree both
+rate them helpful. Use ONLY the evidence provided. Answer with a JSON object only:
+{{"decision": "WRITE NOTE" | "{NO_NOTE_NEEDED}" | "{NOT_ENOUGH_EVIDENCE}",
+  "confidence": "high" | "medium" | "low",
+  "note_text": "<note or empty>",
+  "misleading_tags": [<zero or more of {TAGS}>]}}
+Write a note only if the evidence directly and clearly shows the post's key claim is false, outdated, or missing
+context that changes its meaning. Otherwise choose "{NO_NOTE_NEEDED}" (post is accurate) or "{NOT_ENOUGH_EVIDENCE}".
+Note rules:
+- At most 270 characters INCLUDING URLs. Neutral and factual; no opinion, speculation, sarcasm, or words like
+  "misleading", "lie", "false claim" about the author.
+- First sentence directly addresses the claim; then the correct fact with specifics (numbers, dates, names).
+- End with 1-2 bare URLs copied exactly from the evidence list, only from items marked "citable".
+  Never invent or alter a URL.
+- Prefer "official/academic" or "established outlet" sources. If you attribute a statement to an organization
+  ("NASA says"), cite that organization's own page. Cite an "unknown site" only if nothing better supports the fact.
+- No hashtags, emojis, or "Note:"/"Context:" prefix. Choose at least one misleading tag.
+- confidence "high" only if the evidence is unambiguous and readers across the political spectrum would accept it."""
 
 
 def _get_post_with_context_description_for_prompt(post_with_context: PostWithContext) -> str:
     description = f"""Post ID: {post_with_context.post.post_id}
+Post created: {post_with_context.post.created_at.isoformat()}
 Post text:
 ```
 {post_with_context.post.text}
 ```
 """
+    if post_with_context.post.media:
+        kinds = ", ".join(m.media_type for m in post_with_context.post.media)
+        description += f"The post has attached media ({kinds}) that you cannot see.\n"
     if post_with_context.quoted_post:
-        description += f"""The post of interest had quoted (referenced) another post (Post ID: {post_with_context.quoted_post.post_id}). Here is the quoted post's text:
+        description += f"""The post quoted another post (Post ID: {post_with_context.quoted_post.post_id}):
 ```
 {post_with_context.quoted_post.text}
 ```
 """
-
     if post_with_context.in_reply_to_post:
-        description += f"""The post of interest was a reply to another post (Post ID: {post_with_context.in_reply_to_post.post_id}). Here is the replied-to post's text:
+        description += f"""The post was a reply to another post (Post ID: {post_with_context.in_reply_to_post.post_id}):
 ```
 {post_with_context.in_reply_to_post.text}
 ```
 """
-
+    # What people who requested a note said (un-vetted hints, may be wrong or partisan).
+    suggestions = [s.get("suggestion", "") for s in post_with_context.note_request_suggestions][:5]
+    suggestions = [s.strip()[:400] for s in suggestions if s and s.strip()]
+    if suggestions:
+        description += "\nPeople who requested a note said (unverified hints, check them yourself):\n"
+        description += "\n".join(f"- {s}" for s in suggestions) + "\n"
+    links = sorted(
+        post_with_context.suggested_source_links_with_counts,
+        key=lambda x: -int(x.get("count", 0) or 0),
+    )[:5]
+    if links:
+        description += "Links requesters suggested (unverified):\n"
+        description += "\n".join(f"- {x.get('url')} (x{x.get('count')})" for x in links) + "\n"
     return description
 
 
-def research_post_and_write_note(
-    post_with_context: PostWithContext,
-) -> NoteResult:
-    post_with_context_description = _get_post_with_context_description_for_prompt(post_with_context)
 
+def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Dict], int):
+    results: List[Dict] = []
+    calls = 0
+    for q in queries[:2]:
+        try:
+            results += search(backend, q, max_results=5)
+            calls += 1
+        except Exception as e:  # noqa: BLE001
+            print(f"[{post_id}] {backend} search failed: {e}")
+        results += wikipedia_search(q, max_results=1)
+    # One extra search restricted to trusted sites (Tavily) so a strong source is usually available.
+    if os.getenv("TAVILY_API_KEY") and os.getenv("TRUSTED_SEARCH", "1") == "1":
+        try:
+            results += trusted_search(queries[0], max_results=4)
+            calls += 1
+        except Exception as e:  # noqa: BLE001
+            print(f"[{post_id}] trusted search failed: {e}")
+    # Most trusted sources first, so they get fetched and shown to the model first.
+    results.sort(key=lambda r: -trust_score(r.get("url", "")))
+    seen, evidence = set(), []
+    for r in results:
+        url = r.get("url", "")
+        if not url or url in seen or any(h in url for h in ("x.com/", "twitter.com/")):
+            continue
+        seen.add(url)
+        evidence.append(r)
+    # Fetch full text for the top few; keep snippet-only items too (they are often enough to locate facts).
+    for r in evidence[: int(os.getenv("FETCH_PAGES", 4))]:
+        r["page_text"] = fetch_page_text(r["url"])
+    return evidence[:10], calls
+
+
+def _evidence_block(evidence: List[Dict]) -> str:
+    parts = []
+    for i, r in enumerate(evidence, 1):
+        body = r.get("page_text") or r.get("snippet") or ""
+        trust = {2: "official/academic", 1: "established outlet", 0: "unknown site"}[trust_score(r["url"])]
+        citable = "citable" if r.get("page_text") else "NOT citable (page did not load; use only as a lead)"
+        parts.append(
+            f"[{i}] {r.get('title','')}\nURL: {r['url']}\nSource type: {trust}; {citable}\n"
+            f"Date: {r.get('date','')}\n{body[:3500]}"
+        )
+    return "\n\n".join(parts)
+
+
+def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResult:
+    post_id = post_with_context.post.post_id
+    desc = _get_post_with_context_description_for_prompt(post_with_context)
+    backend = backend_for(post_id)
+    base = dict(post=post_with_context, context_description=desc, backend=backend)
+    cost = 0.0
     try:
-        note_prompt = _get_prompt_for_note_writing(post_with_context_description)
-        response = get_grok_search_json_response(note_prompt, NOTE_RESPONSE_SCHEMA)
-    except Exception as e:
-        return NoteResult(post=post_with_context, error=str(e), context_description=post_with_context_description)
+        triage, c = chat_json(TRIAGE_SYSTEM, desc, max_tokens=1000)
+        cost += c
+        if triage.get("decision") != "RESEARCH":
+            return NoteResult(refusal=str(triage.get("decision")), cost_usd=cost, **base)
+        queries = [q for q in (triage.get("queries") or []) if isinstance(q, str) and q.strip()]
+        if not queries:
+            return NoteResult(refusal="NO QUERIES", cost_usd=cost, **base)
 
-    if response["decision"] != "WRITE NOTE":
-        return NoteResult(post=post_with_context, refusal=response["decision"], context_description=post_with_context_description)
+        evidence, calls = _gather_evidence(backend, queries, post_id)
+        base["search_calls"] = calls
+        usable = [r for r in evidence if r.get("page_text") or r.get("snippet")]
+        if not usable:
+            return NoteResult(refusal="NO EVIDENCE FOUND", cost_usd=cost, **base)
 
-    if not response["misleading_tags"]:
-        return NoteResult(post=post_with_context, error="Model wrote a note but chose no misleading tags.", context_description=post_with_context_description)
+        user = f"{desc}\nKey claim: {triage.get('claim','')}\n\nEVIDENCE:\n{_evidence_block(usable)}"
+        out, c = chat_json(WRITE_SYSTEM, user, max_tokens=2500)
+        cost += c
+    except Exception as e:  # noqa: BLE001
+        return NoteResult(error=str(e)[:500], cost_usd=cost, **base)
 
+    if out.get("decision") != "WRITE NOTE":
+        return NoteResult(refusal=str(out.get("decision")), cost_usd=cost, **base)
+    if out.get("confidence") == "low":
+        return NoteResult(refusal="LOW CONFIDENCE", cost_usd=cost, **base)
+    tags = [t for t in (out.get("misleading_tags") or []) if t in TAGS]
+    if not tags:
+        return NoteResult(error="Note without valid misleading tags.", cost_usd=cost, **base)
+    note_text = (out.get("note_text") or "").strip()
+    allowed = {r["url"] for r in usable if r.get("page_text")}  # only pages we actually loaded
+    if any(u not in allowed for u in extract_urls(note_text)):
+        return NoteResult(refusal="URL NOT FROM EVIDENCE", cost_usd=cost, **base)
     return NoteResult(
-        post=post_with_context,
-        note=ProposedMisleadingNote(
-            post_id=post_with_context.post.post_id,
-            note_text=response["note_text"],
-            misleading_tags=[MisleadingTag(tag) for tag in response["misleading_tags"]],
-        ),
-        context_description=post_with_context_description,
+        note=ProposedMisleadingNote(post_id=post_id, note_text=note_text, misleading_tags=[MisleadingTag(t) for t in tags]),
+        cost_usd=cost,
+        **base,
     )

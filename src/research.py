@@ -1,0 +1,158 @@
+"""
+Evidence gathering with retrieval-only tools (no closed-model research APIs, per the bonus-prize rules):
+  - Tavily search (raw results only; include_answer is off)
+  - AskNews news search (article title/url/date/summary text)
+  - our own page fetch (plain HTTP GET, HTML stripped)
+Backend is chosen per post: SEARCH_BACKEND = tavily | asknews | ab (ab = split by post id, for comparison).
+"""
+
+import hashlib
+import html
+import os
+import re
+from typing import Dict, List
+
+import requests
+
+_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; note-writer-research/1.0)"}
+
+
+FORCE: Dict[str, str] = {}  # post_id -> backend, set when the preferred backend is out of budget
+
+
+def backend_for(post_id: str) -> str:
+    if post_id in FORCE:
+        return FORCE[post_id]
+    mode = os.getenv("SEARCH_BACKEND", "tavily").strip().lower()
+    if mode in ("tavily", "asknews"):
+        return mode
+    return "tavily" if int(hashlib.sha1(post_id.encode()).hexdigest(), 16) % 2 == 0 else "asknews"
+
+
+def tavily_search(query: str, max_results: int = 5, include_domains: List[str] = None) -> List[Dict]:
+    resp = requests.post(
+        "https://api.tavily.com/search",
+        headers={"Authorization": f"Bearer {os.getenv('TAVILY_API_KEY', '')}", "Content-Type": "application/json"},
+        json={
+            "query": query[:380],
+            "search_depth": "basic",  # 1 credit
+            "max_results": max_results,
+            "include_answer": False,  # no LLM-written answer
+            "include_raw_content": False,
+            **({"include_domains": include_domains} if include_domains else {}),
+        },
+        timeout=60,
+    )
+    resp.raise_for_status()
+    return [
+        {"url": r.get("url", ""), "title": r.get("title", ""), "snippet": (r.get("content") or "")[:1200],
+         "date": r.get("published_date", "")}
+        for r in resp.json().get("results", [])
+    ]
+
+
+_asknews_sdk = None
+
+
+def asknews_search(query: str, max_results: int = 5) -> List[Dict]:
+    global _asknews_sdk
+    if _asknews_sdk is None:
+        from asknews_sdk import AskNewsSDK
+
+        _asknews_sdk = AskNewsSDK(api_key=os.getenv("ASKNEWS_API_KEY"), scopes=["news"])
+    # "latest news" = last 48 h, 1 credit per search; "news knowledge" (archive) costs 5 credits.
+    strategy = os.getenv("ASKNEWS_STRATEGY", "latest news")
+    resp = _asknews_sdk.news.search_news(
+        query=query[:380], n_articles=max_results, return_type="dicts", method="nl", strategy=strategy,
+        languages=[os.getenv("ASKNEWS_LANG", "en")],
+    )
+    out = []
+    for a in (resp.as_dicts or []):
+        d = a if isinstance(a, dict) else a.model_dump()
+        out.append({
+            "url": str(d.get("article_url") or d.get("url") or ""),
+            "title": d.get("eng_title") or d.get("title") or "",
+            "snippet": (d.get("summary") or "")[:1200],
+            "date": str(d.get("pub_date") or ""),
+        })
+    return out
+
+
+# User-generated, AI-generated or social sites rarely persuade raters across perspectives.
+LOW_QUALITY_HOSTS = (
+    "quora.com", "reddit.com", "pinterest.", "facebook.com", "instagram.com", "tiktok.com", "medium.com",
+    "factpage.ai", "x.com", "twitter.com", "threads.net", "linkedin.com", "substack.com", "blogspot.",
+)
+
+
+def _ok_source(url: str) -> bool:
+    host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+    return not any(h in host for h in LOW_QUALITY_HOSTS)
+
+
+TRUSTED_SUFFIXES = (".gov", ".mil", ".edu", ".int", ".gov.uk", ".ac.uk", ".gc.ca", ".gov.au", ".europa.eu")
+TRUSTED_HOSTS = (
+    "wikipedia.org", "who.int", "un.org", "nasa.gov", "noaa.gov", "cdc.gov", "nih.gov", "census.gov",
+    "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "npr.org", "pbs.org", "nytimes.com", "washingtonpost.com",
+    "wsj.com", "ft.com", "theguardian.com", "economist.com", "bloomberg.com", "cnbc.com", "cnn.com", "foxnews.com",
+    "abcnews.go.com", "cbsnews.com", "nbcnews.com", "aljazeera.com", "dw.com", "france24.com", "politico.com",
+    "factcheck.org", "politifact.com", "snopes.com", "fullfact.org", "afp.com", "britannica.com", "nature.com",
+    "science.org", "scientificamerican.com", "nationalgeographic.com", "smithsonianmag.com", "britannica.com",
+    "worldbank.org", "imf.org", "oecd.org", "statista.com", "ourworldindata.org", "pewresearch.org",
+)
+
+
+def trust_score(url: str) -> int:
+    """2 = official/academic, 1 = established outlet or reference work, 0 = unknown."""
+    host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+    if host.endswith(TRUSTED_SUFFIXES) or host.endswith(".gov.kr") or host.endswith(".go.kr"):
+        return 2
+    if any(host == h or host.endswith("." + h) for h in TRUSTED_HOSTS):
+        return 1
+    return 0
+
+
+def search(backend: str, query: str, max_results: int = 5) -> List[Dict]:
+    if backend == "asknews":
+        results = asknews_search(query, max_results + 3)
+    else:
+        results = tavily_search(query, max_results + 3)
+    return [r for r in results if _ok_source(r.get("url", ""))][:max_results]
+
+
+def wikipedia_search(query: str, max_results: int = 2) -> List[Dict]:
+    """Free fallback for settled facts."""
+    try:
+        r = requests.get(
+            "https://en.wikipedia.org/w/api.php",
+            params={"action": "query", "list": "search", "srsearch": query[:200], "format": "json", "srlimit": max_results},
+            headers={"User-Agent": "cn-note-writer/1.0 (automated research; python-requests)"}, timeout=20,
+        )
+        hits = r.json().get("query", {}).get("search", [])
+    except Exception:  # noqa: BLE001
+        return []
+    return [
+        {"url": "https://en.wikipedia.org/wiki/" + h["title"].replace(" ", "_"), "title": h["title"],
+         "snippet": re.sub(r"<[^>]+>", "", h.get("snippet", "")), "date": ""}
+        for h in hits
+    ]
+
+
+def fetch_page_text(url: str, max_chars: int = 5000) -> str:
+    """Plain GET; returns visible text or '' if the page does not load with HTTP 200."""
+    try:
+        r = requests.get(url, headers=_HEADERS, timeout=20)
+    except requests.RequestException:
+        return ""
+    if r.status_code != 200 or "html" not in r.headers.get("Content-Type", "html"):
+        return ""
+    t = re.sub(r"(?is)<(script|style|noscript|svg|header|footer|nav)[^>]*>.*?</\1>", " ", r.text)
+    t = re.sub(r"(?s)<[^>]+>", " ", t)
+    t = html.unescape(re.sub(r"\s+", " ", t)).strip()
+    return t[:max_chars]
+
+
+def trusted_search(query: str, max_results: int = 5) -> List[Dict]:
+    """Tavily search limited to official, reference and established-news sites (1 extra credit)."""
+    domains = list(dict.fromkeys(TRUSTED_HOSTS))[:60]
+    return tavily_search(query, max_results, include_domains=domains)

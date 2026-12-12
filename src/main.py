@@ -1,144 +1,239 @@
+"""
+One run of the note writer:
+  fetch eligible posts -> skip seen / sensitive -> research and draft with Grok ->
+  check text and links -> score with evaluate_note -> submit the ones that pass, within quota and spend caps.
+
+Everything here is a rule applied to all posts; no human reviews or picks individual notes.
+"""
+
 import argparse
 import os
 import subprocess
 import sys
+import threading
 from concurrent.futures import ThreadPoolExecutor
-from typing import List
+from typing import Dict, List
 
+import dotenv
+
+from cnapi.evaluate_note import evaluate_note, get_quota
 from cnapi.get_api_eligible_posts import get_posts_eligible_for_notes
 from cnapi.submit_note import submit_note
 from cnapi.xurl_util import check_xurl_ready
-from data_models import NoteResult, Post, PostWithContext
-import dotenv
+from data_models import NoteResult, PostWithContext
+from guard import check_note_text, sensitive_reason
+from ledger import Ledger, append_results, load_seen, save_seen
+import research
 from note_writer.write_note import research_post_and_write_note
+from research import backend_for
+
+_lock = threading.Lock()
 
 
 def _xurl_error_details(exc: Exception) -> str:
-    """xurl prints the X API's error response to stdout; surface it instead of a bare exit code."""
     if isinstance(exc, subprocess.CalledProcessError):
         return ((exc.stdout or "") + (exc.stderr or "")).strip() or str(exc)
     return str(exc)
 
 
 def _check_setup() -> None:
-    """Fail early, with a clear message, on the most common setup problems."""
-    if not os.getenv("XAI_API_KEY"):
-        sys.exit("XAI_API_KEY is not set. Copy .env.example to .env and fill in your xAI API key.")
+    if not os.getenv("NEBIUS_API_KEY"):
+        sys.exit("NEBIUS_API_KEY is not set.")
+    if not (os.getenv("TAVILY_API_KEY") or os.getenv("ASKNEWS_API_KEY")):
+        sys.exit("Set TAVILY_API_KEY and/or ASKNEWS_API_KEY.")
     xurl_problem = check_xurl_ready()
     if xurl_problem:
         sys.exit(xurl_problem)
 
 
-def _worker(
-    post_with_context: PostWithContext,
-    dry_run: bool = False,
-    test_mode: bool = True,
-):
-    """
-    Fetch and try to write and submit a note for one post.
-    If `dry_run` is True, do not submit notes to the API, just print them to the console.
-    """
-    note_result: NoteResult = research_post_and_write_note(post_with_context)
+class Run:
+    def __init__(self, test_mode: bool, dry_run: bool, submit_budget: int, min_score: float, check_links: bool):
+        self.test_mode = test_mode
+        self.dry_run = dry_run
+        self.submit_budget = submit_budget
+        self.min_score = min_score
+        self.check_links = check_links
+        self.ledger = Ledger()
+        self.seen = load_seen()
+        self.counts: Dict[str, int] = {}
+        self.results: List[Dict] = []
 
-    log_strings: List[str] = ["-" * 20, f"Post: {post_with_context.post.post_id}", "-" * 20]
-    if note_result.context_description is not None:
-        log_strings.append(
-            f"\n*POST TEXT AND ANY QUOTED OR REPLIED-TO POST:*\n{note_result.context_description}\n"
-        )
-    if note_result.error is not None:
-        log_strings.append(f"\n*ERROR:* {note_result.error}")
-    if note_result.refusal:
-        log_strings.append(f"\n*REFUSAL:* {note_result.refusal}")
-    if note_result.note:
-        log_strings.append(f"\n*NOTE:*\n  {note_result.note.note_text}\n")
-        log_strings.append(
-            f"\n*MISLEADING TAGS:*\n  {[tag.value for tag in note_result.note.misleading_tags]}\n"
-        )
+    def count(self, key: str) -> None:
+        with _lock:
+            self.counts[key] = self.counts.get(key, 0) + 1
 
-    if note_result.note is not None and not dry_run:
+    def process(self, pwc: PostWithContext) -> None:
+        post_id = pwc.post.post_id
+        log: List[str] = [f"--- Post {post_id}"]
         try:
-            response = submit_note(
-                note=note_result.note,
-                test_mode=test_mode,
-                verbose_if_failed=False,
-            )
-            note_id = response["data"]["id"]
-            log_strings.append(f"\n*SUCCESSFULLY SUBMITTED NOTE*\nNote ID: {note_id}\n")
-        except Exception as e:
-            log_strings.append(
-                "\n*ERROR SUBMITTING NOTE* (if it says a note already exists, we already wrote a note "
-                f"on this post; moving on):\n{_xurl_error_details(e)}\n"
-            )
-    print("".join(log_strings) + "\n")
+            with _lock:
+                if self.submit_budget <= 0:
+                    self.counts["skipped_budget_full"] = self.counts.get("skipped_budget_full", 0) + 1
+                    return
+                cap = self.ledger.cap_reason()
+                if cap:
+                    self.counts["skipped_spend_cap"] = self.counts.get("skipped_spend_cap", 0) + 1
+                    return
+                self.seen.add(post_id)
+
+            with _lock:
+                b = backend_for(post_id)
+                if not self.ledger.search_allowed(b) or not os.getenv(f"{b.upper()}_API_KEY"):
+                    other = "tavily" if b == "asknews" else "asknews"
+                    if not (self.ledger.search_allowed(other) and os.getenv(f"{other.upper()}_API_KEY")):
+                        self.counts["skipped_search_budget"] = self.counts.get("skipped_search_budget", 0) + 1
+                        return
+                    research.FORCE[post_id] = other
+            result: NoteResult = research_post_and_write_note(pwc)
+            with _lock:
+                self.ledger.add_grok(result.cost_usd)
+                if result.backend and result.search_calls:
+                    self.ledger.add_search(result.backend, result.search_calls)
+                self.results.append({"post_id": post_id, "backend": result.backend,
+                                     "outcome": result.refusal or ("error" if result.error else "draft"),
+                                     "cost": round(result.cost_usd, 4)})
+            log.append(f"backend {result.backend} searches {result.search_calls} cost ${result.cost_usd:.3f}")
+
+            if result.error:
+                self.count("error")
+                log.append(f"ERROR {result.error[:300]}")
+                return
+            if result.refusal:
+                self.count(f"refusal:{result.refusal}")
+                log.append(f"REFUSAL {result.refusal}")
+                return
+
+            note = result.note
+            log.append(f"DRAFT {note.note_text!r} tags={[t.value for t in note.misleading_tags]}")
+            problem = check_note_text(note.note_text, check_links=self.check_links)
+            if problem:
+                self.count("rejected:text_or_link")
+                log.append(f"REJECTED {problem}")
+                return
+
+            score = evaluate_note(post_id, note.note_text)
+            log.append(f"claim_opinion_score={score}")
+            with _lock:
+                for r in self.results:
+                    if r["post_id"] == post_id:
+                        r.update({"score": score, "note": note.note_text})
+            if score is None or score <= self.min_score:
+                self.count("rejected:score")
+                log.append(f"REJECTED score <= {self.min_score}")
+                return
+
+            with _lock:
+                if self.submit_budget <= 0:
+                    self.counts["skipped_budget_full"] = self.counts.get("skipped_budget_full", 0) + 1
+                    return
+                self.submit_budget -= 1
+
+            if self.dry_run:
+                self.count("would_submit")
+                log.append("DRY RUN (not submitted)")
+                return
+            try:
+                resp = submit_note(note=note, test_mode=self.test_mode)
+                self.count("submitted")
+                with _lock:
+                    self.ledger.add_submitted(self.test_mode)
+                nid = resp.get('data', {}).get('note_id') or resp.get('data', {}).get('id')
+                log.append(f"SUBMITTED note {nid}")
+                with _lock:
+                    for r in self.results:
+                        if r["post_id"] == post_id:
+                            r["note_id"] = nid
+            except Exception as e:  # noqa: BLE001
+                with _lock:
+                    self.submit_budget += 1
+                self.count("submit_error")
+                log.append(f"SUBMIT ERROR {_xurl_error_details(e)[:300]}")
+        finally:
+            print("\n".join(log), flush=True)
 
 
-def main(
-    num_posts: int = 10,
-    dry_run: bool = False,
-    concurrency: int = 1,
-    test_mode: bool = True,
-):
-    """
-    Get up to `num_posts` recent posts eligible for notes and write notes for them.
-    If `dry_run` is True, do not submit notes to the API, just print them to the console.
-    """
+def main() -> None:
+    dotenv.load_dotenv()
+    p = argparse.ArgumentParser(description="Run the note writer once.")
+    p.add_argument("--num-posts", type=int, default=int(os.getenv("NUM_POSTS", 50)), help="posts per feed page")
+    p.add_argument("--pages", type=int, default=int(os.getenv("FEED_PAGES", 1)), help="feed pages to read")
+    p.add_argument("--max-process", type=int, default=int(os.getenv("MAX_PROCESS", 20)), help="max posts sent to Grok this run")
+    p.add_argument("--max-submit", type=int, default=int(os.getenv("MAX_SUBMIT", 10)), help="max notes submitted this run")
+    p.add_argument("--concurrency", type=int, default=int(os.getenv("CONCURRENCY", 4)))
+    p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--no-link-check", action="store_true")
+    args = p.parse_args()
 
-    print(f"Getting up to {num_posts} recent posts eligible for notes (test_mode={test_mode})")
-    try:
-        eligible_posts: List[PostWithContext] = get_posts_eligible_for_notes(
-            max_results=num_posts, test_mode=test_mode
-        )
-    except subprocess.CalledProcessError as e:
-        sys.exit(
-            "Could not fetch posts eligible for notes. The X API said:\n"
-            f"{_xurl_error_details(e)}\n\n"
-            "Check that xurl is logged in with OAuth 2.0 (`xurl auth status`, README step A.1), that your account is "
-            "enrolled as an AI Note Writer (README step 2.2), and that your app has Read and write "
-            "permissions (README step 2.1)."
-        )
-    print(f"Found {len(eligible_posts)} recent posts eligible for notes")
-    print(
-        f"  Eligible Post IDs: {', '.join([str(post_with_context.post.post_id) for post_with_context in eligible_posts])}\n"
-    )
-    if len(eligible_posts) == 0:
-        print("No posts to process.")
+    test_mode = os.getenv("TEST_MODE", "true").strip().lower() != "false"
+    min_score = float(os.getenv("MIN_CLAIM_OPINION", "0"))
+    _check_setup()
+
+    run = Run(test_mode, args.dry_run, args.max_submit, min_score, not args.no_link_check)
+    cap = run.ledger.cap_reason()
+    if cap:
+        print(f"Stopping: {cap}. {run.ledger.summary()}")
         return
 
-    if concurrency > 1:
-        with ThreadPoolExecutor(max_workers=concurrency) as executor:
-            futures = [
-                executor.submit(_worker, post, dry_run, test_mode) for post in eligible_posts
-            ]
-            for future in futures:
-                future.result()
+    # Daily limits: live mode follows X's rolling quota (capped at 65 by the contest);
+    # test mode uses our own cap so admission testing cannot run away.
+    if test_mode:
+        left = int(os.getenv("TEST_MAX_PER_DAY", 80)) - run.ledger.submitted_today(True)
     else:
-        for post in eligible_posts:
-            _worker(post, dry_run, test_mode)
-    print("Done.")
+        quota = get_quota() or {}
+        left = int(quota.get("remaining_quota", 0)) if quota.get("can_write_notes") else 0
+        print(f"Quota: {quota}")
+    run.submit_budget = max(0, min(run.submit_budget, left))
+    if run.submit_budget == 0:
+        print(f"No submissions left today (test_mode={test_mode}). {run.ledger.summary()}")
+        run.ledger.save()
+        return
+
+    print(f"Fetching up to {args.num_posts} x {args.pages} eligible posts (test_mode={test_mode})")
+    try:
+        posts = get_posts_eligible_for_notes(max_results=args.num_posts, test_mode=test_mode, max_pages=args.pages)
+    except subprocess.CalledProcessError as e:
+        sys.exit(f"Could not fetch posts eligible for notes: {_xurl_error_details(e)}")
+    run.ledger.add_x_reads(len(posts))
+
+    candidates: List[PostWithContext] = []
+    for pwc in posts:
+        if pwc.post.post_id in run.seen:
+            run.count("skipped_seen")
+            continue
+        reason = sensitive_reason(
+            " ".join(filter(None, [pwc.post.text,
+                                   pwc.quoted_post.text if pwc.quoted_post else "",
+                                   pwc.in_reply_to_post.text if pwc.in_reply_to_post else ""])),
+            pwc.post.possibly_sensitive,
+        )
+        if reason:
+            run.count("skipped_sensitive")
+            run.seen.add(pwc.post.post_id)
+            continue
+        candidates.append(pwc)
+    candidates = candidates[: args.max_process]
+    print(f"{len(posts)} fetched, {len(candidates)} to research, submit budget {run.submit_budget}")
+
+    try:
+        if args.concurrency > 1:
+            with ThreadPoolExecutor(max_workers=args.concurrency) as ex:
+                list(ex.map(run.process, candidates))
+        else:
+            for pwc in candidates:
+                run.process(pwc)
+    finally:
+        run.ledger.save()
+        if not args.dry_run:
+            save_seen(run.seen)
+        append_results(run.results, test_mode, args.dry_run)
+
+    summary = f"Counts: {dict(sorted(run.counts.items()))}\n{run.ledger.summary()}"
+    print("\n" + summary)
+    step_summary = os.getenv("GITHUB_STEP_SUMMARY")
+    if step_summary:
+        with open(step_summary, "a") as f:
+            f.write(f"### Note writer run (test_mode={test_mode}, dry_run={args.dry_run})\n```\n{summary}\n```\n")
 
 
 if __name__ == "__main__":
-    dotenv.load_dotenv()
-    parser = argparse.ArgumentParser(description="Run note‑writing bot once.")
-    parser.add_argument(
-        "--num-posts", type=int, default=10, help="Number of posts to process"
-    )
-    parser.add_argument(
-        "--dry-run",
-        action="store_true",
-        help="Do not submit notes to the API, just print them to the console",
-    )
-    parser.add_argument(
-        "--concurrency",
-        type=int,
-        default=1,
-        help="Number of concurrent tasks to run",
-    )
-    args = parser.parse_args()
-    _check_setup()
-    main(
-        num_posts=args.num_posts,
-        dry_run=args.dry_run,
-        concurrency=args.concurrency,
-        test_mode=os.getenv("TEST_MODE", "true").strip().lower() != "false",
-    )
+    main()
