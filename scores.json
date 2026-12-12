@@ -1,5 +1,137 @@
 [
   {
+    "id": "2131677360240075231",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131240675932836251",
+      "text": "The Game Awards has an eligibility cutoff in November; games released after it qualify the following year. GTA VI released Nov 19, 2026, before the Nov 20 cutoff, so it was eligible. https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131677167440511201",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131337318351167994",
+      "text": "NASA's Mars night-sky imagery is a 2013 Curiosity time-lapse of Phobos and Deimos crossing the sky, not a 4K release. NASA's own 4K releases began in 2015 with Earth data visualizations. https://svs.gsfc.nasa.gov/11326 https://svs.gsfc.nasa.gov/12034",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131676642531856725",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131372024521953781",
+      "text": "Rubio was born in Miami in 1971, making him a citizen at birth; most legal experts say that makes him a natural-born citizen eligible for president. https://www.cbsnews.com/miami/news/broward-judge-to-hear-natural-born-citizen-case-against-marco-rubio-and-ted-cruz",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131676586294514066",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2130896392604590306",
+      "text": "The Balthazar scuffle shown occurred Sept. 14, 2024, under Mayor Eric Adams. Zohran Mamdani did not take office until Jan. 1, 2026. https://en.wikipedia.org/wiki/Zohran_Mamdani",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2131639068081693150",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -14,7 +146,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2131638948502052969",

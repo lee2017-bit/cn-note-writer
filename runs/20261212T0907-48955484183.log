@@ -1,0 +1,271 @@
+Fetching up to 50 x 8 eligible posts (test_mode=True)
+For post 2131409057227661541, referenced post 2131322174497771692 not found in posts_by_id; skipping.
+380 fetched, 60 to research, submit budget 30
+--- Post 2131370885487444236
+POST Optimus will change the world https://t.co/UKsycW493D
+backend asknews searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131350766443012256
+POST In case your mom didn't teach you!! https://t.co/d7lzm0PWU0
+backend asknews searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131529299786109071
+POST JK Rowling's monstrous behaviour in regards to this woman should never be forgotten. https://t.co/4reRzks2IG
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131489105351528899
+POST We are tracking the situation that is currently unfolding at an Islamic Center in Milwaukee. While there is currently no known nexus to New York City, out of an abundance of caution, we are increasing NYPD resources at mosques and other sensitive locations. As always, if you see something, say somet
+backend tavily searches 3 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131520423246311772
+POST holy f*ck, Theo just revealed his T3 Code - Software Factory setup, powered by new GPT-6.3 Astra this is f*cking gold send these 6 images to your T3 Code thread and ask Astra to build the same factory here's the full guide: • step 1 → talk to ONE thread: you don't manage 10 agents. you brief one con
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131468888932041108
+POST Only the Cuban people can decide Cuba's future and destiny — NOT Trump, Rubio, and U.S. imperialism! Hands off CUBA! Let Cuba Live! 🇨🇺
+backend asknews searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+[2131529770945130946] asknews search failed: RateLimitExceededError: 429000 - Rate Limit Exceeded, please upgrade at https://my.asknews.app/plans to obtain higher rate limits.
+--- Post 2131500115361960010
+POST $META UNVEILS AI THAT CAN RECONSTRUCT VIDEO & AUDIO FROM BRAIN SCANS Its new Universal Brain Model was trained on 113,000 hours of neural recordings from more than 35,000 people and can analyze data from five different brain-scanning technologies. Built on top of the model, Meta's Brain Perception D
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131500688853152170
+POST "Stop shooting, I'm Pat f'in Tillman." An NFL star who gave up $3.6 million to be an Army Ranger screamed it at his own men until they killed him. Three bullets to the forehead. The Army told his family the enemy did it. Three generals knew the truth in 72 hours. Rumsfeld said: "I don't recall when 
+backend asknews searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2131413159432888381
+POST Yesterday, lawless ICE agents detained a father, destroyed his car, and pepper-sprayed his son in my district. Both are US Citizens. Their supposed crime? Recording ICE on their own private property. My office is already in contact with the family and will be providing any assistance they need. Thes
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131553620856377489
+POST Muslims are the most violent people in America. This is why every single Muslim lawmaker wants to ban your guns. They openly support the murder of everyone who doesn’t bow down to Mohammed. Never forget that. https://t.co/5rLvyiA1O8
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131284122634985803
+POST Kai Cenat announced he’s ending his Marvel Marathon half way through the movies because he can’t keep faking his reactions because the movies are bad😳 “Marvel and Amazon already sent me the 125 Million I don’t care if they sue me I’m never streaming after this” https://t.co/gHFUE3eUIq
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131050677732622363
+POST Ukrainians pls learn the difference between settlers and imperalists PLEASE💔 https://t.co/YkfwO7rPnb
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131476753222627629
+POST Tonight, I’ve voluntarily put information into the public domain in the interests of transparency. But the suggestion that I’ve had 54 meetings with the owners of Manchester City is not accurate. The trawl was broad and covers meetings as part of my day-to-day job as Mayor of Greater Manchester far 
+backend asknews searches 3 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131427799789674779
+POST 🚨Eisenkot's gov bombs a disabled Gazan on a mobility scooter on its first day in office 9 massacred today &amp; dozens wounded in multiple airstrikes since dawn https://t.co/IBW9cMIPmB
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131529770945130946
+POST If you don't know, the Senator got shot down after deliberately flying into a known high threat zone without a military reason. https://t.co/xVLruBRYCX
+backend asknews searches 2 cost $0.004
+DRAFT 'Duckworth was a Black Hawk pilot deployed to Iraq with the Illinois Army National Guard when her helicopter was hit by a rocket-propelled grenade near Taji in 2004. She lost both legs and received the Purple Heart. https://en.wikipedia.org/wiki/Tammy_Duckworth' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-1.741610765457153
+REWRITE 'Duckworth was not shot down for deliberately entering a high-threat zone without military reason; Wikipedia says her Black Hawk was hit by an RPG on an Iraq combat mission near Taji in 2004, and she lost both legs. https://en.wikipedia.org/wiki/Tammy_Duckworth' score=-1.9503480195999143
+REJECTED score <= -1.5
+--- Post 2131374984262303796
+POST 🚨 MAPPA has reportedly approved a standalone ‘JUJUTSU KAISEN’ movie centered on SATORU GOJO’S journey to becoming the strongest sorcerer. Set after the events of ‘HIDDEN INVENTORY’, the film would explore Gojo’s untold years, featuring previously unseen solo missions, his evolution as a sorcerer, an
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131410664891572395
+POST Did you know English Rule in Ireland began with an Irish king begging an English king for help, a Pope giving his blessing, and most Irish chiefs pledging fealty to an English King without so much as a complaint? The mislabelled “800 years of oppression” did not begin with an invasion, but an invita
+backend asknews searches 3 cost $0.011
+DRAFT "Diarmait Mac Murchada invited Anglo-Norman mercenaries in 1169, but Irish kingdoms fought them: High King Ruaidrí Ua Conchobair's coalition besieged Dublin. Henry II landed in 1171; many kings submitted. https://en.wikipedia.org/wiki/Anglo-Norman_invasion_of_Ireland" tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-2.8681976795196533
+ALT 'Irish kingdoms led by High King Ruaidrí Ua Conchobair fought the Anglo-Normans and besieged Dublin after Diarmait Mac Murchada invited them in 1169. Henry II landed in 1171, and many kings submitted. https://en.wikipedia.org/wiki/Anglo-Norman_invasion_of_Ireland' score=-2.2332208156585693
+REWRITE 'The post omits that Diarmait Mac Murchada was exiled and invited Anglo-Norman mercenaries; Irish kings resisted, and High King Ruaidrí Ua Conchobair besieged Dublin in 1171. Wikipedia says: https://en.wikipedia.org/wiki/Anglo-Norman_invasion_of_Ireland' score=-2.958125114440918
+REJECTED score <= -1.5
+--- Post 2131386024685080815
+POST She literally has to remind him that it's her property. And somehow the officer seems more concerned about a piece of paper being thrown on her porch than the situation he's creating. When did common sense, professionalism, and respect for people's property become optional? A badge doesn't give anyo
+backend asknews searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131440235074433309
+POST "This was always going to be a complicated situation.. The tipping point was the team meeting that Jake Dickert had with Michigan last night.. The Wake Forest players were mad and there was a lot of emotion in that building.. The Wake Forest leadership council decided that Jake Dickert won't be coac
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2130896392604590306
+POST Mamdani’s NYC, how you guy’s feeling ? 🤣 https://t.co/sVECGmtmWk
+backend tavily searches 3 cost $0.005
+DRAFT 'The Balthazar scuffle shown occurred Sept. 14, 2024, under Mayor Eric Adams. Zohran Mamdani did not take office until Jan. 1, 2026. https://en.wikipedia.org/wiki/Zohran_Mamdani' tags=['outdated_information', 'missing_important_context']
+claim_opinion_score=-0.9478710889816284
+ALT 'Zohran Mamdani became mayor on Jan. 1, 2026. The Balthazar scuffle in the video is from Sept. 14, 2024, when Eric Adams was mayor. https://en.wikipedia.org/wiki/Zohran_Mamdani' score=-1.1644335985183716
+SUBMITTED note 2131676586294514066
+--- Post 2131427131490267440
+POST Matt Walsh needs to be on a watchlist. https://t.co/Jlg1FWDVvI
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131372024521953781
+POST Marco Rubio, though he may be the best candidate, is not an eligible natural born Citizen, as he was born of non US citizen parents, and was naturalized "at birth" --as of the date of birth (after birth), like the former slaves were, by 8 US 1501(a) (the 14 Amendment). His candidacy is unconstitutio
+backend asknews searches 3 cost $0.005
+DRAFT 'Rubio was born in Miami in 1971, making him a citizen at birth; most legal experts say that makes him a natural-born citizen eligible for president. https://www.cbsnews.com/miami/news/broward-judge-to-hear-natural-born-citizen-case-against-marco-rubio-and-ted-cruz' tags=['factual_error', 'disputed_claim_as_fact']
+claim_opinion_score=-0.45053550601005554
+ALT 'Most legal experts say being a U.S. citizen at birth makes someone a natural-born citizen; Rubio was born in Miami in 1971. https://www.cbsnews.com/miami/news/broward-judge-to-hear-natural-born-citizen-case-against-marco-rubio-and-ted-cruz' score=-1.3203790187835691
+SUBMITTED note 2131676642531856725
+--- Post 2131458896284053867
+POST People think it’s crazy for Bernie to run and pledge to serve just 2 years, pass Medicare for All and a billionaire tax, and then step down and pass the baton to his VP. But here’s an even crazier idea: His running mate could be @BarackObama. Constitution says you can only be elected twice and can s
+backend asknews searches 3 cost $0.009
+DRAFT 'The 12th Amendment bars anyone "constitutionally ineligible" to be president from serving as vice president. Obama, elected twice, can\'t be elected president again, so he couldn\'t be VP and then elevated. https://www.cbsnews.com/news/22nd-amendment-trump-third-term' tags=['missing_important_context', 'disputed_claim_as_fact']
+claim_opinion_score=-1.7923803329467771
+ALT 'Obama has been elected president twice, so under the 22nd Amendment he cannot be elected again; the 12th Amendment makes anyone ineligible for the presidency ineligible for the vice presidency. https://www.cbsnews.com/news/22nd-amendment-trump-third-term' score=-2.208686113357544
+REWRITE 'Obama cannot run for vice president: the 12th Amendment bars anyone ineligible to be president from the vice presidency, and the 22nd Amendment bars him from being elected president again. CBS News explains: https://www.cbsnews.com/news/22nd-amendment-trump-third-term' score=-1.9045062065124512
+REJECTED score <= -1.5
+--- Post 2131429971558101501
+POST Back to the Future Easter egg in GTA 6 ⚡ There's a secret DeLorean. Go to the abandoned drive-in in Port Gellhorn, find the snack machine and type in 1985. The blue container next to it unlocks. Clutch or pass? #GTA6 #GTAVI #GTA6Secrets https://t.co/FAYBKHAEq6
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131332268291715164
+POST i’m honestly so glad this fucking monkey died because when people were making him go viral Palestinian children were getting killed everyday and they were also holding teddy bears while their houses were crumbling down on them and you people cared about this goddamn monkey https://t.co/SJ4XlJodue
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131445082502914156
+POST ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms. https://t.co/KETTnOtFPr
+backend asknews searches 3 cost $0.008
+REFUSAL NO NOTE NEEDED
+--- Post 2131137055011025126
+POST Thank you to House Republicans for holding the line on the THC hemp ban and rejecting an extension in the CR. Products mimicking popular candy and cereal brands have no place in the candy aisle. Now the Senate must follow suit and close the loophole once and for all. https://t.co/9hrsjs6lt2
+backend asknews searches 3 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2131062173581332853
+POST Councillor suspended for using racial slur in meeting https://t.co/FWI5VfkSk5
+backend asknews searches 3 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131368660891775035
+POST I don't know who needs to hear this, but a "Christian nation" would never deport immigrants. The Bible says to welcome the foreigner to your land. We live in a "Satanic nation," the Devil is in the details and the White House.
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131272397575635023
+POST Cuba is rated bad in epstien burger institute so it must be le dictatorship https://t.co/BkpORpdjDh
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131169807407915463
+POST Balthazar waiters are now the last line of defense for western civilization. NYC is over. https://t.co/tAapAXz5ti
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131441534780444689
+POST NEW: I just signed an executive order to: -- Advance EMERGENCY SHUTOFFS for dangerous AI models -- Limit AI’s ability to make itself more powerful and ensure HUMAN OVERSIGHT -- Protect government systems with STRONGER ENCRYPTION America needs an AI safety framework that keeps pace with innovation!
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131426284118913101
+POST Rockstar Games has reportedly confirmed that ‘GTA 6’ will receive a 15-hour single-player story expansion in Summer 2027—sold exclusively as a $49.99 standalone add-on with no upgrade path for Standard Edition owners. Insiders claim the expansion shifts focus back to Vice City’s cartel underworld fo
+backend tavily searches 3 cost $0.005
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2131220859448963481
+POST In the past two years, the Commerce Department has rolled back our export controls on advanced chips, turned a blind eye to diversion, and did nothing to prevent China from renting our chips abroad until just last month. The sum total is that Americans are less safe now because we've enabled China t
+backend tavily searches 3 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2131109105624625513
+POST Reminder the average ICE agent is far more costly to the federal government than the average illegal immigrant: And it's not even close. $213K per agent. They don't care about spending taxpayer dollars when it's on economy-destroying demographic police. https://t.co/GoGEEXlWpw https://t.co/xiKlmuV42
+backend tavily searches 3 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131165949025775994
+POST Labour will stand against those who would seek to divide our country, every step of the way. https://t.co/uQIZzoOwZK
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131006596054495712
+POST Ryan “bigotry against white men” Grim https://t.co/6NVR9OoU5Y
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131086466004775342
+POST A community resists. THEY’RE HERE captures the three-month ICE deployment in Minneapolis when agents seized thousands of immigrants from their homes and vehicles. Premieres December 29 on HBO Max. #TheyreHereHBO https://t.co/8yEpIVaVGt
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131257757072593292
+POST The racism in this one video is so bad. https://t.co/Z5eiYhLm5k
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131219355602227353
+POST What a dope moment. Use the platforms you can to send the messages that need amplifying. Bravo team! #TheGameAwards https://t.co/rw9O1Nohir
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131186982386557048
+POST Someone rode on the outside of a plane leaving Vice City, and the flight never made it to Los Santos 😭 The lore implications of this are crazy. https://t.co/7uaSGTda9f
+backend tavily searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131425796795605223
+POST Prince Harry and Meghan Markle refused to let a massive passport leak derail their royal duties — appearing all smiles at the Team UK unveiling for the 2027 Invictus Games. Security researcher Eaton Zveare revealed Thursday that he obtained and published passport data for both royals after hacking t
+backend asknews searches 3 cost $0.000
+ERROR LLM returned no JSON (cost $0.0232)
+--- Post 2131311800360775773
+POST Tom holland comes on Kai cenats stream🤯 #kaicenat https://t.co/pSZaOWTaCH
+backend tavily searches 3 cost $0.005
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2131111752121168017
+POST Genuinely any of these would’ve been better https://t.co/cVzNQOHpyF
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131402853851787648
+POST The London I know is open, diverse and thriving. Around the world, people admire our capital for its culture, creativity and opportunity. That’s the reality I’ll keep sharing, and the reason I’ll always challenge those who seek to profit from spreading falsehoods about our city. https://t.co/ysTzYVH
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131271038847844631
+POST END HER AGAIN MOTHER https://t.co/DP04JBQgFM
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131337318351167994
+POST NASA just gave us an ultra-sharp 4K look at the night sky over Mars 🪐📸 https://t.co/j2l6ncxtYy
+backend tavily searches 3 cost $0.005
+DRAFT "NASA's Mars night-sky imagery is a 2013 Curiosity time-lapse of Phobos and Deimos crossing the sky, not a 4K release. NASA's own 4K releases began in 2015 with Earth data visualizations. https://svs.gsfc.nasa.gov/11326 https://svs.gsfc.nasa.gov/12034" tags=['factual_error', 'missing_important_context']
+claim_opinion_score=1.2707929611206057
+ALT "NASA's Mars night-sky footage is a 2013 Curiosity time-lapse of Phobos and Deimos, at standard resolution, not 4K. NASA's 4K releases, begun in 2015, are Earth data visualizations. https://svs.gsfc.nasa.gov/11326 https://svs.gsfc.nasa.gov/12034" score=1.250262975692749
+SUBMITTED note 2131677167440511201
+--- Post 2131258903501423044
+POST Unless you’ve seen this, it’s not headed the direction you think it is😆🤣🤣🤣 https://t.co/keUyHvkQOw
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131240055532388688
+POST Yea this was so obviously rigged 😭😭 I'm sure the 90$ console-exclusive mediocre rehash is beating the F2P accessible overworld game for an award thats ALL ABOUT NUMBERS idec Wuthering Waves has more players than ppl have consoles but whatever lmfao robbed again ig https://t.co/Gw8uOB4YH5 https://t.c
+backend tavily searches 3 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2131212313919205782
+POST Mamdani's wife also gets a salary of $400,000.00 as the director of his state run grocery stores, which will never exist. https://t.co/bV8foGtr2B
+backend tavily searches 3 cost $0.004
+DRAFT "No city-run grocery stores exist yet; Mamdani's plan is a $60M proposal still needing City Council support. There is no director job or $400,000 salary, and his wife Rama Duwaji is a graphic designer. https://www.cbsnews.com/newyork/news/zohran-mamdani-new-york-city-run-grocery-stores" tags=['factual_error']
+REJECTED too long (285 chars)
+--- Post 2131388134701060556
+POST What would Jesus’s life look like if he was born today under Israeli occupation? 📹 Mondoweiss https://t.co/Y936uFQkqI
+backend tavily searches 3 cost $0.011
+REFUSAL NO NOTE NEEDED
+--- Post 2131385258704830840
+POST We don't have to imagine. This already happened. She snorted ketamine off dudes' dicks and gang banged them https://t.co/BbOfsg09xT https://t.co/Cs8xzRkB8K
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2130724223610208588
+POST This cannot continue. We’re going to rip ICE apart - and build an immigration system rooted in real safety, dignity, and due process for everyone. https://t.co/kKgz7uchFG
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131201312100688370
+POST one of the best hackers in history, Nightmare Eclipse has passed away due to overdose of drugs. it really hurts me to break it down but it's real and we fucking regret it. rest in peace, soldier 🕊️ the legend of zero-days. https://t.co/DLjKYsvTX8
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131401817686995155
+POST @NezahualDoomer2 Fuck off you grifting ass
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2131113193304981921
+POST Concerned father doesn't approve of daughter's boyfriend https://t.co/YJShhVd7ih
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131282836477161922
+POST I was diagnosed with ADHD at 25. When I told my mum, she casually said, “That's strange, you were diagnosed with that as a child once.” And that's how you discover you've been living with an untreated diagnosis for years.
+backend tavily searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131399953943515197
+POST JUST IN: $NBIS down 13.51% after $NVDA tells Congress it will rent, not sell, its newest Vera Rubin systems to neo-clouds like Nebius. https://t.co/zaaVudEAXA
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131240675932836251
+POST I honestly think Game Awards needs to put a submission deadline on games like the Oscars. There’s absolutely no reason GTA should have won when it’s only been out for 4 weeks
+backend tavily searches 3 cost $0.004
+DRAFT 'The Game Awards has an eligibility cutoff in November; games released after it qualify the following year. GTA VI released Nov 19, 2026, before the Nov 20 cutoff, so it was eligible. https://en.wikipedia.org/wiki/The_Game_Awards_2026' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-1.032233476638794
+ALT "GTA VI came out Nov 19, 2026, one day before The Game Awards' Nov 20 eligibility cutoff, so it qualified under rules used in prior years. The show does have a deadline. https://en.wikipedia.org/wiki/Game_Award_for_Game_of_the_Year" score=-1.249354362487793
+SUBMITTED note 2131677360240075231
+--- Post 2131423246465585440
+POST The days of undercutting American workers with cheap foreign labor are over. If you want to succeed in the American economy, you have to hire American workers. It's that simple. https://t.co/fnKCcozS1S
+backend tavily searches 3 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 24, 'refusal:NOT ENOUGH EVIDENCE': 22, 'refusal:SKIP SENSITIVE': 3, 'refusal:URL NOT FROM EVIDENCE': 2, 'rejected:score': 3, 'rejected:text_or_link': 1, 'skipped_seen': 125, 'submitted': 4}
+LLM today $0.76/1.5 · total $0.76/40.0 · X est. total $5.68/450.0 · tavily today 228 · asknews total 161
