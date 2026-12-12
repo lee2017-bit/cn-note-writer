@@ -61,6 +61,7 @@ class NoteResult(BaseModel):
     note: Optional[ProposedMisleadingNote] = None
     cost_usd: float = 0.0
     backend: Optional[str] = None
+    alt_note_text: Optional[str] = None
     search_calls: int = 0
     refusal: Optional[str] = None
     error: Optional[str] = None

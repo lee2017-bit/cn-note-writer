@@ -22,7 +22,8 @@ TRIAGE_SYSTEM = f"""You screen X posts for a Community Notes writer. Answer with
 {{"decision": "RESEARCH" | "{NO_NOTE_NEEDED}" | "{SKIP_SENSITIVE}" | "{NOT_ENOUGH_EVIDENCE}",
   "claim": "<the single most important checkable factual claim, one sentence>",
   "queries": ["<web search query 1>", "<optional query 2>"]}}
-- "{NO_NOTE_NEEDED}": opinion, prediction, obvious joke/satire, or no specific checkable factual claim.
+- "{NO_NOTE_NEEDED}": ONLY if the post is clearly accurate, pure opinion/prediction, or an obvious joke.
+  People asked for a note on every post you see, so most contain a claim worth checking: prefer "RESEARCH".
 - "{SKIP_SENSITIVE}": suicide/self-harm, sexual content, minors, graphic violence or casualties of an ongoing
   tragedy, a private (non-public) individual, or medical treatment decisions.
 - "{NOT_ENOUGH_EVIDENCE}": the claim can only be judged by looking at the attached image/video.
@@ -34,6 +35,7 @@ rate them helpful. Use ONLY the evidence provided. Answer with a JSON object onl
 {{"decision": "WRITE NOTE" | "{NO_NOTE_NEEDED}" | "{NOT_ENOUGH_EVIDENCE}",
   "confidence": "high" | "medium" | "low",
   "note_text": "<note or empty>",
+  "alt_note_text": "<a second version of the note in a different wording, or empty>",
   "misleading_tags": [<zero or more of {TAGS}>]}}
 Write a note only if the evidence directly and clearly shows the post's key claim is false, outdated, or missing
 context that changes its meaning. Otherwise choose "{NO_NOTE_NEEDED}" (post is accurate) or "{NOT_ENOUGH_EVIDENCE}".
@@ -41,6 +43,9 @@ Note rules:
 - At most 270 characters INCLUDING URLs. Neutral and factual; no opinion, speculation, sarcasm, or words like
   "misleading", "lie", "false claim" about the author.
 - First sentence directly addresses the claim; then the correct fact with specifics (numbers, dates, names).
+- Write it so a reader who sees only the post and the note understands what the post gets wrong.
+- alt_note_text: same facts and URLs, different structure (e.g. start with the correct fact, then name the
+  post's error).
 - End with 1-2 bare URLs copied exactly from the evidence list, only from items marked "citable".
   Never invent or alter a URL.
 - Prefer "official/academic" or "established outlet" sources. If you attribute a statement to an organization
@@ -172,8 +177,12 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
     allowed = {r["url"] for r in usable if r.get("page_text")}  # only pages we actually loaded
     if any(u not in allowed for u in extract_urls(note_text)):
         return NoteResult(refusal="URL NOT FROM EVIDENCE", cost_usd=cost, **base)
+    alt = (out.get("alt_note_text") or "").strip()
+    if alt and not all(u in allowed for u in extract_urls(alt)):
+        alt = ""
     return NoteResult(
         note=ProposedMisleadingNote(post_id=post_id, note_text=note_text, misleading_tags=[MisleadingTag(t) for t in tags]),
+        alt_note_text=alt or None,
         cost_usd=cost,
         **base,
     )

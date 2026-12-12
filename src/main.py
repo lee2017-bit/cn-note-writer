@@ -64,7 +64,7 @@ class Run:
 
     def process(self, pwc: PostWithContext) -> None:
         post_id = pwc.post.post_id
-        log: List[str] = [f"--- Post {post_id}"]
+        log: List[str] = [f"--- Post {post_id}", "POST " + " ".join(pwc.post.text.split())[:300]]
         try:
             with _lock:
                 if self.submit_budget <= 0:
@@ -113,6 +113,12 @@ class Run:
 
             score = evaluate_note(post_id, note.note_text)
             log.append(f"claim_opinion_score={score}")
+            alt = result.alt_note_text
+            if alt and not check_note_text(alt, check_links=False):
+                alt_score = evaluate_note(post_id, alt)
+                log.append(f"ALT {alt!r} score={alt_score}")
+                if alt_score is not None and (score is None or alt_score > score):
+                    note.note_text, score = alt, alt_score
             if score is not None and score <= self.min_score:
                 # One rewrite attempt, keeping the same sources.
                 try:
