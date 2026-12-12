@@ -1,15 +1,17 @@
 {
- "asknews_total": 21,
+ "asknews_total": 47,
  "daily": {
   "2026-12-12": {
-   "asknews": 21,
-   "grok": 0.1196745,
-   "tavily": 39,
-   "x": 0.915
+   "asknews": 47,
+   "grok": 0.2401182,
+   "tavily": 78,
+   "x": 1.875
   }
  },
- "grok_total": 0.1196745,
- "submitted": {},
- "tavily_total": 39,
- "x_total": 0.915
+ "grok_total": 0.2401182,
+ "submitted": {
+  "2026-12-12:test": 4
+ },
+ "tavily_total": 78,
+ "x_total": 1.875
 }
