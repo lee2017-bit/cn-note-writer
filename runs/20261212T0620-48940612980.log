@@ -1,0 +1,90 @@
+Fetching up to 50 x 3 eligible posts (test_mode=True)
+For post 2131409057227661541, referenced post 2131322174497771692 not found in posts_by_id; skipping.
+143 fetched, 25 to research, submit budget 25
+--- Post 2131318075039604997
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131576621920670044
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131245110721384505
+backend asknews searches 0 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131125818592309611
+backend asknews searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0038)
+--- Post 2131417473727729725
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131395216611381607
+backend asknews searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131445721840963868
+backend asknews searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131520845000692141
+backend asknews searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131370655236894731
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131560131435610150
+backend tavily searches 3 cost $0.004
+DRAFT 'The video is Trump’s Oct. 27, 2019 statement that ISIS leader Abu Bakr al-Baghdadi was killed, not a comment on a Milwaukee shooting. https://www.aljazeera.com/news/2019/10/isil-chief-abu-bakr-al-baghdadi-killed-syria-confirms-trump-191027132540524.html' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-0.30755138397216797
+REWRITE 'Trump’s Oct. 27, 2019 statement that ISIS leader Abu Bakr al-Baghdadi was killed, not a comment on a Milwaukee shooting, Al Jazeera reported: https://www.aljazeera.com/news/2019/10/isil-chief-abu-bakr-al-baghdadi-killed-syria-confirms-trump-191027132540524.html' score=-1.664677381515503
+REJECTED score <= 0.0
+--- Post 2131380983333105907
+backend tavily searches 3 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2131440046699872678
+backend asknews searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131337805112496401
+backend tavily searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2131408837295136838
+backend tavily searches 3 cost $0.012
+DRAFT 'Zendaya’s suit is Mugler’s original Fall/Winter 1995 robot design. Beyoncé wore a custom Mugler design in 2023, not this archival piece. https://www.bbc.com/culture/article/20240216-zendayas-robot-suit-at-the-dune-2-premiere-and-thierry-muglers-wildest-looks' tags=['factual_error']
+claim_opinion_score=-1.3025962114334106
+rewrite failed: LLM returned no JSON (cost $0.0057)
+REJECTED score <= 0.0
+--- Post 2131384506632503477
+backend tavily searches 3 cost $0.000
+ERROR LLM error 529: {"error":{"type":"server_error","message":"System is overloaded","param":null,"code":null},"detail":"System is overloaded"}
+--- Post 2131452381351104939
+backend asknews searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131498332807696521
+backend tavily searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131077143601828286
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131507676400205934
+backend tavily searches 0 cost $0.003
+REFUSAL SKIP SENSITIVE
+--- Post 2131475057386127556
+backend asknews searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2131457212476186884
+backend asknews searches 0 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131429424662720857
+backend tavily searches 3 cost $0.015
+REFUSAL NO NOTE NEEDED
+--- Post 2131472194114838933
+backend asknews searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131492985753960513
+backend asknews searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131585634749845912
+backend asknews searches 3 cost $0.005
+DRAFT 'Milwaukee Police Chief Jeffrey Norman said an armed civilian, not law enforcement, shot the gunman and "prevented multiple casualties." Police did not fire their weapons. https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-2.4609222412109375
+REWRITE "Law enforcement did not shoot the gunman; an armed civilian did and 'prevented multiple casualties,' Milwaukee Police Chief Jeffrey Norman said. Police did not fire their weapons. https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police" score=-3.5591564178466797
+REJECTED score <= 0.0
+
+Counts: {'error': 2, 'refusal:NO NOTE NEEDED': 11, 'refusal:NOT ENOUGH EVIDENCE': 6, 'refusal:SKIP SENSITIVE': 3, 'rejected:score': 3, 'skipped_sensitive': 7}
+LLM today $0.12/1.5 · total $0.12/40.0 · X est. total $0.92/450.0 · tavily today 39 · asknews total 21
