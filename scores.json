@@ -1,5 +1,347 @@
 [
   {
+    "id": "2131639068081693150",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2131368983752232970",
+      "text": "The mayor's statement quoted here says Punch's cause of death is still under investigation. A fecal test found balantidium; he received medication and IV fluids. https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2131638948502052969",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131206601369407556",
+      "text": "GTA 6 has an official soundtrack. Rockstar announced a 34-track album in September 2026, released with Atlantic Records alongside the game on Nov. 19, with original songs by Travis Scott, Cardi B and others. https://www.bbc.co.uk/news/articles/cm3wjlxjnwg3o",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638856600699174",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131379714396737842",
+      "text": "No $100M SpaceX tax bill or 12-day ultimatum has been reported. Hinojosa is governor-elect and not yet sworn in, so she cannot issue such a deadline. https://www.pbs.org/newshour/politics/democrat-gina-hinojosa-wins-election-for-governor-in-texas",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638832449855501",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131486771724816731",
+      "text": "Suspect in the Dec. 11, 2026 Milwaukee Islamic Dawa Center shooting has not been officially named; reports describe a 19-year-old with white supremacist imagery, not an Israeli dual citizen. https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638569911628147",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131088736997757412",
+      "text": "No evidence shows Satoshi Nakamoto was two people. Nakamoto's identity is unknown; Wikipedia calls Nakamoto the presumed pseudonymous person(s) behind Bitcoin, with no confirmed account of a separate writer and coder. https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638457479184843",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2131470785235804412",
+      "text": "Duckworth's Senate biography says her Black Hawk was hit by an RPG on Nov 12, 2004, costing her both legs. It does not attribute the attack to her ignoring threat assessments, and no public record supports that claim. https://www.duckworth.senate.gov/about-tammy/biography",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638364491403513",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2131445034423861502",
+      "text": "Nevada's official mail-in ballot tracker reports county-level mailed, returned, accepted, cured and outstanding ballots; it does not show a deletion of 26,902 ballots. The 26,902 claim dates to November 2024, not December 2026. https://www.nvsos.gov/vivid",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638318815449460",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131461624548749515",
+      "text": "RAND's analysis measured cumulative lost taxable income, not wealth transferred to the top 1%; its 1975\u20132018 estimate was $47T. The post's $79T is not a literal redistribution of existing wealth. https://www.cbsnews.com/news/income-inqequality-42k-lost-anually",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638310099689814",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131152636716208201",
+      "text": "Prosecutors said Penny kept Neely in a chokehold for about six minutes and continued compressing his neck after Neely stopped moving; the post says he released immediately and began CPR. https://www.bbc.com/news/articles/crrw0881gzvo",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638065303359619",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131370463075156022",
+      "text": "Dier was born in Cheltenham but moved to Portugal at six and spent his childhood in Sporting CP's academy, so his accent reflects a Portuguese upbringing rather than a foreign nationality. https://www.bbc.co.uk/sport/av/football/34606989",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131637861506281741",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131133845462487093",
+      "text": "The 82% figure comes from a May poll of Jewish Israeli respondents, not all Israelis. It found 82% supported forcible expulsion of Palestinians from Gaza homes. https://www.aljazeera.com/news/2026/8/1/is-israel-really-ready-to-withdraw-from-gaza?traffic_source=rss",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2131636937752519019",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
