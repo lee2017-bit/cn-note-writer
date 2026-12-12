@@ -25,7 +25,7 @@ def chat_json(system: str, user: str, max_tokens: int = 1500) -> Tuple[dict, flo
     empty, so retry once with a larger budget.
     """
     total = 0.0
-    for budget in (max_tokens, max_tokens * 2):
+    for budget in (max_tokens, max_tokens * 2, max_tokens * 3):
         out, cost = _chat_json_once(system, user, budget)
         total += cost
         if out is not None:
