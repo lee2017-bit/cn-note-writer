@@ -79,7 +79,7 @@ jobs:
           mkdir -p ~/.xurl && chmod 700 ~/.xurl
           (umask 077 && printf '%s\n' "$XURL_AUTH_YML" > ~/.xurl/auth.yml)
           sha256sum ~/.xurl/auth.yml > "$RUNNER_TEMP/xurl_auth.sha256"
-          xurl auth status
+          xurl auth status > /dev/null  # do not print account details in public logs
         env:
           XURL_AUTH_YML: ${{ secrets.XURL_AUTH_YML }}
 
