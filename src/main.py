@@ -157,7 +157,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Run the note writer once.")
     p.add_argument("--num-posts", type=int, default=int(os.getenv("NUM_POSTS", 50)), help="posts per feed page")
     p.add_argument("--pages", type=int, default=int(os.getenv("FEED_PAGES", 1)), help="feed pages to read")
-    p.add_argument("--max-process", type=int, default=int(os.getenv("MAX_PROCESS", 20)), help="max posts sent to Grok this run")
+    p.add_argument("--max-process", type=int, default=int(os.getenv("MAX_PROCESS", 20)), help="max posts researched this run")
     p.add_argument("--max-submit", type=int, default=int(os.getenv("MAX_SUBMIT", 10)), help="max notes submitted this run")
     p.add_argument("--concurrency", type=int, default=int(os.getenv("CONCURRENCY", 4)))
     p.add_argument("--dry-run", action="store_true")

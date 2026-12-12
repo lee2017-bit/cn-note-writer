@@ -1,6 +1,9 @@
 name: Note Writer
 
 on:
+  # Pushing to the "run" branch starts a run (settings from run-args.env on that branch).
+  push:
+    branches: [run]
   # Run by hand from the Actions tab: Actions > Starter AI Note Writer > Run workflow
   workflow_dispatch:
     inputs:
@@ -11,7 +14,7 @@ on:
         description: "Feed pages to read (deeper = older posts; useful in test mode)"
         default: "1"
       max_process:
-        description: "Max posts researched with Grok this run"
+        description: "Max posts researched this run"
         default: "20"
       max_submit:
         description: "Max notes submitted this run"
@@ -33,9 +36,13 @@ concurrency:
   group: ${{ github.workflow }}
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   write_notes:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -78,9 +85,12 @@ jobs:
 
       - name: Run the writer
         run: |
+          # Optional overrides committed on the "run" branch
+          if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ -f run-args.env ]; then set -a; . ./run-args.env; set +a; fi
           ARGS="--num-posts ${NUM_POSTS} --pages ${PAGES} --max-process ${MAX_PROCESS} --max-submit ${MAX_SUBMIT} --concurrency ${CONCURRENCY}"
           if [ "${DRY_RUN}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
-          uv run src/main.py $ARGS
+          set -o pipefail
+          uv run src/main.py $ARGS 2>&1 | tee "$RUNNER_TEMP/run.log"
         env:
           # Scheduled runs have no inputs, so they use the defaults after ||
           NUM_POSTS: ${{ inputs.num_posts || '50' }}
@@ -105,6 +115,28 @@ jobs:
           # Variable, stored under Settings > Secrets and variables > Actions > Variables.
           # Leave it unset (or "true") until X admits your writer, then set it to "false".
           TEST_MODE: ${{ vars.TEST_MODE || 'true' }}
+
+      # Keep a copy of the run log and per-post results on the "results" branch (private repo),
+      # so runs can be reviewed without the Actions UI. Contains drafts and counts only, no keys.
+      - name: Publish run log to results branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP"
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          if ! git clone -q --depth 1 --branch results "$URL" res 2>/dev/null; then
+            mkdir res && cd res && git init -q && git checkout -q -b results && git remote add origin "$URL" && cd ..
+          fi
+          cd res
+          mkdir -p runs
+          STAMP="$(date -u +%Y%m%dT%H%M)-${GITHUB_RUN_ID}"
+          [ -f "$RUNNER_TEMP/run.log" ] && cp "$RUNNER_TEMP/run.log" "runs/${STAMP}.log" || echo "no log (failed before the writer ran)" > "runs/${STAMP}.log"
+          [ -f "$GITHUB_WORKSPACE/state/results.jsonl" ] && cp "$GITHUB_WORKSPACE/state/results.jsonl" results.jsonl || true
+          [ -f "$GITHUB_WORKSPACE/state/ledger.json" ] && cp "$GITHUB_WORKSPACE/state/ledger.json" ledger.json || true
+          git config user.name "note-writer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "run ${STAMP}" && git push -q origin results
 
       - name: Save writer state
         if: always()
