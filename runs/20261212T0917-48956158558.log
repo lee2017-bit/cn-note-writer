@@ -1,0 +1,301 @@
+Fetching up to 50 x 8 eligible posts (test_mode=True)
+For post 2131409057227661541, referenced post 2131322174497771692 not found in posts_by_id; skipping.
+380 fetched, 60 to research, submit budget 30
+--- Post 2131085512152600700
+POST After Democrats won BIG in the midterms, we can’t go back to the same foreign policy of the past. We need a proactive, forward-looking foreign policy vision for building a just, open, and prosperous multipolar world. Read my op-ed in Foreign Affairs here: https://t.co/IXZOcS1XOb
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131106939593515354
+POST Donald Trump and Russell Vought don’t think gutting USAID caused deaths. A recent study estimated that roughly 180,000 people are dying from HIV/AIDS across 50 countries as a direct result of USAID’s cuts. This is SHAMEFUL. https://t.co/MlJdVOwCET
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131392468537205168
+POST Doom vs Sentry, Thor, Cyclops, Magneto and Reed #AvengersDoomsday https://t.co/0lzRYsfeZ3
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131134372321341520
+POST Ordinary Brazilians are surprisingly enthusiastic about President Lula’s reforms, which include spending cuts and tax increases. Members of Congress are not so keen https://t.co/ubiu5IWiy0
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131056847993905644
+POST 🚨BREAKING: Rep. Becca Balint says an estimated 700,000 people have already died because of government cuts associated with Elon Musk and DOGE, with millions more projected to die. She calls it “a breathtaking travesty.” What do you think? https://t.co/T1hrXLTxOW
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131195859811598586
+POST They are laughing in your face, fuck this bitch and fuck GTA VI. Everyone standing in ovation for one of the biggest defilings in gaming history. Woke piece of shit. https://t.co/4WrEaqqrtc
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131378942158184488
+POST I never wanted Whittingham, I had to put on a brave face and rally the troops when he got hired. Dickert has always been my #1 choice https://t.co/iTS3VzMjHn
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131198670788059611
+POST It's a picture of Don Johnson https://t.co/NudGENgOmC https://t.co/vQaBhaE3dA
+backend tavily searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131419166800326820
+POST @Photomusicrock Pedophile
+backend tavily searches 3 cost $0.010
+DRAFT 'Pete Townshend was not convicted of possessing child abuse images. In 2003 he accepted a police caution for accessing a child abuse website and was placed on the sex offenders register for five years. https://www.bbc.com/news/entertainment-arts-19876936' tags=['missing_important_context', 'disputed_claim_as_fact']
+claim_opinion_score=-1.3516947031021118
+ALT 'In 2003 Pete Townshend accepted a police caution for accessing a child abuse website and was placed on the sex offenders register for five years; he was cleared of possessing indecent images. https://www.bbc.com/news/entertainment-arts-19876936' score=-1.1941255331039429
+SUBMITTED note 2131678181455241460
+--- Post 2131350261973069906
+POST Just saw reports Cole Palmer could leave next summer. We just sent an emergency text to our source at @ChelseaFC.
+backend tavily searches 3 cost $0.004
+DRAFT 'Cole Palmer signed a contract extension at Chelsea until 2034 on 10 Oct 2026; exit reports predate it. https://www.aljazeera.com/amp/sports/2026/10/10/england-international-cole-palmer-signs-new-chelsea-deal-until-2034' tags=['outdated_information', 'missing_important_context']
+claim_opinion_score=-1.779606819152832
+ALT 'Reports of a Cole Palmer summer exit predate his new deal: Chelsea announced on 10 Oct 2026 that he signed until 2034. https://www.aljazeera.com/amp/sports/2026/10/10/england-international-cole-palmer-signs-new-chelsea-deal-until-2034' score=-2.639240980148315
+REWRITE 'Cole Palmer signed a Chelsea contract extension until 2034 on 10 Oct 2026, Al Jazeera reported, so reports he could leave next summer predate that deal. https://www.aljazeera.com/amp/sports/2026/10/10/england-international-cole-palmer-signs-new-chelsea-deal-until-2034' score=-2.6606173515319824
+REJECTED score <= -1.5
+--- Post 2131218911387615630
+POST Pokémon’s 1st award and it’s not by Gamefreak 😭🥶 https://t.co/VLVvxHHM0C
+backend tavily searches 3 cost $0.003
+DRAFT "Pokémon Pokopia was co-developed by Game Freak and Koei Tecmo's Omega Force, per Wikipedia; Game Freak is credited as a developer. The post's implication that Game Freak had no role is incorrect. https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia" tags=['factual_error']
+claim_opinion_score=-0.908288836479187
+ALT "Game Freak co-developed Pokémon Pokopia with Koei Tecmo's Omega Force, so the game does credit Game Freak as a developer. https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia" score=-1.0007367134094238
+SUBMITTED note 2131678225629684190
+--- Post 2130813070360314003
+POST 🚨 BREAKING: Jon Ossoff calls for universal healthcare. https://t.co/gORsOCXENr
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131171405626593551
+POST I understand that Evan had to retract under threat of a lawsuit, but I'm not a US citizen so: Daniel Penny is a murderer https://t.co/mpcXK2w0tS
+backend tavily searches 3 cost $0.004
+DRAFT "Daniel Penny was acquitted. A jury found him not guilty of criminally negligent homicide in Jordan Neely's death on Dec. 9, 2024; the manslaughter count was dismissed after jurors deadlocked. https://www.cnn.com/2024/12/09/us/daniel-penny-subway-death-trial/index.html" tags=['factual_error', 'disputed_claim_as_fact']
+claim_opinion_score=-1.0419496297836304
+ALT 'A Manhattan jury acquitted Daniel Penny of criminally negligent homicide on Dec. 9, 2024, and the manslaughter charge was dismissed after a deadlock, so he was not convicted of murder. https://www.cnn.com/2024/12/09/us/daniel-penny-subway-death-trial/index.html' score=-1.157348394393921
+SUBMITTED note 2131678258001301688
+--- Post 2131402040530366708
+POST The Trump Administration is trying to ban kids from preschool based on where their parents were born. Every kid in America deserves good, safe child care. Period. We have to push back on this.
+backend tavily searches 3 cost $0.010
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131291846378934366
+POST It is quite an achivement for the British government to be running a deficit of 4.2% of GDP (a huge Keynesian stimulus) and still have zero growth. It suggests there is something structurally very wrong.
+backend tavily searches 3 cost $0.003
+DRAFT 'UK GDP grew 0.7% in Q3 2026 and was 1.9% higher than a year earlier, ONS estimates. Growth is not zero, though borrowing of 4.2% of GDP in the year to March 2026 is accurate. https://www.ons.gov.uk/economy/grossdomesticproductgdp' tags=['factual_error']
+claim_opinion_score=-1.779592990875244
+ALT 'ONS estimates UK GDP rose 0.7% in Q3 2026 and 1.9% year on year, so growth is not zero. The 4.2% of GDP deficit figure for the year to March 2026 matches official data. https://www.ons.gov.uk/economy/grossdomesticproductgdp' score=-1.3866002559661863
+SUBMITTED note 2131678310488834473
+--- Post 2131232525573849310
+POST "keep politics out of the game awards" bro children are being bombed
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2130817013178372213
+POST i know a witch when i see one https://t.co/Ta5sdchMPQ
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131184496234090514
+POST In 1994, the new hero everybody was talking about wasn't a plumber or a hedgehog. He was an earthworm in a robot suit who used his own head as a whip. https://t.co/DmvMnZyGnX
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131122952452407707
+POST 67% of Florian Wirtz goals & assists this season are against Crystal Palace, Manchester United, Sunderland & Forest, three of which are in the relegation zone & the other is 15th. United had 10 men for 80+ minutes. In two seasons in the Premier League he does not have one goal vs a top half team. No
+backend tavily searches 3 cost $0.010
+REFUSAL NO NOTE NEEDED
+--- Post 2131289579483263281
+POST @Photomusicrock He is a Pedo! That is a fact. Total POS
+backend tavily searches 3 cost $0.011
+DRAFT 'Townshend was arrested in 2003 but cleared of possessing indecent images; police found no downloaded abuse images. He accepted a caution for accessing such a site and was on the sex offenders register five years. https://www.bbc.com/news/entertainment-arts-19876936' tags=['factual_error', 'disputed_claim_as_fact']
+claim_opinion_score=-0.440925657749176
+ALT 'Police found no downloaded child abuse images after his 2003 arrest; he was cleared of possession charges. He accepted a caution for accessing such a site and was on the sex offenders register five years. https://www.bbc.com/news/entertainment-arts-19876936' score=-0.4277174770832062
+SUBMITTED note 2131678481524133922
+--- Post 2131116248993796335
+POST RUMOR: Take-Two reportedly told Rockstar to prioritize single-player expansions over GTA Online. https://t.co/gKC0QqrmXJ
+backend tavily searches 3 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131245485960937631
+POST white women the minute you mention racism https://t.co/k5Ny9rydxD
+backend tavily searches 3 cost $0.011
+DRAFT "The sheep costume was a Spyro promotional bit at The Game Awards, not a reaction to racism; sheep 'protesting' Spyro has been a series gag since 1998. https://en.wikipedia.org/w/index.php?title=Spyro_the_Dragon&curid=1353538&diff=1374549311&oldid=1369044844" tags=['missing_important_context']
+claim_opinion_score=-2.7678065299987793
+ALT "Sheep 'protesting' Spyro has been a marketing gag since 1998; the onesie at The Game Awards was part of a Spyro promo, not a reaction to racism. https://en.wikipedia.org/w/index.php?title=Spyro_the_Dragon&curid=1353538&diff=1374549311&oldid=1369044844" score=-3.1184616088867188
+REWRITE 'Wikipedia says the woman in the sheep costume was part of a Spyro promotional bit at The Game Awards, not reacting to racism; the sheep gag dates to 1998. https://en.wikipedia.org/w/index.php?title=Spyro_the_Dragon&curid=1353538&diff=1374549311&oldid=1369044844' score=-3.374765157699585
+REJECTED score <= -1.5
+--- Post 2131118173340491919
+POST #ONEPIECE WE WAITED 30 YEARS FOR THIS MOMENT 🔥🔥🔥 PEAK https://t.co/TNeRoMUFsh
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131223728851653030
+POST literally who was this she needs to go https://t.co/8OpiGhD8hX https://t.co/uENXHeir3o
+backend tavily searches 3 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131043162546487455
+POST The Bloodline of Jesus Christ! https://t.co/zzLheocH3g
+backend tavily searches 3 cost $0.004
+DRAFT "The Gospels' genealogies trace Jesus's line through Joseph, but describe him as Jesus's legal father, not biological: Matthew 1:18-25 and Luke 1:26-38 say Jesus was conceived by the Holy Spirit. https://en.wikipedia.org/wiki/Genealogy_of_Jesus" tags=['missing_important_context', 'factual_error']
+claim_opinion_score=-3.371223211288452
+ALT 'Jesus was conceived by the Holy Spirit, per Matthew 1:18-25 and Luke 1:26-38, so Joseph was his legal father rather than a biological ancestor. Gospel genealogies through Joseph are legal, not blood, lines. https://en.wikipedia.org/wiki/Genealogy_of_Jesus' score=-3.790214061737061
+REWRITE 'The Bible does not trace Jesus’s bloodline through Joseph: Matthew 1:18-25 and Luke 1:26-38 say he was conceived by the Holy Spirit, making Joseph his legal father. https://en.wikipedia.org/wiki/Genealogy_of_Jesus' score=-3.369032382965088
+REJECTED score <= -1.5
+--- Post 2130924980347211812
+POST DAY ONE ON GAMEPASS?!?! https://t.co/5OrMsog2Zf
+backend tavily searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131359245270733008
+POST The hardcam side of RAC Arena is empty and tarped off for today’s SmackDown in Perth, Australia. #SmackDown https://t.co/c023dSmUeh
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131071452447391794
+POST Young Adults suffering from cancer in skyrocketing numbers. Ovarian cancer up 30% Breast cancer up 50% Bowel cancer up 71% Prostate, pancreatic, and liver cancers also exploding. Media and Doctors are baffled. They’ll blame everything except the obvious... COVID "Vaccines." https://t.co/4xHSMYkceV
+backend tavily searches 3 cost $0.007
+DRAFT 'Rising cancer rates in adults under 50 predate COVID-19 vaccines: a 2022 review found colorectal, breast, kidney, pancreas and uterine cancers already increasing in younger adults long before 2021. The South Korean study cited reported associations, not causation.' tags=['missing_important_context', 'disputed_claim_as_fact']
+REJECTED no source URL
+--- Post 2130768877596578254
+POST .@NYCMayor has lost whatever control he thought he had. NYC is a kill zone. I’m not going back. I don’t need this shit in my life. https://t.co/iqfvqTLfk5
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131207252766040564
+POST the spotify playlist winning best score and music https://t.co/ocGyvjuAPT
+backend tavily searches 3 cost $0.005
+DRAFT 'Grand Theft Auto VI, not a Spotify playlist, won Best Score and Music at The Game Awards 2026. GTA VI won eight of its nine nominated awards, losing only Best Art Direction. https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees' tags=['factual_error']
+claim_opinion_score=-2.049548625946045
+ALT 'The Game Awards 2026 Best Score and Music winner was Grand Theft Auto VI, which took eight of its nine nominated categories; no Spotify playlist won. https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees' score=-1.8277395963668823
+REWRITE 'No Spotify playlist won Best Score and Music at The Game Awards 2026; Grand Theft Auto VI won the category, NPR reported. https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees' score=-1.8511005640029907
+REJECTED score <= -1.5
+--- Post 2131016989409775617
+POST Canada owns the second largest part of the Arctic circle after Russia, and we can’t build nuclear powered icebreakers to do this. We can’t even build icebreakers. We need to quit being a meaningless service economy and pivot to manufacturing. https://t.co/4yctlA4NRN
+backend tavily searches 3 cost $0.004
+DRAFT 'Canada is building polar icebreakers: Seaspan laid the keel of CCGS Imnaryuaq on 14 October 2026, and Davie holds a contract for a second heavy polar icebreaker. https://en.wikipedia.org/wiki/CCGS_Imnaryuaq https://en.wikipedia.org/wiki/Polar_Icebreaker_Project' tags=['factual_error']
+claim_opinion_score=-0.95163094997406
+ALT 'Seaspan laid the keel of CCGS Imnaryuaq on 14 October 2026 and Davie is contracted for a second polar icebreaker; Canada does build icebreakers. https://en.wikipedia.org/wiki/CCGS_Imnaryuaq https://en.wikipedia.org/wiki/Polar_Icebreaker_Project' score=-0.4399211704730987
+SUBMITTED note 2131678770922758636
+--- Post 2131154526279184709
+POST We are removing a video that described repeated Houthi attacks on Riyadh due to updated digital restrictions.
+backend tavily searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2131144996522959174
+POST Dear @Kroger, You’re suspended from PERM processing and under criminal investigation. Screwing American workers will not go unchecked. — @USLaborIG &amp; @Sonderling47 https://t.co/M4teK44KXc
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131219678739767599
+POST Son, she not fucking wit the free Palestine speeches 😭 #TheGameAwards https://t.co/BpKf9UpgQq
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131030602887598572
+POST Watching the comparison of the two years, I realised something... tapi maleh ah nak cakap. https://t.co/lVXOxqkOz6
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131305713570099481
+POST 🚨| WATCH: Speed just went on an INSANE DROP RIDE at the 600 meter TALL Canton Tower in China that dropped him so FAST he didn’t even have time to process what happened 🤯😭🇨🇳 https://t.co/v2uClGByi5
+backend tavily searches 3 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2130853763334181041
+POST They’re going to this stuff because there’s zero evidence he was ever dishonest about the danger of Covid or wanting to protect people from it https://t.co/j5TU4EXtz9
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131102925456097731
+POST Injustice 3 roster leak ! 😵‍💫 ngl the roster looks tuff #Injustice3 #gaming #nrs #edboon #mk1 #fyp https://t.co/qNAzg31t6C
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131220465356304872
+POST An Israeli can play the Big Walk on the PS5, so it makes zero sense to boycott just Xbox https://t.co/fuatq7YcHT
+backend tavily searches 3 cost $0.006
+DRAFT "Big Walk is developed by House House and published by Panic, not Microsoft, and released on PS5, Windows, macOS and Switch 2 on 4 August 2026. BDS's Xbox call targets Microsoft over its Azure military contracts, not this game. https://en.wikipedia.org/wiki/Big_Walk" tags=['missing_important_context']
+claim_opinion_score=-1.8326008319854736
+ALT "BDS's Microsoft campaign cites Azure cloud and AI contracts with the Israeli military, not Big Walk, which is a Panic-published game released on PS5, Windows, macOS and Switch 2 on 4 August 2026. https://en.wikipedia.org/wiki/Big_Walk" score=-1.8784666061401367
+REWRITE "BDS's Xbox boycott targets Microsoft's Azure military contracts, not Big Walk, Wikipedia says; Big Walk is published by Panic, not Microsoft. https://en.wikipedia.org/wiki/Big_Walk" score=-2.5858888626098633
+REJECTED score <= -1.5
+--- Post 2131217020838465952
+POST BREAKING: Jack Dorsey endorses Thomas Massie for president in 2028.
+backend tavily searches 3 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131260838136721713
+POST I will never forgive Capcom for this 😭 Leon in Leon in Resident evil 9 Echoes of Spencer https://t.co/NGhvd7BVRn
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131192308783579261
+POST Elon Musk’s claim that “no-one died” as a result of the axing of US foreign aid has been blown out of the water by a study showing a 26 per cent increase in HIV deaths in Zambia as a result of the cuts. 🔗: https://t.co/yTIvbJXFXa https://t.co/yBhCLuXpOF
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131019804001583209
+POST Star Wars Knights of the Old Republic trailer has dropped. It’s an Xbox exclusive. https://t.co/7s2EjDSZq8
+backend tavily searches 3 cost $0.004
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2131206546163966415
+POST GTA winning best score over Ocarina of Time https://t.co/AuczL3R4m0
+backend tavily searches 3 cost $0.013
+DRAFT 'Grand Theft Auto VI tied, rather than beat, The Legend of Zelda: Ocarina of Time: both hold a 99 Metascore, the highest on Metacritic. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI' tags=['missing_important_context']
+claim_opinion_score=-1.810713768005371
+ALT 'Both Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time hold a 99 Metascore, the highest on Metacritic; GTA VI tied OoT rather than surpassing it. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI' score=-1.3679969310760498
+SUBMITTED note 2131679070136000598
+--- Post 2131118552774046206
+POST &gt;reading on how Poland started WW2 by killing 58,000 Germans resident there &gt;reading on how they were ignoring reasonable negotiations &gt;realising Ukraine has been doing the same to Russia They're REALLY trying to re-create the conditions under which a World War starts, damn.
+backend tavily searches 3 cost $0.009
+DRAFT 'The 58,000 figure comes from a Nazi propaganda leaflet justifying the 1939 invasion of Poland, not a Polish count. Nazi Germany invaded Poland on Sept 1, 1939, starting WWII; Poland did not start it. https://digital.kenyon.edu/bulmash/1376' tags=['factual_error', 'disputed_claim_as_fact']
+claim_opinion_score=-0.4844990670681
+ALT 'Nazi Germany invaded Poland on Sept 1, 1939, starting WWII; Poland did not start it. The 58,000 German deaths figure was Nazi propaganda from a leaflet justifying the invasion. https://digital.kenyon.edu/bulmash/1376' score=-2.0495662689208984
+SUBMITTED note 2131679090465722530
+--- Post 2131325092625789097
+POST Punch, the viral baby monkey, has died at 1. https://t.co/dmAlL5oTWJ
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131264437294182524
+POST The Palestine comment by the big walk developer at #TheGameAwards allegedly made many places STOP broadcasting the event, if this is true this man sabatoged the game awards! https://t.co/vgHeLc0epC
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131305989370449927
+POST From the snowy peaks of Mount Hermon to the green hills of Jerusalem. 🏔️ The Land of Israel may be small land, but it hosts diverse landscapes and thousands of years of history. Happy International Mountain Day! 🇮🇱 https://t.co/MsFyPhFK5r
+backend tavily searches 3 cost $0.004
+DRAFT "Mount Hermon's summit sits on the Syria-Lebanon border; only its southern slopes lie in the Golan Heights, which the UN considers Syrian territory under Israeli occupation since 1967. https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Golan_Heights" tags=['missing_important_context']
+claim_opinion_score=-2.798403263092041
+ALT "The Golan Heights is internationally considered Syrian territory occupied by Israel since 1967; Mount Hermon's southern slopes lie there, while its summit is on the Syria-Lebanon border. https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Golan_Heights" score=-3.784348726272583
+REWRITE 'Mount Hermon’s summit lies on the Syria–Lebanon border, not in Israel; its southern slopes are in the Golan Heights, which Wikipedia says is Syrian territory under Israeli occupation since 1967. https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Golan_Heights' score=-2.378247022628784
+REJECTED score <= -1.5
+--- Post 2131222920319922379
+POST &gt;the game awards &gt;someone who doesn’t even stream games anymore won “content creator of the year” Lmao https://t.co/FPdHpG1dsq
+backend tavily searches 3 cost $0.009
+DRAFT 'IShowSpeed did not win Content Creator of the Year at The Game Awards 2025. MoistCr1TiKaL won the award at the Dec. 11 ceremony, over Caedrel, Kai Cenat, Sakura Miko and TheBurntPeanut. https://en.wikipedia.org/wiki/The_Game_Awards_2025' tags=['factual_error']
+claim_opinion_score=0.14426438510417938
+ALT 'MoistCr1TiKaL won Content Creator of the Year at The Game Awards on Dec. 11, 2025, beating Caedrel, Kai Cenat, Sakura Miko and TheBurntPeanut — not IShowSpeed, as the post claims. https://en.wikipedia.org/wiki/The_Game_Awards_2025' score=-0.3557916581630707
+SUBMITTED note 2131679254169416094
+--- Post 2131079706023805331
+POST Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, British Columbia, in February. She then attacked a ne
+backend tavily searches 0 cost $0.005
+REFUSAL SKIP SENSITIVE
+--- Post 2130974815594877057
+POST In Al-Dawayima in 1948, Israeli soldiers forced a Palestinian mother to clean the courtyard where they ate. She carried her newborn. A soldier’s account says she worked for “a day or two.” Then they shot them both. A Day or Two | The Israel Files, Ep. 21 https://t.co/KQnW9enrtn
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131217691193098696
+POST A developer for ‘BIG WALK’ says “Free Palestine” and boycott Xbox on stage at The Game Awards. https://t.co/NDsXXGQP4w
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131149331616911527
+POST opus 5.6 + blender just animated the one weapon every game animator dreads. a spiked ball on a rope a white and pink android girl in a grey test room. she drags the meteor hammer across the floor, spins it into a purple slash, then leaps and slams it into a pillar so hard the f*cking pillar leans th
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131245226107019440
+POST Genuinely confused how GTA VI won best music when 99% of it is just music that already existed that they bought the rights to???
+backend tavily searches 3 cost $0.010
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2131226910202163384
+POST New game to boycott. :) https://t.co/CotGE2USu1
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131264220574392442
+POST It should be a rule for every future 'The Game Awards' event where games that almost completely rely on licensed music should not qualify for any music awards It is ridiculous that GTA 6 won that award, let alone all the rest. Absolutely ridiculous—a slap in the face to the artists who actually made
+backend tavily searches 3 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131048800462807223
+POST This is why they're banning Chinese cars in the US. They don't want you to afford this. https://t.co/ynjGsUhNHb
+backend tavily searches 3 cost $0.009
+DRAFT 'No outright ban is in effect. The House passed the Connected Vehicle Security Act on Dec 9, 2026, but it still needed Senate passage; supporters cite national security and protecting U.S. automakers. https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act' tags=['missing_important_context']
+claim_opinion_score=-0.39217302203178406
+ALT 'The House passed the Connected Vehicle Security Act on Dec 9, 2026, but it was not law; Senate passage was still required. Backers cite national security and protecting U.S. automakers. https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act' score=-0.8100481033325195
+SUBMITTED note 2131679465637917095
+--- Post 2131100763535577334
+POST Five cops who tried to defend the Capitol on January 6 would like to have a word, but they’re dead. And trump pardoned their killers. https://t.co/vSYwCGAp6v
+backend tavily searches 3 cost $0.017
+REFUSAL NO NOTE NEEDED
+--- Post 2130356445581558077
+POST American taxpayers have been footing a multibillion-dollar bill for illegal aliens. According to a new report from the Center for Immigration Studies, in 2023 alone, under the Biden administration, households headed by illegal aliens received an estimated $47.9 BILLION in welfare benefits. The avera
+backend tavily searches 3 cost $0.018
+REFUSAL NO NOTE NEEDED
+--- Post 2131325851551568371
+POST 🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in the last 15 years. It’s a totally different project, I need to re-build a winner cycle here as soon as I can”. “I joined Chelsea when they 
+backend tavily searches 3 cost $0.001
+ERROR LLM returned no JSON (cost $0.0240)
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 15, 'refusal:NOT ENOUGH EVIDENCE': 23, 'refusal:SKIP SENSITIVE': 2, 'refusal:URL NOT FROM EVIDENCE': 2, 'rejected:score': 6, 'rejected:text_or_link': 1, 'skipped_seen': 185, 'submitted': 10}
+LLM today $1.08/1.5 · total $1.08/40.0 · X est. total $7.58/450.0 · tavily today 387 · asknews total 161

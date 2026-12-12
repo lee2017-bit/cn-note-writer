@@ -1,5 +1,329 @@
 [
   {
+    "id": "2131679465637917095",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131048800462807223",
+      "text": "No outright ban is in effect. The House passed the Connected Vehicle Security Act on Dec 9, 2026, but it still needed Senate passage; supporters cite national security and protecting U.S. automakers. https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679254169416094",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131222920319922379",
+      "text": "IShowSpeed did not win Content Creator of the Year at The Game Awards 2025. MoistCr1TiKaL won the award at the Dec. 11 ceremony, over Caedrel, Kai Cenat, Sakura Miko and TheBurntPeanut. https://en.wikipedia.org/wiki/The_Game_Awards_2025",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679090465722530",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131118552774046206",
+      "text": "The 58,000 figure comes from a Nazi propaganda leaflet justifying the 1939 invasion of Poland, not a Polish count. Nazi Germany invaded Poland on Sept 1, 1939, starting WWII; Poland did not start it. https://digital.kenyon.edu/bulmash/1376",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "Low",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679070136000598",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131206546163966415",
+      "text": "Both Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time hold a 99 Metascore, the highest on Metacritic; GTA VI tied OoT rather than surpassing it. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678770922758636",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131016989409775617",
+      "text": "Seaspan laid the keel of CCGS Imnaryuaq on 14 October 2026 and Davie is contracted for a second polar icebreaker; Canada does build icebreakers. https://en.wikipedia.org/wiki/CCGS_Imnaryuaq https://en.wikipedia.org/wiki/Polar_Icebreaker_Project",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678481524133922",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131289579483263281",
+      "text": "Police found no downloaded child abuse images after his 2003 arrest; he was cleared of possession charges. He accepted a caution for accessing such a site and was on the sex offenders register five years. https://www.bbc.com/news/entertainment-arts-19876936",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678310488834473",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131291846378934366",
+      "text": "ONS estimates UK GDP rose 0.7% in Q3 2026 and 1.9% year on year, so growth is not zero. The 4.2% of GDP deficit figure for the year to March 2026 matches official data. https://www.ons.gov.uk/economy/grossdomesticproductgdp",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678258001301688",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131171405626593551",
+      "text": "Daniel Penny was acquitted. A jury found him not guilty of criminally negligent homicide in Jordan Neely's death on Dec. 9, 2024; the manslaughter count was dismissed after jurors deadlocked. https://www.cnn.com/2024/12/09/us/daniel-penny-subway-death-trial/index.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678225629684190",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131218911387615630",
+      "text": "Pok\u00e9mon Pokopia was co-developed by Game Freak and Koei Tecmo's Omega Force, per Wikipedia; Game Freak is credited as a developer. The post's implication that Game Freak had no role is incorrect. https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678181455241460",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131419166800326820",
+      "text": "In 2003 Pete Townshend accepted a police caution for accessing a child abuse website and was placed on the sex offenders register for five years; he was cleared of possessing indecent images. https://www.bbc.com/news/entertainment-arts-19876936",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2131677360240075231",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
