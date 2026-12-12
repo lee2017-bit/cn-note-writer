@@ -177,3 +177,19 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         cost_usd=cost,
         **base,
     )
+
+
+REWRITE_SYSTEM = """You improve a draft Community Note so raters across the political spectrum find it helpful.
+An automated model scored the draft as not clearly addressing the post's key claim, or as sounding like opinion.
+Rewrite it so that:
+- the first words directly state what is wrong or missing in the post's specific claim, as a plain fact;
+- it gives the correct fact with specifics, attributed to the source ("Reuters reported...", "NASA says...");
+- no opinion, speculation, judgement words, or commentary about the author;
+- at most 270 characters including the same URL(s), copied exactly; no other URLs.
+Answer with a JSON object only: {"note_text": "<rewritten note>"}"""
+
+
+def rewrite_note(post_description: str, note_text: str) -> (str, float):
+    """One rewrite attempt for a draft that scored poorly on evaluate_note."""
+    out, cost = chat_json(REWRITE_SYSTEM, f"{post_description}\nDRAFT NOTE:\n{note_text}", max_tokens=1500)
+    return (out.get("note_text") or "").strip(), cost

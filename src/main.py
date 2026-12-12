@@ -21,10 +21,10 @@ from cnapi.get_api_eligible_posts import get_posts_eligible_for_notes
 from cnapi.submit_note import submit_note
 from cnapi.xurl_util import check_xurl_ready
 from data_models import NoteResult, PostWithContext
-from guard import check_note_text, sensitive_reason
+from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
 import research
-from note_writer.write_note import research_post_and_write_note
+from note_writer.write_note import research_post_and_write_note, rewrite_note
 from research import backend_for
 
 _lock = threading.Lock()
@@ -113,6 +113,20 @@ class Run:
 
             score = evaluate_note(post_id, note.note_text)
             log.append(f"claim_opinion_score={score}")
+            if score is not None and score <= self.min_score:
+                # One rewrite attempt, keeping the same sources.
+                try:
+                    new_text, c = rewrite_note(result.context_description or "", note.note_text)
+                    with _lock:
+                        self.ledger.add_grok(c)
+                    if new_text and set(extract_urls(new_text)) <= set(extract_urls(note.note_text)) \
+                            and not check_note_text(new_text, check_links=False):
+                        new_score = evaluate_note(post_id, new_text)
+                        log.append(f"REWRITE {new_text!r} score={new_score}")
+                        if new_score is not None and new_score > score:
+                            note.note_text, score = new_text, new_score
+                except Exception as e:  # noqa: BLE001
+                    log.append(f"rewrite failed: {e}")
             with _lock:
                 for r in self.results:
                     if r["post_id"] == post_id:
