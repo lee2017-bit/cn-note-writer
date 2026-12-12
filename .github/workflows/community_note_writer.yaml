@@ -26,6 +26,10 @@ on:
         description: "Write notes but do not submit them"
         type: boolean
         default: false
+      chain:
+        description: "After this run, wait and start the next run (keeps the writer going without cron)"
+        type: boolean
+        default: false
 
   # Every 2 hours at :17 (UTC). Spend caps in src/ledger.py stop runs quietly when reached.
   schedule:
@@ -38,11 +42,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   write_notes:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -174,3 +179,26 @@ jobs:
           echo "Saved the refreshed xurl login to the XURL_AUTH_YML secret."
         env:
           GH_TOKEN: ${{ secrets.XURL_SECRET_WRITER_TOKEN }}
+
+  # Self-chaining keepalive. GitHub's cron did not fire for this repo, so each chained run waits
+  # CHAIN_MINUTES and then dispatches the next one with GITHUB_TOKEN (workflow_dispatch is allowed).
+  # The workflow-level concurrency group keeps at most one run going and one waiting.
+  # To stop the chain, add a file named STOP_CHAIN to main.
+  chain:
+    needs: write_notes
+    if: ${{ always() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.chain)) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN_MINUTES: ${{ vars.CHAIN_MINUTES || '100' }}
+        run: |
+          sleep $(( CHAIN_MINUTES * 60 ))
+          if gh api "repos/${GITHUB_REPOSITORY}/contents/STOP_CHAIN?ref=main" >/dev/null 2>&1; then
+            echo "STOP_CHAIN present on main; not starting another run."
+            exit 0
+          fi
+          gh workflow run community_note_writer.yaml --repo "$GITHUB_REPOSITORY" --ref main -f chain=true
+          echo "Next run requested."
