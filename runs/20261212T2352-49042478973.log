@@ -1,0 +1,11 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+50 fetched, 1 to research, submit budget 10
+--- Post 2131527001542730145
+POST The fatal shooting at a mosque in Milwaukee is horrifying, as is the increasing wave of anti-Muslim violence across our nation. Every person deserves to practice their faith without fear. I stand with the Muslim community in confronting hate and terror in all their forms. https://t.co/XCE4qsHxyM
+backend asknews searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 1}
+LLM today $0.02/1.5 · total $0.02/40.0 · X est. total $0.35/450.0 · tavily today 3 · asknews total 4
