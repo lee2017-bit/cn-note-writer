@@ -1,0 +1,22 @@
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+20 fetched, 5 to research, submit budget 5
+--- Post 2131245110721384505
+backend asknews searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131417473727729725
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131395216611381607
+backend asknews searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131520845000692141
+backend asknews searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131560131435610150
+backend tavily searches 3 cost $0.005
+DRAFT 'The video is from Oct. 27, 2019, when Trump announced the death of ISIS leader Abu Bakr al-Baghdadi, not a Milwaukee shooting. https://www.aljazeera.com/news/2019/10/27/isil-chief-abu-bakr-al-baghdadi-killed-in-syria-confirms-trump' tags=['factual_error', 'outdated_information']
+claim_opinion_score=-0.33254024386405945
+REJECTED score <= 0.0
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_sensitive': 3}
+LLM today $0.03/1.5 · total $0.03/40.0 · X est. total $0.20/450.0 · tavily today 9 · asknews total 6
