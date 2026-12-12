@@ -95,17 +95,26 @@ Post text:
 
 
 def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Dict], int):
+    """
+    Search economically: first query; a second query only if the first found fewer than 3 results or
+    no established/official source; a trusted-sites search only if still no such source.
+    """
     results: List[Dict] = []
     calls = 0
-    for q in queries[:2]:
+
+    def has_trusted(rs):
+        return any(trust_score(r.get("url", "")) >= 1 for r in rs)
+
+    for i, q in enumerate(queries[:2]):
+        if i == 1 and len(results) >= 3 and has_trusted(results):
+            break
         try:
             results += search(backend, q, max_results=5)
             calls += 1
         except Exception as e:  # noqa: BLE001
             print(f"[{post_id}] {backend} search failed: {e}")
         results += wikipedia_search(q, max_results=1)
-    # One extra search restricted to trusted sites (Tavily) so a strong source is usually available.
-    if os.getenv("TAVILY_API_KEY") and os.getenv("TRUSTED_SEARCH", "1") == "1":
+    if not has_trusted(results) and os.getenv("TAVILY_API_KEY") and os.getenv("TRUSTED_SEARCH", "1") == "1":
         try:
             results += trusted_search(queries[0], max_results=4)
             calls += 1
@@ -120,7 +129,6 @@ def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Di
             continue
         seen.add(url)
         evidence.append(r)
-    # Fetch full text for the top few; keep snippet-only items too (they are often enough to locate facts).
     for r in evidence[: int(os.getenv("FETCH_PAGES", 4))]:
         r["page_text"] = fetch_page_text(r["url"])
     return evidence[:10], calls

@@ -102,9 +102,11 @@ jobs:
           LLM_DAILY_CAP_USD: ${{ vars.LLM_DAILY_CAP_USD || '1.5' }}
           LLM_TOTAL_CAP_USD: ${{ vars.LLM_TOTAL_CAP_USD || '40' }}
           ASKNEWS_MAX_CALLS: ${{ vars.ASKNEWS_MAX_CALLS || '150' }}
-          TAVILY_DAILY_MAX: ${{ vars.TAVILY_DAILY_MAX || '300' }}
+          TAVILY_DAILY_MAX: ${{ vars.TAVILY_DAILY_MAX || '250' }}
+          MIN_CLAIM_OPINION_LIVE: ${{ vars.MIN_CLAIM_OPINION_LIVE || '-0.7' }}
           X_TOTAL_CAP_USD: ${{ vars.X_TOTAL_CAP_USD || '450' }}
-          # Test mode: evaluate >= -1.5 maps to ClaimOpinion Medium/High (calibrated 12/12)
+          # Test mode: evaluate >= -1.5 maps to ClaimOpinion Medium/High (calibrated 12/12).
+          # Live notes (after admission) use MIN_CLAIM_OPINION_LIVE (default -0.7, High-leaning).
           MIN_CLAIM_OPINION: ${{ vars.MIN_CLAIM_OPINION || '-1.5' }}
           TEST_MAX_PER_DAY: ${{ vars.TEST_MAX_PER_DAY || '80' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
@@ -114,8 +116,8 @@ jobs:
           ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
           SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'ab' }}
           # Variable, stored under Settings > Secrets and variables > Actions > Variables.
-          # Leave it unset (or "true") until X admits your writer, then set it to "false".
-          TEST_MODE: ${{ vars.TEST_MODE || 'true' }}
+          # auto = test notes until X reports admission (quota), then live notes automatically.
+          TEST_MODE: ${{ vars.TEST_MODE || 'auto' }}
 
       # Evaluator results (admission buckets) for all test notes written so far
       - name: Fetch test-note scores

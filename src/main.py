@@ -184,9 +184,21 @@ def main() -> None:
     p.add_argument("--no-link-check", action="store_true")
     args = p.parse_args()
 
-    test_mode = os.getenv("TEST_MODE", "true").strip().lower() != "false"
-    min_score = float(os.getenv("MIN_CLAIM_OPINION", "0"))
     _check_setup()
+    # TEST_MODE: "true" / "false" / "auto". In auto mode, switch to live notes as soon as X reports
+    # that this writer has been admitted (GET /2/notes/quota -> can_write_notes).
+    mode = os.getenv("TEST_MODE", "auto").strip().lower()
+    quota = None
+    if mode == "auto":
+        quota = get_quota() or {}
+        test_mode = not bool(quota.get("can_write_notes"))
+        print(f"Admission check: can_write_notes={quota.get('can_write_notes')} -> test_mode={test_mode}")
+    else:
+        test_mode = mode != "false"
+    # Live notes use a stricter evaluate threshold than admission test notes.
+    min_score = float(os.getenv("MIN_CLAIM_OPINION_LIVE" if not test_mode else "MIN_CLAIM_OPINION",
+                                "-0.7" if not test_mode else "-1.5"))
+    print(f"Submission threshold: claim_opinion_score > {min_score}")
 
     run = Run(test_mode, args.dry_run, args.max_submit, min_score, not args.no_link_check)
     cap = run.ledger.cap_reason()
@@ -199,8 +211,9 @@ def main() -> None:
     if test_mode:
         left = int(os.getenv("TEST_MAX_PER_DAY", 80)) - run.ledger.submitted_today(True)
     else:
-        quota = get_quota() or {}
+        quota = quota or get_quota() or {}
         left = int(quota.get("remaining_quota", 0)) if quota.get("can_write_notes") else 0
+        left = min(left, int(os.getenv("LIVE_MAX_PER_DAY", 65)) - run.ledger.submitted_today(False))
         print(f"Quota: {quota}")
     run.submit_budget = max(0, min(run.submit_budget, left))
     if run.submit_budget == 0:
