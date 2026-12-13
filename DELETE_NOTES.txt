@@ -1,2 +1,0 @@
-# Live notes to delete (one id per line). Each is deleted once by the next run.
-2132133490959454224  # 12/13: cited 2025/26 stats (source dated 2026-03-17) against a current-season post

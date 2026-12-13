@@ -12,8 +12,6 @@ import subprocess
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
-from pathlib import Path
 from typing import Dict, List
 
 import dotenv
@@ -21,7 +19,7 @@ import dotenv
 from cnapi.evaluate_note import evaluate_note, get_quota
 from cnapi.get_api_eligible_posts import get_posts_eligible_for_notes
 from cnapi.submit_note import submit_note
-from cnapi.xurl_util import check_xurl_ready, run_xurl
+from cnapi.xurl_util import check_xurl_ready
 from data_models import NoteResult, PostWithContext
 from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
@@ -175,30 +173,6 @@ class Run:
             print("\n".join(log), flush=True)
 
 
-DELETE_LIST = Path(__file__).resolve().parent.parent / "DELETE_NOTES.txt"
-
-
-def _delete_listed_notes(ledger) -> None:
-    """Delete our own live notes listed in DELETE_NOTES.txt (one note id per line, # comments),
-    e.g. notes found to rely on outdated sources. Each id is deleted once; the result is kept in the ledger."""
-    if not DELETE_LIST.exists():
-        return
-    done = ledger.data.setdefault("deleted", {})
-    for line in DELETE_LIST.read_text().splitlines():
-        note_id = line.split("#")[0].strip()
-        if not note_id.isdigit() or note_id in done:
-            continue
-        try:
-            resp = run_xurl(["xurl", "-X", "DELETE", f"/2/notes/{note_id}"])
-            ok = bool((resp.get("data") or {}).get("deleted"))
-            print(f"DELETE note {note_id}: deleted={ok}")
-            if ok:
-                done[note_id] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-                ledger.save()
-        except Exception as e:  # noqa: BLE001
-            print(f"DELETE note {note_id} failed: {_xurl_error_details(e)[:300]}")
-
-
 def main() -> None:
     dotenv.load_dotenv()
     p = argparse.ArgumentParser(description="Run the note writer once.")
@@ -228,8 +202,6 @@ def main() -> None:
     print(f"Submission threshold: claim_opinion_score > {min_score}")
 
     run = Run(test_mode, args.dry_run, args.max_submit, min_score, not args.no_link_check)
-    if not args.dry_run:
-        _delete_listed_notes(run.ledger)
     cap = run.ledger.cap_reason()
     if cap:
         print(f"Stopping: {cap}. {run.ledger.summary()}")
