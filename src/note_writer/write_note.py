@@ -6,6 +6,7 @@ Two-step writer on an open-weight model (bonus-eligible):
 """
 
 import os
+import re
 from datetime import datetime, timezone
 from typing import Dict, List
 
@@ -189,7 +190,9 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         return NoteResult(refusal=str(out.get("decision")), cost_usd=cost, **base)
     if out.get("confidence") == "low":
         return NoteResult(refusal="LOW CONFIDENCE", cost_usd=cost, **base)
-    stale = _stale_source(out, post_with_context.post.created_at)
+    cited = set(extract_urls(out.get("note_text") or ""))
+    stale = _stale_source(out, post_with_context.post.created_at, post_with_context.post.text,
+                          [r.get("date", "") for r in usable if r.get("url") in cited])
     if stale:
         return NoteResult(refusal=f"DATE GATE: {stale}", cost_usd=cost, **base)
     tags = [t for t in (out.get("misleading_tags") or []) if t in TAGS]
@@ -213,19 +216,44 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
 MAX_SOURCE_AGE_DAYS = int(os.getenv("MAX_SOURCE_AGE_DAYS", "21"))
 
 
-def _stale_source(out: Dict, post_created) -> str:
-    """Code-enforced date check for time-sensitive claims: the cited source must have a known date
-    within MAX_SOURCE_AGE_DAYS before the post. Returns a reason string, or "" if the note may proceed."""
-    if not out.get("time_sensitive"):
-        return ""
-    raw = str(out.get("source_date") or "").strip()
+TIME_WORDS = re.compile(
+    r"this season|so far|this year|this week|today|tonight|right now|currently|latest|breaking|just in|"
+    r"just announced|live:|record|standings|poll|price|速報|今季|今日|本日|最新|오늘|속보|이번 시즌|현재",
+    re.IGNORECASE)
+
+
+BREAKING_WORDS = re.compile(r"breaking|just in|just announced|速報|속보|【速報】|developing", re.IGNORECASE)
+
+
+def _parse_day(raw: str):
+    raw = str(raw or "").strip()
+    for fmt in ("%Y-%m-%d", "%a, %d %b %Y"):
+        try:
+            return datetime.strptime(raw[:10] if fmt == "%Y-%m-%d" else raw[:16], fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
     try:
-        d = datetime.strptime(raw[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        d = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
     except ValueError:
-        return f"time-sensitive claim, source date unknown ({raw[:20]!r})"
-    age = (post_created - d).days
+        return None
+
+
+def _stale_source(out: Dict, post_created, post_text: str = "", cited_dates: List[str] = ()) -> str:
+    """Code-enforced date check. A claim counts as time-sensitive if the model says so OR the post uses
+    time words. The source date is the OLDEST of the model's stated date and the search-result dates of the
+    cited URLs; it must be known and within MAX_SOURCE_AGE_DAYS before the post. Returns a reason or ""."""
+    if not (out.get("time_sensitive") or TIME_WORDS.search(post_text or "")):
+        return ""
+    days = [d for d in [_parse_day(out.get("source_date"))] + [_parse_day(x) for x in cited_dates] if d]
+    if not days:
+        return f"time-sensitive claim, source date unknown ({str(out.get('source_date'))[:20]!r})"
+    oldest = min(days)
+    age = (post_created - oldest).days
     if age > MAX_SOURCE_AGE_DAYS:
-        return f"time-sensitive claim, source {raw[:10]} is {age} days older than the post"
+        return f"time-sensitive claim, source {oldest.date()} is {age} days older than the post"
+    if BREAKING_WORDS.search(post_text or "") and age >= 1:
+        return f"breaking-news post, source {oldest.date()} predates it"
     return ""
 
 
