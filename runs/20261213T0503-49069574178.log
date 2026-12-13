@@ -1,0 +1,55 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+49 fetched, 9 to research, submit budget 10
+--- Post 2131644705171800156
+POST During excavations at various archaeological sites in India, these sexual organs (penises) were found. They have been kept in a museum at one place in Delhi. https://t.co/bwt3dpcuMP
+backend tavily searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131754315811266746
+POST 🚨 WOW! The voicemail has been released President Trump sent to the Osbourne family following the passing of Ozzy 🙏 "Love him or hate him, he didn't have to call and leave that voicemail." VOICEMAIL: "It's Donald Trump. I just wanted to wish you the best, and the family. Ozzy was amazing, an amazing 
+backend tavily searches 1 cost $0.007
+DRAFT 'The voicemail was first played publicly on the Nov. 12, 2025 episode of "The Osbournes" podcast, over a year before this post. Ozzy Osbourne died July 22, 2025. https://www.washingtonexaminer.com/news/entertainment/3885714/osbourne-family-reveals-trump-called-after-ozzys-death' tags=['outdated_information', 'missing_important_context']
+claim_opinion_score=-0.5643136501312256
+ALT 'Ozzy Osbourne died July 22, 2025, and Trump\'s voicemail was aired on "The Osbournes" podcast on Nov. 12, 2025 — not newly released in this December 2026 post. https://www.washingtonexaminer.com/news/entertainment/3885714/osbourne-family-reveals-trump-called-after-ozzys-death' score=-1.5852818489074707
+SUBMITTED note 2131978120995450955
+--- Post 2131870898479059129
+POST Is it "for fucks sake" or "for fuck sake"? It's for a work email so it has to sound professional
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2131905357698252957
+POST one shotted. 12 hrs. $100k in tokens GPT 6.3 Astra x Unreal 5.9 × Wilder World https://t.co/3oG3j4JnLt
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131953937037025430
+POST New COVID-19 variant causing 'razor-blade' sore throats spreads rapidly across U.S.
+backend tavily searches 1 cost $0.009
+DRAFT "The 'Nimbus' variant (NB.1.8.1) spread in mid-2025, not Dec 2026. Experts say 'razor-blade throat' is anecdotal, not shown more severe than other variants. https://www.healthline.com/health-news/new-covid-variant-nimbus-razor-blade-throat-symptom" tags=['outdated_information', 'disputed_claim_as_fact']
+claim_opinion_score=-0.4687030017375946
+ALT "Experts say the 'razor-blade throat' linked to the Nimbus (NB.1.8.1) variant is anecdotal and not more severe than other variants. The variant spread in mid-2025, not December 2026. https://www.healthline.com/health-news/new-covid-variant-nimbus-razor-blade-throat-symptom" score=-0.5948364734649658
+SUBMITTED note 2131978204701237314
+--- Post 2131509516676321309
+POST Monster in the mirror. https://t.co/OgzitihnWu
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131817684329546079
+POST Jason picks up Lucia for the prison but he's drunk. They really sat there and said: „somebody will enter this cut scene drunk, go make the tape😂 #GTA6 #GTAVI https://t.co/3Pi2bKrpxj
+backend tavily searches 1 cost $0.004
+DRAFT 'This is not a real GTA VI cutscene. Rockstar has released only two trailers and a handful of screenshots, and AI-generated Lucia and Jason videos have been mistaken for genuine footage. https://www.cbc.ca/news/entertainment/gta6-fake-video-goes-viral-9.6994592' tags=['manipulated_media', 'disputed_claim_as_fact']
+claim_opinion_score=1.175061821937561
+SUBMITTED note 2131978226574491774
+--- Post 2131948690218889618
+POST Since Republicans took away the ACA Tax Credit, over 5 million Americans have dropped their health insurance through the ACA Marketplace. I’m fighting to restore these tax credits so working people can afford the health care they need. https://t.co/9qfxTw9oWr
+backend tavily searches 1 cost $0.012
+DRAFT 'The 5 million is a projection, not actual enrollment. 1.2 million fewer people signed up for 2026 Marketplace plans; KFF estimates 4.8–5.8 million could lose coverage this year. https://thehill.com/homenews/5885476-aca-marketplace-tax-credit-loss-enrollments/amp' tags=['missing_important_context']
+claim_opinion_score=-2.6562612056732178
+ALT 'KFF projected Marketplace enrollment could fall by nearly 5 million in 2026; actual sign-ups fell about 1.2 million. The post states the projection as 5 million already dropped. https://thehill.com/homenews/5885476-aca-marketplace-tax-credit-loss-enrollments/amp' score=-2.3527045249938965
+REWRITE 'Over 5 million have not dropped Marketplace coverage: KFF projected enrollment could fall by nearly 5 million in 2026, while actual sign-ups fell about 1.2 million, The Hill reported. https://thehill.com/homenews/5885476-aca-marketplace-tax-credit-loss-enrollments/amp' score=-2.5781962871551514
+REJECTED score <= -1.5
+--- Post 2131574865941672413
+POST I know more about Kaiden Fitterer in 8 hours than I know about Thomas Crooks in 881 days… Wonder why? https://t.co/83FcqXsrZp
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 4, 'rejected:score': 1, 'skipped_seen': 40, 'submitted': 3}
+LLM today $0.24/1.5 · total $1.32/40.0 · X est. total $10.46/450.0 · tavily today 34 · asknews total 172
