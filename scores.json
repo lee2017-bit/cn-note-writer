@@ -1,5 +1,153 @@
 [
   {
+    "id": "2132107707679215709",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131935171293098002",
+      "text": "Russia\u2019s G20 delegation is led by Foreign Minister Sergey Lavrov; Putin will address the summit by videoconference. Ukraine is not a G20 member, so Zelensky was not invited. https://aa.com.tr/en/politics/putin-to-address-g20-summit-in-us-via-videoconference/4157252",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2132107634983452918",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131808657096798276",
+      "text": "Secret Service Director Kimberly Cheatle did testify before the House Oversight Committee on July 22, 2024, about the July 13 attempt on Trump, then resigned. https://www.cbsnews.com/amp/news/trump-shooting-secret-service-director-agrees-to-testify-house-oversight",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132107570751918231",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131452291920069056",
+      "text": "Parasitism requires different species: the parasite lives on or in a host of another species. A fetus is the same species as its mother, so it does not meet the biological definition of a parasite. https://en.wikipedia.org/wiki/Parasitism",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132107183970029616",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131972523495493712",
+      "text": "The accusation came in Feb 1896, not 1895, from Allan Bruce's father, who alleged 'gross immorality of the Oscar Wilde type.' Churchill himself sued for libel, winning an apology and \u00a3500. https://www.hnn.us/article/this-victorian-was-a-secret-fan-of-oscar-wilde-his",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132107181101048288",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "manipulated_media"
+      ],
+      "post_id": "2131895649855832158",
+      "text": "The video is from an Aug. 27, 2026 Jakarta protest, not an Iranian attack on the U.S. No credible report or U.S. official confirmed such an attack in Dec. 2026. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132081649596711260",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -13,7 +161,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2132029750935716187",

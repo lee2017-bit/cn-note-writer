@@ -1,0 +1,90 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+48 fetched, 15 to research, submit budget 10
+--- Post 2131755048913010923
+POST Top Most Selling Shoes Brands in the World 👟 https://t.co/WHsOoQQNJc
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131448953405329607
+POST Isn’t it crazy that in every movie they’re portrayed as the good guys? https://t.co/uZgxMv4bnd
+backend tavily searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2131895649855832158
+POST 🚨 JUST IN: Iran just attack United States of America. Citizens are on the run, authorities should get involved before this get worst. https://t.co/PWq0eSx95k
+backend tavily searches 1 cost $0.010
+DRAFT 'No credible report or U.S. official confirmed an Iranian attack on U.S. soil in Dec. 2026; the video is from an Aug. 27, 2026 Jakarta protest. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip' tags=['factual_error', 'manipulated_media']
+claim_opinion_score=1.286774516105652
+ALT 'The video is from an Aug. 27, 2026 Jakarta protest, not an Iranian attack on the U.S. No credible report or U.S. official confirmed such an attack in Dec. 2026. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip' score=1.6486603021621704
+SUBMITTED note 2132107181101048288
+--- Post 2131972523495493712
+POST I'm currently doing some independent research into Winston Churchill. He was credibly accused of being a homosexual sadist by a fellow officer's family in the 4th Hussar in 1895. The officer was bullied out of the military by a cabal of queers led by Churchill after discovering what they were up to.
+backend tavily searches 1 cost $0.009
+DRAFT "The accusation came in Feb 1896, not 1895, from Allan Bruce's father, who alleged 'gross immorality of the Oscar Wilde type.' Churchill himself sued for libel, winning an apology and £500. https://www.hnn.us/article/this-victorian-was-a-secret-fan-of-oscar-wilde-his" tags=['factual_error', 'missing_important_context']
+claim_opinion_score=0.7532938718795776
+ALT "Churchill himself sued for libel over a Feb 1896 allegation by Allan Bruce's father of 'gross immorality of the Oscar Wilde type' at Sandhurst; he won an apology and £500. https://www.hnn.us/article/this-victorian-was-a-secret-fan-of-oscar-wilde-his" score=-1.8690829277038576
+SUBMITTED note 2132107183970029616
+--- Post 2132008674654597357
+POST After Kai Cenats stream with Robert Downey Jr. he uploaded a video saying he will never collab with an actor again unless they pay his 5 Million dollar fee😳 “Before Robert streamed with me everyone forgot him he fell off after the stream he gained more clout then he ever had” https://t.co/Vr6xKjSIZN
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132048199313391802
+POST Practical woodworking. https://t.co/j4vnxiSiEQ
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132007940374638771
+POST Holy s*** The Game Awards Players Choice votes were legitimately wiped and it was a widespread reported issue Its legitimately possible GTA 6 won because they kept wiping the votes to make it happen. At best it was a completely unfair process and votes were wiped https://t.co/sbvOlJbzF8 https://t.co
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131474253505573013
+POST GPT-6.3 Astra one-shotted this jaw-dropping destruction game. It's fucking unreal. Watch this video. You have to try it: https://t.co/zSXTJEiG88 https://t.co/NH0MKJ1XMK https://t.co/ZBBfUjGMJJ
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131879712842567755
+POST 🚨📲 𝗡𝗘𝗪: Crystal Palace posted this on their IG ahead of their clash with Manchester United. https://t.co/aMIZsezoJj
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131835327597994323
+POST We need to normalize this. You are a Christian in a Christian nation. Act like it. https://t.co/ZqvAF4kDRy
+backend tavily searches 1 cost $0.011
+DRAFT 'The U.S. is not legally a Christian nation: the First Amendment bars establishment and Article VI bans religious tests for office. https://www.threads.com/@meta.ai/post/DgUZLwKj3yW/no-the-us-is-not-legally-a-christian-country-the-claim-in-that-post-is-false-as' tags=['missing_important_context']
+claim_opinion_score=-2.0652079582214355
+ALT 'Article VI bans religious tests for office and the First Amendment bars establishment; the U.S. has no official religion. https://www.threads.com/@meta.ai/post/DgUZLwKj3yW/no-the-us-is-not-legally-a-christian-country-the-claim-in-that-post-is-false-as' score=-2.1049134731292725
+REWRITE 'The U.S. is not legally Christian; the First Amendment bars religious establishment and Article VI bans religious tests (Constitution). https://www.threads.com/@meta.ai/post/DgUZLwKj3yW/no-the-us-is-not-legally-a-christian-country-the-claim-in-that-post-is-false-as' score=-2.6556198596954346
+REJECTED score <= -1.5
+--- Post 2131452291920069056
+POST An unborn child is essentially a parasite that cannot survive on its own until late in pregnancy.
+backend tavily searches 1 cost $0.002
+DRAFT 'A fetus is not biologically a parasite. Parasitism is a relationship between different species, where the parasite lives on or in a host and harms it; a fetus is the same species as its mother. https://en.wikipedia.org/wiki/Parasitism' tags=['factual_error']
+claim_opinion_score=-2.680614948272705
+ALT 'Parasitism requires different species: the parasite lives on or in a host of another species. A fetus is the same species as its mother, so it does not meet the biological definition of a parasite. https://en.wikipedia.org/wiki/Parasitism' score=-1.3309197425842283
+SUBMITTED note 2132107570751918231
+--- Post 2131814027302941175
+POST Literally every time I see an Argentine person tweet it's about the Falklands and I still haven't seen any reason they should have it https://t.co/IzOeVpnUNV
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131788687608307980
+POST Ramstad: Gov. Walz’s bet on bigger government worked out in the end https://t.co/4XXlXQkgY2
+backend tavily searches 1 cost $0.011
+DRAFT 'Minnesota ranked 49th in GDP per capita growth and 47th in real median household income growth from 2019–2025, per the Minnesota Chamber of Commerce. https://alphanews.org/new-chamber-of-commerce-report-shows-minnesota-ranked-49th-in-gdp-growth-per-capita' tags=['missing_important_context']
+claim_opinion_score=-1.835304856300354
+ALT 'Per the Minnesota Chamber of Commerce, Minnesota ranked 49th in GDP per capita growth and 47th in real median household income growth, 2019–2025. https://alphanews.org/new-chamber-of-commerce-report-shows-minnesota-ranked-49th-in-gdp-growth-per-capita' score=-1.9631562232971191
+REWRITE 'Minnesota ranked 49th in GDP per capita growth and 47th in real median household income growth from 2019–2025, according to a Minnesota Chamber of Commerce report. https://alphanews.org/new-chamber-of-commerce-report-shows-minnesota-ranked-49th-in-gdp-growth-per-capita' score=-1.8598744869232176
+REJECTED score <= -1.5
+--- Post 2131808657096798276
+POST BREAKING.🚨 The heads of the Secret Service, FBI, and Homeland Security have all declined to testify in the House on the shooting of former President Donald Trump. The Trump assassination plot cover-up continues https://t.co/cltJHhwkhb
+backend tavily searches 1 cost $0.008
+DRAFT 'Secret Service Director Kimberly Cheatle did testify before the House Oversight Committee on July 22, 2024, about the July 13 attempt on Trump, then resigned. https://www.cbsnews.com/amp/news/trump-shooting-secret-service-director-agrees-to-testify-house-oversight' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=1.3344504833221436
+ALT "Kimberly Cheatle testified before the House Oversight Committee on July 22, 2024, about the attempt on Trump's life, and resigned the following day. https://www.cbsnews.com/amp/news/trump-shooting-secret-service-director-agrees-to-testify-house-oversight" score=1.1829334497451782
+SUBMITTED note 2132107634983452918
+--- Post 2131935171293098002
+POST Vladimir Putin will join G20 summit in Florida - despite Zelensky not being invited https://t.co/Dp7OSlTL1S https://t.co/BYfEq7zOmS
+backend tavily searches 1 cost $0.019
+DRAFT 'Putin will address the Florida G20 by videoconference, not attend in person; Sergey Lavrov leads Russia’s delegation. Ukraine is not a G20 member, so Zelensky was not invited. https://aa.com.tr/en/politics/putin-to-address-g20-summit-in-us-via-videoconference/4157252' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=0.5508906841278076
+ALT 'Russia’s G20 delegation is led by Foreign Minister Sergey Lavrov; Putin will address the summit by videoconference. Ukraine is not a G20 member, so Zelensky was not invited. https://aa.com.tr/en/politics/putin-to-address-g20-summit-in-us-via-videoconference/4157252' score=0.7696963548660278
+SUBMITTED note 2132107707679215709
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 6, 'rejected:score': 2, 'skipped_seen': 33, 'submitted': 5}
+LLM today $0.50/1.5 · total $1.58/40.0 · X est. total $11.68/450.0 · tavily today 94 · asknews total 172
