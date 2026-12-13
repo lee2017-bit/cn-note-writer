@@ -1,0 +1,44 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 1, 'remaining_quota': 9}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+48 fetched, 9 to research, submit budget 9
+--- Post 2132128422780617140
+POST Where Indians Live (1990–2024) 🇮🇳 https://t.co/6SfsdfbswE
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132170715231076436
+POST Ohio State WR Jeremiah Smith announces he will forgo the 2027 NFL Draft and return to the Buckeyes for his senior season. “The NFL will be there next year. I need that second Heisman.“ https://t.co/hYl87bM5vj
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132176528796746033
+POST DEVSISTER AI CEO IS OFFICIAL GETTING FIRED !!! YAY #cookierun #cookierunkingdom https://t.co/gzMbvKyVMt
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132074518688772392
+POST 🚨 TRUMP FAMILY ARE IN BIGG LOSS: Eric Trump’s estimated wealth has dropped from $1.3 BILLION to just $270 MILLION in 15 months. Here’s what happened: 🩸 His American Bitcoin ($ABTC) stake fell from $990M to just $20M as the stock crashed 98% from its peak. 🩸 World Liberty Financial’s token ($WLFI) is
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132064591093838178
+POST James Webb Just Saw Pluto for the First Time and It Shouldn't Be Possible! The telescope has just captured an unbelievable view of the dwarf planet, and what it revealed is so hard to explain that it is going to completely change your reality. https://t.co/dXFMv5nkmE
+backend tavily searches 1 cost $0.005
+REFUSAL DATE GATE: time-sensitive claim, source 2025-06-03 is 558 days older than the post
+--- Post 2132142632419680747
+POST My account, which I started with 500$ 2 months ago today, has gone over 3M$. While everyone lost money in crypto in the last few months, my friends and I didn’t lose a single penny. I was also the one who recommended shorting $BTC from $125,000 in 2025 and warned about the downturns in the crypto ma
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132180527163507049
+POST jay-z reportedly filed to disestablish paternity after finding out blue ivy carter wasn’t his biological daughter, saying he no longer wants to be responsible for her expenses and wants her to stop using his last name, carter. it’s heartbreaking knowing beyoncé and our family doctor kept this from m
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132128409665069530
+POST Eşim 48, ben 42 yaşındayım. İkimizin de isteğiyle hayatımıza dahil olacak özel bir erkekle tanışmak istiyoruz.
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132095762162933913
+POST Ireland is providing an additional €10m to @UNRWA to support critical health, education, water and services in Gaza and the West Bank. At a time of immense suffering, UNRWA’s role is indispensable, and unimpeded humanitarian access must be guaranteed. https://t.co/pR77HLwCJy
+backend tavily searches 1 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source 2023-10-18 is 1152 days older than the post
+
+Counts: {'refusal:DATE GATE': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 5, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 39}
+LLM today $0.70/1.5 · total $1.78/40.0 · X est. total $12.62/450.0 · tavily today 155 · asknews total 172
