@@ -1,5 +1,21 @@
 [
   {
+    "id": "2132081649596711260",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131989950128402450",
+      "text": "The Oak Creek Sikh temple gunman, Wade Michael Page, was shot by a responding Oak Creek police officer and then killed himself, the FBI found. https://www.fbi.gov/milwaukee/press-releases/2012/oak-creek-sikh-temple-shooting-investigation-conclusion",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
     "id": "2132029750935716187",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -674,7 +690,7 @@
           "evaluator_type": "HarassmentAbuse"
         },
         {
-          "evaluator_score_bucket": "Low",
+          "evaluator_score_bucket": "High",
           "evaluator_type": "UrlValidity"
         },
         {

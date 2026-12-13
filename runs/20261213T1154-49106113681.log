@@ -1,0 +1,35 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+49 fetched, 6 to research, submit budget 10
+--- Post 2131779024469029140
+POST i love how her monster walk didnt make the cut, the animators were like 'girl you're doing too much' https://t.co/nrGlBOeIb7
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131885382115693055
+POST STOP EVERYTHING PEOPLE… JUST STOP!! I have been telling people for Decades… STAY OUT OF THE MOTHER FLUNKING WATER!!! This video will kill any desire you have to dip yourself in the damn water again!! The UNTIED STATES GOVERNMENT knows all about these beings… the TIC TAC PEOPLE. Yes Yes Y’all and we 
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131874917628997985
+POST Just so we are all on the same page: Illegals are voting. Illegals are getting free food. Illegals are getting free childcare. Illegals are getting free education. Illegals are getting free tax credits. Illegals are getting free healthcare. Illegals are getting free housing assistance. Illegals are 
+backend tavily searches 1 cost $0.005
+DRAFT 'Noncitizens are barred from voting in federal elections, and years of evidence show illegal noncitizen voting is a statistical rarity with no impact on election results.' tags=['factual_error']
+REJECTED no source URL
+--- Post 2131711889986232523
+POST OMG, Malaysia's national anthem was played ahead of BTS's concert! 🇲🇾 We've never witnessed this before! 😭 https://t.co/dcJtcMxQms
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131884992401924297
+POST We all knew. #kelseygrammer https://t.co/V8XnCMM1so
+backend tavily searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131989950128402450
+POST Just throwing this out there. Make of it what you will. This guy is supposed to have killed the shooter at the mosque in Wisconsin. Look at his neck. Black face? What are we looking at? https://t.co/vbpv0eJSyi
+backend tavily searches 1 cost $0.010
+DRAFT 'The Oak Creek Sikh temple gunman, Wade Michael Page, was shot by a responding Oak Creek police officer and then killed himself, the FBI found. https://www.fbi.gov/milwaukee/press-releases/2012/oak-creek-sikh-temple-shooting-investigation-conclusion' tags=['missing_important_context']
+claim_opinion_score=0.4761692583560944
+ALT 'Wade Michael Page, the Oak Creek Sikh temple gunman, was shot by a responding Oak Creek police officer and then killed himself, the FBI concluded. https://www.fbi.gov/milwaukee/press-releases/2012/oak-creek-sikh-temple-shooting-investigation-conclusion' score=0.09166581183671953
+SUBMITTED note 2132081649596711260
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:text_or_link': 1, 'skipped_seen': 42, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.40/1.5 · total $1.48/40.0 · X est. total $11.44/450.0 · tavily today 80 · asknews total 172
