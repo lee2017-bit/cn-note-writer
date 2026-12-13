@@ -1,5 +1,70 @@
 [
   {
+    "id": "2132029750935716187",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131476295338848350",
+      "text": "The Bible is not banned in 52 of 57 Muslim-majority countries; about 10\u201313 heavily restrict it, while 35\u201340 allow Christian worship. https://www.threads.com/@meta.ai/post/DdEqVbbkUPp/no-christianity-isnt-outright-banned-in-most-muslim-majority-countries-of-the",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132029598305050750",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2131776942760485323",
+      "text": "Rockstar confirmed the September 2022 breach leaked roughly 90 clips of an unfinished early build. Footage like this still circulates reposted as current beta video. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI https://www.wikigta6.com/gta-6-leaks",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132004209927111126",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -14,7 +79,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2132004049641713780",

@@ -1,0 +1,42 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+49 fetched, 6 to research, submit budget 10
+--- Post 2131675919828029800
+POST The gaming industry right now https://t.co/ngEZQB8Ila
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131727577496670223
+POST Out of Messi’s 400+ assists, 338 came from Corner kicks.😭😭 https://t.co/W2KTUBOmqn
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131776942760485323
+POST maybe the delays were a good thing LMAO https://t.co/YUH03hWCaz
+backend tavily searches 1 cost $0.004
+DRAFT 'The September 2022 leak was about 90 clips of an unfinished early-development build, which Rockstar confirmed. Those clips still circulate reposted as if they were current footage. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI https://www.wikigta6.com/gta-6-leaks' tags=['outdated_information', 'missing_important_context']
+claim_opinion_score=-0.4621269106864929
+ALT 'Rockstar confirmed the September 2022 breach leaked roughly 90 clips of an unfinished early build. Footage like this still circulates reposted as current beta video. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI https://www.wikigta6.com/gta-6-leaks' score=-0.4097201824188232
+SUBMITTED note 2132029598305050750
+--- Post 2131476295338848350
+POST The Bible is banned in 52 out of 57 Islamic countries. Why is the Quran welcomed so much in the West?
+backend tavily searches 1 cost $0.009
+DRAFT 'The Bible is not banned in 52 of 57 Muslim-majority countries; about 10–13 heavily restrict it, while 35–40 allow Christian worship. https://www.threads.com/@meta.ai/post/DdEqVbbkUPp/no-christianity-isnt-outright-banned-in-most-muslim-majority-countries-of-the' tags=['factual_error']
+claim_opinion_score=-1.311532974243164
+ALT 'About 10–13 Muslim-majority countries restrict or ban public Bibles; 35–40 allow Christian worship. The 52-of-57 claim is unsupported. https://www.threads.com/@meta.ai/post/DdEqVbbkUPp/no-christianity-isnt-outright-banned-in-most-muslim-majority-countries-of-the' score=-1.7300537824630735
+SUBMITTED note 2132029750935716187
+--- Post 2131742605780078972
+POST Two MASSIVE studies confirm Fauci and Gates injected the world with CANCER: BREAST CANCER: +54% PROSTATE CANCER: +69% COLON CANCER: +35% BLADDER CANCER: +62% STOMACH CANCER: +34% LUNG CANCER: +53% THYROID CANCER: +35% The COVID-19 mRNA injections will go down in history as one of the largest carcino
+backend tavily searches 1 cost $0.008
+DRAFT 'The Italian cohort study did not confirm mRNA vaccines cause cancer. It found a slightly higher cancer hospitalization rate (HR 1.23), reversed with a 12-month lag, and lower all-cause mortality among vaccinated people. No breast +54% or prostate +69% increases were reported.' tags=['factual_error', 'missing_important_context', 'disputed_claim_as_fact']
+REJECTED no source URL
+--- Post 2131844042921275634
+POST People tried to warn you 👀 hope you bare some responsibility for this @PiersUncensored https://t.co/qB6k4kw5ac
+backend tavily searches 1 cost $0.009
+DRAFT 'The studies are observational and do not confirm mRNA vaccines caused cancer; a 36-million-person analysis found no detectable change in cancer incidence trends. https://internalhealingandwellnessmd.com/what-new-vaccine-data-reveals-about-cancer-risk' tags=['factual_error', 'missing_important_context', 'disputed_claim_as_fact']
+claim_opinion_score=-3.221163272857666
+ALT 'A 36-million-person analysis found no detectable change in cancer incidence trends after COVID-19 vaccination; the cited studies are observational and do not confirm causation. https://internalhealingandwellnessmd.com/what-new-vaccine-data-reveals-about-cancer-risk' score=-2.750133514404297
+REWRITE "The quoted post's cancer percentages are not confirmed by the cited studies; a 36-million-person analysis found no detectable change in cancer incidence trends after vaccination. https://internalhealingandwellnessmd.com/what-new-vaccine-data-reveals-about-cancer-risk" score=-3.285111904144287
+REJECTED score <= -1.5
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_seen': 40, 'skipped_sensitive': 3, 'submitted': 2}
+LLM today $0.34/1.5 · total $1.42/40.0 · X est. total $10.95/450.0 · tavily today 65 · asknews total 172
