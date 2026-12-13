@@ -1,0 +1,93 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+DELETE note 2132133490959454224: deleted=True
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 1, 'remaining_quota': 9}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+46 fetched, 20 to research, submit budget 9
+--- Post 2132014240030675437
+POST 👼手書き証明書👼 https://t.co/TwuFkRCjrP
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132131351990333593
+POST 🚨🚨| NEW: Florentino Pérez wants to reduce La Liga to 8 teams with no relegations, and would share television revenue to these clubs. The 8 clubs selected are Real Madrid, Barcelona, Atleti, Sevilla, Real Sociedad, Athletic Club, Betis and Villarreal. [@marca] https://t.co/Z86FbGFYFw
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132039126417301888
+POST inna lillâhi ve inna ileyhi raciun. aliwinchester kardesımızı bu sabah kaybettik allah rahmet eylesin https://t.co/UNmKWc6Gdl
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131918858969608373
+POST Respectfully, Coach you making $2,400,000 and Bryson Luter making $0 isn’t great for the game. AMAZING to see players playing for each other but these guys should be able to get something too. Thoughts? https://t.co/emAORcpTzk
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131937304256344406
+POST カヌレってそういうもんだし失礼すぎるよ💦 https://t.co/27Re0OwJFX
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132108184143958085
+POST JUST IN: Two-thirds of the data centers trying to plug into the Texas power grid don't have a single customer yet, per Bloomberg. 286 out of 429 projects. Nobody signed up to use the computing power. They still want the electricity though.
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132007612820443475
+POST 美团平台在骑手生日这天，在生日祝福和生日补贴之间，选择了生日封号 https://t.co/UXn3wVwIJM
+backend tavily searches 3 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131802750774325664
+POST someone told me in person it was “joever” and i was like ??!! are you a swiftie? and they were like no i thought it meant joe biden… so now im wondering who said it first
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132146160907276659
+POST ABDUL EL SAYED FAILS BACKGROUND CHECK FOR CLASSIFIED SENATE BRIEFINGS Abdul El Sayed has failed the background check required for classified Senate briefings. The denial blocks him from any session that involves sensitive national security information. Officials who conduct the clearances reported t
+backend tavily searches 1 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+--- Post 2132013486674772145
+POST Pete Hegseth claims to be a combat veteran, but- I know combat veterans and they can't even go to a high school football game...the ceremonial cannon firing and the smell of burnt gunpowder triggers flashbacks. https://t.co/jcfDqSa25i
+backend tavily searches 1 cost $0.004
+DRAFT 'Pete Hegseth served in the Army National Guard from 2003–2021, deploying to Iraq and Afghanistan. His awards include the Combat Infantryman Badge and two Bronze Star Medals, per Wikipedia. https://en.wikipedia.org/wiki/Pete_Hegseth' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.936251163482666
+ALT 'Records show Pete Hegseth deployed to Iraq and Afghanistan and received the Combat Infantryman Badge and two Bronze Stars, per Wikipedia. His combat service is documented. https://en.wikipedia.org/wiki/Pete_Hegseth' score=-2.4250478744506836
+REWRITE 'Pete Hegseth is a combat veteran: he served in the Army National Guard from 2003–2021, deployed to Iraq and Afghanistan, and was awarded the Combat Infantryman Badge, Wikipedia states. https://en.wikipedia.org/wiki/Pete_Hegseth' score=-1.6850284337997437
+REJECTED score <= -0.7
+--- Post 2132010129167941768
+POST She admitted to sleeping with 10 men in one night, and insisted her boyfriend should be okay with it because they 'weren't dating' at the time. Dude knew he couldn't hesitate for a second to break up with her. 🤣 Writer: Mhedi https://t.co/I8X2jd7obr
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131995711483019639
+POST パンチくんの訃報、とても悲しいです。 志村けんさんとのやり取りが大好きでした。 天国ではまた志村けんさんと再会して、あの頃のように仲良く過ごしてね。 たくさんの癒やしと笑顔をありがとう。 https://t.co/oxe9aAKP15 https://t.co/wQfxpgTf2S
+backend tavily searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2132053043986469246
+POST @mbompard @deval_eliot @RimaHas Je ne déteste personne. Je reçois tout le monde sur mes plateaux, vous y compris. Mais vous, vous mettez des cibles dans le dos des journalistes, sans doute par stratégie politique. Alors, souffrez qu’on vous réponde.
+backend tavily searches 1 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131847987584241748
+POST Eles mostraram que casamento nem sempre é desleixo: casaram gordinhos e depois meteram o shape! Casal que malha e define junto segue junto! O glow up foi insano, fiquei EMBASBACADA! https://t.co/YfJ9RKEAwu
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131919783599943887
+POST I mog you lil bro https://t.co/lvXLMABUg5 https://t.co/PngUYsNDOr
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131947611511013484
+POST ０歳児にハチミツを与えることより、 39歳で出産するほうが圧倒的に危険だと思いますよ。 https://t.co/ioFz8PRRZw https://t.co/3Q6EulDNLh
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131940472838898054
+POST RUBIO TO ALEX JONES: "DON'T TOUCH ME AGAIN, MAN" 🇺🇸🫶 https://t.co/IoEi2qmjRo
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131981407186731009
+POST Bobby Green had to hold back Blueface from getting into it with Ray J after finding out he had a past with his current girlfriend Ashley 😬👀 https://t.co/Mx21mkHMgq
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131867489873150100
+POST Sure hope that pilot and everyone else involved is disciplined https://t.co/plBPJYSgiL
+backend tavily searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131998522673414533
+POST 裏金と単なる不記載の違いも分からないポスト。 https://t.co/tixBfcjBaK
+backend tavily searches 3 cost $0.003
+ERROR LLM returned no JSON (cost $0.0319)
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 12, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_seen': 20}
+LLM today $0.64/1.5 · total $1.72/40.0 · X est. total $12.15/450.0 · tavily today 136 · asknews total 172

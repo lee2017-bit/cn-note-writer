@@ -361,3 +361,23 @@
 {"ts": "2026-12-13T15:20:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2131983382053892131", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0045}
 {"ts": "2026-12-13T15:20:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2131945737428902215", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.003}
 {"ts": "2026-12-13T15:20:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132043501517132211", "backend": "tavily", "outcome": "draft", "cost": 0.0085, "score": -0.37312594056129456, "note": "Season tallies show Fermin Lopez with 26 goal contributions and Jude Bellingham with 10, not 20 each. https://www.threads.com/@foot.var/post/DV_m-7FjTpv/fermin-lopez-is-the-midfielder-with-the-most-goal-contributions-this-season", "note_id": "2132133490959454224"}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132014240030675437", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132131351990333593", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0023}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132039126417301888", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0009}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131918858969608373", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131937304256344406", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132108184143958085", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0017}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132013486674772145", "backend": "tavily", "outcome": "draft", "cost": 0.0044, "score": -1.6850284337997437, "note": "Pete Hegseth is a combat veteran: he served in the Army National Guard from 2003\u20132021, deployed to Iraq and Afghanistan, and was awarded the Combat Infantryman Badge, Wikipedia states. https://en.wikipedia.org/wiki/Pete_Hegseth"}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132007612820443475", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0066}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131802750774325664", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.003}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132146160907276659", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source date unknown ('unknown')", "cost": 0.0102}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132010129167941768", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131995711483019639", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.006}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132053043986469246", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.006}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131847987584241748", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131919783599943887", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0005}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131947611511013484", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0039}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131940472838898054", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131981407186731009", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0047}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131867489873150100", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0082}
+{"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131998522673414533", "backend": "tavily", "outcome": "error", "cost": 0.0029}
