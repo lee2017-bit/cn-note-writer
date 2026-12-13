@@ -1,0 +1,40 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 1, 'remaining_quota': 9}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+49 fetched, 8 to research, submit budget 9
+--- Post 2132095934997942708
+POST You’ll be disappointed, because a harsh surprise awaits them. https://t.co/s9m9pA0Xyf
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132102899459100679
+POST La vida es más corta de lo que creemos, y la muerte no avisa. https://t.co/tRkCyh8p0O
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132120912283496657
+POST HOLY SH*T. THEY TURN A TRUCK FULL OF CROCODILES INTO LUXURY BAGS IN 45 SECONDS → A freight container opens and crocodiles slide onto huge conveyor belts → Steam and water jets wash them in a giant steel tunnel → Thick brown leather pours into tanning drums → A drying line carries green, red, blue an
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132086906632724809
+POST 【国税庁】 高級スポーツカーの法人経費にメスか！ ランボルギーニやフェラーリなどの高級スポーツカーを会社名義で購入し、車両代や維持費を経費計上している法人に対し、税務調査を強化する動きがあります。 ※国税庁 脱税が疑わしい事業者の情報提供を呼びかけています。 （国税庁HPの情報提供窓口※匿名可） 問題となるのは、車が本当に事業目的で使用されているのか、それとも経営者個人の趣味や私的利用なのかという点です。法人名義で購入すれば、何でも経費にできるわけではありません。 車両の使用実態、走行記録、休日の利用状況なども調査の対象になり得ます。 節税対策と個人的な贅沢の境界線。 会社の経費でスーパーカー
+backend tavily searches 3 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132202671767749024
+POST HELLO!!! 👋 Good Morning From America. I just Wanted You to Know that PETER GREGORY OBI was invited to this year’s G-20 Summit. The same Summit Tinubu was lobbying to attend. Guess What? Obi decline the invite, because of the occurrence in Plateau State & Nigeria at large. Peter Obi is calm and does 
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132165875637924091
+POST She's a trans demon lady named Femme... https://t.co/9W2JZckMmT
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132171931981861037
+POST 💣🔥 BELLOSO vs TAPIA 🚨 En la zona mixta, previo a ingresar a entregar las medallas, el Presidente de @RosarioCentral le reprochó caliente al Presidente de @afa: 🗣 "Le regalaste el Campeonato y jugar la @Libertadores a los que piden tu cabeza. Ahora q te defiendan ellos" 🤬
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132088447758451157
+POST RTX 5080 Laptop GPU vs M5 Chip on Laptop. Yes, that's the power of RTX 5080..... https://t.co/AjtJbnedIl
+backend tavily searches 3 cost $0.022
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_seen': 41}
+LLM today $0.74/1.5 · total $1.82/40.0 · X est. total $12.87/450.0 · tavily today 168 · asknews total 172

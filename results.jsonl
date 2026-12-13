@@ -398,3 +398,11 @@
 {"ts": "2026-12-13T20:26:45+00:00", "test_mode": false, "dry_run": false, "post_id": "2132180527163507049", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0005}
 {"ts": "2026-12-13T20:26:45+00:00", "test_mode": false, "dry_run": false, "post_id": "2132128409665069530", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0005}
 {"ts": "2026-12-13T20:26:45+00:00", "test_mode": false, "dry_run": false, "post_id": "2132095762162933913", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source 2023-10-18 is 1152 days older than the post", "cost": 0.0095}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132095934997942708", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132102899459100679", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132120912283496657", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0034}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132086906632724809", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0059}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132202671767749024", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.003}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132165875637924091", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0031}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132171931981861037", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0037}
+{"ts": "2026-12-13T22:09:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132088447758451157", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0223}
