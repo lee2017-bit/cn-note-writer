@@ -106,7 +106,8 @@ class Run:
                 return
 
             note = result.note
-            log.append(f"DRAFT {note.note_text!r} tags={[t.value for t in note.misleading_tags]}")
+            log.append(f"DRAFT {note.note_text!r} tags={[t.value for t in note.misleading_tags]} date_check={result.date_check}")
+            self.count(f"date_check:{result.date_check}")
             problem = check_note_text(note.note_text, check_links=self.check_links)
             if problem:
                 self.count("rejected:text_or_link")

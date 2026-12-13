@@ -51,6 +51,8 @@ Dates (check before writing):
 - A source published BEFORE the event a post reports (e.g. a preview article vs. same-day results) cannot refute
   that report. If the post may describe something newer than your evidence, choose "{NOT_ENOUGH_EVIDENCE}".
 - If you cannot tell the cited source's date, choose "{NOT_ENOUGH_EVIDENCE}" for time-sensitive claims.
+- For current stats, records, standings or counts, state the as-of date in the note (e.g. "As of Dec 1, 2026,
+  ..."), so the note stays true as numbers change.
 Note rules:
 - At most 270 characters INCLUDING URLs. Neutral and factual; no opinion, speculation, sarcasm, or words like
   "misleading", "lie", "false claim" about the author.
@@ -191,8 +193,14 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
     if out.get("confidence") == "low":
         return NoteResult(refusal="LOW CONFIDENCE", cost_usd=cost, **base)
     cited = set(extract_urls(out.get("note_text") or ""))
-    stale = _stale_source(out, post_with_context.post.created_at, post_with_context.post.text,
-                          [r.get("date", "") for r in usable if r.get("url") in cited])
+    cited_dates = [r.get("date", "") for r in usable if r.get("url") in cited]
+    stale = _stale_source(out, post_with_context.post.created_at, post_with_context.post.text, cited_dates)
+    if not (out.get("time_sensitive") or TIME_WORDS.search(post_with_context.post.text or "")):
+        date_check = "not time-sensitive"
+    elif any(_parse_day(x) for x in cited_dates):
+        date_check = "search date"
+    else:
+        date_check = "model date only"
     if stale:
         return NoteResult(refusal=f"DATE GATE: {stale}", cost_usd=cost, **base)
     tags = [t for t in (out.get("misleading_tags") or []) if t in TAGS]
@@ -208,6 +216,7 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
     return NoteResult(
         note=ProposedMisleadingNote(post_id=post_id, note_text=note_text, misleading_tags=[MisleadingTag(t) for t in tags]),
         alt_note_text=alt or None,
+        date_check=date_check,
         cost_usd=cost,
         **base,
     )

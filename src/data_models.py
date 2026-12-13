@@ -67,3 +67,4 @@ class NoteResult(BaseModel):
     error: Optional[str] = None
     post: Optional[PostWithContext] = None
     context_description: Optional[str] = None
+    date_check: Optional[str] = None  # how the date gate passed: "not time-sensitive", "search date", "model date only"
