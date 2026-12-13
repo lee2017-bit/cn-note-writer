@@ -1,5 +1,151 @@
 [
   {
+    "id": "2132004209927111126",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131963644346785998",
+      "text": "Wray opposed a warrant requirement for FBI queries of 702 data on U.S. persons, which are currently warrantless. https://www.fbi.gov/news/stories/warrant-requirement-for-fbi-s-section-702-queries-would-impede-investigations-endanger-national-security-director-says",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2132004049641713780",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131840447379050577",
+      "text": "The two-week timeline refers to fissile material, not a bomb: Blinken said Iran could produce material for a weapon in one to two weeks; experts put a bomb at months to two years. https://politifact.com/article/2025/jun/23/tulsi-gabbard-iran-nuclear-weapon-donald-trump",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132003815683465309",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131895592817193051",
+      "text": "Buttercup's discolored look comes from dirt and grime she accumulates by refusing to bathe in the Powerpuff Girls episode; her actual character design stays the same. https://www.youtube.com/watch?v=dqcE-T_GSG4",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132003771173544032",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131942987814859194",
+      "text": "ACL tears were documented long before the 1960s. Robert Adams reported a clinical ACL tear in 1837, and James Stark published two cases of ruptured cruciate ligament in 1850. https://atm.amegroups.org/article/view/114816/html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132003680190665010",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2130136412750311613",
+      "text": "Korea was a Japanese colony from 1910 to 1945, not a Nazi ally. Koreans were conscripted into Japan's military, not Germany's; about 110,000 served by 1945. https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2131978226574491774",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
