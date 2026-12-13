@@ -34,6 +34,7 @@ class Media(BaseModel):
     width: Optional[int] = None
     duration_ms: Optional[int] = None
     view_count: Optional[int] = None
+    alt_text: Optional[str] = None
 
 
 class Post(BaseModel):
@@ -44,6 +45,8 @@ class Post(BaseModel):
     media: List[Media]
     possibly_sensitive: bool = False
     lang: Optional[str] = None
+    # External links in the post (entities.urls, expanded; X photo/video links excluded)
+    links: List[Dict[str, str]] = []
 
 
 class PostWithContext(BaseModel):

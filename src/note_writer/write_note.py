@@ -76,6 +76,16 @@ Post text:
 {post_with_context.post.text}
 ```
 """
+    for m in post_with_context.post.media:
+        if m.alt_text:
+            description += f"Alt text of attached {m.media_type} (written by the author): {m.alt_text[:400]}\n"
+    for link in post_with_context.post.links:
+        description += f"The post links to: {link['url']}"
+        if link.get("title"):
+            description += f" (title: {link['title']})"
+        if link.get("description"):
+            description += f" - {link['description']}"
+        description += "\n"
     if post_with_context.post.media:
         kinds = ", ".join(m.media_type for m in post_with_context.post.media)
         description += f"The post has attached media ({kinds}) that you cannot see.\n"
@@ -164,6 +174,10 @@ def _evidence_block(evidence: List[Dict]) -> str:
 def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResult:
     post_id = post_with_context.post.post_id
     desc = _get_post_with_context_description_for_prompt(post_with_context)
+    if post_with_context.post.links:  # read the linked article so the claim is judged with its context
+        linked = fetch_page_text(post_with_context.post.links[0]["url"], max_chars=1500)
+        if linked:
+            desc += f"Start of the linked page (context, not evidence):\n```\n{linked}\n```\n"
     backend = backend_for(post_id)
     base = dict(post=post_with_context, context_description=desc, backend=backend)
     cost = 0.0

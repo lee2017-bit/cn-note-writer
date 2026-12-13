@@ -22,7 +22,7 @@ def _fetch_posts_eligible_for_notes(
         "/2/notes/search/posts_eligible_for_notes"
         f"?test_mode={'true' if test_mode else 'false'}"
         f"&max_results={max_results}"
-        "&tweet.fields=author_id,created_at,referenced_tweets,media_metadata,note_tweet,note_request_suggestions,suggested_source_links_with_counts,possibly_sensitive,lang"
+        "&tweet.fields=author_id,created_at,referenced_tweets,media_metadata,note_tweet,note_request_suggestions,suggested_source_links_with_counts,possibly_sensitive,lang,entities"
         "&expansions=attachments.media_keys,referenced_tweets.id,referenced_tweets.id.attachments.media_keys"
         "&media.fields=alt_text,duration_ms,height,media_key,preview_image_url,public_metrics,type,url,width,variants"
     )
@@ -48,6 +48,15 @@ def _parse_individual_post(item: Dict, media_by_key: Dict[str, Dict]) -> Post:
     if note_tweet_text:
         text = note_tweet_text
 
+    links = []
+    for u in (item.get("entities") or {}).get("urls", []) or []:
+        url = u.get("unwound_url") or u.get("expanded_url") or ""
+        host = url.split("/")[2].lower() if url.count("/") >= 2 else ""
+        if not url or host.endswith(("x.com", "twitter.com")):
+            continue  # photos/videos/quotes of the post itself
+        links.append({"url": url, "title": (u.get("title") or "")[:200],
+                      "description": (u.get("description") or "")[:300]})
+
     post = Post(
         post_id=item["id"],
         author_id=item["author_id"],
@@ -58,6 +67,7 @@ def _parse_individual_post(item: Dict, media_by_key: Dict[str, Dict]) -> Post:
         media=media_objs,
         possibly_sensitive=bool(item.get("possibly_sensitive", False)),
         lang=item.get("lang"),
+        links=links[:3],
     )
     return post
 
