@@ -1,0 +1,43 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 0, 'remaining_quota': 10}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+47 fetched, 8 to research, submit budget 10
+--- Post 2132121803682361745
+POST GPT 6.3 Astra is WILD we’re leaking the exact method to make viral animated youtube shorts with ai get the exact tool right now (vid below was made entirely by gpt) method here: https://t.co/UMWVZN6vuV https://t.co/bRvlpM2mxh
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131828825835106754
+POST 🇺🇸🇯🇵 What surprised me about Japan as an American: Japan is marketed as a country living in the future, yet in some restaurants you still need cash to buy your meal from a machine at the entrance. The food is totally overrated in tourist areas. Standing in line for an hour for a bowl of ramen doesn'
+backend tavily searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2131869046299935106
+POST I just rebuilt Avenger Doomsday Trailer (@MarvelStudios) with GPT 6.3 @OpenAIDevs within 2 hours, GPT did the job that would take a team months *full videos in comments https://t.co/nJQBbf6UuK https://t.co/pZGf9RHf9z
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132008688101552404
+POST يلي كان في مطار الملكة علياء الدولي بالأمس أكيد لاحظ حركة المسافرين القادمين للأردن يخزي العين، واضح جنسيات عربية وأفريقية إن شاءالله يكونوا زائرين مش قاعدين عطول! #وصلت
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131924605770318271
+POST Este tipazo se encuentra una cría de dugong en Salomon Island y se terminan haciendo amigos. Qué bien que pinta Dios. https://t.co/08SggC3Cnc
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131939666245070850
+POST Virat Kohli refused to bat at No. 4 against India Vs Srilanka. During a practice session, the Gautam Gambhir informed Kohli about the batting order. Ishan Kishan and Rohit Sharma would open, Shubman Gill would bat at No. 3, and Kohli would have to play at No. 4. But Kohli was unhappy with this decis
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132161837625921718
+POST Lawyers top the IQ chart. Engineers lose to the clergy. https://t.co/wBAtNJts4B
+backend tavily searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132138474899730583
+POST The financial status of a person depending on monthly income: Poor: under $1,500 Low-income: $1,500 - $3,000 Stably paid: $3,000 - $4,500 Middle class: $4,500 - $6,000 Comfortable: $6,000 - $9,000 Upper-middle class: $9,000 - $12,000 Wealthy: $12,000 - $25,000 Rich: $25,000 - $80,000 Millionaire: $1
+backend tavily searches 1 cost $0.010
+DRAFT "No single official U.S. income-bracket standard exists. A 2026 analysis using Pew's definition puts middle class at about $54,700–$163,200/year for a three-person household, not $4,500–$6,000/month. https://www.compoundladder.com/guides/what-is-middle-class-income-2026" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.28997373580932617
+ALT "Pew-based 2026 data puts middle class at roughly $54,700–$163,200/year for a three-person household. The post's $4,500–$6,000 monthly bracket is far narrower; no single official bracket set exists. https://www.compoundladder.com/guides/what-is-middle-class-income-2026" score=-1.0346599817276
+SUBMITTED note 2132185117204365685
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 5, 'skipped_seen': 39, 'submitted': 1}
+LLM today $0.67/1.5 · total $1.75/40.0 · X est. total $12.38/450.0 · tavily today 145 · asknews total 172

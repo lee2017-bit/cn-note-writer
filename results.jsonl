@@ -381,3 +381,11 @@
 {"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131981407186731009", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0047}
 {"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131867489873150100", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0082}
 {"ts": "2026-12-13T17:03:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2131998522673414533", "backend": "tavily", "outcome": "error", "cost": 0.0029}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2132121803682361745", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2131828825835106754", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0027}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2131869046299935106", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0023}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2132008688101552404", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0041}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2131924605770318271", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2131939666245070850", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2132161837625921718", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0073}
+{"ts": "2026-12-13T18:45:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2132138474899730583", "backend": "tavily", "outcome": "draft", "cost": 0.0105, "score": -0.28997373580932617, "note": "No single official U.S. income-bracket standard exists. A 2026 analysis using Pew's definition puts middle class at about $54,700\u2013$163,200/year for a three-person household, not $4,500\u2013$6,000/month. https://www.compoundladder.com/guides/what-is-middle-class-income-2026", "note_id": "2132185117204365685"}
