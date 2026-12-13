@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "2131926563042025729",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131735407075205430",
+      "text": "Banner read '$100,000' (AUD), not \u20ac100,000, at a National Press Club speech to journalists, not employees. https://www.theage.com.au/politics/federal/getup-stunt-at-hanson-speech-referred-to-police-as-one-nation-says-leader-safety-compromised-20260617-p607j8.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2131926348587262085",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "manipulated_media"
+      ],
+      "post_id": "2131771044277186788",
+      "text": "No Iranian strike on US territory occurred in December 2026. The crowd clip was filmed at a Jakarta protest on 27 Aug 2026, months before this post. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131926010291450208",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2131835008645988692",
+      "text": "The Chase, Bank of America and Wells Fargo outages happened Nov. 16, 2026, and were resolved that day; Chase said transactions were processing normally by that evening. No Dec. 12 outage is reported. https://en.wikipedia.org/wiki/November_2026_technology_outages",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679465637917095",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131048800462807223",
+      "text": "No outright ban is in effect. The House passed the Connected Vehicle Security Act on Dec 9, 2026, but it still needed Senate passage; supporters cite national security and protecting U.S. automakers. https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679254169416094",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131222920319922379",
+      "text": "IShowSpeed did not win Content Creator of the Year at The Game Awards 2025. MoistCr1TiKaL won the award at the Dec. 11 ceremony, over Caedrel, Kai Cenat, Sakura Miko and TheBurntPeanut. https://en.wikipedia.org/wiki/The_Game_Awards_2025",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679090465722530",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131118552774046206",
+      "text": "The 58,000 figure comes from a Nazi propaganda leaflet justifying the 1939 invasion of Poland, not a Polish count. Nazi Germany invaded Poland on Sept 1, 1939, starting WWII; Poland did not start it. https://digital.kenyon.edu/bulmash/1376",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "Low",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131679070136000598",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131206546163966415",
+      "text": "Both Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time hold a 99 Metascore, the highest on Metacritic; GTA VI tied OoT rather than surpassing it. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678770922758636",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131016989409775617",
+      "text": "Seaspan laid the keel of CCGS Imnaryuaq on 14 October 2026 and Davie is contracted for a second polar icebreaker; Canada does build icebreakers. https://en.wikipedia.org/wiki/CCGS_Imnaryuaq https://en.wikipedia.org/wiki/Polar_Icebreaker_Project",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678481524133922",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131289579483263281",
+      "text": "Police found no downloaded child abuse images after his 2003 arrest; he was cleared of possession charges. He accepted a caution for accessing such a site and was on the sex offenders register five years. https://www.bbc.com/news/entertainment-arts-19876936",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678310488834473",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131291846378934366",
+      "text": "ONS estimates UK GDP rose 0.7% in Q3 2026 and 1.9% year on year, so growth is not zero. The 4.2% of GDP deficit figure for the year to March 2026 matches official data. https://www.ons.gov.uk/economy/grossdomesticproductgdp",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678258001301688",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131171405626593551",
+      "text": "Daniel Penny was acquitted. A jury found him not guilty of criminally negligent homicide in Jordan Neely's death on Dec. 9, 2024; the manslaughter count was dismissed after jurors deadlocked. https://www.cnn.com/2024/12/09/us/daniel-penny-subway-death-trial/index.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678225629684190",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131218911387615630",
+      "text": "Pok\u00e9mon Pokopia was co-developed by Game Freak and Koei Tecmo's Omega Force, per Wikipedia; Game Freak is credited as a developer. The post's implication that Game Freak had no role is incorrect. https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131678181455241460",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131419166800326820",
+      "text": "In 2003 Pete Townshend accepted a police caution for accessing a child abuse website and was placed on the sex offenders register for five years; he was cleared of possessing indecent images. https://www.bbc.com/news/entertainment-arts-19876936",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131677360240075231",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131240675932836251",
+      "text": "The Game Awards has an eligibility cutoff in November; games released after it qualify the following year. GTA VI released Nov 19, 2026, before the Nov 20 cutoff, so it was eligible. https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131677167440511201",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131337318351167994",
+      "text": "NASA's Mars night-sky imagery is a 2013 Curiosity time-lapse of Phobos and Deimos crossing the sky, not a 4K release. NASA's own 4K releases began in 2015 with Earth data visualizations. https://svs.gsfc.nasa.gov/11326 https://svs.gsfc.nasa.gov/12034",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131676642531856725",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131372024521953781",
+      "text": "Rubio was born in Miami in 1971, making him a citizen at birth; most legal experts say that makes him a natural-born citizen eligible for president. https://www.cbsnews.com/miami/news/broward-judge-to-hear-natural-born-citizen-case-against-marco-rubio-and-ted-cruz",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131676586294514066",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2130896392604590306",
+      "text": "The Balthazar scuffle shown occurred Sept. 14, 2024, under Mayor Eric Adams. Zohran Mamdani did not take office until Jan. 1, 2026. https://en.wikipedia.org/wiki/Zohran_Mamdani",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131639068081693150",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2131368983752232970",
+      "text": "The mayor's statement quoted here says Punch's cause of death is still under investigation. A fecal test found balantidium; he received medication and IV fluids. https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638948502052969",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131206601369407556",
+      "text": "GTA 6 has an official soundtrack. Rockstar announced a 34-track album in September 2026, released with Atlantic Records alongside the game on Nov. 19, with original songs by Travis Scott, Cardi B and others. https://www.bbc.co.uk/news/articles/cm3wjlxjnwg3o",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638856600699174",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131379714396737842",
+      "text": "No $100M SpaceX tax bill or 12-day ultimatum has been reported. Hinojosa is governor-elect and not yet sworn in, so she cannot issue such a deadline. https://www.pbs.org/newshour/politics/democrat-gina-hinojosa-wins-election-for-governor-in-texas",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638832449855501",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131486771724816731",
+      "text": "Suspect in the Dec. 11, 2026 Milwaukee Islamic Dawa Center shooting has not been officially named; reports describe a 19-year-old with white supremacist imagery, not an Israeli dual citizen. https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638569911628147",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131088736997757412",
+      "text": "No evidence shows Satoshi Nakamoto was two people. Nakamoto's identity is unknown; Wikipedia calls Nakamoto the presumed pseudonymous person(s) behind Bitcoin, with no confirmed account of a separate writer and coder. https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638457479184843",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2131470785235804412",
+      "text": "Duckworth's Senate biography says her Black Hawk was hit by an RPG on Nov 12, 2004, costing her both legs. It does not attribute the attack to her ignoring threat assessments, and no public record supports that claim. https://www.duckworth.senate.gov/about-tammy/biography",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638364491403513",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2131445034423861502",
+      "text": "Nevada's official mail-in ballot tracker reports county-level mailed, returned, accepted, cured and outstanding ballots; it does not show a deletion of 26,902 ballots. The 26,902 claim dates to November 2024, not December 2026. https://www.nvsos.gov/vivid",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638318815449460",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2131461624548749515",
+      "text": "RAND's analysis measured cumulative lost taxable income, not wealth transferred to the top 1%; its 1975\u20132018 estimate was $47T. The post's $79T is not a literal redistribution of existing wealth. https://www.cbsnews.com/news/income-inqequality-42k-lost-anually",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638310099689814",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131152636716208201",
+      "text": "Prosecutors said Penny kept Neely in a chokehold for about six minutes and continued compressing his neck after Neely stopped moving; the post says he released immediately and began CPR. https://www.bbc.com/news/articles/crrw0881gzvo",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131638065303359619",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131370463075156022",
+      "text": "Dier was born in Cheltenham but moved to Portugal at six and spent his childhood in Sporting CP's academy, so his accent reflects a Portuguese upbringing rather than a foreign nationality. https://www.bbc.co.uk/sport/av/football/34606989",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131637861506281741",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131133845462487093",
+      "text": "The 82% figure comes from a May poll of Jewish Israeli respondents, not all Israelis. It found 82% supported forcible expulsion of Palestinians from Gaza homes. https://www.aljazeera.com/news/2026/8/1/is-israel-really-ready-to-withdraw-from-gaza?traffic_source=rss",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131636937752519019",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131550928528376276",
+      "text": "Milwaukee Police Chief Jeffrey Norman said an armed bystander\u2014not law enforcement\u2014shot the Islamic center gunman, preventing multiple casualties; police responded but did not stop him. https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131636554351157446",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2131251543273779520",
+      "text": "Bastila Shan is voiced by Jennifer Hale, the same actress as in the 2003 original, who is returning for the remake and appeared at The Game Awards reveal. The character does not have a new male voice actor. https://en.wikipedia.org/wiki/Bastila_Shan",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131636129485001178",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2131319534392852839",
+      "text": "Punch died Dec 11, 2026, of balantidiasis, a rare intestinal infection; the zoo says the exact cause is still under investigation. He joined the troop in January 2026, at about 6 months old, to build social skills. https://en.wikipedia.org/wiki/Punch_the_Monkey",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2131635905777533103",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2131497812034822347",
+      "text": "Police described the Milwaukee Islamic center shooting as a 'targeted attack on the Muslim community.' The gunman was 19-year-old Kaiden Fitterer, whose body armor bore a swastika. https://www.cbsnews.com/losangeles/news/milwaukee-shooting-islamic-dawa-center-police/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  }
+]

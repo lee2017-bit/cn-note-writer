@@ -1,0 +1,105 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+49 fetched, 20 to research, submit budget 10
+[2131815597147107533] asknews search failed: RateLimitExceededError: 429000 - Rate Limit Exceeded, please upgrade at https://my.asknews.app/plans to obtain higher rate limits.
+--- Post 2131633890838339711
+POST indian fatigue is real https://t.co/PfjY8uBeAv
+backend asknews searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131790215748702473
+POST do men understand that women dying exclusively for the male characters arc is.... a bad thing. i feel like some of you really don’t get his character and just want women to die for no reason. https://t.co/b0ALO299hA
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131815597147107533
+POST Did anyone else notice what happened to Sydnee Goodman during The Game Awards? The presenter started the evening wearing a silver dress before unexpectedly returning to our screens in a completely different outfit with a much higher neckline. Viewers quickly picked up on the change, with some questi
+backend asknews searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131801755981959199
+POST HUGE: Sources claim the DOJ is about to charge Barack Obama with treason, espionage, and seditious conspiracy. If convicted, he faces life in prison. It would be a first in American history for a former president to face treason.
+backend asknews searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131603323421700158
+POST breast felt weirdly stiff until i squished it and felt a pop https://t.co/R9EDZUYN5E
+backend asknews searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131873996526530588
+POST People's Heisman: Devon Dampier Media's Heisman: Jeremiah Smith
+backend tavily searches 2 cost $0.004
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2131739843247964254
+POST Lucia had sex on the chair with a stranger 😬🥹 https://t.co/2E7PvhISgR
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2131839020238008643
+POST Army just revealed USA flag capes https://t.co/N8eltp1xKh
+backend asknews searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131576893707055428
+POST This Star Wars GTA 6 easter egg is NUTS https://t.co/Ohiyo8zmCD
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131796645956256046
+POST The fact that some people wholeheartedly believe this is what happens during an abortion is hilarious https://t.co/SRYXXfgyZK
+backend asknews searches 1 cost $0.009
+DRAFT 'Second-trimester D&E, the most common abortion method after 13 weeks, can include surgical evacuation of the fetus and placental tissue. The post treats this as something people only imagine. https://en.wikipedia.org/wiki/Dilation_and_evacuation' tags=['missing_important_context']
+claim_opinion_score=-4.017043590545654
+ALT 'The post treats this as something people only imagine, but D&E—the most common second-trimester abortion method—can include surgical evacuation of the fetus and placental tissue. https://en.wikipedia.org/wiki/Dilation_and_evacuation' score=-3.7016139030456543
+REWRITE 'Wikipedia says second-trimester abortions commonly use dilation and evacuation (D&E), which removes fetal and placental tissue. The post describes this as something people only believe. https://en.wikipedia.org/wiki/Dilation_and_evacuation' score=-4.25565242767334
+REJECTED score <= -1.5
+--- Post 2131511494936252828
+POST I am demanding ICE release my constituent Salvador who is being held in Pearsall. Salvador needs regular dialysis treatment, and he is the father of three US citizen children who want him to be released so they can care for him. My office is in touch with his family and is working to make sure he is
+backend asknews searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131880704145543593
+POST A United Airlines Boeing 777 performing a low approach over a New Jersey highway while landing on Runway 29 at Newark Liberty International Airport. https://t.co/5Ual5iePxL
+backend asknews searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131835008645988692
+POST BREAKING: Major U.S. banks are facing reports of widespread service disruptions, with some Chase, Bank of America and Wells Fargo customers unable to access their accounts. Chase acknowledges an ongoing issue as thousands of outage reports surface online. https://t.co/tOB0in3RP3
+backend asknews searches 1 cost $0.004
+DRAFT 'The Chase, Bank of America and Wells Fargo outages happened Nov. 16, 2026, and were resolved that day; Chase said transactions were processing normally by that evening. No Dec. 12 outage is reported. https://en.wikipedia.org/wiki/November_2026_technology_outages' tags=['outdated_information', 'missing_important_context']
+claim_opinion_score=-1.296127200126648
+ALT 'No Dec. 12, 2026 outage is reported. The Chase, Bank of America and Wells Fargo disruptions occurred Nov. 16, 2026, and were resolved that day; Chase said transactions were processing normally by evening. https://en.wikipedia.org/wiki/November_2026_technology_outages' score=-1.7269532680511477
+SUBMITTED note 2131926010291450208
+--- Post 2131887634083672074
+POST In case you thought the problem was just one man, a baby was born an orphan in Gaza today. https://t.co/vUpwnsFg1D
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131852486252122473
+POST Sex workers deserve to be in any online content space and be treated with the same respect as anyone else 💙
+backend asknews searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2131580381988020665
+POST So… Kaiden Fitterer’s manifesto was found and covered 17 minutes later. Audrey Hale’s manifesto was found and covered 17 months later. Weird how that works? https://t.co/FTMeUwhDky
+backend tavily searches 2 cost $0.011
+DRAFT 'Hale’s journals were seized by Nashville police after the March 27, 2023 shooting; their public release was delayed by litigation, not discovery 17 months later. https://www.foxnews.com/us/nashville-police-delay-covenant-school-shooting-manifesto-release.print' tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-1.7147202491760254
+ALT 'Public release of Hale’s journals was delayed by litigation after Nashville police seized them following the March 27, 2023 shooting—not a 17-month-later discovery. https://www.foxnews.com/us/nashville-police-delay-covenant-school-shooting-manifesto-release.print' score=-2.597860097885132
+REWRITE 'Hale’s journals were seized as evidence, Fox News reported, not found 17 months later; Fitterer’s manifesto was already public on Twitter before the shooting. https://www.foxnews.com/us/nashville-police-delay-covenant-school-shooting-manifesto-release.print' score=-1.8731659650802612
+REJECTED score <= -1.5
+--- Post 2131853031452946582
+POST She Thought Michael Jordan Had Thrown Her Away... Then She Saw His Family Waiting🥺 https://t.co/PvX5WuBIVA
+backend asknews searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131771044277186788
+POST 🚨 JUST IN: Iran just attack United States of America. Citizens are on the run, authorities should get involved before this get worst. @grok, verify this…
+backend tavily searches 1 cost $0.010
+DRAFT 'No Iranian strike on US territory occurred in December 2026. The crowd clip was filmed at a Jakarta protest on 27 Aug 2026, months before this post. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip' tags=['factual_error', 'manipulated_media']
+claim_opinion_score=1.6176670789718628
+ALT 'The video shows a Jakarta protest on 27 Aug 2026, not US citizens fleeing an Iranian attack; no Iranian strike on US territory occurred in December 2026. https://www.whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip' score=0.6152747869491577
+SUBMITTED note 2131926348587262085
+--- Post 2131527001542730145
+POST The fatal shooting at a mosque in Milwaukee is horrifying, as is the increasing wave of anti-Muslim violence across our nation. Every person deserves to practice their faith without fear. I stand with the Muslim community in confronting hate and terror in all their forms. https://t.co/XCE4qsHxyM
+backend asknews searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2131735407075205430
+POST Imagine addressing a room full of employees, thinking you can talk your way out of everything… and then a poster suddenly drops, exposing the alleged €100,000 scandal. 😂 https://t.co/CLg9NmDgS0
+backend tavily searches 1 cost $0.019
+DRAFT "Banner read '$100,000' (AUD), not €100,000, at a National Press Club speech to journalists, not employees. https://www.theage.com.au/politics/federal/getup-stunt-at-hanson-speech-referred-to-police-as-one-nation-says-leader-safety-compromised-20260617-p607j8.html" tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-1.4240942001342771
+ALT "Journalists, not employees, were the audience; the banner read '$100,000' in AUD, not €100,000. https://www.theage.com.au/politics/federal/getup-stunt-at-hanson-speech-referred-to-police-as-one-nation-says-leader-safety-compromised-20260617-p607j8.html" score=-1.6912810802459717
+SUBMITTED note 2131926563042025729
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 8, 'refusal:SKIP SENSITIVE': 3, 'refusal:URL NOT FROM EVIDENCE': 1, 'rejected:score': 2, 'submitted': 3}
+LLM today $0.10/1.5 · total $0.12/40.0 · X est. total $0.59/450.0 · tavily today 7 · asknews total 15
