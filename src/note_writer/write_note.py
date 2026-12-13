@@ -6,6 +6,7 @@ Two-step writer on an open-weight model (bonus-eligible):
 """
 
 import os
+from datetime import datetime, timezone
 from typing import Dict, List
 
 from data_models import MisleadingTag, NoteResult, PostWithContext, ProposedMisleadingNote
@@ -34,11 +35,21 @@ WRITE_SYSTEM = f"""You write Community Notes on X. Notes are shown only when peo
 rate them helpful. Use ONLY the evidence provided. Answer with a JSON object only:
 {{"decision": "WRITE NOTE" | "{NO_NOTE_NEEDED}" | "{NOT_ENOUGH_EVIDENCE}",
   "confidence": "high" | "medium" | "low",
+  "time_sensitive": true | false,
+  "source_date": "<YYYY-MM-DD publication/as-of date of the cited source, from its Date field or page text, or unknown>",
   "note_text": "<note or empty>",
   "alt_note_text": "<a second version of the note in a different wording, or empty>",
   "misleading_tags": [<zero or more of {TAGS}>]}}
 Write a note only if the evidence directly and clearly shows the post's key claim is false, outdated, or missing
 context that changes its meaning. Otherwise choose "{NO_NOTE_NEEDED}" (post is accurate) or "{NOT_ENOUGH_EVIDENCE}".
+Dates (check before writing):
+- time_sensitive is true when the claim depends on when it is made: current stats/records/standings ("this season",
+  "so far"), today's events, prices, polls, office holders, election results, "breaking"/速報/"just announced".
+- For a time-sensitive claim, the evidence must clearly be about the same period as the post (compare with
+  "Post created"). Figures from an earlier season/year/event do not refute a claim about the current one.
+- A source published BEFORE the event a post reports (e.g. a preview article vs. same-day results) cannot refute
+  that report. If the post may describe something newer than your evidence, choose "{NOT_ENOUGH_EVIDENCE}".
+- If you cannot tell the cited source's date, choose "{NOT_ENOUGH_EVIDENCE}" for time-sensitive claims.
 Note rules:
 - At most 270 characters INCLUDING URLs. Neutral and factual; no opinion, speculation, sarcasm, or words like
   "misleading", "lie", "false claim" about the author.
@@ -178,6 +189,9 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         return NoteResult(refusal=str(out.get("decision")), cost_usd=cost, **base)
     if out.get("confidence") == "low":
         return NoteResult(refusal="LOW CONFIDENCE", cost_usd=cost, **base)
+    stale = _stale_source(out, post_with_context.post.created_at)
+    if stale:
+        return NoteResult(refusal=f"DATE GATE: {stale}", cost_usd=cost, **base)
     tags = [t for t in (out.get("misleading_tags") or []) if t in TAGS]
     if not tags:
         return NoteResult(error="Note without valid misleading tags.", cost_usd=cost, **base)
@@ -194,6 +208,25 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         cost_usd=cost,
         **base,
     )
+
+
+MAX_SOURCE_AGE_DAYS = int(os.getenv("MAX_SOURCE_AGE_DAYS", "21"))
+
+
+def _stale_source(out: Dict, post_created) -> str:
+    """Code-enforced date check for time-sensitive claims: the cited source must have a known date
+    within MAX_SOURCE_AGE_DAYS before the post. Returns a reason string, or "" if the note may proceed."""
+    if not out.get("time_sensitive"):
+        return ""
+    raw = str(out.get("source_date") or "").strip()
+    try:
+        d = datetime.strptime(raw[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return f"time-sensitive claim, source date unknown ({raw[:20]!r})"
+    age = (post_created - d).days
+    if age > MAX_SOURCE_AGE_DAYS:
+        return f"time-sensitive claim, source {raw[:10]} is {age} days older than the post"
+    return ""
 
 
 REWRITE_SYSTEM = """You improve a draft Community Note so raters across the political spectrum find it helpful.
