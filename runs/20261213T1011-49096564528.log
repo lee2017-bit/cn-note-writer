@@ -1,0 +1,47 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 50 x 1 eligible posts (test_mode=True)
+49 fetched, 9 to research, submit budget 10
+--- Post 2131796277687894363
+POST A Palestinian baby was delivered alive in an emergency operation after his mother and her husband were killed in an Israeli strike in Gaza, health officials say. https://t.co/FIy2o5PtjZ
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2131845879145664831
+POST Omg 😱 https://t.co/ArjsaNUmpu Thanks us later
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131810333325140051
+POST Does she realise that the reason there are different religions is that they have different views ? So Christians are allowed to eat pork - that sort of thing https://t.co/d0L90eZPko
+backend tavily searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2131885181300789662
+POST Bro, sometimes I’m laughing my ass off watching ads. In 2026 drama ad for gay audience is kinda smart But it’s funny as fuck for me 😭😭 https://t.co/jJB2iJlVtO
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131830084214427819
+POST During a 2013 press junket for Now You See Me, 29-year-old Jesse Eisenberg spotted notes written on a Univision reporter's hand, called her the Carrot Top of interviewers, and told her not to cry until the cameras stopped rolling. Five minutes of routine movie promo turned into a live humiliation. R
+backend tavily searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2131843382859469290
+POST I feel like this basically confirms the rumor of him being the one that everyone hated on set https://t.co/RBVGpuWYfy
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131821522377650443
+POST ABDUL SHOULD KNOW, YOU CAN'T MESS WITH GIRLS IN INDIA, A 54 YEAR OLD ABDUL TRYING TO MOLEST 12 YEAR OLD KID . https://t.co/Uy3BVnJzt0
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2131840741173325964
+POST Sophie Rain accidentally leaks her DMs with Drake while showing off her new IPhone Duo “Oh no, what have I done” https://t.co/FH3fP0opuz
+backend tavily searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131982818745913843
+POST Yes this references 2020 and 2021 - in the 5 years since, this FBI has implemented numerous changes to protect American citizens against FISA abuse. It is dishonest to omit those facts. Facts: The reformed 702 is used to defend the homeland against foreign terrorist threats and is NOT used on Americ
+backend tavily searches 1 cost $0.009
+DRAFT "Section 702 can incidentally collect Americans' communications, and FBI queries using U.S.-person identifiers are documented. A FISC opinion found over 278,000 improper queries in 2020-early 2022. https://en.wikipedia.org/wiki/FBI_Section_702_query_violations" tags=['factual_error', 'missing_important_context']
+claim_opinion_score=-2.316897392272949
+ALT "A FISC opinion found over 278,000 improper FBI queries of Section 702 data in 2020-early 2022. Section 702 can incidentally collect Americans' communications, and U.S.-person queries are documented. https://en.wikipedia.org/wiki/FBI_Section_702_query_violations" score=-2.7181475162506104
+REWRITE "Section 702 permits FBI queries using U.S.-person identifiers, so it can be used on Americans' communications. Wikipedia says a FISC opinion found 278,000 improper queries in 2020–early 2021. https://en.wikipedia.org/wiki/FBI_Section_702_query_violations" score=-1.574004888534546
+REJECTED score <= -1.5
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 4, 'refusal:SKIP SENSITIVE': 2, 'rejected:score': 1, 'skipped_seen': 40}
+LLM today $0.37/1.5 · total $1.46/40.0 · X est. total $11.19/450.0 · tavily today 71 · asknews total 172
