@@ -81,7 +81,8 @@ def asknews_search(query: str, max_results: int = 5) -> List[Dict]:
 # User-generated, AI-generated or social sites rarely persuade raters across perspectives.
 LOW_QUALITY_HOSTS = (
     "quora.com", "reddit.com", "pinterest.", "facebook.com", "instagram.com", "tiktok.com", "medium.com",
-    "factpage.ai", "x.com", "twitter.com", "threads.net", "linkedin.com", "substack.com", "blogspot.",
+    "factpage.ai", "x.com", "twitter.com", "threads.net", "threads.com", "linkedin.com", "substack.com", "blogspot.",
+    "bsky.app", "t.me", "tumblr.com", "vk.com", "weibo.com", "youtube.com", "youtu.be",
 )
 
 
