@@ -1,0 +1,43 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 1, 'remaining_quota': 9}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+49 fetched, 8 to research, submit budget 9
+--- Post 2132242121859977363
+POST Mahomes last 10 games verse winning teams. https://t.co/oNHL5tU7dm
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132126572383473784
+POST Buen domingo a todos desde el bello puerto jarocho!! ☀️ https://t.co/T0TSpQjkD9
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132168960485343241
+POST kadınların futbol maçında müstehcen görüntüler dünyayı ayağa kaldırdı,futbol sahasında böyle şeyler görmek istemiyoruz https://t.co/DumTFEkiC7
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132177018519429598
+POST لماذا أغلب النساء تكون حلمة الثدي عندهم لونها أسود رغم أن لون بشرتها بيضاء ؟ والنوع الأخر من النساء تكون لونها وردي رغم لون بشرتها بيضاء وش السر في الحلمات وأغلب الرجال يفضلون الحلمات الداكنه .. https://t.co/Dit1DNHSwM
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132186289755811891
+POST 🚨 Former Disney CEO Bob Iger revealed in his memoir that when Disney paid George Lucas $4 billion for Lucasfilm, Lucas handed over outlines for Episodes 7, 8, and 9 only for Disney executives to secretly throw them in the trash: "George immediately got upset as they began to describe the plot and it
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132188817125716186
+POST Opinion: Public schools should cut sports to balance budgets | Letters https://t.co/L28W0Sp6ZM
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132227013675192469
+POST SAD NEWS: 10 Minutes Ago – Two-Time Oscar-Winning Actor Denzel Washington, 71, Following a Shocking Tragedy Weeks After Being Spotted Looking Sick at an NBA Game and Also Recently Appearing in an Emotional Final Video, Has Sadly Been Confirmed to Be… https://t.co/PVZo0ZvMYB
+backend tavily searches 1 cost $0.003
+DRAFT "Denzel Washington is alive. His reps confirmed on Dec. 13, 2026, that death reports were a hoax spread by a fake 'R.I.P.' Facebook page; no major network reported his death. https://en.mediamass.net/people/denzel-washington/deathhoax.html" tags=['factual_error'] date_check=model date only
+claim_opinion_score=0.7940893173217773
+ALT 'Reports that Denzel Washington, 71, has died are a hoax: his representatives said on Dec. 13, 2026, that he is alive and well, and no major outlet carried news of his death. https://en.mediamass.net/people/denzel-washington/deathhoax.html' score=0.9107253551483154
+SUBMITTED note 2132261742730170851
+--- Post 2132185179775222268
+POST Dehati gawar buddha , a toast should always be raised with alcohol. Raising it otherwise is considered an omen of bad luck and impolite. However if you don’t drink you can raise your glass with wine, put it down, and then have your non-alcoholic beverage. It’s called etiquette . Par is buddhe ko har
+backend tavily searches 1 cost $0.004
+REFUSAL URL NOT FROM EVIDENCE
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 2, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 41, 'submitted': 1}
+LLM today $0.75/1.5 · total $1.84/40.0 · X est. total $13.11/450.0 · tavily today 173 · asknews total 172
