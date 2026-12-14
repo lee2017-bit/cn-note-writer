@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 49)
+49 fetched, 6 to research, submit budget 5
+--- Post 2132346618020335980
+POST 極楽湯にブロックされました 男湯の脱衣所のみのカメラ設置の説明を求めただけです 男性のプライバシーが侵害される心配や 男児女児を含めた未成年の裸を撮影する懸念 流出への不安はどうなってるのか これがそんなに異常な質問なのでしょうか https://t.co/HkSmALuXg2
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132250702105997774
+POST La tipografía de Prada en “preparada” de Mariana Rodríguez. 😹😹😹😹😹😹😹 https://t.co/TZjnY36tzl
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132273089039729104
+POST Guy who’s job it is to scream at video games on camera and record 1 hour of a podcast every week says he doesn’t have time to check his email https://t.co/9vqUVbit2Y
+backend tavily searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132167870398509528
+POST てか、救急車のサイレンもっと音デカくしてくれ 遮音性高い車で音楽かけるとマジで聞こえん
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132394948821418367
+POST Yeah don't drink alcohol guys...This could have been avoided... https://t.co/s8rUWPS3b2
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132239770684166189
+POST If you talk to Spaniards you will understand they are from the third world And their IQ is 85, Spain stayed poor until 1985 and built nothing until it joined the European Union with French and German money, without them they would be like Romania. https://t.co/uNddg1X2Eb
+backend tavily searches 1 cost $0.004
+DRAFT 'Spain’s average IQ is not 85. Estimates place it around 96–101: Lynn and Vanhanen give 96.4 and PISA-calibrated estimates 99–101. National IQ estimates are approximate and method-dependent. https://www.desperateminds.com/blog/average-iq-spain.html' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=1.137488603591919
+ALT 'National IQ estimates for Spain range from about 96 to 101, not 85: Lynn and Vanhanen give 96.4 and PISA-calibrated estimates 99–101. These are approximate and method-dependent. https://www.desperateminds.com/blog/average-iq-spain.html' score=1.144425630569458
+SUBMITTED note 2132417760831418674
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 43, 'submitted': 1}
+LLM today $0.32/1.5 · total $2.16/40.0 · X est. total $15.33/450.0 · tavily today 112 · asknews total 172

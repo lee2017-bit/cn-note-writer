@@ -494,3 +494,9 @@
 {"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132283546974961727", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0003}
 {"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132287205116875230", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0004}
 {"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132289813915287698", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0124}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132346618020335980", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0009}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132250702105997774", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0033}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132273089039729104", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0022}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132167870398509528", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0005}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132394948821418367", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.004}
+{"ts": "2026-12-14T10:09:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132239770684166189", "backend": "tavily", "outcome": "draft", "cost": 0.0041, "score": 1.144425630569458, "note": "National IQ estimates for Spain range from about 96 to 101, not 85: Lynn and Vanhanen give 96.4 and PISA-calibrated estimates 99\u2013101. These are approximate and method-dependent. https://www.desperateminds.com/blog/average-iq-spain.html", "note_id": "2132417760831418674"}
