@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132487055649190399
+POST @PensivepenguinY @TheHeavenpit @Heavenrott https://t.co/lUigJtbZxL
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132489470306131974
+POST Nederland en onze bondgenoten liggen dagelijks digitaal onder vuur. Rusland zit achter een grote cyberaanval, ditmaal op de Britse energiesector. Belangrijk om bloot te leggen wat Rusland doet. We zetten alles op alles om onze weerbaarheid te verhogen. https://t.co/XtsKp88T7l
+CONTEXT links=['https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attac'] alt_text=0
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132457395393843688
+POST 米津玄師絵下手すぎるマジで！ あんなんに寝顔とか描かれて、猫猫もいい迷惑だろうな 猫猫、俺がお前の仇を打つよ あの大した実力も無いくせに運で売れてるだけのアーティスト(笑)にさ、ここまでの漫画描けるかな？ あ、漫画家目指してたのになれなかったんだよね？納得(笑)(笑)(笑)(笑) https://t.co/aF2HBkn337
+backend tavily searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.57/1.5 · total $2.41/40.0 · X est. total $17.07/450.0 · tavily today 183 · asknews total 172

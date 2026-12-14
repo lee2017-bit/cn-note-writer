@@ -555,3 +555,6 @@
 {"ts": "2026-12-14T16:13:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2132394955389735111", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
 {"ts": "2026-12-14T16:13:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2132451892420657245", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0031}
 {"ts": "2026-12-14T16:13:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2132289964461191577", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source date unknown ('unknown')", "cost": 0.0182}
+{"ts": "2026-12-14T16:34:09+00:00", "test_mode": false, "dry_run": false, "post_id": "2132487055649190399", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-14T16:34:09+00:00", "test_mode": false, "dry_run": false, "post_id": "2132489470306131974", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0014}
+{"ts": "2026-12-14T16:34:09+00:00", "test_mode": false, "dry_run": false, "post_id": "2132457395393843688", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0055}
