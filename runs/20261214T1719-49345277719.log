@@ -1,0 +1,32 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 4
+--- Post 2132436231543800292
+POST God, this is so damn annoying. 😭 https://t.co/HgqwzFHFC9
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132490068883308656
+POST https://t.co/zES4FbDNio Cuenta Nacho Cardero en El Confidencial "Lo que ocurrió en Moncloa la noche del 29-N" que a Pedro Sánchez lo empujaron a tirar la toalla dos cosas: una proyección electoral catastrófica para mayo y seis palabras de Fernando Grande-Marlaska. Seis. "Esto de la UCO no pinta bien
+backend tavily searches 3 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132361463767646263
+POST 🚨🚨🚨 최고 단계 비상 경보‼️ 📅 2026년 12월 14일. ⚠️ 여러분, 주목해 주십시오! 불확실성이 계속 커지고 있습니다. 향후 48시간 동안 각별히 경계해 주시기 바랍니다! 다음 사항을 즉시 확인해 주십시오: 🔴 휴대전화가 완전히 충전되어 있고 연락 가능한 상태인지 확인 🔴 가정 내 비상용품이 모두 준비되어 있는지 확인 🔴 중요 서류와 현금을 한곳에 모아두었는지 확인 🔴 가족 구성원들의 연락처가 저장되어 있는지 확인 🔴 공식 뉴스 및 정부 발표를 주시하고 있는지 확인 🔴 확인되지 않은 정보를 유포하지 않도록 주의 침착함을 유
+backend tavily searches 1 cost $0.006
+DRAFT "2026년 12월 14일 국민안전24 재난문자 목록에 최고 단계(위급재난) 전국 경보는 없습니다. 이날 문자는 대설·교통사고·단수 등 지역별 '안전안내' 단계뿐입니다. https://safekorea.go.kr/safekorea-kor/ctim/cmsg/calamitySms.do?menuSn=34&firstYn=Y" tags=['factual_error', 'disputed_claim_as_fact'] date_check=model date only
+claim_opinion_score=0.602574348449707
+ALT "국민안전24 기준, 2026년 12월 14일 발송된 재난문자는 모두 지역 단위 '안전안내'(대설·교통사고·단수)이며 전국 최고 단계 비상 경보는 확인되지 않습니다. https://safekorea.go.kr/safekorea-kor/ctim/cmsg/calamitySms.do?menuSn=34&firstYn=Y" score=0.8621634244918823
+SUBMITTED note 2132524997306470758
+--- Post 2132499301339426928
+POST Loyalty like Finn Allen’s is rare... Karachi Kings offered him 8 crore to leave the IPL and play in the PSL, but he turned it down, demanding 13 crore instead. a figure Karachi Kings couldn’t afford. Massive respect for Finn Allen! 🫡 https://t.co/UBRZ2igz6o
+backend tavily searches 3 cost $0.000
+ERROR HTTPSConnectionPool(host='api.tokenfactory.nebius.com', port=443): Read timed out. (read timeout=180)
+--- Post 2132341491590951403
+POST 動物園のチンパンジーの死くらいの熱量で 移民に殺害された人たちも取り上げてくれよ マスゴミ
+backend tavily searches 2 cost $0.003
+ERROR HTTPSConnectionPool(host='api.tokenfactory.nebius.com', port=443): Read timed out. (read timeout=180)
+
+Counts: {'date_check:model date only': 1, 'error': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.60/1.5 · total $2.43/40.0 · X est. total $17.26/450.0 · tavily today 196 · asknews total 172
