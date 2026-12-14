@@ -9,7 +9,7 @@ on:
     inputs:
       num_posts:
         description: "Posts per feed page"
-        default: "25"
+        default: "50"
       pages:
         description: "Feed pages to read (deeper = older posts; useful in test mode)"
         default: "1"

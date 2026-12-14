@@ -12,6 +12,7 @@ import subprocess
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from typing import Dict, List
 
 import dotenv
@@ -170,8 +171,14 @@ class Run:
             except Exception as e:  # noqa: BLE001
                 with _lock:
                     self.submit_budget += 1
-                self.count("submit_error")
-                log.append(f"SUBMIT ERROR {_xurl_error_details(e)[:300]}")
+                detail = _xurl_error_details(e)
+                age_h = (datetime.now(timezone.utc) - pwc.post.created_at).total_seconds() / 3600
+                if "reached limit" in detail:
+                    self.count("submit_403_ai_note_limit")
+                    log.append(f"SUBMIT 403 AI-note limit (post age {age_h:.1f}h)")
+                else:
+                    self.count("submit_error")
+                    log.append(f"SUBMIT ERROR (post age {age_h:.1f}h) {detail[:300]}")
         finally:
             print("\n".join(log), flush=True)
 
@@ -233,7 +240,10 @@ def main() -> None:
     run.ledger.add_x_reads(len(posts))
 
     candidates: List[PostWithContext] = []
-    for pwc in posts:
+    new_positions = []
+    for pos, pwc in enumerate(posts, 1):
+        if pwc.post.post_id not in run.seen:
+            new_positions.append(pos)
         if pwc.post.post_id in run.seen:
             run.count("skipped_seen")
             continue
@@ -248,7 +258,13 @@ def main() -> None:
             run.seen.add(pwc.post.post_id)
             continue
         candidates.append(pwc)
+    # Newest first: fresh posts pass far more often and other AI writers fill them quickly
+    # (403 "number of AI API notes on this post has reached limit").
+    candidates.sort(key=lambda p: int(p.post.post_id), reverse=True)
     candidates = candidates[: args.max_process]
+    print(f"New posts at feed positions {new_positions} (of {len(posts)})")
+    if new_positions and max(new_positions) > len(posts) // 2:
+        run.count("new_post_in_lower_half_of_feed")
     print(f"{len(posts)} fetched, {len(candidates)} to research, submit budget {run.submit_budget}")
 
     try:
