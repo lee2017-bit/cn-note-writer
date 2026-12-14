@@ -1,0 +1,72 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 2, 'remaining_quota': 8}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+50 fetched, 16 to research, submit budget 8
+--- Post 2132152323401294263
+POST Rockstar Games gave a new hint in GTA VI ending 👀 https://t.co/uuS2s7IPSc
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132114250420424747
+POST 久しぶりに観たけどやはり泣けた https://t.co/YCGEAuCyK8
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132090660140253468
+POST EN TONO ELECTORAL, MASSA SE REUNIÓ CON PRODUCTORES RURALES EN CHACABUCO El líder del Frente Renovador mantuvo un encuentro con productores agropecuarios y referentes del transporte de cargas. Los participantes manifestaron su preocupación por el aumento de los costos fijos, la caída de la rentabilid
+backend tavily searches 3 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132122096973340718
+POST I got in huge trouble with multiple families my first year teaching SIXTH GRADE because I made a side comment revealing Santa wasn’t real. It did not even occur to me that would still be a concern https://t.co/ABrN1uhGwI
+backend tavily searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132195822259392687
+POST ANIMATORS ARE F*CKED. Astra 6.3 just COOKED this up in an hour. With some further prompting, this could rival an official Blizzard cinematic! All I said was: "Here's my Overwatch installation. I want you to write a script and fully animate a one-minute Overwatch cinematic short, make it funny, and u
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132219544894640221
+POST Kai Cenat announced he’s ending his Marvel Marathon half way through the movies because he can’t keep faking his reactions because the movies are bad😳 “Marvel and Amazon already sent me the 125 Million I don’t care if they sue me I’m never streaming after this” https://t.co/xbfLTW66H7
+backend tavily searches 2 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132197413381349569
+POST 'Asmongold' CLAPS BACK at 'PeachJars' claiming he's BEING USED by his girlfriend 'Kaise' To FUNNEL his fans to her adult content she's getting PERSONAL about, like, my girlfriend or something like this." whenever they go to insult a man, the man's s-xual marketplace value is always the first thing t
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132195798183969218
+POST Adrien Broner got CAUGHT trying to leave a casino without paying his tab, forcing Ray J to cover the bill and book him an Uber after learning he had blown through the millions he made streaming with DeenTheGreat. 💔 https://t.co/PUtdV06sQ0
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132249212733583777
+POST The last thing socialists see while we make America great again. 🇺🇸 https://t.co/5fwtb6nzdg
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132209834200322557
+POST CALLING ALL PARENTS! My video of this Christmas program has now reached 12.5 MILLION views, and clearly, it struck a nerve. So, I have a question. What would YOU have done if this was your little boy? For those who missed the video, the little girl standing BEHIND him was repeatedly kicking him duri
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132159112112681244
+POST Elder Scrolls VI Sentinel hakkında yeni söylentiler gelmiş. -Savaşlar Skyrime'e göre aşırı gelişmiş durumda. -Yeraltı keşifleri geri döndü. Ortamlar Disney'in Aladdin filmine benziyormuş. -Oyunun temel savaş mekaniği büyüler ve yetenekleri kombinlemeye dayanıyor. Oyundaki tüm düşmanlar ve yan karakt
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132204819578519788
+POST They’re frothing at the mouth to send a child to prison for life. If you don’t believe a 12 year old can be rehabilitated it’s because you don’t believe black people are humans https://t.co/bxtb3Gvvrg
+backend tavily searches 0 cost $0.003
+REFUSAL SKIP SENSITIVE
+--- Post 2132225068985913736
+POST The ball is literally touching the ground lmao any other team and it’s not a catch but since it’s against the ravens it’s fine https://t.co/tLfktReR9T
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132237369692541166
+POST Im Sat.1-Frühstücksfernsehen reproduziert Seyran Ates die falsche Behauptung, „Muslim Interaktiv“ strebe die Transformation der deutschen Gesellschaft nach Scharia-Maßstäben an und setzt die Gruppe mit den Reichsbürgern gleich. #Kalifat #FakeNews #Springerpresse https://t.co/wjVWvi5mxQ
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132045762288656781
+POST The female officer got went out of control when this smart guy proved he knows the law — he's just a good guy tryna keep peace on the road https://t.co/CNzyByK2bT
+backend tavily searches 1 cost $0.008
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132176342926151897
+POST Save Garage has been blowing up for allowing people to mod their PS5 save files without jailbreaking their consoles https://t.co/2p6xautUCq the tool is free to use and the entire project is open-sourced and ran by one dev @HGMPlays he literally just put out an announcement in his Discord asking the 
+backend tavily searches 3 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 12, 'refusal:SKIP SENSITIVE': 1, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 34}
+LLM today $0.06/1.5 · total $1.89/40.0 · X est. total $13.36/450.0 · tavily today 24 · asknews total 172

@@ -414,3 +414,19 @@
 {"ts": "2026-12-13T23:49:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132188817125716186", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0007}
 {"ts": "2026-12-13T23:49:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132227013675192469", "backend": "tavily", "outcome": "draft", "cost": 0.003, "score": 0.9107253551483154, "note": "Reports that Denzel Washington, 71, has died are a hoax: his representatives said on Dec. 13, 2026, that he is alive and well, and no major outlet carried news of his death. https://en.mediamass.net/people/denzel-washington/deathhoax.html", "note_id": "2132261742730170851"}
 {"ts": "2026-12-13T23:49:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132185179775222268", "backend": "tavily", "outcome": "URL NOT FROM EVIDENCE", "cost": 0.0041}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132152323401294263", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132114250420424747", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132090660140253468", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0027}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132122096973340718", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0046}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132195822259392687", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0045}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132219544894640221", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0078}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132197413381349569", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0043}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132195798183969218", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0031}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132249212733583777", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0009}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132209834200322557", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132159112112681244", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0027}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132204819578519788", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0028}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132225068985913736", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132237369692541166", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0031}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132045762288656781", "backend": "tavily", "outcome": "URL NOT FROM EVIDENCE", "cost": 0.0075}
+{"ts": "2026-12-14T01:32:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132176342926151897", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.009}
