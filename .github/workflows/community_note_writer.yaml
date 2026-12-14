@@ -105,8 +105,8 @@ jobs:
           uv run src/main.py $ARGS 2>&1 | tee "$RUNNER_TEMP/run.log"
         env:
           # Scheduled runs have no inputs, so they use the defaults after ||
-          NUM_POSTS: ${{ inputs.num_posts || '50' }}
-          PAGES: ${{ inputs.pages || '2' }}
+          NUM_POSTS: ${{ inputs.num_posts || '20' }}
+          PAGES: ${{ inputs.pages || '2' }}  # scheduled runs read 2 pages to catch up after gaps
           MAX_PROCESS: ${{ inputs.max_process || '20' }}
           MAX_SUBMIT: ${{ inputs.max_submit || '10' }}
           CONCURRENCY: ${{ inputs.concurrency || '4' }}

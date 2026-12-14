@@ -265,6 +265,8 @@ def main() -> None:
     print(f"New posts at feed positions {new_positions} (of {len(posts)})")
     if new_positions and max(new_positions) > len(posts) // 2:
         run.count("new_post_in_lower_half_of_feed")
+    if posts and len(new_positions) == len(posts):
+        run.count("feed_saturated")  # every fetched post was new: older new posts may have been missed
     print(f"{len(posts)} fetched, {len(candidates)} to research, submit budget {run.submit_budget}")
 
     try:
