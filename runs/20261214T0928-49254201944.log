@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 49)
+49 fetched, 3 to research, submit budget 5
+--- Post 2132283546974961727
+POST 中国城市刻板图鉴。 广州，你要不要这么真实 https://t.co/XvNMcmoysP
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132287205116875230
+POST poteto lowkey sounded condescending on stream. it's clear that she's not a real gamer. you can tell that thariq is a real gamer and has genuine respect for xqc
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132289813915287698
+POST 山口で貧困の2人死亡 借金でがん治療断念／エアコン買い替えが生活保護費の対象外 https://t.co/7f6qCNhSDQ https://t.co/hMHeniNbRF
+CONTEXT links=['https://www.chugoku-np.co.jp/articles/-/935762'] alt_text=0
+backend tavily searches 3 cost $0.012
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 46}
+LLM today $0.31/1.5 · total $2.15/40.0 · X est. total $15.09/450.0 · tavily today 106 · asknews total 172

@@ -491,3 +491,6 @@
 {"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132290120963293389", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0029}
 {"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132277683220553909", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source date unknown ('unknown')", "cost": 0.0104}
 {"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132347701236990140", "backend": "tavily", "outcome": "DATE GATE: breaking-news post, source 2026-11-27 predates it", "cost": 0.0114}
+{"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132283546974961727", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0003}
+{"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132287205116875230", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0004}
+{"ts": "2026-12-14T09:28:40+00:00", "test_mode": false, "dry_run": false, "post_id": "2132289813915287698", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0124}
