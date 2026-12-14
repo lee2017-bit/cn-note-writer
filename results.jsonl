@@ -487,3 +487,7 @@
 {"ts": "2026-12-14T08:04:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132343895497580830", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0057}
 {"ts": "2026-12-14T08:04:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132342159663853615", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0052}
 {"ts": "2026-12-14T08:04:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132316503144116493", "backend": "tavily", "outcome": "error", "cost": 0.0}
+{"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132257349641404749", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0012}
+{"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132290120963293389", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0029}
+{"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132277683220553909", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source date unknown ('unknown')", "cost": 0.0104}
+{"ts": "2026-12-14T08:46:24+00:00", "test_mode": false, "dry_run": false, "post_id": "2132347701236990140", "backend": "tavily", "outcome": "DATE GATE: breaking-news post, source 2026-11-27 predates it", "cost": 0.0114}
