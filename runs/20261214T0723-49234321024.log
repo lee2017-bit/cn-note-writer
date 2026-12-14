@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 49)
+49 fetched, 6 to research, submit budget 6
+--- Post 2132305227202363716
+POST American Flies 20 Hours to Thailand, Spends His First Night in Immigration Detention Getting into Thailand proved difficult enough for this American. Getting back out was another problem altogether. Levi had already paid three months’ rent and booked his Muay Thai training when a Thai immigration of
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132329749632725177
+POST 小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施指示へ https://t.co/yvL6bnObzC #nhk_news
+CONTEXT links=['https://news.web.nhk/newsweb/na/nd-20261214de91212'] alt_text=0
+backend tavily searches 3 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132344862653710805
+POST 消費税食料品のみ減税法案は、 参院特別委で否決されたが、本会議で逆転可決された。 47年ぶりのことで、過去に数例しかない。 委員会審議を形骸化させてしまうため、半世紀近く使われなかったのに、高市政権はこれを使った。 法案は、国民の考えも分かれており、今回の対応は全く許容できない。
+backend tavily searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2132054236460396944
+POST Daou at the hospital and Offroad with friends. That's how Offroad takes care of his 'boyfriend' #offroadktp #daou #daouoffroad @oueiija @TOTOGABACK https://t.co/9jK9JFW0Uo https://t.co/veSVWpgTvE
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132355949805322375
+POST BREAKING: Microsoft hit by major outage across nearly all regions worldwide, including the US, per Microsoft statement. Critical infrastructure, including hundreds of databases, virtual machines and cloud services all affected, with more than 250 flights in Asia also cancelled.
+backend tavily searches 1 cost $0.010
+DRAFT 'Azure’s Dec 14, 2026 status: degraded service, 7,760/7,821 components operational, no active incidents—not a worldwide outage. Major Microsoft 365 outage: Nov 12–14. https://www.pulsapi.com/services/microsoft-azure https://en.wikipedia.org/wiki/2026_Microsoft_outage' tags=['factual_error', 'outdated_information'] date_check=model date only
+claim_opinion_score=-0.6765080690383911
+ALT 'Major Microsoft 365 outage: Nov 12–14, 2026. Azure’s Dec 14 status: degraded service, 7,760/7,821 components operational, no active incidents—not a worldwide outage. https://en.wikipedia.org/wiki/2026_Microsoft_outage https://www.pulsapi.com/services/microsoft-azure' score=-1.0373730659484863
+SUBMITTED note 2132375323023188181
+--- Post 2132304322302210173
+POST 身長150cm 座席にギリギリ入らないリュックは持ち上げて入れられても取れません ''物理的に''取れません つまりあなた達が言う預け荷物行きですね 既に預け荷物に無料分預けた場合、追加料金かかりますね 低身長ってだけで金かかりますね 座席に払ってるお金は変わらないのにね https://t.co/bI4eTJyt9i
+backend tavily searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0220)
+
+Counts: {'date_check:model date only': 1, 'error': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 43, 'submitted': 1}
+LLM today $0.26/1.5 · total $2.09/40.0 · X est. total $14.35/450.0 · tavily today 91 · asknews total 172
