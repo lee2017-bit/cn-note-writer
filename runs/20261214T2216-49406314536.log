@@ -1,0 +1,67 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (of 20)
+20 fetched, 14 to research, submit budget 3
+--- Post 2132536224615162328
+POST US citizens accounted for 81% of drug trafficking convictions in 2025. Immigrants without legal status accounted for 13%. Americans — not undocumented immigrants — are the primary drivers of drug trafficking, explains Cato's @David_J_Bier. https://t.co/x8r1OUAUP3 https://t.co/R1G3wQhQUM
+CONTEXT links=['https://www.cato.org/briefing-paper/us-citizens-were-81-percent-convicted-drug-t'] alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132536101936234738
+POST He palmed her face like a basketball 😂😂😂 https://t.co/LrqVFNSq7O
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132569245443600404
+POST Christian Barmore is just the latest in a growing list of failed moves by the Vrabel administration... "How much money has Mike Vrabel blown?" @FelgerAndMazz @TonyMassarotti https://t.co/SlcFdmqbad
+backend tavily searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2024-04-29 is 959 days older than the post
+--- Post 2132540568379220366
+POST so you're telling me GPT-Astra 6.3 can read passwords from my eyeballs? https://t.co/njMNqU1huu
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132495857299632365
+POST Saros' Rahul Kohli May Never Act In a Video Game Again: 'The Audience Already Has Knives Out' https://t.co/koF14apKLD https://t.co/AZ0WQURJmL
+CONTEXT links=['https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conve'] alt_text=1
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132498706184192438
+POST "Bukele es un dictador, no puede ganas con el 90%, tiene que ser fraude" Literalmente la oposición de Bukele: https://t.co/CpTqVGLbus
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132480655552311564
+POST I jokingly said "nigga" to a black dude I thought was my friend yesterday, well he went off the handle so hard that I literally had to pull my pistol on this asshole to make sure he didn't attack me, lmfao you weak minded pussies are so afraid of words it's borderline comical yet disappointing at th
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132451475229958352
+POST Marc Lamont Hill opened up about the backlash he got after criticizing Mississippi Senator-elect Scott Colom, who claimed what's happening in Gaza isn't a genocide. In Marc's view, Colom wasn't being honest. He's a lawyer and a former prosecutor, so he understands international law, and Marc believe
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132490802228310245
+POST My friends and I are doing a girls' trip to Tulum and the friend who "found the villa" asked each of us for $1,400 There are 6 of us, so $8,400 I asked to see the listing She said: "Everyone's already paid, you're the only one left, love" And in the trip chat, the girls started texting me: "Don't ma
+backend tavily searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132419314989064619
+POST お願いしたそばから、提携企業のメールにこういう嫌がらせをする…。 どうか周囲の方々まで巻き込まないでいただきたいです。 人が嫌がると分かっていて、あえてそれを行う。 本当に悲しいですね…。 https://t.co/6AXN2LU0FD
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132563699739382120
+POST 🚨 BROOK OFFERED A MASSIVE PSL DEAL. 🚨 - Harry Brook has been offered a three-year PSL deal worth PKR 332 crore. (George Dobell) https://t.co/7awyP6D0jP
+backend tavily searches 2 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+--- Post 2132427337895383161
+POST 🚨 EXCLUSIVA: ILLOJUAN carga contra Rockstar por primera vez: «No se merece el GOTY». ILLOJUAN cuestiona abiertamente a la compañía detrás de GTA VI y deja claro que no todo vale por llevar el sello de Rockstar, muchos bugs y nadie se da cuenta?? Está ya cansado del juego. Otro streamer que se le est
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132237223781138546
+POST Esta semana largamos cuentas de inversiones para menores de edad y es impresionante la cantidad de aperturas que estamos teniendo!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Me pone muy contento tanto interés de los menores de edad por aprender de educación financiera y a INVERTIR BIEN!
+backend tavily searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132385953935483135
+POST たとえば、スーパーで食材を2000円分購入したら、今は2160円支払わなきゃいけないけれど、来年の春からは2020円で済むんだよね。 これありがたいよね、本当に。
+backend tavily searches 3 cost $0.013
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 2, 'refusal:NO NOTE NEEDED': 5, 'refusal:NOT ENOUGH EVIDENCE': 6, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 6}
+LLM today $0.77/1.5 · total $2.60/40.0 · X est. total $18.63/450.0 · tavily today 252 · asknews total 172
