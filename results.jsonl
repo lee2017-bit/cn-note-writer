@@ -606,3 +606,10 @@
 {"ts": "2026-12-14T20:31:30+00:00", "test_mode": false, "dry_run": false, "post_id": "2132552612264206561", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0039}
 {"ts": "2026-12-14T20:52:27+00:00", "test_mode": false, "dry_run": false, "post_id": "2132570998104875290", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.003}
 {"ts": "2026-12-14T21:12:59+00:00", "test_mode": false, "dry_run": false, "post_id": "2132555209867944346", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132508471463387154", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0024}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132552542735274419", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0026}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132502647236448597", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0003}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132522495542718793", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0021}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132478692764872756", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0027}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132503137609269346", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0037}
+{"ts": "2026-12-14T21:54:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2132453025155371421", "backend": "tavily", "outcome": "draft", "cost": 0.0033}

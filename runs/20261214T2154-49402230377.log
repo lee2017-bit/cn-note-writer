@@ -1,0 +1,40 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 20)
+20 fetched, 7 to research, submit budget 3
+--- Post 2132508471463387154
+POST RUMOR: Rockstar may be adding New York to GTA 6 in 2028. https://t.co/5lGWQ9vNe8
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132552542735274419
+POST OpenAI has introduced Skydive https://t.co/t10MUFv2Nw https://t.co/OYbhsaAuLP
+CONTEXT links=['https://openai.com/index/meet-skydive/'] alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132502647236448597
+POST I've decided that for one and final time. I'm gonna make a response to everything,. Please wait patiently.
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132522495542718793
+POST 🚨 BREAKING: Tuberville to RFK Jr.: "I became a grandfather for the first time two weeks ago. My son and his wife have done their research on vaccines, and we're not going to let her get any shots. We're not going to allow that." https://t.co/pT9nJ4BYBp
+backend tavily searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2132478692764872756
+POST No court action over Ann Widdecombe death comments https://t.co/sAWpdfCoJN
+CONTEXT links=['https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=social&at_campaign=S'] alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132503137609269346
+POST 🚨 Breaking: Iran showed extraordinary intelligence and captured a large number of Israeli soldiers at the site. This clip clearly demonstrates the immense strength of the Iranian soldiers. 🚀💥💀🔥🇮🇷🇮🇱 https://t.co/yN5O1kY0k8
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132453025155371421
+POST Kim Chiu is pregnant!!!! Sino ang Ama???!!!! https://t.co/m4ZUe5gew5
+backend tavily searches 1 cost $0.003
+DRAFT 'No verified announcement confirms Kim Chiu is pregnant. As of Dec 14, 2026 the rumor remains unconfirmed and was reported as false.' tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=model date only
+REJECTED no source URL
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 13}
+LLM today $0.72/1.5 · total $2.55/40.0 · X est. total $18.53/450.0 · tavily today 233 · asknews total 172
