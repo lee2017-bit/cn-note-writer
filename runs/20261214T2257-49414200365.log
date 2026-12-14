@@ -1,0 +1,15 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2132583292964577756
+POST Que nojo que é a BTV, venha a centralização já!
+--- Post 2132582066567123369
+POST Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y
+--- Post 2132579664996806718
+POST これ、ポケモンBW2をやり込んだ人でも知らないかも…。 洞窟の奥深くまで進み、なみのりや滝登りを駆使した先に待ち構えていたのは、まさかの色違いバンギラス。 昔のポケモンって、こういう隠された場所を探索するワクワク感がたまらなかったよね。 ドット絵時代の冒険感、本当に好きだった。 みんなはBW2をどこまでやり込んだ？
+
+Counts: {'skipped_search_budget': 3, 'skipped_seen': 17}
+LLM today $0.77/1.5 · total $2.60/40.0 · X est. total $18.83/450.0 · tavily today 252 · asknews total 172
