@@ -1,0 +1,13 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 3
+--- Post 2132570998104875290
+POST Jessel with a response on threads. 🍎 #RHONY https://t.co/N2XYBhCQSc https://t.co/zaCvyNGPMO
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 19}
+LLM today $0.70/1.5 · total $2.53/40.0 · X est. total $18.23/450.0 · tavily today 228 · asknews total 172
