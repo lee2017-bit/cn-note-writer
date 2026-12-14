@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 4
+--- Post 2132447176030572717
+POST Jail this asshole https://t.co/NjL4J1KhfO
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132387841703662038
+POST Wtf en #LaCasaDeAlofoke3 violaron a una chica de Puerto Rico Messi un moreno cuando ella estaba borracha y no hicieron nada y los estaban viendo por las cámaras por eso y por mucho mejor #LamansionVIP2 https://t.co/bm4UXLwgzb
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132487993244189070
+POST こちらをご覧いただいてもわかるように、Xの凍結の基準なんてザルなんですよね… だから「凍結=この人は違反したに違いない！」は今のXでは正しいとは言えないかと。 さすがに被害が甚大なので、基準を見直すとの記事も見かけました。早く実装されれば良いですが。 https://t.co/6XTv12Ap7j
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132401696345129329
+POST is that fucking epstein https://t.co/b2cjoJJVm5
+backend tavily searches 1 cost $0.004
+REFUSAL URL NOT FROM EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 15}
+LLM today $0.58/1.5 · total $2.42/40.0 · X est. total $17.17/450.0 · tavily today 187 · asknews total 172
