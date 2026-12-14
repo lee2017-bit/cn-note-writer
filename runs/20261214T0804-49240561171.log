@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 49)
+49 fetched, 5 to research, submit budget 5
+--- Post 2132304673386512502
+POST あなたのカレーは泣く泣く1800円で売っているのではありません たいして美味くないから1800円でしか売れないだけです くだらない言い訳を書き込んでいる暇があれば4500円でも売れる素晴らしいカレーを作り、客が満足できるサービス環境を整えなさい そしたら僕も行くよ https://t.co/wYByfn6PPi
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2131786448093192398
+POST @elomnusk______ Why do you worship women over God?
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132343895497580830
+POST 消費減税法が成立 https://t.co/4OOZjcqXN5 #時事通信 #ニュース #時事ドットコム
+CONTEXT links=['https://www.jiji.com/jc/article?k=2026121400701&g=eco'] alt_text=0
+backend tavily searches 3 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2132342159663853615
+POST 【NHKニュース速報 14:09】 消費税減税関連法 参院本会議で可決・成立 来年４月から２年間 食料品の税率１％に
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132316503144116493
+POST 「ななみさんから執拗なアドバイスDMが届き、スルーしていたら中傷がエスカレートして怖い」と妻から相談を受けていただけです。中年男性からのしつこいDMは怖いものですよ。 夫婦間で相談する当然の経緯に思い至らないのは、全てを「自演・嘘つきの裏付け」に結びつけようと躍起になりすぎでは。 https://t.co/sRdyAuEdgO
+backend tavily searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0076)
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 44}
+LLM today $0.27/1.5 · total $2.11/40.0 · X est. total $14.60/450.0 · tavily today 97 · asknews total 172
