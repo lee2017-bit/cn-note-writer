@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 4
+--- Post 2132424574914732445
+POST 米津の絵は今までのでは一番マシだけどまだまだ たとえばこの俺が4時間かけた絵レベルはないとプロと並べて評するのは難しいし 信者があの程度の絵囃し立ててんのヤバいって https://t.co/NjXlJV0DiC
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132380569765871644
+POST 突发重要消息🚨 Chat GPT即将推出Pro50订阅 此套餐的订阅，将会在本周推出 Open AI 原来真的看上了50刀的订阅
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132283989620855126
+POST @BM1373516354 Lo mismo que hizo japon con los ainu.
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132421153067094332
+POST 🚨🌍 BREAKING NEWS: PUTIN AND ZELENSKY FINALLY SIT DOWN FACE-TO-FACE FOR HISTORIC PEACE TALKS — MACRON AND MARK RUTTE JOIN THE NEGOTIATIONS AS THE WORLD HOLDS ITS BREATH! AFTER THE CEASEFIRE ULTIMATUM THE RUSSIA–UKRAINE WAR COULD FINALLY END TODAY! In what could become one of the biggest diplomatic de
+backend tavily searches 1 cost $0.013
+REFUSAL DATE GATE: breaking-news post, source 2026-12-13 predates it
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 15}
+LLM today $0.37/1.5 · total $2.20/40.0 · X est. total $15.77/450.0 · tavily today 126 · asknews total 172
