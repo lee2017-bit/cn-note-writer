@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2132447828265914672
+POST 🚨 HOLY SMOKES: Stephen Miller SAYS Trump just LOCKED IN a 100-YEAR WI... https://t.co/NK5eNyAsze
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132405614441627736
+POST Grooming gangs inquiry to begin public hearings https://t.co/4pQev2PCdi
+CONTEXT links=['https://www.bbc.com/news/live/cm9w90kldy0vt?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news'] alt_text=0
+backend tavily searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132315260698681526
+POST La hermosa Inde Navarrete recreando su famosa escena de Obsession https://t.co/8Ox7w92nxG
+backend tavily searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132396090309943558
+POST 消費税減税が可決された瞬間円が投げ売りされてます マーケットと整合性が取れない法案通してんじゃねぇよこのポンコツ どれだけ円安インフレで日本国民を痛めつける気だよ 正気の沙汰じゃない https://t.co/s9YEiKNcY1
+backend tavily searches 2 cost $0.014
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16}
+LLM today $0.51/1.5 · total $2.35/40.0 · X est. total $16.67/450.0 · tavily today 169 · asknews total 172
