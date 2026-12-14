@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132488333498392947
+POST THERE IS IT!!! PEACE DEAL reached between Russia and Ukraine and Zelensky is flying to the USA to sign the deal made by President Trump. DETAILS: - United States gets 50% of the revenue from Ukraine's mineral wealth as repayment for money spent on the war - No membership to NATO - Ukraine concedes t
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132411187476205972
+POST 🚨🇷🇺🇺🇸BREAKING: PUTIN SENDS DIRECT MESSAGE TO TRUMP, EXPLAINS WHY HE WILL NOT ATTEND THE G20 SUMMIT IN PERSON. 🎙️PUTIN: “President Trump, you know I respect you, and you are a good friend of mine. But right now, this is not the time for me to abandon my responsibilities and travel to America for a me
+backend tavily searches 1 cost $0.005
+REFUSAL DATE GATE: breaking-news post, source 2026-12-13 predates it
+--- Post 2132444171046953074
+POST This isn’t a gotcha moment. I looked at it from a PR lens, and my tweet still stands. The anti-fraud message was clear, and using a celebrity lookalike was a clever creative direction. Their inability to prove their case in court has nothing to do with my assessment. https://t.co/XsizPku6bE
+backend tavily searches 3 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.54/1.5 · total $2.38/40.0 · X est. total $16.87/450.0 · tavily today 178 · asknews total 172
