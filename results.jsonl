@@ -507,3 +507,8 @@
 {"ts": "2026-12-14T10:52:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132296220592718237", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0016}
 {"ts": "2026-12-14T10:52:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132277373039251487", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0095}
 {"ts": "2026-12-14T10:52:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2132318742596174293", "backend": "tavily", "outcome": "error", "cost": 0.0007}
+{"ts": "2026-12-14T11:33:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2132390668693840302", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-14T11:33:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2132002444855116126", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0005}
+{"ts": "2026-12-14T11:33:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2132292432649973783", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0007}
+{"ts": "2026-12-14T11:33:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2132409950190071831", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0026}
+{"ts": "2026-12-14T11:33:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2132325013022036440", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0043}

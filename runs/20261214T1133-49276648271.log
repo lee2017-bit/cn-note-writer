@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 4
+--- Post 2132390668693840302
+POST 東京多摩勢力図ver2.0 https://t.co/fAHzGapRBU
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132002444855116126
+POST 日本人って本当に自分の意見言えない弱い人ばっかだよね。 譲っていただけますか？って聞いてるだけなのに、「そんなこと言われたら譲れなくても譲らないといけない」とか弱すぎるwwwwww そんなんで日常生活どうやって生きてんだろ？？？
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132292432649973783
+POST أعوذ بالله ما هذا الكبر والغطرسة لا حياء ولا رجولة في هؤلاء الحكام المتغطرسين. حتى اذا كنت تعرف بأن هذا مواطن مجنس لا يحق لك تتعامل معه بهذه الدونية، مهما يكون هؤلاء مواطنيك ولازم تتعامل معهم بتواضع. #الإمارات #أبوظبي #دبي #الجزائر #السعودية #الكويت #قطر https://t.co/B9Yvz1fXr9
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132409950190071831
+POST Regarding the legality of our project. Our colleague from China contacted Apple’s legal department in Beijing and introduced our project to them. According to the information we received, Apple is aware of projects such as HackiOS and uniXNU and does not intend to take legal action against our activ
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132325013022036440
+POST ウルトラマンエースに変身する北斗星司を演じていた高峰圭二さんが、 悪政に対する批判の声をあげ続けています。 今こそエースの最後の言葉を、 そして高峰さんの勇気を、 世界中に届けるべきだと思います。 〜優しさを失わないでくれ。 弱い者をいたわり、互いに助け合い、 どこの国の人たちとも友達になろうとする気持ちを失わないでくれ。 たとえ、 その気持ちが何百回裏切られようと。 それが私の最後の願いだ〜 #戦争準備の改憲やめろ #国が悪の組織でつらい #戦争したがる総理はいらない #排外主義を許さない #反戦オタク部
+backend tavily searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 14}
+LLM today $0.35/1.5 · total $2.18/40.0 · X est. total $15.68/450.0 · tavily today 122 · asknews total 172
