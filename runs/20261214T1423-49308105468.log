@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132447229105320216
+POST BREAKING: Court Cancels All NDC Primary Elections, Issues Fresh Directive. https://t.co/7DeDCP3jty
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132271420692431000
+POST 🚨 Ciekawostka: 🇧🇷 Raphinha: - 21 z 27 jego bramek nie miało wpływu na końcowy rezultat spotkania. - Bez wszystkich jego goli Barcelona nadal byłaby liderem La Liga i zajmowałaby 2. miejsce w Lidze Mistrzów. 🇫🇷 Mbappé: - Zaledwie 6 z 23 jego bramek nie miało wpływu na końcowy rezultat spotkania. - Be
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132242329104736731
+POST King Edward VIII gave up the throne for Wallis Simpson, and his brother denied her the title Royal Highness. No one from his family came to the wedding. In 1952 he wrote to her: "It's hell to be even this much dependent on these ice-veined bitches..." She never got the title. His brother, King Georg
+backend tavily searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.48/1.5 · total $2.32/40.0 · X est. total $16.47/450.0 · tavily today 161 · asknews total 172
