@@ -580,3 +580,8 @@
 {"ts": "2026-12-14T18:25:01+00:00", "test_mode": false, "dry_run": false, "post_id": "2132471201930826135", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
 {"ts": "2026-12-14T18:25:01+00:00", "test_mode": false, "dry_run": false, "post_id": "2132314448023203950", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0005}
 {"ts": "2026-12-14T18:25:01+00:00", "test_mode": false, "dry_run": false, "post_id": "2132318367675506720", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0055}
+{"ts": "2026-12-14T18:46:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2132528387478462644", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0006}
+{"ts": "2026-12-14T18:46:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2132353020998606980", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0007}
+{"ts": "2026-12-14T18:46:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2132515579646898236", "backend": "tavily", "outcome": "draft", "cost": 0.0032, "score": -1.5652973651885986, "note": "The Rams were not the NFL team most affected by injuries as of Dec. 10, 2026: RotoWire ranked them 12th in injury impact, with Cleveland No. 1. https://www.rotowire.com/football/article/most-injured-nfl-teams-2026-124277"}
+{"ts": "2026-12-14T18:46:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2132533241047310417", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0043}
+{"ts": "2026-12-14T18:46:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2132500493851037944", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0115}

@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 3
+--- Post 2132528387478462644
+POST I tricked my babydaddy into thinking he was my daughter's biological father because I knew he could provide a better life for her than the man I actually got pregnant by. I knew who her real father was the entire pregnancy, but he was financially unstable, inconsistent, & barely had anything going f
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132353020998606980
+POST サンデーさあ、人が小学館漫画賞に投稿した作品堂々とパクりまくらないでくれる？ https://t.co/6IEQOQaz79
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132533241047310417
+POST Got an unexpected message after yesterday's podcast and my recent Satoshi posts. It was from a family member of one half of Satoshi (the one who contributed to pre-release code) They asked me not to name Satoshi, and they elaborated on privacy reasons. Their family has been subject to harassment in 
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132515579646898236
+POST “I don’t love the fact that people are talking about the Rams like the Rams couldn’t get it done. … The Rams were decimated by injury more than anybody in the NFL.” @danorlovsky7 explains his perspective on the Rams' season ✍️ https://t.co/WdWJCNQncI
+backend tavily searches 1 cost $0.003
+DRAFT "The Rams did not have the NFL's most injury impact as of Dec. 10, 2026: RotoWire ranked them 12th, with Cleveland No. 1. https://www.rotowire.com/football/article/most-injured-nfl-teams-2026-124277" tags=['factual_error'] date_check=model date only
+claim_opinion_score=-1.5814762115478516
+ALT "RotoWire's Dec. 10, 2026 injury-impact ranking put Cleveland first and the Rams 12th, so the Rams were not the NFL's most injury-decimated team. https://www.rotowire.com/football/article/most-injured-nfl-teams-2026-124277" score=-2.382692337036133
+REWRITE 'The Rams were not the NFL team most affected by injuries as of Dec. 10, 2026: RotoWire ranked them 12th in injury impact, with Cleveland No. 1. https://www.rotowire.com/football/article/most-injured-nfl-teams-2026-124277' score=-1.5652973651885986
+REJECTED score <= -0.7
+--- Post 2132500493851037944
+POST Marcus Rashford spotted partying last night just hours after losing to Crystal Palace, with Manchester United sitting 19th in the Premier League 😬 https://t.co/1qKtAjsq5q
+backend tavily searches 1 cost $0.011
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'date_check:model date only': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_seen': 14}
+LLM today $0.65/1.5 · total $2.49/40.0 · X est. total $17.64/450.0 · tavily today 207 · asknews total 172
