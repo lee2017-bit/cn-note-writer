@@ -1,0 +1,9 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [] (of 20)
+20 fetched, 0 to research, submit budget 4
+
+Counts: {'skipped_seen': 20}
+LLM today $0.41/1.5 · total $2.25/40.0 · X est. total $16.07/450.0 · tavily today 140 · asknews total 172
