@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132415315422105934
+POST 高級すぎてわろた すげー世界 #中洲 https://t.co/hbuwGGp9lK
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132457254221713462
+POST 🚨🚨 BREAKING: ABDUL EL-SAYED SAYS BACON WON’T BE SOLD IN MICHIGAN RESTAURANTS AND WON’T BE ALLOWED TO BE EATEN IN PUBLIC CUZ IT’S CONSIDERED HARAM! 🇺🇸 Abdul El-Sayed’s statement “Michigan is a holy land, and it makes no sense to go against Allah. We must respect our religious values and understand th
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132317330134933951
+POST El juego que hice en 2 minutos con GPT-6.3 Astra. https://t.co/uj4tjFDAx6
+backend tavily searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16, 'skipped_sensitive': 1}
+LLM today $0.49/1.5 · total $2.32/40.0 · X est. total $16.57/450.0 · tavily today 163 · asknews total 172
