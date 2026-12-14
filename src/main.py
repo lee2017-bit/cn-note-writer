@@ -65,6 +65,9 @@ class Run:
     def process(self, pwc: PostWithContext) -> None:
         post_id = pwc.post.post_id
         log: List[str] = [f"--- Post {post_id}", "POST " + " ".join(pwc.post.text.split())[:300]]
+        if pwc.post.links or any(m.alt_text for m in pwc.post.media):
+            log.append(f"CONTEXT links={[l['url'][:80] for l in pwc.post.links]} "
+                       f"alt_text={sum(1 for m in pwc.post.media if m.alt_text)}")
         try:
             with _lock:
                 if self.submit_budget <= 0:
