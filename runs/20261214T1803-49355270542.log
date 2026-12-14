@@ -1,0 +1,40 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 19)
+19 fetched, 6 to research, submit budget 3
+--- Post 2132482478354898998
+POST We’re bottom of the league, just lost to who we’re battling relegation with and Marcus Rashford is outside clubbing 👏🏾 https://t.co/L0bBrroH6u
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132438198307397996
+POST Christmas movies ranked from PEAK to NEVER AGAIN https://t.co/XR3QLspCkp
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132506790978003021
+POST queens que apoiaram/se apresentaram em Israel #dragrace https://t.co/kmBZCD7EVF
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132306052935028743
+POST The Wings are in position, to take 2-3 chances on players who need a change of scenery, while gaining assets in certain situations to do so. Taking Kotkaniemi (4yrs $4.82m) from Carolina, with the sweetener being the rights to Jayden Perron, would be that type of deal. #LGRW https://t.co/ZJLSoRNxsr
+backend tavily searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132525656319692944
+POST 🚨 NEW: Andy Burnham was not able to directly confront and respond to Vladimir Putin at the G20 because the order was changed so Burnham spoke first
+backend tavily searches 1 cost $0.005
+DRAFT 'Burnham did confront Putin at the G20 opening in Miami on Dec 14, 2026, calling on him to end the war, Mirror live coverage reports; Putin attended remotely. https://www.mirror.co.uk/news/politics/g20-russia-trump-burnham-putin-37975368' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.48702821135520935
+ALT 'Putin attended the G20 remotely, and Burnham called on him to end the war at the summit opening in Miami on Dec 14, 2026, per Mirror live coverage. https://www.mirror.co.uk/news/politics/g20-russia-trump-burnham-putin-37975368' score=-0.996758222579956
+SUBMITTED note 2132537060930273678
+--- Post 2132498222014705930
+POST Nothing is more beautiful than a Palestinian speaking in his ancestral language, that dialect of Canaanite some pple called Hebrew. Unlike speakers of mod "Hebrew" (sounds like Yiddish with Semitic words), he does not butcher the language; he retains all original gutturals. https://t.co/fL2bBdF3iS
+backend tavily searches 1 cost $0.004
+DRAFT "Palestinian Arabic is a Levantine Arabic dialect (Central Semitic), not a Canaanite language. Hebrew is Canaanite's only living member; Palestinian Arabic has Canaanite substrate influence but is not descended from it. https://en.wikipedia.org/wiki/Palestinian_Arabic" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.1259543895721436
+ALT "Canaanite's only surviving language is Hebrew; Palestinian Arabic is a Levantine Arabic dialect, not Canaanite, though it shows Canaanite and Hebrew substrate influence. https://en.wikipedia.org/wiki/Palestinian_Arabic" score=-2.8279781341552734
+REWRITE "Palestinian Arabic is a Levantine Arabic dialect, not Canaanite or Hebrew. Wikipedia says Hebrew is Canaanite's only living member; Palestinian Arabic has Canaanite substrate influence but is not descended from it. https://en.wikipedia.org/wiki/Palestinian_Arabic" score=-2.3531179428100586
+REJECTED score <= -0.7
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:score': 1, 'skipped_seen': 13, 'submitted': 1}
+LLM today $0.62/1.5 · total $2.46/40.0 · X est. total $17.45/450.0 · tavily today 203 · asknews total 172
