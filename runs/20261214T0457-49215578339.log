@@ -1,0 +1,77 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 7}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+50 fetched, 14 to research, submit budget 7
+--- Post 2132245741468778803
+POST are u friggin serious?! https://t.co/zA9vCkNbyN
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132101295196811294
+POST なま肉が接触した調理器具 (まな板、包丁、ボールなどなど) ってみんなどうしてるの？ 食器洗剤だけじゃ怖いから 洗った後に泡ハイターかけたり熱湯かけて 食洗機にいれるんやけど てかシンクの中も気になってしまうんやけど もうどうしたらいいか分からん 菌が見えたい(変な日本語
+backend tavily searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132074907752419569
+POST パンチくんの動物園の安永さん、前にパンチがおやつの時に2人の飼育員さんにくっつくのを、 「甘えたいんじゃないんですよ、食べ物が欲しいだけです。(お腹すいたら)皆だってそうでしょ？ 飼育員もそう言ってますよ。甘えてるじゃ無いんです。」 パンチ甘えてるじゃん！！ 不信感を覚えた
+backend tavily searches 2 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132020618186960913
+POST https://t.co/wX9Mejguej
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132220478928703878
+POST Lahore Qalandars have offered Jos butler a three-year contract worth PKR 256 crore.🫨 RIP IPL https://t.co/7Z5rConRyW
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132313439015989726
+POST In Afghanistan, animals are allowed to roam free, while women are chained and treated like literal prisoners. This is Islam. https://t.co/iHx8zwj7Kl
+backend tavily searches 1 cost $0.005
+DRAFT "The chained women in this video are not in Afghanistan: it's a 2003 photo from Erbil, Iraq, with chains digitally added. https://www.thequint.com/news/webqoof/old-edited-photo-from-iraq-falsely-shared-as-afghan-women-in-chains-fact-check" tags=['manipulated_media', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.5967599153518677
+ALT 'The original 2003 photo, taken in Erbil, Iraq, shows a man and three women walking with no chains; they were added digitally. Not from Afghanistan. https://www.thequint.com/news/webqoof/old-edited-photo-from-iraq-falsely-shared-as-afghan-women-in-chains-fact-check' score=-0.7321642637252808
+SUBMIT ERROR {
+  "detail":"Failed to create a note. The number of AI API notes on this post has reached limit.",
+  "status":403,
+  "title":"Forbidden",
+  "type":"about:blank"
+}
+[31mError: request failed[0m
+--- Post 2132067648297185760
+POST この動画も絶対に消させない!! 市川動物園は動物虐待ﾀﾋの動物園!! 何が「全力を尽くす」だただの放任主義だったじゃねーか!!カネだけ受け取りやがって!! https://t.co/RwLsIK0Ory https://t.co/FiXspjdovs
+backend tavily searches 3 cost $0.015
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132256214280982775
+POST OH MY GOD? a korean media is reporting that bts’s taehyung and twice’s jihyo are set to release a christmas collaboration 😭 https://t.co/a6Rp61jSPH
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132175961776930864
+POST BREAKING: MH370 has been found! I've developed a way to backtest ocean drift data &amp; 777-200 calculations. Official search was based on an Inmarsat mathematical error. For months now, I've analyzed the ocean’s drift matrix with recovered debris, currents, wind, &amp; fuel... https://t.co/2SQtUuVx
+backend tavily searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-03-08 is 280 days older than the post
+--- Post 2132292591173644462
+POST WTF did the pedophile dad do to her? https://t.co/B8NYXhYFQU
+backend tavily searches 1 cost $0.011
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132140637692842141
+POST mr and ms heisman 🥹❤️ https://t.co/OLEcit7GeY
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132242645376184411
+POST @Breaking911 Shooter caught and named https://t.co/ytWaJXLVCc
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132254460034560070
+POST Boomers suffer plummeting house prices. His tip is it will continue and rents will keep increasing. Who wins here? https://t.co/od9pSsUMbZ
+backend tavily searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132153751104368986
+POST 🔥💉A Pfizer publicou a lista de efeitos colaterais da vacina contra a COVID-19. Jair Messias Bolsonaro exigia avaliação da Anvisa e não confiava nas vacinas. O ex-presidente, que foi chamado de genocida, enfrentou as farmacêuticas que não queriam assumir os riscos.👇🏽 https://t.co/NZrhvIUv3p
+backend tavily searches 2 cost $0.012
+DRAFT "A lista atribuída à Pfizer não é de efeitos colaterais da vacina. São 'eventos adversos de interesse especial': problemas monitorados após a vacinação, não necessariamente causados por ela. https://www.snopes.com/fact-check/pfizer-covid-vaccine-adverse-events" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.255751609802246
+ALT "O documento citado é uma lista de 'eventos adversos de interesse especial', problemas monitorados após a vacinação e não necessariamente causados por ela. Não são efeitos colaterais confirmados. https://www.snopes.com/fact-check/pfizer-covid-vaccine-adverse-events" score=-1.3465354442596436
+REWRITE "A lista da Pfizer não é de efeitos colaterais da vacina; são 'eventos adversos de interesse especial', monitorados após a vacinação, não necessariamente causados por ela, segundo a Snopes. https://www.snopes.com/fact-check/pfizer-covid-vaccine-adverse-events" score=-1.576024055480957
+REJECTED score <= -0.7
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:URL NOT FROM EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 36, 'submit_error': 1}
+LLM today $0.17/1.5 · total $2.01/40.0 · X est. total $13.86/450.0 · tavily today 58 · asknews total 172
