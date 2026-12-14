@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 3
+--- Post 2132505915165454526
+POST Nigeria 🇳🇬 see una president ooh 😂😂😂😭 Them don carry go back Chai https://t.co/nPKEU0Ic7C
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132533064702320747
+POST To clarify : I had his nickname saved as jungkook from a long time ago, idk if the settings are the same now as I can't edit his nickname anymore, no hate please let's be kind https://t.co/YmUtw9hMHx
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132465630377042315
+POST Lordlee the cheater’s wife clocks 30 today🎉 https://t.co/5PzK54SCFp
+backend tavily searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132294914067345817
+POST Oh so Chipotle is literally poison https://t.co/03n30a6gl2
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132508582046281765
+POST MARVEL STUDIOS and SONY are reportedly developing a revival of 'THE SPECTACULAR SPIDER-MAN' as a new animated series for Disney+, with the original creative team said to be in early talks to return. Insiders claim the show picks up Peter Parker's story after the canceled 2008 run, using the Sinister
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 4, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 15}
+LLM today $0.66/1.5 · total $2.49/40.0 · X est. total $17.74/450.0 · tavily today 211 · asknews total 172
