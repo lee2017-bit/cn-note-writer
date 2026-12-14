@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2132403892868800533
+POST Send this to ChatGPT and ask: "based on what you know about me, use the neuroplasticity principles in this article to identify 3 bad loops i'm unintentionally repeating, and create a practical 30-day brain rewiring plan to help me break them." You'll thank me later🔥 https://t.co/NLVLipa5mZ https://t
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132509619591245847
+POST “Femi Adebayo and I started a conversation about how great Jagun Jagun was, and then he said he would like me to feature in the part 2. I playfully told him I wouldn't if he didn't pay me ₦100 million. The next day, he sent me the money and then I was so shocked.🙆 I dropped everything I was doing an
+backend tavily searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132302572824236377
+POST Nithya Raman calls out City Hall’s failures on homelessness, housing and basic services at her inauguration ceremony Sunday as LA’s 44th mayor. https://t.co/4DbU7wDYHt https://t.co/9ngjUWnqWg
+CONTEXT links=['https://nypost.com/2026/12/13/us-news/nithya-raman-outlines-her-top-priorities-f'] alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132504774176346357
+POST 🚨🇵🇱🇺🇦🇷🇺 BREAKING: Polish Foreign Minister and Deputy Prime Minister of Poland Radowsław Sikorski ADMITS that Ukraine’s continued fighting is just a ruse to BUY TIME for Poland to prepare for War with Russia! Europe is going to war. https://t.co/RMi8pmgAmS
+backend tavily searches 1 cost $0.000
+ERROR LLM returned no JSON (cost $0.0222)
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 15}
+LLM today $0.60/1.5 · total $2.44/40.0 · X est. total $17.36/450.0 · tavily today 200 · asknews total 172
