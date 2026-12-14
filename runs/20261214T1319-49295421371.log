@@ -1,0 +1,14 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 4
+--- Post 2132433414640763264
+POST 🚨💥 #𝗜𝗻𝗳𝗼𝗿𝗺𝗲𝗔𝗩 | Equipos que más errores del VAR han sufrido en LaLiga EA Sports tras la jornada 16. ▪️ Hasta 18 equipos forman parte de la tabla, acumulando un total de 33 errores del vídeo-arbitraje. https://t.co/m6k29R5LkG
+CONTEXT links=['https://archivovar.es/laliga-ea-sports/equipos-con-mas-errores-del-var-en-contra'] alt_text=0
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 19}
+LLM today $0.42/1.5 · total $2.25/40.0 · X est. total $16.17/450.0 · tavily today 143 · asknews total 172
