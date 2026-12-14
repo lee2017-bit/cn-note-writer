@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2132301478123418037
+POST My mom has a friend that takes one class at a community college every time it’s about to be time to pay his student loans. He is a lawyer nearing retirement. https://t.co/EwYwzeqX8Z
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132319831424962614
+POST December 11th 2026- the day the Boston Celtics lost 13 Championships. In 1978, the Boston Celtics and Buffalo Braves didn't just swap owners. They swapped franchises. The franchise that became the Clippers was formerly the Boston Celtics. Even the NBA's former assistant general counsel acknowledged 
+backend tavily searches 1 cost $0.002
+DRAFT "The 1978 deal swapped ownership groups, not franchise histories. Boston's 13 championships stayed with the Celtics; the Clippers' lineage traces to the Buffalo Braves (founded 1970), which won none. https://en.wikipedia.org/wiki/Buffalo_Braves" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.3084835410118103
+ALT 'The Clippers franchise descends from the Buffalo Braves, founded in 1970 with zero championships, while the Celtics kept their 13 titles in Boston after the 1978 ownership swap. https://en.wikipedia.org/wiki/Buffalo_Braves' score=-0.35953450202941895
+SUBMIT 403 AI-note limit (post age 10.4h)
+--- Post 2132300929152229671
+POST 「食料品が1%に下がれば家計に余裕ができて外食にお金が回る！減税に反対する飲食店は肉屋を応援する豚だ！」とXでドヤ顔で経済を語り散らかしてる全国のおめでたい皆さん、今すぐその油まみれのスマホを置いて電卓叩け。 誰が豚で、誰が包丁研いでる肉屋なのかすら見えていないお前自身が、一番脂の乗った極上ポークとして出荷台のベルトコンベアに乗せられてる現実にいつ気づくんだよ。 ネット上で、月3000円しか浮かないのに店が潰れると叫ぶ飲食店と、まずは庶民の生活が先だとキレる消費者が泥沼のプロレスを繰り広げてるが、見事なまでに財務省と政治家が仕掛けた分断統治の檻の中で踊らされてて笑いが止まらんわ。 まず、減税で
+backend tavily searches 3 cost $0.007
+REFUSAL NO NOTE NEEDED
+--- Post 2132441317405807080
+POST W grudniu oślepiło go słońce :) https://t.co/spHSMCZhGG
+backend tavily searches 1 cost $0.003
+DRAFT 'In December the sun stays low on the horizon, shining almost level into windscreens at eye level, so glare can temporarily blind drivers — a recognized winter hazard. https://www.car-diary.net/en/blog/us-winter-sun-glare-driving-field-guide' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.3769071102142334
+ALT 'Glare from low winter sun can temporarily blind drivers: in December the sun sits near the horizon and shines almost level into the windshield at eye height. https://www.car-diary.net/en/blog/us-winter-sun-glare-driving-field-guide' score=-0.7836148738861084
+REWRITE "The December sun can blind drivers: it sits low on the horizon and can shine level into windshields at eye height, according to Car Diary's winter sun glare guide. https://www.car-diary.net/en/blog/us-winter-sun-glare-driving-field-guide" score=-1.0914649963378906
+REJECTED score <= -0.7
+--- Post 2132280776880423062
+POST 【緊急速報】。❗️❗️❗️ こわい…こわい…本当にこわすぎる！！ 年金3割減へ8万円→56000円 日本人全員、今すぐ見てくれ。😱 https://t.co/x5a6kMhKeJ
+backend tavily searches 3 cost $0.012
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 15, 'submit_403_ai_note_limit': 1}
+LLM today $0.47/1.5 · total $2.31/40.0 · X est. total $16.37/450.0 · tavily today 157 · asknews total 172
