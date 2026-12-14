@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 4
+--- Post 2132320031849759208
+POST What one of you was this? https://t.co/mIkyNtPtZT
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132143332545507823
+POST Browns fans doing a “here we go Browns, here we go” chant on Sunday NFL countdown? That’s cute, little brother wants to be us so bad
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132292485279793586
+POST This is beautiful to our ears but sounding gong and clanging cymbal to the Lord. Mormons aren’t in Christ. They can’t truthfully sing “O Night Divine” because they don’t believe that Jesus is the Infinite God of the universe who has no beginning or end. https://t.co/tLLBtfsFl6
+backend tavily searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132305327966343463
+POST 監督コーチ退任キターーーーーー https://t.co/kpXQOaYnPO https://t.co/kjRX4tihf4
+CONTEXT links=['https://www.urawa-reds.co.jp/topteamtopics/7732.html'] alt_text=0
+backend tavily searches 2 cost $0.013
+REFUSAL DATE GATE: time-sensitive claim, source 2017-07-30 is 3424 days older than the post
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 15}
+LLM today $0.39/1.5 · total $2.23/40.0 · X est. total $15.87/450.0 · tavily today 134 · asknews total 172
