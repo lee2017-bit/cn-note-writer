@@ -1,0 +1,84 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 2, 'remaining_quota': 8}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+50 fetched, 16 to research, submit budget 8
+--- Post 2132263759720730657
+POST So update on the little boy who was bullied by the demon child at school… Apparently, the mom of the bully was already handling the situation and it was already communicated to the boys mom before it was posted to social media?…. So WHY was this brought online? Seems like mom wanted internet attenti
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132210625527071085
+POST Откушу твою руку! https://t.co/o5KHyZufot
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132242334980935979
+POST Am not taking CASH OUT! Rather Loose it All, than Cash out Tbh😫 Don’t fail me COOK😭🙏🏼 https://t.co/vUu8G0bzZB https://t.co/rZOA2pig4A
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132249822157762574
+POST 3X confirmed https://t.co/Zf4hzlrCWK https://t.co/WSb9HXaL9a
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132060902853853218
+POST 中国人は嫌い。でも、中国人のお金は大好き。 ずいぶん都合のいい話ですね。 中国人が日本で何十万円も使えば「お客様」。 中国人が街を歩けば「迷惑な外国人」。 買い物をすれば「爆買い」。 観光地に行けば「来すぎ」。 来なくなれば「観光業への打撃」。 結局、中国人にはどうしてほしいんですか？ お金だけ日本に送って、本人は中国にいろということですか？ 私たち中国人にもプライドがあります。 日本に行くために働いているわけでも、日本経済を支えるために貯金しているわけでもありません。 世界には、私たちを歓迎してくれる国がたくさんあります。 中国人に「来るな」と言う自由があるなら、 中国人にも「もう日本には一
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132151924292251965
+POST Then they killed Aaron Carter right after this. https://t.co/BFjKvY6Pjn
+backend tavily searches 1 cost $0.004
+DRAFT "Aaron Carter's 2022 death was ruled an accidental drowning by the LA County Medical Examiner-Coroner; the autopsy cited difluoroethane and alprazolam. No foul play was reported. https://www.cbsnews.com/news/aaron-carter-death-ruled-accidental-drowning" tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-1.165492057800293
+ALT "The LA County Medical Examiner-Coroner ruled Aaron Carter's Nov. 5, 2022 death an accidental drowning caused by difluoroethane and alprazolam; no foul play was reported. He was not killed. https://www.cbsnews.com/news/aaron-carter-death-ruled-accidental-drowning" score=-0.6262105703353882
+SUBMITTED note 2132312928107851935
+--- Post 2131984726353403939
+POST 自衛隊員 マジで嫌い クソ獣共が 低学歴低収入 教養もないくせに 「お国のために」って もてはやす からダメなんだよ 穴掘って、崖登って、テント張って、鉄砲撃ってるだけの人生で社会の何が分かるんだよって話（笑） 命懸けに護ってくれてる時は別だけど 平和な情勢だからコソ 謙虚になれや税金泥棒
+backend tavily searches 3 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132274687967379807
+POST MAJOR BRAWL in Indiana 10 players received techs 😳 https://t.co/jcGssQsEXB
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132280755124641998
+POST La NASA ha captado con éxito el sonido del espacio profundo — y es absolutamente alucinante 🤯 https://t.co/6OphGAXpDE
+backend tavily searches 1 cost $0.007
+DRAFT 'La NASA no captó sonido real del espacio profundo: el audio viral es una sonificación, datos de Chandra convertidos en sonido, no una grabación con micrófono. https://artreview.com/nasa-sound-of-a-black-hole-investigation' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=2.2828407287597656
+ALT 'El audio viral de la NASA es una sonificación de datos de Chandra, no una grabación de sonido del espacio profundo; no se captó audio con un micrófono. https://artreview.com/nasa-sound-of-a-black-hole-investigation' score=2.3220295906066895
+SUBMIT ERROR {
+  "detail":"Failed to create a note. The number of AI API notes on this post has reached limit.",
+  "status":403,
+  "title":"Forbidden",
+  "type":"about:blank"
+}
+[31mError: request failed[0m
+--- Post 2132241341144814079
+POST These Texans fans are sore losers 😔 https://t.co/X5Ey47WKcR
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132272055001239948
+POST BREAKING! U.S. airports placed under ground stop amid safety concerns. All airports across the United States have been placed under a ground stop by order of the Federal Aviation Command Center, citing extraordinary circumstances and safety concerns. https://t.co/4GA7lfA9Yo
+backend tavily searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-13 is 31 days older than the post
+--- Post 2132258517751038215
+POST NYT: "Instead of minor teenage girls, Mr. Epstein targeted women between the ages of 18 and 25 — old enough that sex with them was not presumptively criminal, young enough that they could be impressed and manipulated by a sophisticated older man." So there's no "pedophilia." All the NYT can do is co
+backend tavily searches 0 cost $0.005
+REFUSAL SKIP SENSITIVE
+--- Post 2132117292104220720
+POST 「新宿のデモは、どうせサクラと在日外国人だろ。」 ネットでは本当にそう言う人がいる。 でも、現場を見てみろ。 約6000人が新宿の歩行者天国を埋め尽くして、「NO WAR」のプラカードを掲げていた。 6000人のサクラを雇うのに、いくらかかると思う？ サクラなんかじゃない。普通の日本市民だ。 これだけの普通の人々を街頭に立たせる政府自体が、もう問題だ。 声は、もう目の前にある。 もう見えないふりはできない。 https://t.co/POHdai0ih0
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132268098585759844
+POST Adding to what Brett reported Monday — that Ryan Grubb told players he was being extended — some more detail provided by @Clowfb yesterday that Grubb and Alabama had an agreement on an extension of at least $2 million annually before he was fired: https://t.co/mw767AG260 https://t.co/sFq3eMfeMx
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132005066068607227
+POST @ibrahimibnyusuf So you have one. Cool.
+backend tavily searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2132276135690154262
+POST #REPOST BRICS NEWS - 📰 BREAKING NEWS: Tel Aviv Chaos: 'Protesters Storm Netanyahu's House!' 🇮🇱 Chaos has erupted in Tel Aviv as protesters rush towards Benjamin Netanyahu's house and party office, forcing him to reportedly hide amid sharply rising tensions. https://t.co/EKHqaP35eQ
+backend tavily searches 1 cost $0.000
+ERROR LLM returned no JSON (cost $0.0217)
+
+Counts: {'date_check:not time-sensitive': 2, 'error': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:SKIP SENSITIVE': 2, 'skipped_seen': 34, 'submit_error': 1, 'submitted': 1}
+LLM today $0.10/1.5 · total $1.94/40.0 · X est. total $13.61/450.0 · tavily today 37 · asknews total 172
