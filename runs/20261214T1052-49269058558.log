@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 50)
+50 fetched, 7 to research, submit budget 4
+--- Post 2132340231190008053
+POST 嫁、マジで極度のストレスでここ2年の記憶を失ってる 全部ではないが、半分以上忘れてる こんなことあるのか？ 大人しくなったとかじゃない 本当に別の人 カマかけたりもしたけど嘘はついてないように感じる とりあえず今は嫁に嘘の記憶を刷り込むことにハマってる 一人称我輩だったよとか
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132341394119471231
+POST any man who wants to marry me needs to meet these basic requirements: 1. a stable six-figure annual income. 2. at least $20k in emergency savings. 3. his own reliable vehicle. 4. a home of his own. 5. proper life insurance. 6. zero toxic debt. 7. knows how to cook, clean and share household responsi
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132363960246780189
+POST 中国共産党支持者、ここが北京ではなくトロントであることを忘れ鉄槌を食らう。 https://t.co/Y3oSwDb7Zy
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132299208371876299
+POST The Chinese just don’t give a fuck🤣 https://t.co/Sd37Vi2wS5
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132296220592718237
+POST chipotle is cooking all their meat on disposable sheets of goyflon and you still have people wondering why everybody is getting colon cancer https://t.co/jibwq49cMp
+backend tavily searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132277373039251487
+POST 半夜的急诊室，来了一个极其古怪的男人。 五十多岁，西装革履，但疼得连腰都直不起来。最诡异的是，他死死捂着下腹部，死活不让家属跟进来。不管医生怎么问，他都咬定自己是吃坏了肚子，急性肠胃炎。 “先别废话了，赶紧给我开点止疼药，我回家扛一扛就行了。”他满头大汗地催促着。 但主任行医三十年，一眼就看出他疼得不对劲，强行安排他去拍了个骨盆X光片。 几分钟后，影像传到了电脑上。我端着水杯凑过去看了一眼，手一抖，水差点洒在键盘上。旁边的几个护士也瞬间捂住了嘴巴，面面相觑，整个诊室陷入了极其诡异的沉默。 “这……”我刚想开口，男人猛地从检查床上弹起来，一把冲过来按住了鼠标，声音都在发抖：“别看了！我不治了！”
+backend tavily searches 3 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132318742596174293
+POST Japanese leader Sanae Takaichi arrived in the U.S. to a remarkably low-key reception—not only was there no red carpet, but the Trump administration didn't even dispatch officials to greet her. Considering she reportedly spends millions of yen annually on hair and makeup, doesn't all that preparation
+backend tavily searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0212)
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 4, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 43}
+LLM today $0.34/1.5 · total $2.17/40.0 · X est. total $15.58/450.0 · tavily today 118 · asknews total 172
