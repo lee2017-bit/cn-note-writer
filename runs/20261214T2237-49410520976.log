@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 20)
+20 fetched, 7 to research, submit budget 3
+--- Post 2132585350128153015
+POST 🚨 Alan Shearer: “Hull earned that celebration — Jamie O’Hara is the joke of the day” 🗣️ Alan Shearer: “You may not like it, and you can call it childish, but I think they earned every single celebration tonight. Spurs fans will be furious about the first goal, and the celebration is just salt in the
+--- Post 2132583858356847097
+POST Got a Telegram account over 1 year old? There’s an update that can pay you up to $35 a week.
+--- Post 2132581702090240147
+POST BREAKING: U.S. District Judge Trevor McFadden has DISMISSED the criminal charges against former FBI Director James Comey over allegedly leaking classified information https://t.co/24BqfMo8Ob
+--- Post 2132553627923362223
+POST 🚨DESCARTADOS Qué vergüenza. El BCE acaba de presentar los nuevos billetes de euro. Lagarde, encantada... Cervantes era candidato al de 50€. Rechazado. Han elegido una cigüeña. Pero eso no es lo más penoso de todo esto. Muy atento. Hoy, lunes 14 de diciembre. Fráncfort. Lagarde presentaba los nuevos 
+--- Post 2132514665976783199
+POST انصدمت من جرأة هنادي الكندري! بدل ما تتحمل مسؤولية غلطتها، قاعدة تلقي اللوم على زوجها محمد الحداد وتبرر تصرفاتها؟؟ بس حبيت رد صالحه القحطاني خلتها تتمنى انها ما نزلت منشور https://t.co/9DJOKiB5EQ
+--- Post 2132483493712232674
+POST Sabinus and GehGeh step into the ring tomorrow for their faceoff! 🥊 Who comes out on top? Trade the market on Bayse.
+--- Post 2132399517857411440
+POST ルフィ死刑が東京地裁で確定。日本の司法制度は終わった… 自民党がなんでもできる国になってきましたね。あのね、一般感覚で私刑にするのと、法に照らし合わせて死刑にすることは違うんですよ。 縦読みマンガじゃないんだから、ざまぁで済む話じゃない。うーん、弁護士さんの話をきいてみたい
+
+Counts: {'skipped_search_budget': 7, 'skipped_seen': 13}
+LLM today $0.77/1.5 · total $2.60/40.0 · X est. total $18.73/450.0 · tavily today 252 · asknews total 172
