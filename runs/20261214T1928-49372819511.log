@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 3
+--- Post 2132536188749980045
+POST I swear with my life, I did it 5 times. That's the highest my sim can do💃💃 https://t.co/3aAKQMHAnC https://t.co/OAKgXQaG6h
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132515146249756781
+POST Feminism took this away from us. https://t.co/QytP9xMIxs
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132517268030406893
+POST 🚨Reports: Tucker Carlson is begging President Trump to stop Marco Rubio from running for President in 2028 “And then you’re going to run for President? On the basis of what? What achievement are you running on? Kidnapping Nicolás Maduro? Starving Cuba?” During the VP selection process in 24, Tucker 
+backend tavily searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.66/1.5 · total $2.50/40.0 · X est. total $17.84/450.0 · tavily today 212 · asknews total 172

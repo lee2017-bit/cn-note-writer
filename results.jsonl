@@ -590,3 +590,6 @@
 {"ts": "2026-12-14T19:07:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132465630377042315", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0009}
 {"ts": "2026-12-14T19:07:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132294914067345817", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
 {"ts": "2026-12-14T19:07:34+00:00", "test_mode": false, "dry_run": false, "post_id": "2132508582046281765", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0018}
+{"ts": "2026-12-14T19:28:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2132536188749980045", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0007}
+{"ts": "2026-12-14T19:28:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2132515146249756781", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0007}
+{"ts": "2026-12-14T19:28:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2132517268030406893", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0074}
