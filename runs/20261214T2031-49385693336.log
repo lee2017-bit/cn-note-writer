@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2132311418447737145
+POST 75 Microns Warped… We Made It Factory Perfect Again! https://t.co/fOiFaDGjRS
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132232809234207096
+POST 🚨Proposed Cleveland #Browns Trade #DawgPound Browns Trade: -Denzel Boston, -Quinshon Judkins -2027 first round pick Browns Receive: -2027 1st Overall Pick https://t.co/hyA9vd6Imu
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132522600488476823
+POST Mangakás que nos deixaram em 2026, junto de alguns que já partiram a algum tempo... Mas jamais serão esquecidos 😭♥️ https://t.co/tFHSvOvZXA
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132552612264206561
+POST RRAENE (MERT YILMAZ) Mert, senin bu yal*kalığın yalamaların ne zaman bitecek? Bu yaşına kadar onun bunun sayesinde bir yerlere geldin, hâlâ doymadın mı? Cenk Pekkanın ne iş yaptığını gayet iyi bile bile ,Her şeyi geçtim, sırf Jahrein ile kavgalı diye kumar yayıncısı dolandırıcı bir adama mesaj atıp 
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.70/1.5 · total $2.53/40.0 · X est. total $18.13/450.0 · tavily today 227 · asknews total 172
