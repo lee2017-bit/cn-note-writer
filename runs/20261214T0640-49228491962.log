@@ -1,0 +1,86 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 7}
+Fetching up to 50 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] (of 49)
+49 fetched, 16 to research, submit budget 7
+--- Post 2132339476580172101
+POST Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out. https://t.co/UsJrABYZBY
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132328354359505078
+POST FREE 5* CHARACTERS IN 5.0! • Exchange tokens for 16 limited 5* characters &amp; standard 5* characters. • Get 1 free 5* character every version (4 per year). • Each character can be exchanged twice. • More characters will be added to the shop in the future. #HonkaiStarRail https://t.co/mqOAvin9Im
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132328980590297129
+POST The Bills obviously have no way or hope of stopping Jordan Love's offense. This will soon be 44-34.
+backend tavily searches 1 cost $0.003
+DRAFT "The game ended with Buffalo beating Green Bay 40-37 at Lambeau Field on Dec. 13, 2026. The Packers finished with 37 points, not 44, and the Bills' defense closed out the win." tags=['factual_error'] date_check=model date only
+REJECTED no source URL
+--- Post 2132309054789652769
+POST Jaruma runs out of breath as Carter Efe cheers King Mitchy on, but Mitchy gets upset and hits the referee! 😭🥊🔥 https://t.co/WqhoUQRE3v
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132295865163563422
+POST When one box decides it’s time to end the entire aisle 💀 Restocking really said “not today” https://t.co/TXYaGhIgxY
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132299453629374937
+POST 🇷🇺Trash streamers in the works. https://t.co/tNwEGi2JA4
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132266203859001477
+POST “When we make these AI models, the way the whole field works, the way everyone does them , not just us, is a lot of data is thrown into these AI models and they sort of learn in this self-organizing way. We don't know how they work,” says Anthropic CEO Dario Amodei. “It's a little bit more like grow
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132247675869560894
+POST 🚨 HORRIFYING: A deranged Black thug terrorized a 13-YEAR-OLD WHITE GIRL on a New York City subway this weekend while she was riding with her friend’s family. NO police. NO help from the city. It took a train full of STRANGERS to protect this child, including a woman in a tan coat who put her own bod
+backend tavily searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2132283937980666296
+POST 男性がトイレの個室に入るのは基本的に「大」のためだけど、女性が個室に入るのは「小」の割合も多い。 目的の母数が違うんだから、男性の方が個室の滞在時間が長くなるのは当たり前の話でしょ。 https://t.co/XgsdG97ncm
+backend tavily searches 3 cost $0.007
+REFUSAL NO NOTE NEEDED
+--- Post 2132230440455176251
+POST Fin de año en la empresa https://t.co/osmc6sZV8c
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132244118331920649
+POST 🚨 Arda Güler on why he chose to represent Turkey despite being eligible to play for Spain: 🗣️ Arda Güler: “Yes, my mother is Spanish, and I have always been proud of that side of my family. Spain is part of my story, and I will never deny that. But Turkey is where my heart has always been. My roots 
+backend tavily searches 3 cost $0.004
+DRAFT 'Güler was born in Ankara; BBC Türkçe names his mother as Serap Güler and his father Ümit Güler, a Turkish family. No reliable source reports a Spanish mother or Spanish eligibility for him. https://www.bbc.com/turkce/articles/cevl9jg4xdyo' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.3506529927253723
+ALT "No reliable source reports that Arda Güler's mother is Spanish or that he was eligible for Spain; BBC Türkçe identifies his parents as Ümit and Serap Güler of Ankara. https://www.bbc.com/turkce/articles/cevl9jg4xdyo" score=-0.4187136590480805
+SUBMITTED note 2132364614021361871
+--- Post 2132210456898970104
+POST 台湾のショッピングモールで更衣室で着替えようとした女性を盗撮した日本人男が女性の父親と店員に取り押さえられている。日本で盗撮犯を野放しにしてるから海外でもそれが通用すると思っている。もう国際問題だよ。 https://t.co/3gRxup8jLs
+backend tavily searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131977595432673366
+POST Pernyataan “cewe naturally expensive” itu konyol. Sebab, natural itu merujuk pada keadaan biologis seseorang. Sedangkan “expensive” adalah kata yang bersifat subjektif, dimana kata itu tidak ada hubungannya sama sekali dengan sains. “Cewe itu memang naturally expensive” sama bodohnya seperti mengata
+backend tavily searches 3 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2132132481508032705
+POST Pour rappeler pourquoi Infinite n'était pas apprécié à l'époque : -Le contenu cut du jeu est 4-5 fois la taille du jeu ACTUEL (le wiki en parlant est titanesque https://t.co/fYcmkV6Hl5 ) -La vraie fin est un DLC en 2 parties -Le jeu perd sa structure de base pour être linéaire https://t.co/7FZJBg1Qy
+CONTEXT links=['https://bioshock.fandom.com/wiki/BioShock_Infinite_Removed_Content'] alt_text=0
+backend tavily searches 2 cost $0.004
+DRAFT "BioShock Infinite was acclaimed at launch: Metacritic's 94 metascore is based on 68 critic reviews, all positive, most dated March 2013. User score is 8.6/10. https://www.metacritic.com/game/playstation-3/bioshock-infinite" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.3700798749923706
+ALT 'Metacritic shows BioShock Infinite at 94 from 68 critic reviews (100% positive, mostly March 2013) and a user score of 8.6/10, so it was well received at release. https://www.metacritic.com/game/playstation-3/bioshock-infinite' score=-1.9055535793304443
+REWRITE 'BioShock Infinite was well received at launch, not unappreciated: Metacritic lists a 94 metascore from 68 critic reviews, most dated March 2013, and an 8.6/10 user score. https://www.metacritic.com/game/playstation-3/bioshock-infinite' score=-1.5991593599319458
+REJECTED score <= -0.7
+--- Post 2132234149943742612
+POST こういうのって日本の男尊女卑の教育と子育ての風習が悪いよなと思う。男は女性になんでもやってもらって当然(学校では給食・掃除、大人になったら料理・洗濯etc)で、他人に押し付けてるだけなのに周りからも「男の子だから仕方ない」で甘やかされすぎ。 https://t.co/MGvcl23lRB
+backend tavily searches 2 cost $0.012
+DRAFT '日本の学校の給食当番は5人ほどのグループが週替わりで担当し、男女で分かれていません。給食は当番の児童がクラス全員分を配膳するもので、男子が女子に配膳や掃除をしてもらう仕組みではありません。https://g-lang.co.jp/blog/school_life/ja-584' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.8196208477020264
+ALT '給食当番は男女混合の5人ほどのグループが週替わりで務め、クラス全員分を配膳します。男子が女子に給食や掃除をやってもらう日本の学校慣習があるわけではありません。https://g-lang.co.jp/blog/school_life/ja-584' score=-2.128737211227417
+REWRITE '日本の学校の給食当番は男女別ではなく、学校生活情報サイト「G-lang」によると5人ほどのグループが週替わりでクラス全員分を配膳する方式です。男子が女子に配膳や掃除をしてもらう仕組みではありません。https://g-lang.co.jp/blog/school_life/ja-584' score=-1.2375682592391968
+REJECTED score <= -0.7
+--- Post 2132338564759253199
+POST Josh Kushner, Karlie Kloss and Gigi Hadid at Taylor Swift’s birthday party. https://t.co/CfJoO8e987
+backend tavily searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0225)
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 3, 'error': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 2, 'rejected:text_or_link': 1, 'skipped_seen': 33, 'submitted': 1}
+LLM today $0.24/1.5 · total $2.07/40.0 · X est. total $14.11/450.0 · tavily today 82 · asknews total 172
