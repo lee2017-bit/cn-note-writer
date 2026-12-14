@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2132434733112115621
+POST 10/12/26
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132453490920431962
+POST came into the superteam uk office this morning and every bit of breakpoint merch is gone. hoodies, caps, the lot. cctv below. if you know who these are, my dms are open. https://t.co/QHJPbzs3ga
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132298122114327003
+POST #星乃珈琲店 この日は店長がお休みのだと言うので、後日、店長を訪ねたら「スタッフから話を聞きました。 中年女性2人組がカスハラした挙句、警察を呼ぼうとしたそうですね？ 従業員全員が見ていましたよ」と…なぜか、私達が悪者になった。 マジで糞💩
+backend tavily searches 3 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132455625284284635
+POST BREAKING: 🇺🇸 80 US government agencies have been hacked by AI-powered hackers, per Reuters. NASA, the Department of Energy and the site where the US tested its nuclear weapons are among the victims. https://t.co/sUNwPchpKi
+backend tavily searches 1 cost $0.011
+REFUSAL DATE GATE: breaking-news post, source 2026-12-11 predates it
+--- Post 2132394735814005049
+POST ポンコツ消費税減税法案に賛成したの野党戦犯議員は下記7名。 北村晴男（保守） 百田尚樹（保守） 尾辻朋実（みらい） 泉房穂（無会派） 齋藤健一郎（無会派） 平山佐知子（無会派） 望月良男（無会派） 選挙区まで調べて再掲するかな。暇だったら。
+backend tavily searches 1 cost $0.008
+DRAFT '尾辻朋実氏はチームみらいの党員ではなく無所属の参議院議員です。2026年1月20日に安野貴博氏と院内会派「チームみらい・無所属の会」を結成したもので、チームみらい所属の国会議員は安野氏のみです。https://ja.wikipedia.org/wiki/%E5%B0%BE%E8%BE%BB%E6%9C%8B%E5%AE%9F' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.7225033044815063
+ALT 'チームみらい所属の国会議員は安野貴博氏のみで、尾辻朋実氏の所属政党は無所属です。同氏は2026年1月20日に安野氏と院内会派「チームみらい・無所属の会」を結成しています。https://ja.wikipedia.org/wiki/%E5%B0%BE%E8%BE%BB%E6%9C%8B%E5%AE%9F' score=-1.7148427963256836
+REWRITE '尾辻朋実氏は「みらい」ではなく無所属です。Wikipediaによると、同氏は2026年1月20日に安野貴博氏と院内会派「チームみらい・無所属の会」を結成しています。https://ja.wikipedia.org/wiki/%E5%B0%BE%E8%BE%BB%E6%9C%8B%E5%AE%9F' score=-2.1291098594665527
+REJECTED score <= -0.7
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 14, 'skipped_sensitive': 1}
+LLM today $0.44/1.5 · total $2.28/40.0 · X est. total $16.27/450.0 · tavily today 148 · asknews total 172
