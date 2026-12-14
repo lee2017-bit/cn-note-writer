@@ -9,7 +9,7 @@ on:
     inputs:
       num_posts:
         description: "Posts per feed page"
-        default: "50"
+        default: "20"
       pages:
         description: "Feed pages to read (deeper = older posts; useful in test mode)"
         default: "1"
@@ -202,7 +202,7 @@ jobs:
       - name: Wait, then start the next run
         env:
           GH_TOKEN: ${{ github.token }}
-          CHAIN_MINUTES: ${{ vars.CHAIN_MINUTES || '40' }}
+          CHAIN_MINUTES: ${{ vars.CHAIN_MINUTES || '20' }}
         run: |
           sleep $(( CHAIN_MINUTES * 60 ))
           if gh api "repos/${GITHUB_REPOSITORY}/contents/STOP_CHAIN?ref=main" >/dev/null 2>&1; then

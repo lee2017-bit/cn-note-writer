@@ -53,11 +53,28 @@ def _chat_json_once(system: str, user: str, max_tokens: int):
     data = r.json()
     usage = data.get("usage") or {}
     cost = (usage.get("prompt_tokens", 0) or 0) / 1e6 * _IN_PER_M + (usage.get("completion_tokens", 0) or 0) / 1e6 * _OUT_PER_M
-    text = data["choices"][0]["message"]["content"] or ""
+    msg = data["choices"][0]["message"]
+    for text in (msg.get("content") or "", msg.get("reasoning_content") or ""):
+        parsed = _parse_json(text)
+        if parsed is not None:
+            return parsed, cost
+    return None, cost
+
+
+def _parse_json(text: str):
+    """Lenient JSON extraction: strips code fences, allows raw newlines in strings (strict=False),
+    and falls back to the last {...} block."""
+    text = re.sub(r"```(?:json)?", "", text)
+    candidates = []
     m = re.search(r"\{.*\}", text, re.S)
-    if not m:
-        return None, cost
-    try:
-        return json.loads(m.group(0)), cost
-    except json.JSONDecodeError:
-        return None, cost
+    if m:
+        candidates.append(m.group(0))
+    candidates += re.findall(r"\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}", text)[::-1]
+    for c in candidates:
+        try:
+            out = json.loads(c, strict=False)
+            if isinstance(out, dict):
+                return out
+        except json.JSONDecodeError:
+            continue
+    return None
