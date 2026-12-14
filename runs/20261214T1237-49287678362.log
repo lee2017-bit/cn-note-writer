@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132397159320518952
+POST 星乃珈琲がこれで炎上してるらしいんだけど、 そもそもこういう店（ドトールとかスタバとか）全部先払いで商品受け取りだろ？このコメント欄とかすごいなとは思った 僕の予想だけど、主張してる人は結構ぷりぷりしたクレーマー気質の人っぽいからノーコメントかな https://t.co/CBP3bIIN4B
+backend tavily searches 3 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132348889206333822
+POST “Despite the DNA discovery, Mr Ibrahim Yekini, popularly known as Itele, remains the children's legal father. According to the law, children born during a valid marriage are presumed to be the legitimate children of the husband, regardless of biological paternity. A DNA discovery does not automatica
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132089204595179775
+POST 緒方恵美のことは、長いコメントちゃんと見てないから、言及できない だがしかし。 「台湾がやばいときは日本が助けなきゃ」 ？？ はい？ 中国と日本は国交あるのに？ 助けなきゃ？？戦争するつったか？ そこからして高市おかしいやろ え？日中友好とは？忘れたか？？ 分裂する発言は総理の資格ない https://t.co/qnVHDXuwFg
+backend tavily searches 2 cost $0.015
+REFUSAL NO NOTE NEEDED
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.41/1.5 · total $2.25/40.0 · X est. total $15.97/450.0 · tavily today 140 · asknews total 172

@@ -520,3 +520,6 @@
 {"ts": "2026-12-14T12:16:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132143332545507823", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0031}
 {"ts": "2026-12-14T12:16:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132292485279793586", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0052}
 {"ts": "2026-12-14T12:16:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132305327966343463", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source 2017-07-30 is 3424 days older than the post", "cost": 0.0129}
+{"ts": "2026-12-14T12:37:38+00:00", "test_mode": false, "dry_run": false, "post_id": "2132397159320518952", "backend": "tavily", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0044}
+{"ts": "2026-12-14T12:37:38+00:00", "test_mode": false, "dry_run": false, "post_id": "2132348889206333822", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0027}
+{"ts": "2026-12-14T12:37:38+00:00", "test_mode": false, "dry_run": false, "post_id": "2132089204595179775", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0153}
