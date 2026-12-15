@@ -1,0 +1,22 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132585159971266806
+POST Maxwell Hariston shit his pants while tackling Matthew Golden😭😭😭 Packers vs Bills was legendary https://t.co/jzxMVR2LKj
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132612964733645071
+POST Five takeaways from the first day of the G-20 summit: Hosting on home turf at his Florida golf club, President Trump left his mark on the opening day’s events https://t.co/pY9F71HXZ4
+CONTEXT links=['https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-2'] alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132557097539711406
+POST Recasting Aragorn while dragging an 87-year-old Ian McKellen back to play a younger version of Gandalf is actually hilarious. Nobody on Earth asked for a budget Aragorn in a Gollum prequel when Viggo Mortensen is still alive https://t.co/aIRAcBa3mq
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'tavily': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.60/1.5 · total $3.20/40.0 · X est. total $23.78/450.0 · tavily today 12 · asknews total 172
