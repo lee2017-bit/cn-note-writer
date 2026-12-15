@@ -130,7 +130,7 @@ def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Di
         return any(trust_score(r.get("url", "")) >= 1 for r in rs)
 
     for i, q in enumerate(queries[:2]):
-        if i == 1 and len(results) >= 3 and has_trusted(results):
+        if i == 1 and len(results) >= 3:  # second query only when the first found too little
             break
         try:
             results += search(backend, q, max_results=5)
@@ -138,7 +138,7 @@ def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Di
         except Exception as e:  # noqa: BLE001
             print(f"[{post_id}] {backend} search failed: {e}")
         results += wikipedia_search(q, max_results=1)
-    if not has_trusted(results) and os.getenv("TAVILY_API_KEY") and os.getenv("TRUSTED_SEARCH", "1") == "1":
+    if not has_trusted(results) and os.getenv("TRUSTED_SEARCH", "1") == "1":
         try:
             results += trusted_search(queries[0], max_results=4)
             calls += 1
@@ -178,7 +178,7 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         linked = fetch_page_text(post_with_context.post.links[0]["url"], max_chars=1500)
         if linked:
             desc += f"Start of the linked page (context, not evidence):\n```\n{linked}\n```\n"
-    backend = backend_for(post_id)
+    backend = "+".join(__import__("research").available_backends()[:1]) or "none"
     base = dict(post=post_with_context, context_description=desc, backend=backend)
     cost = 0.0
     try:

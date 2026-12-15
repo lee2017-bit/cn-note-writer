@@ -62,7 +62,10 @@ class Ledger:
     def search_allowed(self, backend: str) -> bool:
         if backend == "asknews":
             return self.data.get("asknews_total", 0) < self.asknews_max
-        return self._day().get("tavily", 0) < self.tavily_daily_max
+        if backend == "tavily":
+            return self._day().get("tavily", 0) < self.tavily_daily_max
+        limit = int(os.getenv(f"{backend.upper()}_DAILY_MAX", "400"))
+        return self._day().get(backend, 0) < limit
 
     def add_x_reads(self, n: int) -> None:
         usd = n * self.x_cost_per_read

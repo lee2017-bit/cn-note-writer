@@ -26,7 +26,7 @@ from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
 import research
 from note_writer.write_note import research_post_and_write_note, rewrite_note
-from research import backend_for
+
 
 _lock = threading.Lock()
 
@@ -81,18 +81,12 @@ class Run:
                 self.seen.add(post_id)
 
             with _lock:
-                b = backend_for(post_id)
-                if not self.ledger.search_allowed(b) or not os.getenv(f"{b.upper()}_API_KEY"):
-                    other = "tavily" if b == "asknews" else "asknews"
-                    if not (self.ledger.search_allowed(other) and os.getenv(f"{other.upper()}_API_KEY")):
-                        self.counts["skipped_search_budget"] = self.counts.get("skipped_search_budget", 0) + 1
-                        return
-                    research.FORCE[post_id] = other
+                if not research.available_backends():
+                    self.counts["skipped_search_budget"] = self.counts.get("skipped_search_budget", 0) + 1
+                    return
             result: NoteResult = research_post_and_write_note(pwc)
             with _lock:
                 self.ledger.add_grok(result.cost_usd)
-                if result.backend and result.search_calls:
-                    self.ledger.add_search(result.backend, result.search_calls)
                 self.results.append({"post_id": post_id, "backend": result.backend,
                                      "outcome": result.refusal or ("error" if result.error else "draft"),
                                      "cost": round(result.cost_usd, 4)})
@@ -212,6 +206,15 @@ def main() -> None:
     print(f"Submission threshold: claim_opinion_score > {min_score}")
 
     run = Run(test_mode, args.dry_run, args.max_submit, min_score, not args.no_link_check)
+    def _budget_ok(b: str) -> bool:  # ledger counts saved runs; USAGE counts this run
+        day = run.ledger._day()
+        saved = dict(day)
+        day[b] = day.get(b, 0) + research.USAGE.get(b, 0)
+        ok = run.ledger.search_allowed(b)
+        day.clear()
+        day.update(saved)
+        return ok
+    research.BUDGET_OK = _budget_ok
     cap = run.ledger.cap_reason()
     if cap:
         print(f"Stopping: {cap}. {run.ledger.summary()}")
@@ -277,6 +280,11 @@ def main() -> None:
             for pwc in candidates:
                 run.process(pwc)
     finally:
+        for b, n in research.USAGE.items():
+            run.ledger.add_search(b, n)
+        for b in research.EXHAUSTED:
+            run.count(f"search_quota_exhausted:{b}")
+        print(f"Search calls this run: {research.USAGE} exhausted={sorted(research.EXHAUSTED)}")
         run.ledger.save()
         if not args.dry_run:
             save_seen(run.seen)

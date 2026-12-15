@@ -113,12 +113,59 @@ def trust_score(url: str) -> int:
     return 0
 
 
+def serper_search(query: str, max_results: int = 5) -> List[Dict]:
+    """Google results via serper.dev (title, link, snippet only; no generated answer)."""
+    resp = requests.post("https://google.serper.dev/search",
+                         headers={"X-API-KEY": os.getenv("SERPER_API_KEY", ""), "Content-Type": "application/json"},
+                         json={"q": query[:380], "num": max_results}, timeout=30)
+    resp.raise_for_status()
+    return [{"url": r.get("link", ""), "title": r.get("title", ""), "snippet": (r.get("snippet") or "")[:1200],
+             "date": r.get("date", "")} for r in resp.json().get("organic", [])]
+
+
+def exa_search(query: str, max_results: int = 5, include_domains: List[str] = None) -> List[Dict]:
+    """Exa search, URLs/titles/dates only (no contents, no answer endpoint)."""
+    resp = requests.post("https://api.exa.ai/search",
+                         headers={"x-api-key": os.getenv("EXA_API_KEY", ""), "Content-Type": "application/json"},
+                         json={"query": query[:380], "numResults": max_results,
+                               **({"includeDomains": include_domains} if include_domains else {})}, timeout=30)
+    resp.raise_for_status()
+    return [{"url": r.get("url", ""), "title": r.get("title") or "", "snippet": "",
+             "date": r.get("publishedDate") or ""} for r in resp.json().get("results", [])]
+
+
+# Search chain: the first backend that has a key, is not exhausted and is within its daily budget is used.
+SEARCH_ORDER = [b.strip() for b in os.getenv("SEARCH_ORDER", "serper,exa,tavily").split(",") if b.strip()]
+EXHAUSTED: set = set()          # backends that answered with a quota/auth error in this run
+USAGE: Dict[str, int] = {}      # calls per backend in this run
+BUDGET_OK = lambda backend: True  # noqa: E731  (set by main.py from the ledger)
+_FUNCS = {"serper": serper_search, "exa": exa_search, "tavily": tavily_search, "asknews": asknews_search}
+
+
+def available_backends() -> List[str]:
+    return [b for b in SEARCH_ORDER
+            if os.getenv(f"{b.upper()}_API_KEY") and b not in EXHAUSTED and BUDGET_OK(b)]
+
+
 def search(backend: str, query: str, max_results: int = 5) -> List[Dict]:
-    if backend == "asknews":
-        results = asknews_search(query, max_results + 3)
-    else:
-        results = tavily_search(query, max_results + 3)
-    return [r for r in results if _ok_source(r.get("url", ""))][:max_results]
+    """`backend` is kept for compatibility; the chain in SEARCH_ORDER decides. Raises if none is usable."""
+    last = None
+    for b in available_backends():
+        try:
+            results = _FUNCS[b](query, max_results + 3)
+        except requests.HTTPError as e:
+            code = e.response.status_code if e.response is not None else 0
+            if code in (401, 402, 403, 429, 432, 433):
+                EXHAUSTED.add(b)
+                print(f"search backend {b} unavailable (HTTP {code}); trying the next one")
+            last = e
+            continue
+        except Exception as e:  # noqa: BLE001
+            last = e
+            continue
+        USAGE[b] = USAGE.get(b, 0) + 1
+        return [r for r in results if _ok_source(r.get("url", ""))][:max_results]
+    raise RuntimeError(f"no search backend available ({last})")
 
 
 def wikipedia_search(query: str, max_results: int = 2) -> List[Dict]:
@@ -154,6 +201,16 @@ def fetch_page_text(url: str, max_chars: int = 5000) -> str:
 
 
 def trusted_search(query: str, max_results: int = 5) -> List[Dict]:
-    """Tavily search limited to official, reference and established-news sites (1 extra credit)."""
+    """Search limited to official, reference and established-news sites (Exa or Tavily domain filter)."""
     domains = list(dict.fromkeys(TRUSTED_HOSTS))[:60]
-    return tavily_search(query, max_results, include_domains=domains)
+    for b in ("exa", "tavily"):
+        if b in available_backends():
+            try:
+                rs = (exa_search if b == "exa" else tavily_search)(query, max_results, include_domains=domains)
+            except requests.HTTPError as e:
+                if e.response is not None and e.response.status_code in (401, 402, 403, 429, 432, 433):
+                    EXHAUSTED.add(b)
+                continue
+            USAGE[b] = USAGE.get(b, 0) + 1
+            return rs
+    return []

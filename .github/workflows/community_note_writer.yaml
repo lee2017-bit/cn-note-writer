@@ -125,6 +125,12 @@ jobs:
           # Secret, stored under Settings > Secrets and variables > Actions > Secrets
           NEBIUS_API_KEY: ${{ secrets.NEBIUS_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          # Search chain: first backend with a key, quota left and within its daily cap is used.
+          SEARCH_ORDER: ${{ vars.SEARCH_ORDER || 'serper,exa,tavily' }}
+          SERPER_DAILY_MAX: ${{ vars.SERPER_DAILY_MAX || '300' }}
+          EXA_DAILY_MAX: ${{ vars.EXA_DAILY_MAX || '120' }}
           ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
           # AskNews free wallet is used up; Tavily only from 12/13.
           SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'tavily' }}
