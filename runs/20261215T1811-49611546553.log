@@ -1,0 +1,53 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 17] (of 20)
+20 fetched, 11 to research, submit budget 1
+--- Post 2132855603701989739
+POST #AvengersDoomsday #ChrisHemsworth #MCU Painfull ending 😭 https://t.co/Ix5aJwg9BO
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132871780847271953
+POST Congress hasn’t passed a new farm bill in eight years. Farm Bill 2.0 makes it easier for farmers to afford tractors, barns, and storage—and help bring high-speed internet to rural communities. It’s time Congress got it done.
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132880233145499773
+POST ❗Luis Enrique : I don't really know about Sundowns. To me they're a small club - The biggest clubs in South africa are Orlando Pirates and Kaizer Chiefs, especially pirates. https://t.co/OF6fP0ErYq
+backend serper searches 3 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132852512289951950
+POST Para los mongolicos que siguen con lo de que le hacen falta a Gerard Maldini en el gol... La patada la da él para tirarse!! https://t.co/YNMzsCS9sQ https://t.co/sii1tvOeal
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132854094272532870
+POST 🔴 Ester Expósito habla del beef entre elxokas y Mbappé Ha puesto a caldo al streamer gallego https://t.co/zuWA2xNCvH
+backend serper searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132861970214772808
+POST "My country has bars older than America!!!" Poland was established in 1989 Germany in 1871 Italy in 1861 France in 1958 Netherlands in 1814 Greece in 1830 Serbia in 2006 Turkey in 1923 Belgium in 1830 Switzerland in 1848 Denmark in 1849 Sit down and learn something from your elders, young ones
+backend serper searches 1 cost $0.004
+DRAFT "Poland was not established in 1989. That date marks the transition from the communist Polish People's Republic to the Third Republic; Poland regained independence in 1918. https://guides.loc.gov/poland-manuscripts/timeline" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.3572506904602051
+ALT "The 1989 date refers to the founding of Poland's Third Republic after communist rule, not to Poland's establishment; independence was regained in 1918. https://guides.loc.gov/poland-manuscripts/timeline" score=-0.2685856223106384
+SUBMITTED note 2132901276086079657
+--- Post 2132713548149137799
+POST NightCap reacts to DK calling Travis Hunter sensitive after the game #DUUUVAL https://t.co/bZkQkNZICy https://t.co/GApV5DH252
+--- Post 2132703941972627754
+POST 恐惧是生物本能勇气，是人类赞歌 #极限运动 https://t.co/psSXAyEQLr
+--- Post 2132827327012704300
+POST 🚨 MERCADO DA BOLA! 🚨 O São Paulo procurou o Atlético-MG para sondar a situação de Gustavo Scarpa, mas se assustou com a pedida do Galo. A diretoria atleticana sugeriu uma troca envolvendo o atacante Luciano — e o Tricolor topou! Luciano está insatisfeito no Morumbis e viu a mudança com bons olhos. P
+backend serper searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132717118462324781
+POST Avengers: Doomsday is mostly nostalgia-fueled fan service that feels all too familiar. It’s cameo after cameo with a script that feels like someone asked AI to make a new version of Infinity War, but with Doctor Doom as the bad guy. I struggled to care about what was happening on-screen as well as t
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132721629587247604
+POST Demostración gráfica del fracaso del PRO LIBERRARIO en la Ciudad de Buenos Aires CABA. Literal prenden fuego el país y la ciudad porteña. 100 millones de dólares al pedo y el más caro del mundo. https://t.co/4HajWc6Etl
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 10} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_budget_full': 2, 'skipped_seen': 9, 'submitted': 1}
+LLM today $0.73/1.5 · total $3.33/40.0 · X est. total $24.18/450.0 · tavily today 12 · asknews total 172

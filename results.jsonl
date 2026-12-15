@@ -826,3 +826,12 @@
 {"ts": "2026-12-15T17:50:12+00:00", "test_mode": true, "dry_run": false, "post_id": "2132546870689849372", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0019}
 {"ts": "2026-12-15T17:50:12+00:00", "test_mode": true, "dry_run": false, "post_id": "2132603107146437110", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0019}
 {"ts": "2026-12-15T17:50:12+00:00", "test_mode": true, "dry_run": false, "post_id": "2132528121828290784", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132855603701989739", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132871780847271953", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.002}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132880233145499773", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0012}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132852512289951950", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0009}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132854094272532870", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0025}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132861970214772808", "backend": "serper", "outcome": "draft", "cost": 0.0037, "score": -0.2685856223106384, "note": "The 1989 date refers to the founding of Poland's Third Republic after communist rule, not to Poland's establishment; independence was regained in 1918. https://guides.loc.gov/poland-manuscripts/timeline", "note_id": "2132901276086079657"}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132827327012704300", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0022}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132717118462324781", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0023}
+{"ts": "2026-12-15T18:11:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132721629587247604", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
