@@ -1,0 +1,67 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] (of 20)
+20 fetched, 12 to research, submit budget 10
+--- Post 2132833595085537758
+POST -Grocery prices are up -Utility prices are up -Mortgage rates are up What are trump and rubber stamp Republicans focused on? Having trump make a shit ton of money through his official actions. Look at the tariff actions with Vietnam, and the Trump Tower. January is coming. https://t.co/FZsA8q6RD6
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132784712049721688
+POST The UK has suffered from decades of adopting a submissive service attitude to customers, enabling self righteous disingenuous bullies to set the tone. The customer isn’t always right and here we the working man take a stand against that. Bravo. VG. https://t.co/1vFTgL4Xy5
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132865360567357938
+POST BREAKING: Odds of the AI bubble bursting before year-end soar to record high with just 16 days remaining. 86% chance. 🔗 https://t.co/yTWatSFwiQ https://t.co/wgNa1stviB
+CONTEXT links=['https://polymarket.com/event/ai-bubble-burst-by?dub_id=bwTxOLZtHowYvJUq'] alt_text=0
+backend serper searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132855856370725227
+POST Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old https://t.co/wK03zdAe1Q by @fredlambert
+CONTEXT links=['https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-l'] alt_text=0
+backend serper searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132768558757392411
+POST sorry americans but the right thing to say after someone thanks you isn’t ’of course’ that’s just rude af
+backend serper searches 1 cost $0.002
+DRAFT 'In everyday American English, "of course" is a common casual reply to "thank you," grouped with "no problem" and "sure thing" in guides to natural responses. https://rachelsenglish.com/youre-welcome/' tags=['disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-1.074913740158081
+ALT 'Language-learning guides list "of course" among 16 natural ways native American English speakers respond to "thank you," alongside "no problem" and "sure." https://rachelsenglish.com/youre-welcome/' score=-1.282127857208252
+SUBMITTED note 2132895947545797080
+--- Post 2132771848660103565
+POST &gt;USSR opressed le poor minorities https://t.co/8M2rKx6ozO https://t.co/7Yffgsrdyj
+backend serper searches 1 cost $0.003
+DRAFT 'The USSR deported whole ethnic groups: 191,044–423,100 Crimean Tatars in May 1944, plus Chechens and others; ~6 million sent to forced settlements, 1930–1952. https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.0750526189804075
+ALT 'Soviet authorities deported entire nationalities — 191,044 to 423,100 Crimean Tatars in May 1944 alone — and moved ~6 million people to forced settlements between 1930 and 1952. https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars' score=-0.7544602155685425
+SUBMITTED note 2132895954734825961
+--- Post 2132708357513630143
+POST Striking a car with an umbrella is not — in any universe, anywhere, ever — justification to shoot someone. Full stop. https://t.co/sorQCTPdwX
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132622860652814633
+POST Heartbroken by the death of Olivia Kim Quinn - a San Francisco public school educator, who was killed in a shooting involving an off-duty customs and border patrol agent on Friday. My deepest condolences are with Olivia's family, Lowell High School students and faculty and community members mourning
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132603985492390128
+POST Here’s another one, folks. Official records confirm that multiple Tyson Foods facilities across America are approved for halal poultry slaughter. American consumers deserve to know exactly how their food is processed and which products are subject to religious certification. Full transparency should
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132546870689849372
+POST Tommy Robinson denies failing to provide phone PIN code to police https://t.co/Gairg9D5ni
+CONTEXT links=['https://news.sky.com/story/tommy-robinson-denies-failing-to-provide-phone-pin-co'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132603107146437110
+POST WOW: ICE agents testified under oath in federal court Monday that instead of obtaining an arrest warrant for immigrants they pulled over, they relied on a heart emoji from a supervisor ... sent over Teams. https://t.co/R1dXGexruz
+CONTEXT links=['https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132528121828290784
+POST Not a single Canadian flag among them…. https://t.co/GbjOIb3wig
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 13} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 8, 'submitted': 2}
+LLM today $0.71/1.5 · total $3.32/40.0 · X est. total $24.08/450.0 · tavily today 12 · asknews total 172
