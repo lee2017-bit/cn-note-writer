@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132494731137425844
+POST https://t.co/FJLqUK52RY
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132584510529421400
+POST Bandai Namco is reportedly developing a next-gen Budokai Tenkaichi successor featuring cinematic beam clashes and destructible environments. The game reportedly boasts over 200 playable transformations, with real-time terrain destruction that permanently changes battlefields. https://t.co/vmZ2o0FlVG
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132438259758518321
+POST I can’t believe Pakistan’s capital is called Islamisbad and there’s another city called La Whore
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.02/1.5 · total $2.63/40.0 · X est. total $19.53/450.0 · tavily today 1 · asknews total 172
