@@ -128,9 +128,8 @@ jobs:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           # Search chain: first backend with a key, quota left and within its daily cap is used.
-          SEARCH_ORDER: ${{ vars.SEARCH_ORDER || 'serper,exa,tavily' }}
-          SERPER_DAILY_MAX: ${{ vars.SERPER_DAILY_MAX || '300' }}
-          EXA_DAILY_MAX: ${{ vars.EXA_DAILY_MAX || '120' }}
+          # Monthly free quotas (Exa, Tavily) first, spread over the days left; one-time Serper fills gaps.
+          SEARCH_ORDER: ${{ vars.SEARCH_ORDER || 'exa,tavily,serper' }}
           ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
           # AskNews free wallet is used up; Tavily only from 12/13.
           SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'tavily' }}

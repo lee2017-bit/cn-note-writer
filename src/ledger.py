@@ -62,10 +62,22 @@ class Ledger:
     def search_allowed(self, backend: str) -> bool:
         if backend == "asknews":
             return self.data.get("asknews_total", 0) < self.asknews_max
-        if backend == "tavily":
-            return self._day().get("tavily", 0) < self.tavily_daily_max
-        limit = int(os.getenv(f"{backend.upper()}_DAILY_MAX", "400"))
-        return self._day().get(backend, 0) < limit
+        used_today = self._day().get(backend, 0)
+        if backend == "serper":  # one-time free 2,500: fills whatever the monthly backends cannot
+            return self.data.get("serper_total", 0) < int(os.getenv("SERPER_TOTAL_MAX", "2450"))
+        # Exa ($10 = 2,500 lite searches) and Tavily (1,000) reset monthly and do not carry over:
+        # spread what is left this month evenly over the days left.
+        monthly = {"exa": int(os.getenv("EXA_MONTHLY", "2450")), "tavily": int(os.getenv("TAVILY_MONTHLY", "1000"))}
+        if backend in monthly:
+            month = today()[:7]
+            used_month = sum(d.get(backend, 0) for k, d in self.data["daily"].items() if k.startswith(month))
+            y, m = int(month[:4]), int(month[5:7])
+            days_in_month = (datetime(y + (m == 12), m % 12 + 1, 1) - datetime(y, m, 1)).days
+            days_left = days_in_month - int(today()[8:10]) + 1
+            allowance = max(0, monthly[backend] - used_month + used_today) / days_left
+            cap = self.tavily_daily_max if backend == "tavily" else 10**9
+            return used_today < min(allowance, cap)
+        return True
 
     def add_x_reads(self, n: int) -> None:
         usd = n * self.x_cost_per_read

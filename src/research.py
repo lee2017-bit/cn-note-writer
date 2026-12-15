@@ -127,7 +127,7 @@ def exa_search(query: str, max_results: int = 5, include_domains: List[str] = No
     """Exa search, URLs/titles/dates only (no contents, no answer endpoint)."""
     resp = requests.post("https://api.exa.ai/search",
                          headers={"x-api-key": os.getenv("EXA_API_KEY", ""), "Content-Type": "application/json"},
-                         json={"query": query[:380], "numResults": max_results,
+                         json={"query": query[:380], "type": "lite", "numResults": max_results,
                                **({"includeDomains": include_domains} if include_domains else {})}, timeout=30)
     resp.raise_for_status()
     return [{"url": r.get("url", ""), "title": r.get("title") or "", "snippet": "",
@@ -135,9 +135,10 @@ def exa_search(query: str, max_results: int = 5, include_domains: List[str] = No
 
 
 # Search chain: the first backend that has a key, is not exhausted and is within its daily budget is used.
-SEARCH_ORDER = [b.strip() for b in os.getenv("SEARCH_ORDER", "serper,exa,tavily").split(",") if b.strip()]
+SEARCH_ORDER = [b.strip() for b in os.getenv("SEARCH_ORDER", "exa,tavily,serper").split(",") if b.strip()]
 EXHAUSTED: set = set()          # backends that answered with a quota/auth error in this run
 USAGE: Dict[str, int] = {}      # calls per backend in this run
+FAILS: Dict[str, int] = {}      # consecutive failures per backend
 BUDGET_OK = lambda backend: True  # noqa: E731  (set by main.py from the ledger)
 _FUNCS = {"serper": serper_search, "exa": exa_search, "tavily": tavily_search, "asknews": asknews_search}
 
@@ -162,7 +163,11 @@ def search(backend: str, query: str, max_results: int = 5) -> List[Dict]:
             continue
         except Exception as e:  # noqa: BLE001
             last = e
+            FAILS[b] = FAILS.get(b, 0) + 1
+            if FAILS[b] >= 3:
+                EXHAUSTED.add(b)
             continue
+        FAILS[b] = 0
         USAGE[b] = USAGE.get(b, 0) + 1
         return [r for r in results if _ok_source(r.get("url", ""))][:max_results]
     raise RuntimeError(f"no search backend available ({last})")
