@@ -1,0 +1,47 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 20)
+20 fetched, 7 to research, submit budget 10
+--- Post 2132753923031068890
+POST @VernonForGA He was the aggressor, end of story. Jacky deserved it.
+backend exa searches 1 cost $0.003
+DRAFT 'Liang was not the aggressor: prosecutors said the 17-year-old was first to interact with, surround and chase him, then smashed him to the ground, according to BBC. Video shows the teens approaching and taunting Liang. https://www.bbc.com/news/articles/cj5y175vxe9ko' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.544971227645874
+ALT 'Prosecutors said the 17-year-old was first to interact with, surround and chase Liang, then smashed him to the ground; video shows teens taunting Liang, per BBC. Liang was not the aggressor. https://www.bbc.com/news/articles/cj5y175vxe9ko' score=-0.9048879146575928
+SUBMITTED note 2132868763934658830
+--- Post 2132680964799099387
+POST Notice Ukrainians use ambulance logos on their military vehicles…🐀 bastards https://t.co/8foOuAUsPT
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132544744328683572
+POST The thing about the Japanese army was that it was fundamentally a Victorian army fighting neighbors still in the middle ages. The second it met a modern military like the Soviet Union or United States, it folded like a paper tiger. https://t.co/q0yEbpm5uv
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132580137816171003
+POST Russian President Vladimir Putin made the false claim during a virtual appearance at the G20 summit at Trump National Doral Miami Monday that there is no "invasion of Russian troops" in Ukraine, an assertion that was quickly challenged by European leaders who also urged Putin to end the war. https:/
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132465991569526940
+POST The Change @TVKVijayHQ 👏 https://t.co/ZJSVncE52x
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132819210640466173
+POST HBO is reportedly set to reveal Tilda Swinton as Lord Voldemort during the Christmas Day two-episode premiere of ‘HARRY POTTER’. Insiders claim showrunner Francesca Gardiner and director Mark Mylod kept Swinton’s involvement completely off official cast lists following Ralph Fiennes’s public endorse
+backend exa searches 1 cost $0.008
+DRAFT "As of Dec 7, 2026, HBO had not cast Voldemort. Director Mark Mylod said no actors had been approached and it was 'too early'; HBO's Casey Bloys said in April 2026 the role was uncast. https://screenrant.com/harry-potter-voldemort-casting-hbo-director-mark-mylod/" tags=['factual_error'] date_check=search date
+claim_opinion_score=-0.5132350921630859
+ALT "No Voldemort casting has been announced: director Mark Mylod said on Dec 7, 2026 that no actors had been approached and it was 'too early.' https://screenrant.com/harry-potter-voldemort-casting-hbo-director-mark-mylod/" score=0.047143589705228806
+SUBMITTED note 2132868872105767300
+--- Post 2132543007047979056
+POST I’ll never forget watching Democrat leaders like DeBlasio and Hillary screaming about getting more ventilators into hospitals for Covid patients. That’s how I knew they weren’t a good idea. Now we know the ventilators increased deaths. Everything Dems did was to make things worse to drive up fear to
+backend tavily searches 1 cost $0.010
+DRAFT 'The study did not show ventilators increased deaths. Its co-author said ventilators were life support and COVID-19 caused deaths; complications can contribute. https://www.factcheck.org/2023/06/ventilators-save-lives-did-not-cause-nearly-all-covid-19-deaths' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.102046012878418
+ALT 'Ventilators were life support, and COVID-19 caused deaths in the study, its co-author said; the study did not show ventilators increased deaths. Complications can contribute. https://www.factcheck.org/2023/06/ventilators-save-lives-did-not-cause-nearly-all-covid-19-deaths' score=-2.936366558074951
+REWRITE 'FactCheck.org reported the study did not show ventilators increased deaths; its co-author said ventilators were life support and COVID-19 caused deaths, not ventilators. https://www.factcheck.org/2023/06/ventilators-save-lives-did-not-cause-nearly-all-covid-19-deaths' score=-1.4681274890899658
+SUBMITTED note 2132869035599769788
+Search calls this run: {'exa': 4, 'tavily': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 13, 'submitted': 3}
+LLM today $0.57/1.5 · total $3.17/40.0 · X est. total $23.58/450.0 · tavily today 3 · asknews total 172

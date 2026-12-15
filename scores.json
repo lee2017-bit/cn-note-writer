@@ -1,5 +1,86 @@
 [
   {
+    "id": "2132869035599769788",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132543007047979056",
+      "text": "FactCheck.org reported the study did not show ventilators increased deaths; its co-author said ventilators were life support and COVID-19 caused deaths, not ventilators. https://www.factcheck.org/2023/06/ventilators-save-lives-did-not-cause-nearly-all-covid-19-deaths",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2132868872105767300",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132819210640466173",
+      "text": "No Voldemort casting has been announced: director Mark Mylod said on Dec 7, 2026 that no actors had been approached and it was 'too early.' https://screenrant.com/harry-potter-voldemort-casting-hbo-director-mark-mylod/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132868763934658830",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132753923031068890",
+      "text": "Liang was not the aggressor: prosecutors said the 17-year-old was first to interact with, surround and chase him, then smashed him to the ground, according to BBC. Video shows the teens approaching and taunting Liang. https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132830212165648823",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
