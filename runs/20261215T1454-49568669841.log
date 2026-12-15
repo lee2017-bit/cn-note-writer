@@ -1,0 +1,9 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [] (of 20)
+20 fetched, 0 to research, submit budget 10
+Search calls this run: {} exhausted=[]
+
+Counts: {'skipped_seen': 20}
+LLM today $0.45/1.5 · total $3.06/40.0 · X est. total $23.28/450.0 · tavily today 1 · asknews total 172
