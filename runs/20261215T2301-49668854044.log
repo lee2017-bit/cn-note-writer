@@ -1,0 +1,46 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9] (of 20)
+20 fetched, 9 to research, submit budget 10
+--- Post 2132941281429242033
+POST Holy shlit Mamdani paid people $28 to attend his tax the rich rally https://t.co/yLYBibgl2X
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132906036214337850
+POST LIONSGATE will reportedly release an exclusive 3-hour-14-minute R-rated extended cut of ‘THE HUNGER GAMES: SUNRISE ON THE REAPING’ on digital later this month, restoring 36 minutes of brutal Second Quarter Quell arena battles cut for a PG-13 rating. Insiders claim director Francis Lawrence filmed fu
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132927548430372977
+POST For the past three years, l've been working on, THE STORYTELLER film, a WATERMELON PICTURES ORIGINAL and co-produced by TELLERS PRODUCTIONS, and I'm incredibly proud to share that it will have its world premiere at the 2027 Sundance Film Festival. https://t.co/aBiuR5ptD0
+backend serper searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132872492515729701
+POST WELL WELL WELL 👿👿 https://t.co/YD5NItZfWr
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132717296963752394
+POST Today's AI is so powerful that it can produce anime of a quality comparable to big-budget productions. https://t.co/BLQnXyhkHv
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132838285009424646
+POST Now that BTC, banks, brokers, exchanges and everything digital can be hacked, unhackable physical Gold becomes more valuable than ever.
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131459069173240188
+POST The Nova Scotia RCMP’s Emergency Response Team safely arrested a man and a woman wanted on outstanding warrants in Lunenburg. https://t.co/QRhNbashGi https://t.co/zSCDVbV2VQ
+CONTEXT links=['https://rcmp.ca/en/nova-scotia/news/2026/12/4359671'] alt_text=0
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132876163974627783
+POST Remember the reason why you’re never getting your Blade MCU movie is because Disney wouldn’t let the script for Blade be actually about Blade They wanted the movie to be about his daughter. And Blade would be a secondary character in his own movie where his daughter would be the main character This 
+backend serper searches 1 cost $0.008
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132883384439574817
+POST SUNDAY COULD BE THE COLDEST GAME IN CHICAGO BEARS HISTORY. The forecast for kickoff against the Packers is currently -2°F. The coldest kickoff on record at Soldier Field was 2°F back in 2008. The opponent that day? The Green Bay Packers. https://t.co/sTIiYASL3K
+backend serper searches 1 cost $0.018
+REFUSAL DATE GATE: time-sensitive claim, source 2025-12-14 is 366 days older than the post
+Search calls this run: {'serper': 6} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 6, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 11}
+LLM today $1.03/1.5 · total $3.64/40.0 · X est. total $25.45/450.0 · tavily today 12 · asknews total 172
