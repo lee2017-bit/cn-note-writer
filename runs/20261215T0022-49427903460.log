@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2132584783452717325
+POST It happened. My best friend of 25 years is being deported. He worked, paid taxes, is married with 3 children, and never broke the law. I hate this country.
+backend tavily searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132433623379071295
+POST 2025年5月17日 小南光司のインスタライブ 奥田いろはについて https://t.co/YxN3vD5J89
+backend tavily searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132575341528981671
+POST Warren Buffett’s last will has been made public, revealing how his fortune will be distributed: - $100 million to his wife, Astrid Buffett - $20 million to each of his three children - $3 million to his longtime assistant - $2 million to his longtime CFO - At least $100,000 to every Berkshire Hathaw
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'tavily': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 17}
+LLM today $0.00/1.5 · total $2.61/40.0 · X est. total $19.23/450.0 · tavily today 1 · asknews total 172
