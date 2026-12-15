@@ -1,0 +1,42 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 20)
+20 fetched, 7 to research, submit budget 10
+--- Post 2132871084760268975
+POST Would you risk $5,000 for a chance to win big 😳 https://t.co/PloryJuiZS
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132926435228844543
+POST BREAKING: A federal officer who allegedly shot Alex Pretti in Minneapolis nearly 11 months ago has been charged with murder, according to state prosecutors. Read more: https://t.co/7Vd0vUyO0d
+CONTEXT links=['https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/sto'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132887235032645789
+POST WATCH: House Speaker Mike Johnson delivers his final address on the floor as speaker, reminding lawmakers and future generations where American freedom truly begins. “We’re extraordinary. We’re the first nation in the history of the world founded upon that premise, that our rights do not come from a
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132845516530864172
+POST The illegitimate prosecutions by the Trump Department of Justice continue to collapse. We will not allow MAGA extremists to successfully weaponize the federal government against the American people. Enough.
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132733653688217826
+POST The Rotten Tomatoes score for ‘AVENGERS: DOOMSDAY’ has been revealed. https://t.co/dRjWP6eYYU
+backend serper searches 1 cost $0.002
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+--- Post 2132403988188242313
+POST MAGAts be like "libtards don't know what is coming. There are millions of us." Reality: Life isn't a video game. https://t.co/zTzvzBFetV
+backend serper searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132914969624908081
+POST She had nothing to do with ending LAHSA. It was the work of my office and @SecretaryTurner exposing the massive fraud LAHSA perpetuated. @HUDgov sued to defund LAHSA, resulting in a settlement to end it and transfer its responsibilities to Los Angeles County. https://t.co/Hxcw5wXLXZ
+backend serper searches 1 cost $0.018
+DRAFT "HUD's release says the settlement resolved litigation challenging HUD's suspension of LAHSA, not a HUD suit against LAHSA. The Nov. 17, 2026 deal bars HUD funding after 2027 and transfers federal responsibilities to LA County. https://www.hud.gov/news/hud-no-26-093" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.5411405563354492
+ALT "The Nov. 17, 2026 settlement bars HUD funding for LAHSA after 2027 and gives LA County certain federal responsibilities. It resolved litigation challenging HUD's suspension, not a HUD lawsuit against LAHSA. https://www.hud.gov/news/hud-no-26-093" score=-2.082651138305664
+REWRITE 'HUD did not sue LAHSA. HUD says the Nov. 17, 2026 settlement resolved litigation challenging HUD’s suspension of LAHSA funding; it bars HUD funding after 2027 and transfers federal responsibilities to LA County. https://www.hud.gov/news/hud-no-26-093' score=-1.775780439376831
+REJECTED score <= -1.5
+Search calls this run: {'serper': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 13}
+LLM today $0.88/1.5 · total $3.49/40.0 · X est. total $24.88/450.0 · tavily today 12 · asknews total 172
