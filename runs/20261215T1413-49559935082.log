@@ -1,0 +1,13 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 10
+--- Post 2132119384562811071
+POST The One Big Ugly bill was the largest transfer of wealth from the working class to wealthy billionaires in American history. JD Vance cast the deciding vote. Will the VP join us in dismantling the toxic legislation he made possible? https://t.co/oAyTZnEsLD
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 19}
+LLM today $0.45/1.5 · total $3.06/40.0 · X est. total $23.08/450.0 · tavily today 1 · asknews total 172
