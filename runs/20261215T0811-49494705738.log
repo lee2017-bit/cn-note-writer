@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2132737570710999277
+POST 小泉進次郎に「格闘技イベント」と報告したのは陸自のトップだった模様（みんなそう思ってたよね） 小泉進次郎は、なぜこれを言えなかった？ しかし、この荒井陸幕長にしてもこんな単純な質問に対して、資料を捲って確かめてる そんなに内緒にしなきゃいけない話なの？ 何を守ってるの？ #自衛官集団リンチ殺人事件の解明を https://t.co/0uujUhn70A
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132582446860521746
+POST 梁杰财尸骨未寒，中国共产党却已经抢劫了他的全部捐助 https://t.co/NLGeq2riKx
+backend exa searches 2 cost $0.005
+DRAFT '为梁杰财家人发起的GoFundMe募款由表弟吴继明发起，截至2026年12月11日已筹得逾1000万美元，用于医疗费用、家属经济援助及赴美奔丧；报道未提及中共没收任何捐款。https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-1.4305996894836426
+ALT '截至2026年12月11日，梁杰财家属的GoFundMe募款已超过1000万美元，款项由该平台募集、用于家属援助和赴美奔丧，并无中共没收捐款的报道。https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp' score=-2.1650984287261963
+REWRITE 'BBC中文报道未提及中共没收梁杰财的捐款；报道称其表弟吴继明发起的GoFundMe截至2026年12月11日已筹得逾1000万美元，用于医疗费用、家属经济援助及赴美奔丧。https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp' score=-1.463659167289734
+REJECTED score <= -0.7
+--- Post 2132678545742897423
+POST Silver Palace Censorship Comparison, Cinderella's fight-scene (Before &amp; Now) Honestly it's more like a redesign of the character... She's more beautiful now ❤️‍🩹 #SilverPalace #SilverPalace1214 #白銀の城 #白銀の城12月14日リリース https://t.co/kOIp0qjR7l
+backend exa searches 1 cost $0.008
+DRAFT 'The Cinderella redesign was shown publicly at Anime Expo 2026 in July, months before the Dec 14 release. July 5 demo footage already showed her reworked kit and adjusted look. https://www.silverpalacemeta.com/blog/silver-palace-anime-expo-gameplay-cinderella-rework' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.07607328146696091
+ALT "July 5 Anime Expo 2026 demo footage already showed Cinderella's reworked kit and adjusted design, months before the Dec 14 release, so the comparison was not a last-minute change. https://www.silverpalacemeta.com/blog/silver-palace-anime-expo-gameplay-cinderella-rework" score=-1.067584991455078
+SUBMITTED note 2132750277136490539
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.26/1.5 · total $2.86/40.0 · X est. total $21.41/450.0 · tavily today 1 · asknews total 172
