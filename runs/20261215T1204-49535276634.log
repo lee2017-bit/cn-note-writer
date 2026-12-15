@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 1
+--- Post 2132767224024707163
+POST NON , CE N'EST PAS UNE BLAGUE BELGE .... https://t.co/NlcOxq0BAG
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132789994146124181
+POST El TramBus retomó su servicio esta mañana uniendo Aeroparque con Pompeya.
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132747490327998787
+POST 消費税5→8%を体験した人ならわかると思うんですが、食料品1%になると 【現在】 100円×10%=110円 【1%期間】 109円×1% =110円 【2年後~】 109円×10%=119円 みたいなサイレント値上げされる商品がいくつも出てきます。
+backend exa searches 2 cost $0.015
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.34/1.5 · total $2.95/40.0 · X est. total $22.48/450.0 · tavily today 1 · asknews total 172
