@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2132607331771048186
+POST The Lord of the Rings and The Hunt for Gollum: Then and Now. (Side by Side) 🎬 https://t.co/RiVejPWWeQ
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132570993298198718
+POST New: A Toronto couple, detained in Albania after being falsely accused of smuggling drugs, is suing Pearson and Transport Canada for nearly $5 million. https://t.co/fiWdfXD6Du
+CONTEXT links=['https://www.ctvnews.ca/w5/article/exclusive-tag-switching-victims-launch-5m-laws'] alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132714655235887449
+POST BREAKING 🚨 Congress Samajwadi alliance is now almost over Both will go solo in Uttar Pradesh election as per inside sources
+backend exa searches 1 cost $0.003
+REFUSAL DATE GATE: breaking-news post, source 2026-12-13 predates it
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.27/1.5 · total $2.87/40.0 · X est. total $21.71/450.0 · tavily today 1 · asknews total 172
