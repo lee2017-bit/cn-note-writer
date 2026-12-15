@@ -1,0 +1,21 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132507684029051029
+POST gpt-6.3 astra + blender, every frame keyed by hand 8 seconds of an elf archer who doesn't even have textures yet and already moves better than half the f*cking bosses i've fought she spins and drops into a deep lunge to fire a burst of green arrows. then she stands back up like nothing happened what
+backend serper searches 3 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132537104525676878
+POST My Biggest regret is getting that COVID Vaccine shot ! I was the last player in the Arizona Cardinals facility to get the shot , and the defensive coordinator at the time basically pulled me out the meeting room and told me “ you know your a 6th round draft pick right “ …. Implying that if I don’t g
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132859218315137049
+POST The United States needs an Indian update to the Monroe Doctrine. The doctrine's original point was to prevent outside interference in the Western Hemisphere by the world's most powerful civilizational bloc (Europe) through the most obvious form of conquest available at the time (invasion). The great
+backend serper searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.79/1.5 · total $3.40/40.0 · X est. total $24.48/450.0 · tavily today 12 · asknews total 172

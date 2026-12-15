@@ -851,3 +851,6 @@
 {"ts": "2026-12-15T18:55:31+00:00", "test_mode": true, "dry_run": false, "post_id": "2131108033958740285", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0013}
 {"ts": "2026-12-15T18:55:31+00:00", "test_mode": true, "dry_run": false, "post_id": "2132899108062929024", "backend": "serper", "outcome": "draft", "cost": 0.0121, "score": -1.0748438835144043, "note": "In GTA VI, Tom\u00e1s is the son of Jason and Lucia, the characters played by Manni L. Perez and Dylan Rourke. The post describes this game plot as a real-life pregnancy announcement. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI", "note_id": "2132912177887805557"}
 {"ts": "2026-12-15T18:55:31+00:00", "test_mode": true, "dry_run": false, "post_id": "2132637218124480760", "backend": "serper", "outcome": "error", "cost": 0.0007}
+{"ts": "2026-12-15T19:16:19+00:00", "test_mode": true, "dry_run": false, "post_id": "2132507684029051029", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0014}
+{"ts": "2026-12-15T19:16:19+00:00", "test_mode": true, "dry_run": false, "post_id": "2132537104525676878", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0025}
+{"ts": "2026-12-15T19:16:19+00:00", "test_mode": true, "dry_run": false, "post_id": "2132859218315137049", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0036}
