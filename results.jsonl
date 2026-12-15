@@ -640,3 +640,8 @@
 {"ts": "2026-12-15T01:24:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132494731137425844", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
 {"ts": "2026-12-15T01:24:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132584510529421400", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0022}
 {"ts": "2026-12-15T01:24:41+00:00", "test_mode": false, "dry_run": false, "post_id": "2132438259758518321", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0025}
+{"ts": "2026-12-15T01:46:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2132636820953350626", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0008}
+{"ts": "2026-12-15T01:46:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2132613398068420880", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0018}
+{"ts": "2026-12-15T01:46:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2132513999656984831", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0039}
+{"ts": "2026-12-15T01:46:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2132509641129210168", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0056}
+{"ts": "2026-12-15T01:46:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2132538288867082473", "backend": "exa", "outcome": "draft", "cost": 0.0093, "score": -0.9102729558944702, "note": "The video is from Nov. 19, 2023, in Austin, not recent. The Atlanta Black Star reported a woman threw a Marine's phone first; who started the fight is disputed. https://atlantablackstar.com/2023/11/22/marines-brawl-with-three-black-men-in-outside-texas-bar-in-wild-video/"}
