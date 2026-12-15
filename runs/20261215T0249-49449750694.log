@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 4
+--- Post 2132514861104148701
+POST just noticed she isn’t actually smoking it’s just hella cold https://t.co/4hPHsaDDKN
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132519989538357713
+POST 電車でのこの立ち方、本当に不快だし迷惑。 https://t.co/HVaY7X0xue
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132566039120708073
+POST What was meant to be an elegant royal dinner suddenly turned into a frightening moment! Guests quickly gathered around Prince Harry while Meghan looked on with concern. What exactly happened? https://t.co/JOwmR43VqH
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132596995781193934
+POST Mars Attacks! was released thirty years ago. The original ending was slightly different than the one we saw in theaters. This is the unreleased version. https://t.co/o6jR8qbdGe
+backend exa searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 4, 'skipped_seen': 15}
+LLM today $0.07/1.5 · total $2.68/40.0 · X est. total $19.92/450.0 · tavily today 1 · asknews total 172
