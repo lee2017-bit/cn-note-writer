@@ -1,0 +1,36 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 6 to research, submit budget 10
+--- Post 2132967768559370673
+POST Never forget: The Trump Administration is full of pathological liars. https://t.co/UORhdovWLe
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132875835963064557
+POST NINTENDO and VALVE have reportedly signed a landmark distribution agreement to bring select legacy ‘NINTENDO’ franchises to PC via Steam starting next year. Insiders claim the rollout will kick off with native 4K unlocked-framerate PC ports of ‘METROID PRIME REMASTERED’ and ‘XENOBLADE CHRONICLES 3’ 
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132960960184832348
+POST Tucker Qatarlson just praised ISIS while on a podcast with neo-Nazi and Holocaust revisionist Darryl Cooper @martyrmade, whom Tucker has described as his “favorite historian”. “I will say for ISIS... That's how dignified people behave. They're straightforward about what they're doing. And our rulers
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132871051767922773
+POST Got drunk at the office Christmas party and woke up at my intern’s house It's a shame - she had a promising career ahead of her, but sleeping with her own boss is a serious HR violation, so we'll have to let her go https://t.co/YKcsWXJQ1s
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132874505785925795
+POST The United States is proud to be the world leader in Super Intelligence.
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132913431053549881
+POST 🚨🚨💣 BREAKING: DONALD TRUMP FIRES BACK AT JAPANESE PRIME MINISTER SANAE TAKAICHI FOR TAKING INDIRECT SHOTS AT XI JINPING AT THE G20 — WARNS TOKYO NOT TO PROVOKE CHINA OR DISRESPECT AMERICA’S RELATIONSHIP WITH BEIJING! 🇺🇸🇯🇵🇨🇳 Donald Trump has reportedly expressed anger over Japanese Prime Minister San
+backend serper searches 1 cost $0.009
+DRAFT 'Trump did not publicly rebuke Takaichi over her G20 remarks. At the Miami G20, he introduced her as a popular leader as she criticized China, per Chosun; Newsweek also reported no Trump attack. https://www.chosun.com/english/world-en/2026/12/15/RO67VHQ2MFFYHJAXJ4F2R3DPRA/' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.7713871002197266
+ALT 'At the Miami G20, Trump introduced Takaichi as a popular leader while she criticized China, Chosun reported; there is no report of Trump rebuking her. https://www.chosun.com/english/world-en/2026/12/15/RO67VHQ2MFFYHJAXJ4F2R3DPRA/' score=-3.7545013427734375
+SUBMITTED note 2132985679298597038
+Search calls this run: {'serper': 5} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 14, 'submitted': 1}
+LLM today $1.10/1.5 · total $3.70/40.0 · X est. total $25.65/450.0 · tavily today 12 · asknews total 172

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2132985679298597038",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132913431053549881",
+      "text": "Trump did not publicly rebuke Takaichi over her G20 remarks. At the Miami G20, he introduced her as a popular leader as she criticized China, per Chosun; Newsweek also reported no Trump attack. https://www.chosun.com/english/world-en/2026/12/15/RO67VHQ2MFFYHJAXJ4F2R3DPRA/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
     "id": "2132980313332568368",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -13,7 +29,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2132962208695062571",
