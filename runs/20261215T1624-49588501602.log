@@ -1,0 +1,32 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 10
+--- Post 2132724838745702578
+POST If I say American drivers are some of the dumbest on the road, don't argue with me. Just watch the videos. https://t.co/592esYjBDv
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132611355782042061
+POST I got in YC interview as a solo founder Finally just finally I got in! from a normie college in blr, working 14 hours every single day. > worked 24 hrs every singkle day even on sundays > got rejections but did look back > my enemies called me i will make it dm me i'll send the blueprint.
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132583924794835172
+POST there was literally a decorated union army soldier named Mohammed Khan who fought at Gettysburg but go off, racist king https://t.co/4WFYuMQQqD
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132561705452601630
+POST Main actor for SAROS Rahul Kohli claims players do not accept POC’s in games. He says this as GTA6 just sold billions & Manni Perez won best performance & plenty of players love Asian made games Dude is sour that SAROS flopped hard. It’s one of Sony’s biggest bombs actually. The problem is people do
+backend tavily searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132558008362443043
+POST @vancemurphy Not a single child has died from a vaccine. Across all of human history.
+backend tavily searches 1 cost $0.012
+DRAFT "The Institute of Medicine's 1994 review assessed childhood vaccine deaths, including deaths from vaccine-strain infection and vaccine-caused adverse events, contradicting the claim that no child has ever died from a vaccine. https://www.ncbi.nlm.nih.gov/books/NBK236284" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.4419056475162506
+ALT "The claim that no child has ever died from a vaccine is contradicted by the Institute of Medicine's 1994 review, which assessed childhood vaccine deaths from vaccine-strain infection and vaccine-caused adverse events. https://www.ncbi.nlm.nih.gov/books/NBK236284" score=-0.994370460510254
+SUBMITTED note 2132874404149465474
+Search calls this run: {'tavily': 7} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.59/1.5 · total $3.20/40.0 · X est. total $23.68/450.0 · tavily today 10 · asknews total 172

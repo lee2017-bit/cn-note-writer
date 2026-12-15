@@ -1,5 +1,21 @@
 [
   {
+    "id": "2132874404149465474",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132558008362443043",
+      "text": "The Institute of Medicine's 1994 review assessed childhood vaccine deaths, including deaths from vaccine-strain infection and vaccine-caused adverse events, contradicting the claim that no child has ever died from a vaccine. https://www.ncbi.nlm.nih.gov/books/NBK236284",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
     "id": "2132869035599769788",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
@@ -14,7 +30,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2132868872105767300",
