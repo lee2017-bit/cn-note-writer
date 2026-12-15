@@ -1,0 +1,13 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 10
+--- Post 2132892173939187732
+POST Today, on my second day as Mayor, I announced actions to end the city’s relationship with LAHSA, bring hundreds of millions of taxpayer dollars currently managed by LAHSA under direct City control and create the first City department dedicated to ending homelessness. https://t.co/lGoOMdXibe
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 19}
+LLM today $0.80/1.5 · total $3.41/40.0 · X est. total $24.68/450.0 · tavily today 12 · asknews total 172
