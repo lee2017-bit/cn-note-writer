@@ -1,0 +1,58 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] (of 20)
+20 fetched, 11 to research, submit budget 10
+--- Post 2132825000100921575
+POST She predicted the comments herself: people would be "seeing how ungrateful or unappreciative I'm going to be." Her Toys for Tots wish list: an Oculus, a PS5, and a bike. Then the donated toys came out: "I didn't get anything close, remotely close to anything that I asked for." Her reasoning: "this p
+backend exa searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132795204902244813
+POST @Reuters @TutelaScotland Is this a joke?
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132670431958040800
+POST Type of shi Leonardo da Vinci was doing instead of finishing his commissions https://t.co/KoceguaWX8
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132840601184084351
+POST Tokyo police are cracking down on predators targeting the city’s vulnerable “Toyoko Kids,” approaching around 250 troubled teens and young adults during a four-day operation. https://t.co/WksilvW8f3
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132744798729588934
+POST Unemployment down 0.3% to 4.7% in the last quarter. Employment up 0.2%. And second fastest GDP growth in G7. Still much work to do but these figures are encouraging against a volatile international background. https://t.co/0bLEUR51SW
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132581399479894133
+POST The Witcher 4 is facing backlash from Russian players after it was confirmed that the game will not have Russian voice acting. Some players are accusing CD Projekt Red of making a political decision and calling the studio anti-Russian. Russian subs and menus will still be available
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132644235094393129
+POST 🚨 JUST NOW: Nick Shirley just dropped a video EXPOSING the California State Assembly Chief of Staff completely ending his career CALIFORNIA HAS COLLAPSED PROTECT NICK AT ALL COSTS https://t.co/55oALPjpkc
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-08-20 is 117 days older than the post
+--- Post 2132397319056433626
+POST Antifa member FREAKS OUT when he discovers someone has put up a poster with Antifa names and faces. https://t.co/7ebymKDsy9
+backend exa searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132463433220297038
+POST As President Trump, Secretary Kennedy, and I continue to say, the best way to prevent measles is with the vaccine. https://t.co/uOYwiDOK6r
+backend exa searches 1 cost $0.011
+DRAFT "Kennedy's public support for the MMR vaccine is recent, not longstanding. Newsweek reported on Aug. 4, 2026, that his stance was a 'notable shift' after years of questioning vaccine safety. https://www.newsweek.com/rfk-jr-measles-vaccine-dana-bash-shots-mmr-12282766" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-3.0490787029266357
+ALT "Newsweek reported on Aug. 4, 2026, that RFK Jr.'s MMR endorsement was a 'notable shift' after decades of questioning vaccine safety. The post implies more consistency than that record shows. https://www.newsweek.com/rfk-jr-measles-vaccine-dana-bash-shots-mmr-12282766" score=-4.3456268310546875
+REWRITE "Kennedy's support for the MMR vaccine is not longstanding: Newsweek reported on Aug. 4, 2026, that his stance was a 'notable shift' after years of questioning vaccine safety. https://www.newsweek.com/rfk-jr-measles-vaccine-dana-bash-shots-mmr-12282766" score=-3.1004528999328613
+REJECTED score <= -1.5
+--- Post 2132762762048671902
+POST Labour and the Tories have made Britain poorer. Here is the proof. 👇 https://t.co/4b4CbMsRS6
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0209)
+--- Post 2132254692604621020
+POST The @American_Heart found that adults who used Cannabis just 1-5 days a month had a 40% higher risk of stroke and 23% higher risk of cardiovascular disease. https://t.co/sLSZsElDVP
+CONTEXT links=['https://newsroom.heart.org/news/cannabis-use-linked-to-an-increased-risk-of-card'] alt_text=0
+backend exa searches 2 cost $0.021
+REFUSAL URL NOT FROM EVIDENCE
+Search calls this run: {'exa': 13} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 5, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:URL NOT FROM EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 9}
+LLM today $0.53/1.5 · total $3.14/40.0 · X est. total $23.48/450.0 · tavily today 1 · asknews total 172
