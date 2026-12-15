@@ -1,0 +1,37 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 10
+--- Post 2132904350360162514
+POST JUST IN: Trump reveals he’s “thinking about” running for Prime Minister of India after his presidency. https://t.co/BmQNF1fMYB
+backend serper searches 1 cost $0.004
+DRAFT "Trump made the remark as a joke at the Dec 14, 2026 G20 summit, then clarified he was kidding and had no intention of entering Indian politics, saying 'If he runs, I endorse him.' https://www.aol.com/articles/donald-trump-jokes-hes-going-165336000.html" tags=['missing_important_context'] date_check=model date only
+claim_opinion_score=-1.8204259872436523
+ALT "Trump was joking when he said he was 'thinking about' running for India's prime minister at the Dec 14, 2026 G20 summit; he clarified he was kidding and would endorse Modi instead. https://www.aol.com/articles/donald-trump-jokes-hes-going-165336000.html" score=-1.1562912464141846
+SUBMITTED note 2132962051710751020
+--- Post 2132934982855172453
+POST 🚨 Alex Pretti Shooting: Federal agent has been charged with murder. https://t.co/upw2oHR8NU https://t.co/RabrPIL1A1
+CONTEXT links=['https://www.tmz.com/2026/12/15/alex-pretti-alleged-killer-charged-with-murder/'] alt_text=1
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132613857092702303
+POST With Christmas approaching and everyone stocking up on cheese for their holiday cooking, here’s your friendly reminder: We’re boycotting Tillamook over its halal certification. Leave their cheese on the shelf, support another brand and make your dollars speak louder than your words.
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132850235764560002
+POST 🚨🚨 Kenya withdraws from the WHO after discovering that the tetanus vaccine was combined with a sterilizing agent. "We can no longer afford to trust the World Health Organization." "Vaccines have reduced fertility." https://t.co/e0hm6nDn8P
+backend serper searches 1 cost $0.009
+DRAFT 'Kenya has not withdrawn from the WHO. It remains a member and in Nov 2026 said it was strengthening ties with the body. The clip shows a Kenyan doctor in Uganda in 2024. https://www.aap.com.au/factcheck/false-who-withdrawal-claim-revives-old-tetanus-vaccine-myth/' tags=['factual_error', 'outdated_information'] date_check=model date only
+claim_opinion_score=2.066242218017578
+ALT 'The video shows a Kenyan doctor in Uganda in 2024, not Kenya leaving the WHO. Kenya remains a WHO member; in Nov 2026 it said it was strengthening cooperation with the body. https://www.aap.com.au/factcheck/false-who-withdrawal-claim-revives-old-tetanus-vaccine-myth/' score=1.8656673431396484
+SUBMITTED note 2132962208695062571
+--- Post 2132789014965170541
+POST U.S. and Vietnam sign trade deal after Vietnam announces $919M Trump Tower https://t.co/Fpo8HRS0GM
+CONTEXT links=['https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real'] alt_text=0
+backend serper searches 1 cost $0.010
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 5} exhausted=[]
+
+Counts: {'date_check:model date only': 2, 'refusal:NO NOTE NEEDED': 3, 'skipped_seen': 14, 'submitted': 2}
+LLM today $0.97/1.5 · total $3.58/40.0 · X est. total $25.25/450.0 · tavily today 12 · asknews total 172
