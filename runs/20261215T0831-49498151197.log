@@ -1,0 +1,14 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 2
+--- Post 2132634045590978670
+POST I don't trust this video.... I don’t attend his church before yall will come for my head . Body of Christ 😭😭😭 https://t.co/YoSWvoIyO7
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 19}
+LLM today $0.26/1.5 · total $2.86/40.0 · X est. total $21.51/450.0 · tavily today 1 · asknews total 172
