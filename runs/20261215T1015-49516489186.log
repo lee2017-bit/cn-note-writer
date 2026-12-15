@@ -1,0 +1,14 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 1 to research, submit budget 2
+--- Post 2132744443870716063
+POST AVENGERS DOOMSDAY FULL LEAKS 🚨 https://t.co/AccoUZ6quk
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17, 'skipped_sensitive': 1}
+LLM today $0.29/1.5 · total $2.90/40.0 · X est. total $22.00/450.0 · tavily today 1 · asknews total 172
