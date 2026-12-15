@@ -1,0 +1,17 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 3
+--- Post 2132670707385749670
+POST Chris Hemsworth has reportedly confirmed through an Instagram post that Avengers Doomsday will be his final appearance as Thor in the MCU marking the end of his iconic journey as the God Of Thunder. https://t.co/tMobZiTm2N
+backend exa searches 1 cost $0.005
+DRAFT "Hemsworth said his Thor tribute post was a thank-you to fans that 'got misconstrued'; a farewell 'was certainly not the intent.' He was starting another chapter as Thor. https://www.digitalspy.com/movies/a65646720/chris-hemsworth-avengers-doomsday-fan-theory/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.4543833732604981
+ALT "A farewell 'was certainly not the intent,' Hemsworth said of his Thor tribute post, which he called a thank-you to fans that 'got misconstrued.' https://www.digitalspy.com/movies/a65646720/chris-hemsworth-avengers-doomsday-fan-theory/" score=-0.4938404858112335
+SUBMITTED note 2132690377576775886
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'skipped_seen': 19, 'submitted': 1}
+LLM today $0.12/1.5 · total $2.73/40.0 · X est. total $20.31/450.0 · tavily today 1 · asknews total 172
