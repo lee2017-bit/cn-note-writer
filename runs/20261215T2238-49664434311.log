@@ -1,0 +1,26 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132726775155450021
+POST this bitch got hit for 50% royalties for an uncleared sample and is asking for 80% LMAO he's just trying to make it profitable for his poor decision making https://t.co/tiDEXJsFKm
+backend serper searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132931471342010565
+POST Alex Pretti was a domestic terrorist.
+backend serper searches 1 cost $0.012
+DRAFT 'Georgetown experts: no evidence Alex Pretti was a domestic terrorist; he was an ICU nurse shot by federal agents in Minneapolis on Jan. 24, 2026. https://sfs.georgetown.edu/news/five-questions-about-domestic-terrorism-and-the-violence-in-minneapolis/' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-4.103329181671143
+ALT 'Alex Pretti was an ICU nurse shot by federal agents in Minneapolis on Jan. 24, 2026. Georgetown experts said there is no evidence he was a domestic terrorist. https://sfs.georgetown.edu/news/five-questions-about-domestic-terrorism-and-the-violence-in-minneapolis/' score=-3.2501325607299805
+REWRITE 'There is no evidence Alex Pretti was a domestic terrorist; he was an ICU nurse shot by federal agents in Minneapolis on Jan. 24, 2026, Georgetown experts said. https://sfs.georgetown.edu/news/five-questions-about-domestic-terrorism-and-the-violence-in-minneapolis/' score=-4.040441513061523
+REJECTED score <= -1.5
+--- Post 2132898040541270039
+POST Join us to demand justice for UESF member Olivia Kim Quinn, a Lowell High paraeducator and mom of two. 📍 San Francisco City Hall 📅 Today at 4pm A GoFundMe link to support Olivia’s family is available here: https://t.co/EEsULW9HU8 https://t.co/W1vbmCudMB
+CONTEXT links=['https://www.gofundme.com/f/support-quinns-family-after-tragic-loss'] alt_text=1
+backend serper searches 1 cost $0.006
+ERROR LLM returned no JSON (cost $0.0221)
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.99/1.5 · total $3.60/40.0 · X est. total $25.35/450.0 · tavily today 12 · asknews total 172
