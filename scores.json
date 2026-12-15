@@ -1,5 +1,21 @@
 [
   {
+    "id": "2132980313332568368",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132641320850051571",
+      "text": "Per an NYPD detective's account of the surveillance video, the 13-year-old knocked off Liang's hat and punched him before Liang swung\u2014not the reverse. https://abc7.com/story/jacky-liang-killing-teens-charged-new-york-city-subway-beating-due-family-court/20141585/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
     "id": "2132962208695062571",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
