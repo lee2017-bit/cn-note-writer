@@ -765,3 +765,8 @@
 {"ts": "2026-12-15T14:13:02+00:00", "test_mode": true, "dry_run": false, "post_id": "2132119384562811071", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0025}
 {"ts": "2026-12-15T14:33:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2131881979629191432", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
 {"ts": "2026-12-15T14:33:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2132710436218773874", "backend": "exa", "outcome": "SKIP SENSITIVE", "cost": 0.001}
+{"ts": "2026-12-15T15:17:35+00:00", "test_mode": true, "dry_run": false, "post_id": "2132607114736787923", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0024}
+{"ts": "2026-12-15T15:17:35+00:00", "test_mode": true, "dry_run": false, "post_id": "2132504780983390494", "backend": "exa", "outcome": "SKIP SENSITIVE", "cost": 0.0023}
+{"ts": "2026-12-15T15:17:35+00:00", "test_mode": true, "dry_run": false, "post_id": "2132136936718639556", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0019}
+{"ts": "2026-12-15T15:17:35+00:00", "test_mode": true, "dry_run": false, "post_id": "2132614865814691868", "backend": "exa", "outcome": "draft", "cost": 0.0087, "score": -1.800786018371582, "note": "\u201cUnions\u201d in the headline means labor unions, not a company. The IBTimes reported that Sheet Metal Workers and Iron Workers unions warned Democrats against data center bans. https://www.ibtimes.com/democrats-unions-data-center-restrictions-2028-3810883"}
+{"ts": "2026-12-15T15:17:35+00:00", "test_mode": true, "dry_run": false, "post_id": "2132677778399228380", "backend": "exa", "outcome": "error", "cost": 0.0}

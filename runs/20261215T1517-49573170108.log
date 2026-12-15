@@ -1,0 +1,35 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 10
+--- Post 2132607114736787923
+POST Family farmers shldnt hv 2compete w CHINA 4 land Thats y Farm Bill codifies POTUS's actions 2safeguard farmland like blocking transactions tht threaten natl security Bill also allows states 2 take more action 2 protect land IOWA has some of the strongest laws on foreign ownership
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132504780983390494
+POST If I vanish tomorrow, remember I begged the world with just a dot “.” If you're browsing, please leave a dot. It's just a dot. https://t.co/Lfm5U8B33F https://t.co/hamVhq3l5H
+CONTEXT links=['https://chuffed.org/project/helpnadaa'] alt_text=0
+backend exa searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2132136936718639556
+POST SpaceXSI’s massive data center is spewing dangerous pollution that’s making people sick. We’re talking about so much pollution that it could be seen from space. We can’t sell out communities to line the pockets of Trump’s mega-donors. https://t.co/K0xrCh6ZNZ
+CONTEXT links=['https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-mem'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132614865814691868
+POST &gt;Unions &gt;look inside &gt;it’s an evil company named “Unions” https://t.co/TiLBxc6qlf
+backend exa searches 1 cost $0.009
+DRAFT 'Axios quotes labor unions—Sheet Metal Workers International Association and Iron Workers International—warning Democrats that data center bans could cost union support, not a company. https://www.ibtimes.com/democrats-unions-data-center-restrictions-2028-3810883' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.1074156761169434
+ALT 'Labor unions, not a company, warned Democrats: Sheet Metal Workers International Association and Iron Workers International said data center bans could cost candidates union support. https://www.ibtimes.com/democrats-unions-data-center-restrictions-2028-3810883' score=-3.1508259773254395
+REWRITE '“Unions” in the headline means labor unions, not a company. The IBTimes reported that Sheet Metal Workers and Iron Workers unions warned Democrats against data center bans. https://www.ibtimes.com/democrats-unions-data-center-restrictions-2028-3810883' score=-1.800786018371582
+REJECTED score <= -1.5
+--- Post 2132677778399228380
+POST 🚨Undeniable fact: Malia Obama is far more educated and intelligent than Barron Trump. https://t.co/pM3K5nOP4y
+backend exa searches 0 cost $0.000
+ERROR HTTPSConnectionPool(host='api.tokenfactory.nebius.com', port=443): Read timed out. (read timeout=180)
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.47/1.5 · total $3.08/40.0 · X est. total $23.38/450.0 · tavily today 1 · asknews total 172
