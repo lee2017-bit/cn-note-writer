@@ -1,5 +1,103 @@
 [
   {
+    "id": "2132906693642088819",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132830214749143441",
+      "text": "Internet Society Pulse's Dec 15, 2026 tracker shows 9 ongoing local/regional shutdowns, not a worldwide Internet shutdown. The post's one-hour countdown did not correspond to a global outage. https://pulse.internetsociety.org/en/shutdowns/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132906598271959132",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "manipulated_media"
+      ],
+      "post_id": "2132744788533297411",
+      "text": "Fact-checkers found the courtroom footage in a near-identical viral story\u2014a man sued for catching a falling child\u2014came from an unrelated case; no records support such lawsuits. https://www.yahoo.com/news/articles/fact-check-video-does-not-061812138.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132906577937997978",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132842456701977041",
+      "text": "G20 room rates at Trump National Doral ranged from $400 to $900 per night, not a flat $900. The administration says the event is legal only if the resort does not profit. https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132895954734825961",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

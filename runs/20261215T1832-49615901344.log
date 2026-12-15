@@ -1,0 +1,50 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 6, 7, 8, 9, 10] (of 20)
+20 fetched, 8 to research, submit budget 10
+--- Post 2132799856502505678
+POST This is extremely strange. There are no exceptions to the rule that the knife blade faces the plate. What in the bloody hell is going on at Mar-a-Lago? https://t.co/xQPCUFtrkE
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132844816006332710
+POST Ciri is a woman. Women cannot be witchers. Men can't have anything with you people, can they? This game could've expanded on her own abilities and blood instead of going "tee hee I'm a female witcher, hear me roar!" There was literally no need for this. https://t.co/csGQZ80twq
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132580235753218057
+POST Sorry, James, but you cannot just rewrite the Bible until it matches your platform. Mary and Joseph obeyed the census. They fled a targeted order to kill infants while staying entirely inside the Roman Empire—never crossing its border. They returned home when the threat ended. That is not an open-bo
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132842456701977041
+POST World leaders are paying $900 a night for this outdated room at Trump Doral in Miami for the G20. Trump will make close to $1 million or more from this event This is literally “profiting off the presidency.” If Joe Biden had done anything remotely close to this Fox News wouldn’t shut up for three ye
+backend serper searches 2 cost $0.004
+DRAFT 'G20 room rates at Trump National Doral ranged from $400 to $900 per night, not a flat $900. The administration says the event is legal only if the resort does not profit. https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/' tags=['factual_error', 'missing_important_context'] date_check=model date only
+claim_opinion_score=-1.1659462451934814
+ALT 'The post overstates a flat $900 rate: G20 rooms at Trump Doral cost $400–$900 per night, per Rolling Stone citing CNN. The administration says the resort must not profit. https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/' score=-2.1118948459625244
+SUBMITTED note 2132906577937997978
+--- Post 2132744788533297411
+POST A black man saves a 3-year old girl from falling, but gets ordered to pay $100k💔😭 https://t.co/J6EdXJAnpt
+backend serper searches 1 cost $0.004
+DRAFT 'No court records support this. Fact-checks found near-identical viral stories—a man sued for catching a falling child—were fabricated, using courtroom footage from an unrelated case. https://www.yahoo.com/news/articles/fact-check-video-does-not-061812138.html' tags=['factual_error', 'manipulated_media'] date_check=not time-sensitive
+claim_opinion_score=1.2013477087020874
+ALT 'Fact-checkers found the courtroom footage in a near-identical viral story—a man sued for catching a falling child—came from an unrelated case; no records support such lawsuits. https://www.yahoo.com/news/articles/fact-check-video-does-not-061812138.html' score=1.210928201675415
+SUBMITTED note 2132906598271959132
+--- Post 2132559041461363016
+POST Poland never tires of reminding the world about the Molotov-Ribbentrop Pact. It talks a lot less about its own deals with Hitler. In January 1934, Poland signed a non-aggression declaration with Nazi Germany, five years before Moscow did. In October 1938, as Hitler took the Sudetenland, Polish troop
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132830214749143441
+POST In 1 hour the Internet will shut down. https://t.co/1Ld6vdPgM0
+backend serper searches 1 cost $0.009
+DRAFT 'The Internet did not shut down globally on Dec 15, 2026; Internet Society Pulse listed 9 ongoing local/regional shutdowns, not a worldwide outage. https://pulse.internetsociety.org/en/shutdowns/' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-1.2407259941101074
+ALT "Internet Society Pulse's Dec 15, 2026 tracker shows 9 ongoing local/regional shutdowns, not a worldwide Internet shutdown. The post's one-hour countdown did not correspond to a global outage. https://pulse.internetsociety.org/en/shutdowns/" score=-0.38503384590148926
+SUBMITTED note 2132906693642088819
+--- Post 2132548033795551602
+POST Manni L. Perez / Lucia is expecting her first child with Dylan Rourke Jason! https://t.co/92hSa2qio6
+backend serper searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 8} exhausted=[]
+
+Counts: {'date_check:model date only': 2, 'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 4, 'skipped_seen': 11, 'skipped_sensitive': 1, 'submitted': 3}
+LLM today $0.76/1.5 · total $3.36/40.0 · X est. total $24.28/450.0 · tavily today 12 · asknews total 172
