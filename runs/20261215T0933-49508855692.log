@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2132660705035985206
+POST Fıstık tıkınma videosundan kötüsü gelmez diyorsun, geliyor... https://t.co/S7exBE6LG5
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132681809104458206
+POST コピーはホントめちゃ簡単。 みんなで止めた側になろう。 勇気がなくて発信できなくても、リポストやいいねができなくても、一番右下タップしてリンクをコピーするだけでも拡散につながるよ。 #議員定数削減反対 #比例定数削減反対 https://t.co/CEilw9xzNV
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132653922892611825
+POST 東野先生のことはリスペクトしてるけど、安保三文書の有識者会議メンバーなので、メディアは彼女の発言を取り上げるかどうかはそれなりに検討した方がいいと思う。東野先生が非核三原則見直しに反対した良識派だということを考慮しても。 https://t.co/wSR7HqRg1E
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.27/1.5 · total $2.88/40.0 · X est. total $21.81/450.0 · tavily today 1 · asknews total 172
