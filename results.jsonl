@@ -655,3 +655,5 @@
 {"ts": "2026-12-15T02:49:03+00:00", "test_mode": false, "dry_run": false, "post_id": "2132519989538357713", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
 {"ts": "2026-12-15T02:49:03+00:00", "test_mode": false, "dry_run": false, "post_id": "2132566039120708073", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.001}
 {"ts": "2026-12-15T02:49:03+00:00", "test_mode": false, "dry_run": false, "post_id": "2132596995781193934", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0078}
+{"ts": "2026-12-15T03:10:38+00:00", "test_mode": false, "dry_run": false, "post_id": "2132520039039533384", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-15T03:10:38+00:00", "test_mode": false, "dry_run": false, "post_id": "2132648914755125633", "backend": "exa", "outcome": "draft", "cost": 0.0096, "score": -0.7078756093978882, "note": "Court video shows the teen knocked Liang's hat off while feigning a handshake; Liang grabbed his own hat, not the boy's arm. Gaddist punched Liang earlier. https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"}
