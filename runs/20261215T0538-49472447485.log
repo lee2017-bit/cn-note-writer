@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2132383395485544902
+POST 『こころ』の先生の友人がKなのは、先生が今までに同じ手口でA〜Jまでの10人を自殺に追い込んできたから
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132695738651984216
+POST BREAKING: DEATH OF TOR IN "AVENGERS: DOOMSDAY"! https://t.co/GTCCR2RSpN
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132678620678074435
+POST Kai Cenat reveals he walked out 15 minutes into the movie AVENGERS: Doomsday #AvengersDoomsday because the movie was boring 😬 “Chat, I kid you not I was about to fall asleep. Marvel needs to make their movies shorter” https://t.co/DJuBqijfdp
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132685067164242246
+POST これがOpenAI Skydriveがこれからインターネットに与える影響です https://t.co/wTSPTdlmJH
+backend exa searches 1 cost $0.006
+DRAFT '寿司打の公式サイトは、外部ツールを使った入力や営利目的での利用を禁止しています。動画のような自動操作はこの禁止事項に該当します。 https://sushida.net/qa.html' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.6387333869934082
+ALT '寿司打は個人のタイピング練習用のサイトで、公式に「外部ツールの使用」を禁じています。AIやスクリプトによる自動入力のデモは規約に反する行為です。 https://sushida.net/qa.html' score=-2.391972064971924
+REWRITE '寿司打の公式Q&Aは、外部ツールを使った入力や営利目的での利用を禁止しています。 https://sushida.net/qa.html' score=-2.026775598526001
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 16}
+LLM today $0.18/1.5 · total $2.79/40.0 · X est. total $20.71/450.0 · tavily today 1 · asknews total 172
