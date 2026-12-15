@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2132695437169787016
+POST コレ、高市首相は日本語で話し、イタリアのメローニ首相は英語で話す… 終始、ニコニコ愛想笑いで英語がわかったフリしてるけど、理解してないの丸わかり…オマケに気色悪い😩 https://t.co/cy59CwAdP2
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132549185543295285
+POST 現在深夜3:51甲府駅の線路工事の騒音で2時に起こされました😥 12時前に寝てたら深夜2時、3時にも関わらず発電機やゴンゴンゴンゴンゴンゴンゴンゴン！ ギャートルズか❗ あり得ねぇ💧 騒音にも限度あるだろ、全然寝れない ご迷惑おかけしますじゃすまねぇっつうの！ いつになったら寝れるんだよ https://t.co/rcmPdLMgSE
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132718462514663658
+POST sunday novaflare.. we won but at the cost of ex-eidolon phainon https://t.co/Npk4bqqVLE
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 17}
+LLM today $0.23/1.5 · total $2.84/40.0 · X est. total $21.21/450.0 · tavily today 1 · asknews total 172
