@@ -1,0 +1,42 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 20)
+20 fetched, 6 to research, submit budget 10
+--- Post 2132681859662578073
+POST i’ll NEVER get over the way tom looks at zawe on every red carpet. that man is so in love with his wife 🥹 https://t.co/TceIkHVljV
+backend serper searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2025-07-31 is 502 days older than the post
+--- Post 2132604048331481183
+POST Most awarded games at The Game Awards 🏆 - Grand Theft Auto VI (10 Awards) - Clair Obscure Expedition 33 (9 Awards) - The Last of Us Part 2 (7 Awards) - Baldur’s Gate 3 (6 Awards) - Elden Ring (6 Awards) https://t.co/x9Lcq5Hsmw
+backend serper searches 1 cost $0.003
+DRAFT 'Grand Theft Auto VI won 8 awards at The Game Awards 2026 on Dec 10, 2026 — the most of any game at that ceremony — not 10. https://en.wikipedia.org/wiki/The_Game_Awards_2026' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.4199235439300537
+ALT "The Game Awards 2026 (Dec 10, 2026) gave Grand Theft Auto VI 8 awards, the most of any game that night; the post's figure of 10 is incorrect. https://en.wikipedia.org/wiki/The_Game_Awards_2026" score=-2.179028034210205
+REWRITE "Grand Theft Auto VI won 8 awards at The Game Awards 2026, not 10, according to Wikipedia's list of The Game Awards 2026 winners. https://en.wikipedia.org/wiki/The_Game_Awards_2026" score=-1.564619779586792
+REJECTED score <= -1.5
+--- Post 2132455891458781220
+POST The BDS movement salutes House House's principled stance and calls on all gamers, game developers, games journalists and workers to sign the No Games for Genocide pledge and boycott Microsoft's Xbox until Microsoft ends its shameful complicity in Israel's crimes against Palestinians. https://t.co/kz
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132589614624108581
+POST Lmao ,all of these hollywood libtards are now getting exactly what they voted for and are pissed .they FAFOd . 🚨BREAKING: Bette Midler reportedly says she can no longer afford to live in Midtown Manhattan after receiving her 2027 tax bill from Mamdani's City Hall. "This isn't my second home," said M
+backend serper searches 3 cost $0.008
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-10 is 34 days older than the post
+--- Post 2132446001864773852
+POST A little holiday magic from Israel’s snowy Mount Hermon. ❄️🤍 📸: @n12news https://t.co/WQvOY9dI9s
+backend serper searches 1 cost $0.003
+DRAFT "Mount Hermon's summit straddles the Syria–Lebanon border. Its southern slopes, where Israel operates a ski area, lie in the Golan Heights, which is internationally considered Israeli-occupied territory. https://en.wikipedia.org/wiki/Mount_Hermon" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-3.3950467109680176
+ALT "The Golan Heights, including Mount Hermon's southern slopes, have been under Israeli occupation since 1967 and are not widely recognized as Israeli territory; the mountain's summit straddles the Syria–Lebanon border. https://en.wikipedia.org/wiki/Mount_Hermon" score=-3.197171211242676
+REWRITE 'Mount Hermon is not located in Israel; it straddles the Syria–Lebanon border, and its southern slopes lie in the Israeli-occupied Golan Heights, which only the US and Colombia recognize as Israeli, Wikipedia says. https://en.wikipedia.org/wiki/Mount_Hermon' score=-2.7588083744049072
+REJECTED score <= -1.5
+--- Post 2132744017746288759
+POST If you think Warren Buffet actually left his family only $200 million out of $160 billion, you crazy. He didn’t get that rich being dumb. He donated that money into family owned charities so his family wouldn’t be taxed on that $160 billion.
+backend serper searches 1 cost $0.017
+DRAFT 'Will filed Dec 11, 2026 leaves ~$200M to family and staff ($100M to wife, $20M per child); his ~$160B in Berkshire shares goes to charity.' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+REJECTED no source URL
+Search calls this run: {'serper': 8} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 3, 'refusal:DATE GATE': 2, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 2, 'rejected:text_or_link': 1, 'skipped_seen': 13, 'skipped_sensitive': 1}
+LLM today $0.64/1.5 · total $3.24/40.0 · X est. total $23.88/450.0 · tavily today 12 · asknews total 172
