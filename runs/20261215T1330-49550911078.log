@@ -1,0 +1,102 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 20 to research, submit budget 10
+--- Post 2132778945393332668
+POST Thousands of women and transgender people have reported disrupted menstrual cycles and other gynaecological issues after contact with tear gas during protests in France, and the pressure for systematic research is growing https://t.co/KsAO2n6giQ https://t.co/I39JQQzKz1
+CONTEXT links=['https://www.reuters.com/business/healthcare-pharmaceuticals/french-women-say-tea'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132761892154228947
+POST PRESIDENTIAL ASPIRANTS POPULARITY (OVERALL) 📊🇰🇪 If the General Election were held today, how would Kenyans across all 47 counties cast their ballots? Here’s how the presidential aspirants rank in Politrack Africa’s December 2026 National Survey: ▪️ William Ruto: 45.4% @WilliamsRuto ▪️ Edwin Sifuna: 
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132714345192927729
+POST @VernonForGA Jacky attacked the girl and ran off the train like a bum. Free those kids
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132745285725978647
+POST Adding folic acid to our food prevents 1000s of children getting spina bifida and stops them getting a life limiting disability. I know you've got no back bone Rupert but even for you this one is a bit crackers...... https://t.co/6WrET85YNk
+backend exa searches 1 cost $0.003
+DRAFT 'UK government estimate: folic acid fortification prevents about 200 neural tube defect cases a year, not thousands. It starts 13 Dec 2026. https://healthmedia.blog.gov.uk/2026/12/11/why-folic-acid-is-being-added-to-non-wholemeal-flour-your-questions-answered/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.7299885749816895
+ALT 'Fortification is expected to prevent around 200 neural tube defects annually, not thousands; it begins 13 Dec 2026. UK government: https://healthmedia.blog.gov.uk/2026/12/11/why-folic-acid-is-being-added-to-non-wholemeal-flour-your-questions-answered/' score=-0.8078163862228394
+SUBMITTED note 2132829973593649639
+--- Post 2132706369631379472
+POST The Russo Brothers Reveal Hawkeye Was Originally Supposed to Die Instead of Black Widow in the ‘Avengers: Endgame’ Vormir Scene, Until Scarlett Johansson Changed the Script Almost at the Last Minute. Joe Russo: “It was Renner for a long time. It was supposed to be Renner that went off the cliff. And
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132753982879908084
+POST All economic doom and gloom on the jobs front because the NI rise destroyed employment? Well: Unemployment is down -0.2% over last three months and -0.4% over 12 months Employment rate is up +0.2% over both the quarter and year to 75.3% But earnings growth down -0.4% to 3.3%
+backend exa searches 1 cost $0.009
+REFUSAL NO NOTE NEEDED
+--- Post 2132552116128350299
+POST I don’t understand what the Hunt for Gollum is about. Dude lost the ring to Bilbo. Bilbo gave it to Frodo. What are they hunting him for? https://t.co/piYzK8CvOr
+backend exa searches 1 cost $0.004
+DRAFT "Gandalf and Aragorn hunted Gollum to learn whether Bilbo's ring was the One Ring and to keep Gollum from telling Sauron where it was—not to recover the Ring, which Gollum had already lost to Bilbo. https://themapmage.com/series/hunt-for-gollum/" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.1774967908859253
+ALT "The hunt wasn't to recover the Ring—Gollum had already lost it to Bilbo. Gandalf and Aragorn sought Gollum to confirm Bilbo's ring was the One Ring and to stop him telling Sauron where it was. https://themapmage.com/series/hunt-for-gollum/" score=-1.0713104009628296
+SUBMITTED note 2132830212165648823
+--- Post 2132717036728147973
+POST As Christians, we love Jesus Christ and so do Muslims that was the context of my post. Guess who doesn’t love Jesus 🤡 https://t.co/3nQrfSmLam
+backend exa searches 1 cost $0.008
+DRAFT 'Islam reveres Jesus (Isa) as a prophet, but the Quran denies his divinity and crucifixion, so Muslim belief differs fundamentally from the Christian view of Jesus as God incarnate. https://www.bbc.com/religion/religions/islam/beliefs/isa.shtml' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-4.538631439208984
+ALT 'Christianity holds Jesus is God incarnate; the Quran denies his divinity and crucifixion and calls him a prophet, so the two faiths mean different things by loving Jesus. https://www.bbc.com/religion/religions/islam/beliefs/isa.shtml' score=-4.552028656005859
+REWRITE 'Muslims do not share the Christian belief that Jesus is God; Islam reveres Jesus as a prophet and denies his crucifixion, BBC reports. https://www.bbc.com/religion/religions/islam/beliefs/isa.shtml' score=-4.2741312980651855
+REJECTED score <= -1.5
+--- Post 2132536096382763149
+POST A customer ordered a $50 Corsair RGB lighting kit but received a $658 32GB DDR5 RAM kit instead. Corsair accidentally sent him real RAM instead of dummy sticks designed only to add RGB lighting to a PC. Now he’s wondering whether to tell Corsair about the mistake or keep his lucky delivery.
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2132597751586455966
+POST 🇺🇸 Emotions are running high outside the Brooklyn courthouse where Jacky Liang's family is seeking justice. A relative of Jacky confronted the suspects' family after one of them gave her the middle finger. Meanwhile, the 17-year-old charged in Jacky's death has pleaded not guilty. The 15-year-old su
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2132534301212151834
+POST BREAKING: We just won a settlement in the largest challenge to Trump's DOGE layoffs aka RIFs Layoff plans scrapped, fired workers get a hiring preference &amp; the secret plans go public @DDFund_ is proud to have been part of this fight w/ DF, AFGE, Altshuler &amp; many more👇 https://t.co/4Pr8ypONlE
+backend exa searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132506426501165451
+POST I JUST LAUNCHED MY VERY OWN COFFEE BRAND, HAMMER &amp; BEAN!!! ☕️ Get your first bag FREE when you sign up for a subscription: https://t.co/KSHylcPMlc https://t.co/Bio2NlyHDG
+CONTEXT links=['https://hammerandbean.com/?utm_source=x&utm_medium=organic_social&utm_campaign=h'] alt_text=3
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132503947982114927
+POST It’s so funny watching people argue that Jesus was a law abiding citizen when actually the entire point of his story was he was crucified for defying the legal authorities
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132421553866297452
+POST BREAKING: New allegations surface regarding #Binance leadership! A Twitter user has dropped a bombshell claiming He Yi (He San) has a hidden past involving high-profile figures in Zhejiang. Key claims include: • Allegations of a history in the adult industry before rising to power • Claims of marita
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132411315365028234
+POST The old man has a terrifying profession https://t.co/9IuaMc9K9U
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132376836956938584
+POST So cold outside right now https://t.co/oBXZclODKe
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132053011924988355
+POST Princess Aiko fans take to streets in fury over law blocking her from becoming Japan's empress https://t.co/YzFkv5LQ5o https://t.co/mfwkopLC7s
+CONTEXT links=['https://nypost.com/2026/12/13/world-news/princess-aiko-fans-take-to-streets-in-j'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132288177201357142
+POST i dont suggest using twostrangers anymore!! https://t.co/LLcx8tmQsd
+backend exa searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132551946959745251
+POST Her doing this without having to do weekly discounts, 150 different variants and versions &amp; mass buying from rabid stans. Just genuine GP interest in her music. https://t.co/d0wz7RF0g1
+backend exa searches 1 cost $0.011
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132600136702607630
+POST Do you have questions why Poland wants to hide shameful pages of its history, including its collaboration with Hitler and his regime? https://t.co/CeuUFTrYxS
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0222)
+Search calls this run: {'exa': 20} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 3, 'error': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'submitted': 2}
+LLM today $0.43/1.5 · total $3.04/40.0 · X est. total $22.88/450.0 · tavily today 1 · asknews total 172

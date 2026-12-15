@@ -1,5 +1,69 @@
 [
   {
+    "id": "2132830212165648823",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2132552116128350299",
+      "text": "The hunt wasn't to recover the Ring\u2014Gollum had already lost it to Bilbo. Gandalf and Aragorn sought Gollum to confirm Bilbo's ring was the One Ring and to stop him telling Sauron where it was. https://themapmage.com/series/hunt-for-gollum/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132829973593649639",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132745285725978647",
+      "text": "UK government estimate: folic acid fortification prevents about 200 neural tube defect cases a year, not thousands. It starts 13 Dec 2026. https://healthmedia.blog.gov.uk/2026/12/11/why-folic-acid-is-being-added-to-non-wholemeal-flour-your-questions-answered/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132107707679215709",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
