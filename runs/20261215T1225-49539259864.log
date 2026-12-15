@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2132743201945788846
+POST 谁能告诉我怎么保存这个GIF? https://t.co/m9SalkfxYO
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132627102864146529
+POST PSA: @/Stariikat and I are no longer associated with one another. As such our respective oc's, stories and ships have been discontinued Please refrain from associating us or our respective characters with one another moving forward. I'd appreciate this boundary being respected.+ https://t.co/iqXPJPF
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132783650693693497
+POST 【飲食店は何も悪くないよ】 食料品消費税減税に不安の声をあげる飲食店の方に対して、お店の努力が足りないとか、心配し過ぎだとか、あまりにも理不尽な批判が出ていて心を痛めています。 そこで改めて、なぜ食料品の消費税減税が、外食産業にとってマイナスなのか説明します。 大きく2つの理由があります。 まず、店内飲食10％、持ち帰りやスーパーで買って家で食べると1％になると、相対的に外食が割高になり「外食離れ」が進む可能性があるということです。 インフレで懐（ふところ）事情が厳しいからこそ、店内飲食と持ち帰り等で約１割の価格差がつけば、「消費税減税で家計に余裕ができたから外食行こう！」とはならず、むしろ外
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.35/1.5 · total $2.95/40.0 · X est. total $22.58/450.0 · tavily today 1 · asknews total 172

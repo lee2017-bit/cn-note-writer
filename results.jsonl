@@ -728,3 +728,6 @@
 {"ts": "2026-12-15T12:04:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132767224024707163", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
 {"ts": "2026-12-15T12:04:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132789994146124181", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0029}
 {"ts": "2026-12-15T12:04:04+00:00", "test_mode": false, "dry_run": false, "post_id": "2132747490327998787", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0154}
+{"ts": "2026-12-15T12:25:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132743201945788846", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
+{"ts": "2026-12-15T12:25:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132627102864146529", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0007}
+{"ts": "2026-12-15T12:25:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132783650693693497", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0037}
