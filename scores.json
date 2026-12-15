@@ -1,5 +1,86 @@
 [
   {
+    "id": "2132934618102010289",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132495581561950415",
+      "text": "Multiple VFX studios worked on Avengers: Doomsday, including Framestore, ILM, W\u0113t\u0101 FX, Digital Domain, Sony Pictures Imageworks and Rodeo FX; the work was not all outsourced to India. https://vfxwire.com/films/avengers-doomsday-2026",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": ""
+  },
+  {
+    "id": "2132933632918782023",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132917229448573397",
+      "text": "TheWrap lists Taylor Swift's \"I Knew It, I Knew You\" as being from Toy Story 5, not The Devil Wears Prada 2; that film's song is Lady Gaga's \"Runway.\" Swift did make the shortlist. https://www.thewrap.com/industry-news/awards/oscar-music-races-complete-lists/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2132933613188702323",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132855965372608556",
+      "text": "The standard spelling is \u201clooksmaxxing\u201d with a double x, as used by Wikipedia and the BBC. The single-x form is not the established spelling. https://en.wikipedia.org/wiki/Looksmaxxing",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
+  },
+  {
     "id": "2132912177887805557",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

@@ -1,0 +1,70 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] (of 20)
+20 fetched, 13 to research, submit budget 10
+--- Post 2132892273339957602
+POST I swear it's the people taking the flu vaccine that's causing the flu to spread widely and rapidly.
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132886232556339691
+POST @MerriamWebster Thankfully, you are not a credible institution.
+backend serper searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132901113011503591
+POST This is the informal variant, for unserious usage. Of course, since Merriam Webster is an utter embarrassment, you would use the unserious “maxxing”. No one gives a fuck what pathetic publications think, they make everything tasteless slop. https://t.co/ZQrSG2HjQk
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132896120653357199
+POST Halal isn’t the same as kosher. Halal is much more barbaric. But, honestly, I oppose all cruelty to animals. I want all livestock to be stunned before they are slaughtered. We don’t live in the Middle East. This is America. Animals have rights too. I don’t discriminate. https://t.co/qaMJFfwuzo
+backend serper searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2132848026880446935
+POST I knew it wasn’t going to end well. https://t.co/nn2PbNjIeX
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132803453256900741
+POST IT IS PALESTINE. AND IT ALWAYS WILL BE 🇵🇸 https://t.co/GYONvDflRA
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132883651864285459
+POST Nick Fuentes calls for big tech to censor and falsely says Dan is calling for violence Both Dan and I pushed for Nick to be reinstated on all platforms https://t.co/syohfIgyJx
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132855965372608556
+POST Also @elonmusk @petersellis can you pls add to X dictionary “Looksmaxing” this is the correct spelling. https://t.co/xFaeWFihas
+backend serper searches 1 cost $0.003
+DRAFT 'The standard spelling is “looksmaxxing” with a double x, as used by Wikipedia and the BBC. The single-x form is not the established spelling. https://en.wikipedia.org/wiki/Looksmaxxing' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.6831357479095459
+ALT "Wikipedia and the BBC both spell the term “looksmaxxing” with a double x; the post's single-x “looksmaxing” is not the established spelling. https://en.wikipedia.org/wiki/Looksmaxxing" score=-1.206904649734497
+SUBMITTED note 2132933613188702323
+--- Post 2132917229448573397
+POST Taylor Swift's "I Knew It, I Knew You" from ‘The Devil Wears Prada 2’ has been shortlisted for 'Best Original Song' at the Oscars. https://t.co/rBT7MgWaF9
+backend serper searches 1 cost $0.008
+DRAFT 'TheWrap lists Taylor Swift\'s "I Knew It, I Knew You" as being from Toy Story 5, not The Devil Wears Prada 2; that film\'s song is Lady Gaga\'s "Runway." Swift did make the shortlist. https://www.thewrap.com/industry-news/awards/oscar-music-races-complete-lists/' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.7786847352981567
+ALT 'Swift\'s "I Knew It, I Knew You" made the Oscars song shortlist, but it\'s from Toy Story 5, not The Devil Wears Prada 2, per TheWrap; DWP2\'s entry is Lady Gaga\'s "Runway." https://www.thewrap.com/industry-news/awards/oscar-music-races-complete-lists/' score=-1.0672976970672607
+SUBMITTED note 2132933632918782023
+--- Post 2132628068913103089
+POST White men are the most violent people on earth
+backend serper searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132512796147413337
+POST I’ve never seen a game die faster than GTA 6 LMAO https://t.co/x8eXboLxzc
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132796057625256225
+POST Holy f*ck cop pulled a woman out of a car and found out she was a police chief https://t.co/35N9KUhxCl
+backend serper searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132495581561950415
+POST Did they outsource all their VFX to India? This looks awful. https://t.co/odEsEo2BC0
+backend serper searches 1 cost $0.017
+DRAFT "Avengers: Doomsday's VFX credits list multiple studios, including Framestore, ILM, Wētā FX, Digital Domain, Sony Pictures Imageworks and Rodeo FX—not only Indian studios. https://vfxwire.com/films/avengers-doomsday-2026" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.7489451169967651
+ALT 'Multiple VFX studios worked on Avengers: Doomsday, including Framestore, ILM, Wētā FX, Digital Domain, Sony Pictures Imageworks and Rodeo FX; the work was not all outsourced to India. https://vfxwire.com/films/avengers-doomsday-2026' score=-0.2763134241104126
+SUBMITTED note 2132934618102010289
+Search calls this run: {'serper': 10} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_seen': 7, 'submitted': 3}
+LLM today $0.85/1.5 · total $3.45/40.0 · X est. total $24.78/450.0 · tavily today 12 · asknews total 172
