@@ -1,0 +1,22 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132641869050056868
+POST A year ago, Trump sent an armed militia that killed two of our neighbors in the streets. Today, he’s jeopardizing our safety again - pulling the FEMA funds we use to respond to fires and floods, and hindering our ability to combat threats of terrorism. This madness must end.
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132670480058298699
+POST yes, this IS aura https://t.co/By2V9gcXkl https://t.co/EAsl1Liprl
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132513193851601340
+POST Nearly 30,000 Canadians died while waiting for medical care in a single year. This is the reality behind government-run healthcare. Access to care is rationed through spending caps and limited capacity, and patients pay the price by way of delayed treatment and, in some cases, lives lost. https://t.
+backend exa searches 1 cost $0.011
+DRAFT "The 29,468 figure isn't a count of Canadians who died because they waited. CBC found it mainly counts appointments cancelled after a patient died, can include multiple bookings, and includes non-life-saving procedures; it cannot show that waits caused deaths. https://www.cbc.ca/news/health/report-surgical-waitlist-deaths-misleading-9.7458180" tags=['factual_error', 'missing_important_context'] date_check=search date
+REJECTED too long (343 chars)
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 17}
+LLM today $0.45/1.5 · total $3.05/40.0 · X est. total $22.98/450.0 · tavily today 1 · asknews total 172
