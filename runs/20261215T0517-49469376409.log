@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2132657700848718006
+POST This Pastor Bolaji trending video doesn’t look good at all. It doesn’t 🤦🏿🤦🏿🤦🏿🤦🏿 I’m not trying to judge him oh because “nobody holy pass.” If it had been with a woman, it would have been understandable. But this doesn’t look good at all. Chaiiii 😭😭😭 https://t.co/ZIrZu739nn
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132656043708862894
+POST 🚨 SOME BIG CHANGES IN TEAM INDIA 🚨 - BCCI most likely sacked Shubman Gill & Gautam Gambhir from ODI set up. - Rohit Sharma is set to lead team India in ODI cricket from ZIM series. - Border Gavaskar Trophy could be the last series of Gautam Gambhir as Head Coach. - Gautam Gambhir is likely to resign
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132581610444955978
+POST Warren Buffet could have put the $160 billion in Berkshire stock into Trump Accounts and every American child under 18 would have received $2,200 Instead, his immense wealth will be wasted by going to charities that have zero accountability of where the money goes Total waste https://t.co/K8FLnnvzbd
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132689402933719276
+POST Brayden Burries 21 PTS (8-16 FG, 3-6 3P), 6 REB, 4 AST in 24 minutes vs. Mavs Does he remind you of anyone? 🤔 https://t.co/KVM7MfzBMy
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132523184578781457
+POST 💭 Interesting … https://t.co/Wsg4oxDufJ
+backend exa searches 1 cost $0.016
+DRAFT "Fermín López scored Barcelona's first two goals at Málaga (15', 33') in the 6-0 win on 12 Dec 2026; Raphinha's only goal was a stoppage-time penalty. https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.5660946369171145
+ALT "Raphinha's only goal in Barcelona's 6-0 win at Málaga on 12 Dec 2026 was a first-half stoppage-time penalty; Fermín López had already scored twice (15', 33'). https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best" score=-1.5484600067138672
+REWRITE 'Raphinha scored Barcelona’s first two goals inside 20 minutes in the 6-0 win at Málaga on 12 Dec 2026, FC Barcelona reported. https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best' score=-2.3376359939575195
+REJECTED score <= -0.7
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.16/1.5 · total $2.77/40.0 · X est. total $20.61/450.0 · tavily today 1 · asknews total 172
