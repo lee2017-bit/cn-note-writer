@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2132754735035801607
+POST Pues os vais a llevar un buen batacazo tu y los tuyos, @hermanntertsch. Lo soberania de Gibraltar es de Gibraltar 🇬🇮 y de Reino Unido 🇬🇧 y eso no va a cambiar NUNCA. Ni se discute, ni se negocia, ni hoy, ni mañana, ni nunca. Te dejo mi entrevista de @el_pais donde queda claro. Sin mas, un cordial sa
+backend exa searches 1 cost $0.003
+DRAFT "Gibraltar's sovereignty has been discussed at the UN: in 2005 the Decolonization Committee heard petitioners on the Spain-UK sovereignty dispute, which they said should not displace self-determination. https://press.un.org/en/2005/gacol3119.doc.htm" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-1.6529366970062256
+ALT 'In 2005 the UN Decolonization Committee heard petitioners on the Spain-UK sovereignty dispute over Gibraltar, saying it should not displace self-determination. This contradicts the claim that sovereignty is never discussed. https://press.un.org/en/2005/gacol3119.doc.htm' score=-1.623790979385376
+REWRITE "Gibraltar's sovereignty is discussed at the UN: the Special Committee on Decolonization heard petitioners on the Spain-UK dispute in 2005, saying it should not displace self-determination, per the UN press release. https://press.un.org/en/2005/gacol3119.doc.htm" score=-2.5903196334838867
+REJECTED score <= -0.7
+--- Post 2132730825284473109
+POST ‘Avengers: Doomsday’ First Critic Reactions Are A Disaster For Marvel via @forbes https://t.co/I4eHEeZPhg
+CONTEXT links=['https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-'] alt_text=0
+backend exa searches 1 cost $0.009
+DRAFT "Forbes' article itself says critics are split: of 39 first reactions counted, 21 were positive, 9 mixed and 9 negative, with Robert Downey Jr.'s Doctor Doom drawing the most praise. https://www.9to5marvel.com/avengers-doomsday-first-reactions/" tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-0.34268611669540405
+ALT "Of 39 first reactions counted, 21 were positive and 9 negative, with 9 mixed — Forbes' own article describes critics as split. https://www.9to5marvel.com/avengers-doomsday-first-reactions/" score=-1.1175670623779297
+SUBMITTED note 2132803240207045077
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'rejected:score': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.32/1.5 · total $2.93/40.0 · X est. total $22.38/450.0 · tavily today 1 · asknews total 172
