@@ -1,0 +1,21 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132888931050123589
+POST Ok, so Harry Potter takes place in our world. So why didn't dumbledore prevent 9/11 https://t.co/jY1h8PpSwu
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132880723581317392
+POST President Trump "I have absolutely no respect for Emmanuel Macron." 🤣🤣 Macron lectured the world while his own suburbs burned. The 2023 riots after Nahel Merzouk’s death spread across France, forced 45,000 police onto the streets, and left thousands in custody. Trump called it years earlier and told
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132212629934309450
+POST 🇭🇷🇷🇸A humanitarian convoy has set off from the Republic of Croatia towards the Republic of Serbia. The convoy headed toward the town of Barač, where the "Prva Iskra" factory exploded in an incident that occurred yesterday. https://t.co/eMaBPk8hzG
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16, 'skipped_sensitive': 1}
+LLM today $0.80/1.5 · total $3.41/40.0 · X est. total $24.58/450.0 · tavily today 12 · asknews total 172
