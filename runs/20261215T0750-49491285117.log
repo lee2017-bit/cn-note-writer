@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2132527986952053148
+POST ほんまに嘘つけお前すぎる https://t.co/yDCgccooSR
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132680108637086177
+POST #AvengersDoomsday Is a monumental achievement In filmmaking history. The best looking MCU film ever made. Such a HUGE spectacle with a 3rd act that’ll make tears come down your legs. Must see It In Dolby. the post credit scenes mhmm https://t.co/6o4znQMRFF
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132382407592727014
+POST また病院でキレてしまった。 問診表をデジタルでかかされる。 受付で病院事務から症状と一番つらいのは何ですか？と聞かれる。 診察室に移り、看護師から事前に症状と一番つらいのは何ですか?と聞かれる。 最後、医師が来て症状と一番つらいのは何ですか?と聞かれる。 アホなの？
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132524160790470673
+POST Just talked to the FedEx driver on my route and he told me they’re going out of business, he’s losing his job. 💔
+backend exa searches 1 cost $0.002
+REFUSAL DATE GATE: time-sensitive claim, source 2026-09-22 is 83 days older than the post
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.24/1.5 · total $2.85/40.0 · X est. total $21.31/450.0 · tavily today 1 · asknews total 172
