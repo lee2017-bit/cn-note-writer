@@ -885,3 +885,8 @@
 {"ts": "2026-12-15T21:08:39+00:00", "test_mode": true, "dry_run": false, "post_id": "2132930144822063137", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0028}
 {"ts": "2026-12-15T21:08:39+00:00", "test_mode": true, "dry_run": false, "post_id": "2132587828429443332", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0019}
 {"ts": "2026-12-15T21:08:39+00:00", "test_mode": true, "dry_run": false, "post_id": "2132796362794098951", "backend": "serper", "outcome": "draft", "cost": 0.0193, "score": -1.6403188705444336, "note": "The video shows only part of the encounter. Brooklyn DA said the full MTA video shows the teens first harassing Jacky Liang with pretend boxing moves and flips before the hat knock in this clip. https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court"}
+{"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132830283254608082", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132703595355308119", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132928321176625215", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
+{"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132891959618584717", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132483368864424405", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}

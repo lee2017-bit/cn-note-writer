@@ -1,0 +1,30 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 10
+--- Post 2132830283254608082
+POST Be unmanageable https://t.co/5GZdvLpLJT
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132703595355308119
+POST One of the most famous economics-of-crime papers of this decade claimed welfare pays for itself by cutting crime. Its result is completely fake. It should be retracted. Link: https://t.co/n973GBjxfs https://t.co/OjIEHPEaE5
+CONTEXT links=['https://www.cremieux.xyz/p/does-welfare-prevent-crime-is-science'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132928321176625215
+POST BREAKING: Federal immigration agent charged in the fatal shooting of Alex Pretti in Minneapolis. — AP
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132891959618584717
+POST These survey results are diabolical. https://t.co/7HdpxGYBXt
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132483368864424405
+POST The teens who killed Jacky Liang are scheduled to appear in court today: 9am and 2:30pm. There is an LED truck outside the Brooklyn courthouse displaying strong messages for the public and the court: “ADULT CRIME = ADULT TIME” “If old enough to KILL, then old enough to JAIL” The truck is sponsored b
+backend serper searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 5} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 5, 'skipped_seen': 14}
+LLM today $0.92/1.5 · total $3.53/40.0 · X est. total $25.07/450.0 · tavily today 12 · asknews total 172
