@@ -685,3 +685,7 @@
 {"ts": "2026-12-15T05:59:51+00:00", "test_mode": false, "dry_run": false, "post_id": "2132626897397764577", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0007}
 {"ts": "2026-12-15T05:59:51+00:00", "test_mode": false, "dry_run": false, "post_id": "2132558907398590597", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0023}
 {"ts": "2026-12-15T05:59:51+00:00", "test_mode": false, "dry_run": false, "post_id": "2132458066381861327", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0084}
+{"ts": "2026-12-15T06:22:18+00:00", "test_mode": false, "dry_run": false, "post_id": "2132642675996459495", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}
+{"ts": "2026-12-15T06:22:18+00:00", "test_mode": false, "dry_run": false, "post_id": "2132643049906049053", "backend": "exa", "outcome": "SKIP SENSITIVE", "cost": 0.0013}
+{"ts": "2026-12-15T06:22:18+00:00", "test_mode": false, "dry_run": false, "post_id": "2132674713642029328", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
+{"ts": "2026-12-15T06:22:18+00:00", "test_mode": false, "dry_run": false, "post_id": "2132548527570157992", "backend": "exa", "outcome": "draft", "cost": 0.0161, "score": -0.3696706593036651, "note": "Vlahovi\u0107's 90+3' goal did not change the match's outcome: according to trsuperlig.com, Be\u015fikta\u015f led 2-0 (Oh 74', 78') and 2-1 after Hansen's 87' goal before Vlahovi\u0107 made it 1-3. https://www.trsuperlig.com/en/fixtures/19746528", "note_id": "2132722900381679828"}

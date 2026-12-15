@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2132642675996459495
+POST 🔥🚨BREAKING: The Black community of Chicago are demanding for the government to get involved after these young men started showing off their firearms to let the nation know that they ‘run their city.’ https://t.co/vb2jSPVhNF
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132643049906049053
+POST 主人にお粥をだして、わたしが洗い物してるとき 娘(当日1歳)がお粥をひっくり返し 右手の指からこうに全てかかって ギャン泣き わたしは咄嗟に氷水を用意して 娘の手をつけたんですよ 主人がアタフタしながら 「火傷した時に水につけたらダメってきいたよ！」と すごい叫び出して
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132674713642029328
+POST Kai Cenat seen cursing out a photographer at the #AvengersDoomsday premiere “Just take the f***king picture” “It’s a group photo” https://t.co/oKsfHfefAT
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132548527570157992
+POST Bu skandallar Galatasaray maçlarında mı gündem olacak tek? Yarışta tutmak için Beşiktaş da kollanan takımlar arasına eklendi! Vlahovic havada topu kontrol eden Antep kalecisine vuruyor ve golü atıyor! Bu gol maçın kaderini değiştirdi! #GFKvBJK https://t.co/7kTAs088JD
+backend exa searches 1 cost $0.016
+DRAFT "Vlahović's goal was Beşiktaş's third, in the 90+3rd minute, making it 1-3 after Oh scored at 74' and 78' and Hansen at 87'. Beşiktaş already led 2-0 and then 2-1, so the goal did not decide the match. https://www.trsuperlig.com/en/fixtures/19746528" tags=['missing_important_context', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.1186587810516355
+ALT "Beşiktaş was already 2-0 up (Oh, 74' and 78') and 2-1 after Hansen's 87' goal when Vlahović scored at 90+3' to make it 1-3, so that goal did not change the match's outcome. https://www.trsuperlig.com/en/fixtures/19746528" score=-0.8134621381759644
+REWRITE "Vlahović's 90+3' goal did not change the match's outcome: according to trsuperlig.com, Beşiktaş led 2-0 (Oh 74', 78') and 2-1 after Hansen's 87' goal before Vlahović made it 1-3. https://www.trsuperlig.com/en/fixtures/19746528" score=-0.3696706593036651
+SUBMITTED note 2132722900381679828
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.22/1.5 · total $2.82/40.0 · X est. total $20.91/450.0 · tavily today 1 · asknews total 172
