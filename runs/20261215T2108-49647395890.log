@@ -1,0 +1,42 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 19)
+19 fetched, 7 to research, submit budget 10
+--- Post 2132834272998486464
+POST I’m ngl this may be the first case of AI fundamentally changing reality for people in something like a legal process. Everything that a lot of the public outrage was over is kinda falling apart and it’s looking more like a regular fight that went too far as fights tend to https://t.co/2LBEOjb7gi
+backend serper searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2132840383621025992
+POST This racist white woman just accidentally proved systemic white supremacy and doesn’t even realize it 🤦🏽‍♂️ https://t.co/ewXAuknP26
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132717729777852742
+POST The image of the 12 year old jumping on that Asian man’s head is ai????
+backend serper searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2132682346851664240
+POST A national embarrassment… and national security risk. Invoke the 25th Amendment. https://t.co/xXAZcdQdQA
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132930144822063137
+POST 🚨#BREAKING: The Border Patrol agent who shot Alex Pretti has been CHARGED WITH MURDER by progressive prosecutors in the state of Minnesota. A NATIONWIDE warrant has gone out for his arrest. Today, Hennepin County prosecutors charged him with TWO counts of second-degree murder and prosecutors want hi
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132587828429443332
+POST He could have picked any city in America, but Donald Trump decided to host the G20 Summit at his own resort. He’s getting rich off the backs of taxpayers. It’s a blatant abuse of presidential power. https://t.co/BFRXnI7fgE
+CONTEXT links=['https://www.washingtonpost.com/politics/2026/12/14/trump-hosts-world-leaders-his'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132796362794098951
+POST All the kids might get off looking at this video. https://t.co/YnU27I3C9N
+backend serper searches 1 cost $0.019
+DRAFT 'The viral clip shows only part of the encounter. Prosecutors say the full MTA video, released by the Brooklyn DA, shows the teens confronting Jacky Liang unprovoked before he fled. https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.789966106414795
+ALT 'Prosecutors say the full MTA video released by the Brooklyn DA shows the teens confronting Jacky Liang unprovoked before he fled; the viral clip shows only part of the encounter. https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court' score=-2.456626892089844
+REWRITE 'The video shows only part of the encounter. Brooklyn DA said the full MTA video shows the teens first harassing Jacky Liang with pretend boxing moves and flips before the hat knock in this clip. https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court' score=-1.6403188705444336
+REJECTED score <= -1.5
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 2, 'rejected:score': 1, 'skipped_seen': 12}
+LLM today $0.91/1.5 · total $3.52/40.0 · X est. total $24.97/450.0 · tavily today 12 · asknews total 172
