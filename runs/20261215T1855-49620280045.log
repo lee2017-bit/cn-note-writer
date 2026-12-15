@@ -1,0 +1,49 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8] (of 20)
+20 fetched, 8 to research, submit budget 10
+--- Post 2132843332233560072
+POST Muslims do not, in any way, love Jesus like Christians love Jesus. They deny his deity. That would place Muslims on par with your "Guess who doesn't love Jesus" group. Once you deny Christ, it doesn't matter what else you believe about Him. https://t.co/fDbDaWHcDc
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132810684949835921
+POST The sharp change in CGI between 2000 and 2025 https://t.co/dgJRGkWKYL
+backend serper searches 1 cost $0.002
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132869213316407494
+POST Thank you @SeanHannity for asking me to be on your program last night to discuss Senator-elect James Talarico misrepresenting Biblical truth and using Christmas to push his leftist, Marxist, agenda. Jesus is the Son of God who came to save us from our sins, despite what this man says.
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132450099989201264
+POST INCREDIBLE. I used Claude to decompile the original Sonic the Hedgehog for SEGA Mega Drive, and then I asked the AI to completely reimagine the game with a new style, levels and music. The output is AMAZING! https://t.co/e6LAxm7G7t
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2131108033958740285
+POST Ukrainian strike on Russian city of Taganrog kills 14, authorities say https://t.co/USgpEyVPNd
+CONTEXT links=['https://www.bbc.com/news/articles/cme87k3j64w9o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.'] alt_text=0
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132634992832610311
+POST It’s so disturbing how leftist judges protect anti-Trump activists and Democrats. https://t.co/7SMYMInUz2
+backend serper searches 1 cost $0.003
+DRAFT 'Trevor McFadden, the judge who dismissed the Comey case, was nominated by Donald Trump on June 7, 2017, and confirmed by the Senate on Oct. 30, 2017, per the Federal Judicial Center. He is a Trump appointee. https://www.fjc.gov/history/judges/mcfadden-trevor-neil' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.944239377975464
+ALT 'Trevor McFadden is a Trump appointee: nominated June 7, 2017, confirmed Oct. 30, 2017 (Federal Judicial Center). The post calls the judge who dismissed the Comey case a "leftist." https://www.fjc.gov/history/judges/mcfadden-trevor-neil' score=-2.232290267944336
+REWRITE 'The judge who dismissed the Comey case was appointed by Trump, not a leftist judge. Federal Judicial Center records show Trump nominated Trevor McFadden on June 7, 2017, and the Senate confirmed him Oct. 30, 2017. https://www.fjc.gov/history/judges/mcfadden-trevor-neil' score=-1.8885021209716797
+REJECTED score <= -1.5
+--- Post 2132899108062929024
+POST GTA 6 stars Manni L. Perez (Lucia) and Dylan Rourke (Jason) announce that they're expecting their first child, a baby boy named Tomás, on Instagram! 💙 https://t.co/xE5577tP0N
+backend serper searches 2 cost $0.012
+DRAFT 'In GTA VI, Tomás is the son of Jason and Lucia, the characters played by Manni L. Perez and Dylan Rourke. The post describes this game plot as a real-life pregnancy announcement. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.0748438835144043
+ALT "Tomás is the name of Jason and Lucia's son in GTA VI's story, per Wikipedia; Manni L. Perez and Dylan Rourke portray those characters. The post presents the game's plot as a real-life baby announcement. https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI" score=-1.422617793083191
+SUBMITTED note 2132912177887805557
+--- Post 2132637218124480760
+POST Our Lord was born in Bethlehem because Mary and Joseph, legal subjects of the Roman Empire, were traveling to register with the government. https://t.co/ZghCK4J5fZ
+backend serper searches 2 cost $0.001
+ERROR LLM returned no JSON (cost $0.0215)
+Search calls this run: {'serper': 9} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'error': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:URL NOT FROM EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.79/1.5 · total $3.39/40.0 · X est. total $24.38/450.0 · tavily today 12 · asknews total 172
