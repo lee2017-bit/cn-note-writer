@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 5
+--- Post 2132440010838417442
+POST A New Era of AI Animation Has Arrived! kling4.5 https://t.co/zBLrYpmbkj
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132637324928508052
+POST “We cannot preach that Jesus can redeem anyone—and then make people feel like their past permanently disqualifies them from His kingdom.” This is “Nala’s” husband’s response to Matt Walsh, posted just an hour ago. I still have a great deal of criticism of Nala and recent things she’s said and done a
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132572217682661542
+POST Just heard a stat that by age 30 95% of all men and women will never sprint again.
+backend exa searches 1 cost $0.002
+DRAFT 'No study supports the "95% never sprint after 30" figure; it\'s uncited internet lore. Both InsideHook and Art of Manliness, writing in 2023, call the statistic unverifiable and probably made up. https://www.insidehook.com/wellness/sprinting-guide-adults' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.27428191900253296
+ALT 'InsideHook and Art of Manliness (both 2023) describe the "95% of adults never sprint after 30" stat as uncited and likely fabricated, noting no study could support it. https://www.artofmanliness.com/strength/fitness/the-grown-ups-guide-to-sprinting/' score=-0.7838996648788452
+SUBMITTED note 2132679846190837842
+--- Post 2132663400228634818
+POST Tobey dies in 7 minutes 🚨🚨🚨 #AvengersDoomsday https://t.co/OvfnkONQwC
+backend exa searches 1 cost $0.005
+DRAFT "No confirmation that Tobey Maguire's Spider-Man dies in Avengers: Doomsday; it's unverified speculation. Film opens Dec 18, 2026. https://www.mcgoo.com.au/his-not-dying-bro-fans-clash-over-claim-tobey-maguires-spider-man-dies-in-avengers-doomsday/" tags=['disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.5343999862670898
+ALT "The claim that Tobey Maguire's Spider-Man dies in Avengers: Doomsday is unverified speculation; Marvel has confirmed nothing. https://www.mcgoo.com.au/his-not-dying-bro-fans-clash-over-claim-tobey-maguires-spider-man-dies-in-avengers-doomsday/" score=-0.5920605659484863
+SUBMITTED note 2132679906668466340
+--- Post 2132420061629731132
+POST Les japonais sont vraiment bloqués dans le passé ! Un V6 Turbo en 2027 et rien en électrique ? Il faut attendre le litre à 4€ pour qu’ils se réveillent ? Surtout de la part d’un pays qui importe 100% de son pétrole… https://t.co/oNbQVWSYJ1
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 14, 'submitted': 2}
+LLM today $0.11/1.5 · total $2.71/40.0 · X est. total $20.11/450.0 · tavily today 1 · asknews total 172
