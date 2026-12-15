@@ -1,0 +1,76 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20] (of 20)
+20 fetched, 18 to research, submit budget 1
+--- Post 2132838262263931273
+POST No be the full video be this?😭👀 https://t.co/vZDS0RS470
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132823895342231800
+POST https://t.co/eGhqOX7ILA
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132864558557511791
+POST An indie real-time strategy game made partly with AI tools is currently the #2 global top seller on Steam, with 90% positive reviews The game is called Defilade. https://t.co/uWFXvBkCWJ
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132865582836088871
+POST China has accepted India's high level request to postpone J-35 stealth fighter sales to Pakistan by atleast 3-4 years (not before 2031-32)
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132809635782353129
+POST Sinceramente, a cada dia que passa eu sinto eu joguei meu voto fora votando no Lula. Eu não votei nele pra ver o governo propor cortes no Pé de Meia e na Farmácia Popular. Eu não votei nele pra ver o governo colocando o banqueiro Trabuco na fazenda. Eu não votei nele pra ver o governo criando uma PE
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132810661713293450
+POST 🚨EITA Algumas críticas foram pesadas para #AvengersDoomsday, confere aí: - "Primeiro desastre da Marvel" - "Mal se qualifica como filme" - "Faz as anteriores da Marvel parecerem arte" - "Feio e repetitivo" - "Terrível" - "Pior do que imaginam" - "Decepcionante e frustrante" https://t.co/c4YXyafUVa
+backend serper searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132829530574237757
+POST To the defenders of the vile Dominion Society: They are not advocating for a reduction in immigration They are not advocating for better assimilation They are not advocating to better enforce laws and deport criminals They are advocating for the complete erasure of specific ethnic groups, irrespecti
+backend serper searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+--- Post 2132800226461401493
+POST For everyone who keeps saying there's no SaaSpocalypse due to AGI: Here's the data to show there absolutely is and it's complete biased wishful thinking that there isn't We're in the middle of the greatest transition in software ever and who will survive and come out the other side is the billion do
+backend serper searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132795997957091653
+POST When Lucas paqueta was placing bets on himself to get booked https://t.co/VQhOONeSFd
+backend serper searches 1 cost $0.003
+DRAFT 'Paqueta was not accused of betting on himself; the FA alleged he deliberately got booked to affect betting markets. An independent commission found the four spot-fixing charges not proven in July 2025. https://www.bbc.com/sport/football/articles/cx2d0yen5r5o' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.032418966293335
+ALT 'An independent commission cleared Paqueta of four spot-fixing charges in July 2025. The FA alleged he deliberately got booked to affect betting markets, not that he placed bets on himself. https://www.bbc.com/sport/football/articles/cx2d0yen5r5o' score=-0.4174800515174866
+SUBMITTED note 2132890581147795951
+--- Post 2132754917341135195
+POST So, my auntie relocated from Jos to Aba because my mother was trying to introduce her to a widower who wanted to remarry. My auntie is in her late 40s, and the man seemed interested in her. He told her he wanted to marry her but didn’t have enough money to make all the necessary arrangements immedia
+--- Post 2132721629587247604
+POST Demostración gráfica del fracaso del PRO LIBERRARIO en la Ciudad de Buenos Aires CABA. Literal prenden fuego el país y la ciudad porteña. 100 millones de dólares al pedo y el más caro del mundo. https://t.co/4HajWc6Etl
+--- Post 2132717118462324781
+POST Avengers: Doomsday is mostly nostalgia-fueled fan service that feels all too familiar. It’s cameo after cameo with a script that feels like someone asked AI to make a new version of Infinity War, but with Doctor Doom as the bad guy. I struggled to care about what was happening on-screen as well as t
+--- Post 2132703941972627754
+POST 恐惧是生物本能勇气，是人类赞歌 #极限运动 https://t.co/psSXAyEQLr
+--- Post 2132642086797414563
+POST 弟は18歳です。。 今朝、起こしに部屋へ行ったら、手がこんな形になっていました。病院に行って診てもらったほうがいいですか、それとも大丈夫ですか？ 助けてください。どうすればいいですか？状況が心配です。 https://t.co/w9ZNbZnCiv
+--- Post 2132555006213541972
+POST “I do think that stan culture, particularly around that time, did get extremely ferocious.” @pitchfork founder @ryanschreiberfm tells @semaforben and @maxwelltani about the time Taylor Swift “stans” harassed music critic Jill Mapes over an 8.0 album rating. https://t.co/UfZDacYjTX
+--- Post 2132769563138023838
+POST @nekoko_2 @asatte2015 小泉今日子「知らんし」 https://t.co/ZeOvTCFb5p
+backend serper searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132801997124337897
+POST 供給制約と価格統制で世界の抹茶需要を逃し続ける日本 なんで経済成長しないのかよく分かりませんね。 https://t.co/yomExfcKNh
+backend serper searches 2 cost $0.009
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2132802349114523899
+POST 🚨G20晚宴关于马斯克一个特别的细节： 马斯克带了女伴出席，这个女伴是他的前任希冯·齐利斯，Neuralink高管，给他生了4个孩子。就在10月，她还在X上公开发文说自己被马斯克毫无征兆的甩了，马斯克随后还取关了她。 可没过多久，这条分手帖就被她悄悄删了，接着又晒出马斯克陪孩子过生日的照片，配文叫他"爹地"。 而这一次，在全世界领导人和科技大佬齐聚的G20国宴上，55岁的马斯克穿着燕尾服，挽着一身红色丝绒长裙的她高调亮相。兜兜转转，这会不会就是马斯克最后的那个人？
+backend serper searches 3 cost $0.008
+DRAFT 'At the Dec 14, 2026 Mar-a-Lago G20 dinner, Musk and Zilis were photographed walking side by side, not arm in arm; TMZ described them "walking alongside one another and chatting." https://www.tmz.com/2026/12/15/elon-musk-shivon-zilis-mar-a-lago-dinner/' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.9733296632766724
+ALT 'TMZ reported the two were "photographed walking alongside one another and chatting" at the Dec 14 G20 dinner at Mar-a-Lago — side by side, not arm in arm as the post says. https://www.tmz.com/2026/12/15/elon-musk-shivon-zilis-mar-a-lago-dinner/' score=-0.9634636640548706
+REWRITE 'Musk and Zilis were not arm in arm at the Dec. 14 G20 dinner at Mar-a-Lago; TMZ reported they were photographed walking alongside one another and chatting, side by side. https://www.tmz.com/2026/12/15/elon-musk-shivon-zilis-mar-a-lago-dinner/' score=-0.6952844858169556
+Search calls this run: {'serper': 12} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 5, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_budget_full': 7, 'skipped_seen': 1, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.68/1.5 · total $3.29/40.0 · X est. total $23.98/450.0 · tavily today 12 · asknews total 172
