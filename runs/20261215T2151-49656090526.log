@@ -1,0 +1,28 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5] (of 18)
+18 fetched, 4 to research, submit budget 10
+--- Post 2132688851231469999
+POST Lewis Hamilton and Kim Kardashian delivering food to starving kids https://t.co/psJ0XYdwHx
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132926259516645598
+POST 🚨 BREAKING: A Border Patrol agent has been charged with MURDER in the death of anti-ICE rioter Alex Pretti in Minnesota, per KSTP They’re trying to make ANOTHER Derek Chauvin here. Leftist activist Hennepin County Attorney Mary Moriarty filed the charges against Agent Jesus Ochoa WITHOUT a grand jur
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132927370180849840
+POST 🚨 BREAKING: Federal CBP agent Jesus Ochoa involved in shooting anti-ICE rioter Alex Pretti has been charged with SECOND DEGREE MURDER by Soros-backed prosecutor Mary Moriarty in Minnesota This is insane. There is now a warrant out for his ARREST, but he's not in Minnesota This is going to be SUPER d
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132677141393559655
+POST Remember the 1970s and 1980s when no one was autistic, gluten intolerant, or transgender. So what happened?
+backend serper searches 1 cost $0.011
+DRAFT 'Autism was known in the 1980s; diagnoses rose as criteria broadened. A 1995 estimate was 1 in 500 children. https://en.wikipedia.org/wiki/Epidemiology_of_autism https://autismcenter.org/autism-through-the-years' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.30662810802459717
+ALT 'A 1995 estimate put autism at 1 in 500 children, and diagnostic criteria later broadened; autism was already known in the 1980s. https://autismcenter.org/autism-through-the-years https://en.wikipedia.org/wiki/Epidemiology_of_autism' score=-0.0031596142798662186
+SUBMITTED note 2132956820016689283
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 13, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.94/1.5 · total $3.55/40.0 · X est. total $25.16/450.0 · tavily today 12 · asknews total 172

@@ -890,3 +890,7 @@
 {"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132928321176625215", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
 {"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132891959618584717", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
 {"ts": "2026-12-15T21:30:03+00:00", "test_mode": true, "dry_run": false, "post_id": "2132483368864424405", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
+{"ts": "2026-12-15T21:51:49+00:00", "test_mode": true, "dry_run": false, "post_id": "2132688851231469999", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0022}
+{"ts": "2026-12-15T21:51:49+00:00", "test_mode": true, "dry_run": false, "post_id": "2132926259516645598", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0028}
+{"ts": "2026-12-15T21:51:49+00:00", "test_mode": true, "dry_run": false, "post_id": "2132927370180849840", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0032}
+{"ts": "2026-12-15T21:51:49+00:00", "test_mode": true, "dry_run": false, "post_id": "2132677141393559655", "backend": "serper", "outcome": "draft", "cost": 0.0113, "score": 0.30662810802459717, "note": "Autism was known in the 1980s; diagnoses rose as criteria broadened. A 1995 estimate was 1 in 500 children. https://en.wikipedia.org/wiki/Epidemiology_of_autism https://autismcenter.org/autism-through-the-years", "note_id": "2132956820016689283"}
