@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 20, 3.3 days left, need 5.5/day, remaining quota 2 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2133041060846969099
+POST If you knew what I know about Gary from Nerdeotic and Jerrmy from Geeks and Gamers it would blow your minds. Like career ending stuff
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132956207367270881
+POST gente, assim. No livro o meio que é isso mesmo kakaka quando aslan cria nárnia a aparência dele é descrita como espetacular. Depois a descrição dele muda para um leão dourado. Mas a primeira aparição dele é isso aí mesmo https://t.co/ES8hEBCzGi
+backend exa searches 1 cost $0.011
+REFUSAL NO NOTE NEEDED
+--- Post 2133049915718742526
+POST @SherriTexas We need absolutely NOTHING from India. NOTHING. NADA!
+backend exa searches 1 cost $0.011
+DRAFT 'U.S. imported $12.7B of pharmaceuticals from India in 2024, its fifth-largest supplier. That contradicts the claim that the U.S. needs nothing from India. https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/30' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.3283010721206665
+ALT "India was the fifth-largest source of U.S. pharmaceutical imports in 2024, at $12.7B. The U.S. does import medicines from India, contrary to 'nothing.' https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/30" score=-1.5048940181732178
+REWRITE 'The U.S. does import pharmaceuticals from India: World Bank data show $12.7 billion in 2024, making India its fifth-largest supplier. https://wits.worldbank.org/trade/comtrade/en/country/USA/year/2024/tradeflow/Imports/partner/ALL/product/30' score=-0.7257542610168457
+REJECTED score <= -0.7
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'rejected:score': 1, 'skipped_seen': 16}
+LLM today $0.19/1.5 · total $3.89/40.0 · X est. total $26.94/450.0 · tavily today 0 · asknews total 172
