@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 24, 2.8 days left, need 5.0/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2133216830869344359
+POST A nurse is going viral after joking on TikTok that she would “contaminate the whole field” if a surgeon was rude to her. She works in sterile processing and infection control, roles critical to patient safety. https://t.co/0VvmJNKa48
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132997971843113385
+POST مقطع متداول من المكسيك : انهيار شرفة أثناء احتفال عروسة بزفافها https://t.co/yG62gNzf0G
+backend tavily searches 1 cost $0.009
+DRAFT "AI-generated, not real footage from Mexico; its creator tagged it 'Made with AI' on Instagram in Jan 2026. https://leadstories.com/hoax-alert/2026/07/fact-check-fake-video-shows-a-wedding-party-fall-to%E2%80%94the-street-when-a-balcony-collapses-its-ai.html" tags=['manipulated_media', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=2.0158121585845947
+ALT "Its creator tagged the clip 'Made with AI' on Instagram (Jan 2026); it is not real footage of a Mexico balcony collapse. https://leadstories.com/hoax-alert/2026/07/fact-check-fake-video-shows-a-wedding-party-fall-to%E2%80%94the-street-when-a-balcony-collapses-its-ai.html" score=2.152679443359375
+SUBMITTED note 2133239468027167094
+Search calls this run: {'tavily': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18, 'submitted': 1}
+LLM today $0.50/1.5 · total $4.20/40.0 · X est. total $29.89/450.0 · tavily today 8 · asknews total 172
