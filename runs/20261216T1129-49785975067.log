@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 21, 3.0 days left, need 5.6/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2132939318721184185
+POST PERFECTIONIST Vs. ACTION TAKER 💯 https://t.co/OxXLwZF0Dl
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132873565343011307
+POST Fenerbahçe'nin stadyumunda büyü bulundu. (Serdar Ali Çelikler) https://t.co/Z2peCDCgqa
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133036987904852024
+POST So you get the full allocation for a project you love, but decide to forfeit 80% of it instead of waiting 4 months.
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133026831762587937
+POST 謎ダンスがバズる「羊羊女団」は中国の大不況の象徴だ 運営元の串焼き店では、串焼きセットを頼めば追加料金なしで「羊羊女団」がダンスを踊ってくれる 単価は2200円で、850円を追加で払えばメンバーを指名して50秒ダンスを見ることができる。日本では考えられないほど安い価格だ。 彼女たちほどのスター性があれば芸能事務所などに所属していてもおかしくない。しかし、今の中国にその余裕はない。 若者の失業率は15%前後。去年の夏は18.9%まで跳ね上がった。全体の失業率が5%程度なのに、若者だけが3倍の水準で職にあぶれている。 飲食店はもっと悲惨だ。 ・外食の客単価は2023年から約24%下落 ・飲食業の景
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.30/1.5 · total $4.00/40.0 · X est. total $28.49/450.0 · tavily today 0 · asknews total 172
