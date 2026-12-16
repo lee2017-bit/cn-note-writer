@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 21, 2.9 days left, need 5.8/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 6
+--- Post 2133172213838962845
+POST I did not say Felix should not be in the Hall. Obviously this year I didn't vote for him. I also said next year I'd take a closer look at him. It's the nature of our ballot. What will change? More research. More discussion. An interview with Felix. I did that with Billy Wagner. https://t.co/rJYqjMkq
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133045687680221644
+POST ⚠️Warning: Discord's new anti-privacy terms took effect December 15 and now allows messages you post in public "Discoverable" servers to end up on the open web and in Google results. In most regions this setting is ON by default. How to Disable &amp; What all is affected 🧵 https://t.co/TenVmUvAhg ht
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133151142628430313
+POST すれ違いざまに肩がぶつかったのね 私「すみません」 輩「殺すぞ！」 私「あ、キチガイだ無視無視」スタスタと歩いていたらいきなり後ろから肩を掴まれて 輩「謝れコラっ！殺すぞ！」 大人気なくここでキレてしまった私 輩「殺すぞ！」の一点張り 相手は私よりちょっと小さい180Cmぐらいの二人組
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133131246704152875
+POST Wer Bitcoin für unknackbar hält, hat von Kryptografie ungefähr so viel verstanden wie ein Goldfisch von Geldpolitik. Heute wurde ein Paper veröffentlicht, das es gewaltig in sich hat … Ein Forscher der Tsinghua University behauptet, mithilfe von OpenAI Codex einen Algorithmus entwickelt zu haben, de
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132872313485799463
+POST @ZfZKB0MPL8aCV8c @stan_tgwct No I'm saying japs aren't Americans
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 15}
+LLM today $0.38/1.5 · total $4.08/40.0 · X est. total $29.09/450.0 · tavily today 0 · asknews total 172

@@ -1040,3 +1040,8 @@
 {"ts": "2026-12-16T13:16:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2132965146653860351", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.001}
 {"ts": "2026-12-16T13:16:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2133120097426251883", "backend": "exa", "outcome": "draft", "cost": 0.0113, "score": -0.9941920042037964, "note": "El caso G\u00fcrtel lo inici\u00f3 en noviembre de 2007 la Fiscal\u00eda Anticorrupci\u00f3n tras la denuncia del exconcejal Jos\u00e9 Luis Pe\u00f1as, no una exclusiva de El Pa\u00eds. El art\u00edculo enlazado es del 31-1-2013, sobre las cuentas de B\u00e1rcenas. https://es.wikipedia.org/wiki/Caso_G%C3%BCrtel"}
 {"ts": "2026-12-16T13:16:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2133157717405814939", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0112}
+{"ts": "2026-12-16T13:37:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133172213838962845", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.0008}
+{"ts": "2026-12-16T13:37:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133045687680221644", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0014}
+{"ts": "2026-12-16T13:37:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133151142628430313", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0008}
+{"ts": "2026-12-16T13:37:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133131246704152875", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0033}
+{"ts": "2026-12-16T13:37:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2132872313485799463", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0013}
