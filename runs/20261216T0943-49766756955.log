@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 21, 3.1 days left, need 5.5/day, remaining quota 3 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2133090957562442108
+POST 任天堂DS×Charlotte Tilburyのコラボコスメ、平成女児の夢が詰まりすぎてる🪄🫧 こんなの欲しいに決まってるじゃん...🥹 https://t.co/dP6CzYRwxB https://t.co/dBcCyi7rPW
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132998920150335922
+POST ファム・スールの偽物、早くもRobloxに複数登場。250万本ヤンデレ悪魔ゲー、デモ一般公開やめて“AI模倣”警戒してたのに…『PUKEY GODDESS SHOT TRICK』 https://t.co/kHMZz7kfPf 12月1日に改訂されたガイドラインでは「本作と同じ遊びのゲームを作る」ことを禁じています。 https://t.co/POkq5rnqJ8
+CONTEXT links=['https://www.gamespark.jp/article/2026/12/16/176185.html?utm_source=twitter&utm_m'] alt_text=0
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.26/1.5 · total $3.96/40.0 · X est. total $27.99/450.0 · tavily today 0 · asknews total 172

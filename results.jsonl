@@ -1007,3 +1007,5 @@
 {"ts": "2026-12-16T09:22:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2133084415488147609", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0033}
 {"ts": "2026-12-16T09:22:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2133037774907580903", "backend": "exa", "outcome": "draft", "cost": 0.0043, "score": -1.6488513946533203, "note": "At the Dec 14, 2026 G20 in Miami, Takaichi criticized China's subsidies and mineral export curbs with Xi present. No Trump rebuke is reported; Newsweek said she voiced what Trump won't. https://www.newsweek.com/a-us-ally-says-what-trump-wont-about-china-12826328"}
 {"ts": "2026-12-16T09:22:13+00:00", "test_mode": false, "dry_run": false, "post_id": "2132976131045568543", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0055}
+{"ts": "2026-12-16T09:43:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133090957562442108", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0021}
+{"ts": "2026-12-16T09:43:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2132998920150335922", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0044}
