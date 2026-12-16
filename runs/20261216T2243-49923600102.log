@@ -1,0 +1,38 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 26, 2.6 days left, need 4.7/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 3
+--- Post 2133207292988231971
+POST From Facebook: Lest we have forgotten or maybe never knew - There was a 1989 helicopter crash with Trumps casino execs aboard. They were returning from a boxing promotion event in NY. The execs were about to testify in a case related to #Trump. Trump backed out of the flight at the last minute stati
+backend serper searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2133142744659055076
+POST 高市首相の笑顔外交を見て見よ！ 習近平が他国の首相と談笑中でも割って入っているぞ。 https://t.co/ICp9XxmubD
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133323371790430604
+POST SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead. https://t.co/4Abi7UYB7M
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133241647634809084
+POST David Nutt invited me to take part in an experiment: psychoanalysts taking 1.2 g of MDMA (twice, about a week apart) &amp; reporting throughout the 7-hr experience ... the idea being that we have a nuanced vocabulary for describing subjective states. Had my first session yesterday!
+backend serper searches 1 cost $0.004
+DRAFT 'The study protocol specifies two oral MDMA doses of 80–120 mg, at least a week apart — not 1.2 g (1200 mg), which is about ten times the maximum protocol dose. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350728' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.35133126378059387
+ALT 'The post says 1.2 g of MDMA; the published protocol for this psychoanalytic-psychotherapist study uses 80–120 mg per dose, two doses ≥1 week apart. 1.2 g is ~10x that maximum. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350728' score=-1.307098150253296
+REWRITE 'The dose was not 1.2 g: the published PLOS ONE protocol specifies two oral MDMA doses of 80–120 mg at least a week apart, about ten times lower. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350728' score=-0.06116699427366257
+REJECTED score <= 0.0
+--- Post 2133219649114235293
+POST ME RECUSO A VER CRISTÃO FALANDO DE NÁRNIA. Meu amor, quer ler um livro? Leia a Bíblia. Quer ver um filme? Veja Os Dez Mandamentos. Se você não consegue entender que o autor de Nárnia &gt;&gt;NÃO ESCREVEU A BÍBLIA&lt;&lt; esse filme não é pra você. https://t.co/uOjZtE4LxM
+backend serper searches 1 cost $0.008
+DRAFT 'C.S. Lewis, autor de Nárnia, era cristão convertido e escreveu a série com temas cristãos; Aslan é uma figura de Cristo. Ele não escreveu a Bíblia, mas a obra é lida como ficção cristã. https://en.wikipedia.org/wiki/Religion_in_The_Chronicles_of_Narnia' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.19467593729496
+ALT 'A série Nárnia é ficção com temas cristãos centrais, escrita por C.S. Lewis, um cristão convertido. Ele de fato não escreveu a Bíblia, mas a obra dialoga diretamente com o cristianismo. https://en.wikipedia.org/wiki/Religion_in_The_Chronicles_of_Narnia' score=0.8235146999359131
+SUBMITTED note 2133332222019351032
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.73/1.5 · total $4.44/40.0 · X est. total $31.58/450.0 · tavily today 11 · asknews total 172
