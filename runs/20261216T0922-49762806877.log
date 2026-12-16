@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 21, 3.1 days left, need 5.5/day, remaining quota 3 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2132904794293674454
+POST Why does Japanese calligraphy always look so pathetic? There's no force, no form, no technique. This is basically finger painting but for Chinese characters. https://t.co/I2UgpyAOg5
+backend exa searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133084415488147609
+POST I love how so many people are texting @bbc5live to complain about changes to the Licence Fee on the grounds they don’t use the BBC. In response to a report on BBC Radio…
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132976131045568543
+POST 譲渡】コミックマーケット109 コミケリストバンド C109 譲】 1日目&2日目&3日目の午前参加証があります (1日目3枚)(2日目2枚)(3日目4枚) 【求】定価+購入時の送料＋購入時の手数料（郵送の場合+送料） 知人の方の知り合い達が行けなくなってしまった為、お譲りしたいと思っております。 16日都内 (池袋、秋葉原、新宿) 上記でお手渡し可能な方優先 郵送も対応可能です お気軽にお声掛けください
+backend exa searches 2 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133037774907580903
+POST トランプ米大統領は、G20での日本の高市早苗首相の発言に怒りを示したと報じられている。中国の習近平国家主席が同じ会場にいる中、国際会議の場を利用して中国への不要な批判を行ったと非難した。 習氏と個人的な外交関係を築いてきたトランプは、ワシントンが北京との対話を進めているこの時期に、高市氏の発言が不必要な緊張を生む恐れがあると考えている。 トランプの声明： 「率直に言って、日本の首相には非常に失望した。同じ会場に習主席がいる中で、なぜ彼を間接的に批判する必要があると思ったのか理解できない。 習近平は私の知る相手であり、私と交渉する相手であり、世界の指導者として私が尊敬する相手だ。私たちには重要な
+backend exa searches 1 cost $0.004
+DRAFT "At the Dec 14, 2026 G20 in Miami, Takaichi criticized China's subsidies and mineral export curbs with Xi present. No Trump rebuke is reported; Newsweek said she voiced what Trump won't. https://www.newsweek.com/a-us-ally-says-what-trump-wont-about-china-12826328" tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-1.6488513946533203
+ALT "Newsweek (Dec 15, 2026) reported Takaichi's G20 remarks as a rebuke of Beijing that Trump wouldn't make, describing his warm embrace of Xi. No Trump statement criticizing her is reported. https://www.newsweek.com/a-us-ally-says-what-trump-wont-about-china-12826328" score=-1.9160776138305664
+REWRITE "No Trump rebuke of Takaichi at the G20 is reported. Newsweek reported she criticized China's subsidies and mineral export curbs with Xi present, and said she voiced what Trump won't. https://www.newsweek.com/a-us-ally-says-what-trump-wont-about-china-12826328" score=-2.284792423248291
+REJECTED score <= -0.7
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.25/1.5 · total $3.95/40.0 · X est. total $27.90/450.0 · tavily today 0 · asknews total 172
