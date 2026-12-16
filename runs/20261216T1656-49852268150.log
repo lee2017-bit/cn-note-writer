@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 25, 2.8 days left, need 4.7/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2133041278484951108
+POST O Davy Jones é muito burro! https://t.co/xO42X1eInz
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133027835388514421
+POST 夕食の席で、敵対する組織「JPドラゴン」のボス・吉岡は、すっかり酔いが回った様子で、日本の「ルフィ」詐欺グループにいた30歳の山田李沙にこう言った。 「美人だ。俺の愛人になってくれ。月100万出すよ」 彼女は、彼の愛人になるために来たのではない。スパイとして送り込まれていたのだ。 その夜、彼女は吉岡と寝た。そのあと、枕元で交わした話を何度も録音し、自分のボスである渡辺優樹に渡した。 それより前、彼女は「ルフィ」グループで一番の腕利きのかけ子だった。 彼女一人で、6億円をだまし取っていた。 フィリピンの拠点では、一日に日本へ300本の詐欺電話をかけていた。 100本のうち、1人か2人騙せれば、運
+backend tavily searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2133108306344280124
+POST Jesus was a Jew Paul was a Jew Peter was a Jew Andrew was a Jew Jude was a Jew Every single disciple and apostle was a Jew. 100% of the New Testament was written by Jews. 100% of the Old Testament was written by Jews. https://t.co/7xlBx32mmm
+backend tavily searches 1 cost $0.004
+DRAFT 'The claim that 100% of the New Testament was written by Jews is disputed: Luke, credited with Luke and Acts, is widely considered a Gentile Christian, though some scholars argue he was a Hellenic Jew. https://en.wikipedia.org/wiki/Authorship_of_Luke%E2%80%93Acts' tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.18185974657535553
+ALT "Luke, credited with Luke and Acts, is widely considered a Gentile Christian by scholars, though some argue he was a Hellenic Jew; this makes the post's '100%' claim about New Testament authorship disputed. https://en.wikipedia.org/wiki/Authorship_of_Luke%E2%80%93Acts" score=-0.4511069357395172
+SUBMITTED note 2133244728443290105
+--- Post 2133222418131099879
+POST Canada vs. 🇺🇸 United States: Economic Comparison As of December 16, 2026 Unemployment rate: 🇨🇦 Canada 6.7% 🇺🇸 United States 4.0% Household debt / disposable income 🇨🇦 Canada 172.5% 🇺🇸 United States 91% Gross government debt / GDP 🇨🇦 Canada 115.6% 🇺🇸 United States 126.8% 2026 Real GDP Growth 🇨🇦 Canad
+backend tavily searches 1 cost $0.005
+DRAFT "Canada's unemployment rate was 6.4% in November 2026, per Statistics Canada data released Dec 4, 2026. The 6.7% figure is from October 2026 and was superseded before Dec 16. https://www.financecalendar.com/event/canada-labour-force-survey-december-2026" tags=['outdated_information'] date_check=model date only
+claim_opinion_score=-1.618095636367798
+ALT "The 6.7% Canadian unemployment rate cited is from October 2026. Statistics Canada's latest figure, released Dec 4, 2026, shows 6.4% for November 2026. https://www.financecalendar.com/event/canada-labour-force-survey-december-2026" score=-0.9330366849899292
+REWRITE "Canada's unemployment rate was 6.4% in November 2026, not 6.7%, Statistics Canada reported on Dec. 4, 2026. https://www.financecalendar.com/event/canada-labour-force-survey-december-2026" score=-1.1782851219177246
+REJECTED score <= 0.0
+Search calls this run: {'tavily': 3} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'rejected:score': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.51/1.5 · total $4.21/40.0 · X est. total $29.99/450.0 · tavily today 11 · asknews total 172
