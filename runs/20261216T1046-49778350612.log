@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 21, 3.1 days left, need 5.6/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2133135597921320976
+POST 🔴 BOXE | Avec une puissance de frappe peu commune dans la boxe féminine, la championne olympique algérienne Imane Khelif s’impose face à la Française Elsa Hemat, après un arrêt controversé de l’arbitre au sixième round, à Paris. https://t.co/09TYxvrlOh
+backend exa searches 1 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2132936748799754542
+POST KGM Torres ile normal şartlarda 7,5 saat süren Sakarya-Mersin yolculuğunu 12 saatte tamamlayan vatandaş, elektrikli araçla uzun yol deneyimini paylaşıyor. Yolculuk boyunca 4 kez şarj molası vermek zorunda kaldıklarını belirtiyor. Elektrikli araçların sunduğu yakıt tasarrufu bir yana, uzun yolculukla
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO EVIDENCE FOUND': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.28/1.5 · total $3.98/40.0 · X est. total $28.29/450.0 · tavily today 0 · asknews total 172

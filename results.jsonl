@@ -1013,3 +1013,5 @@
 {"ts": "2026-12-16T10:04:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2133023157711982971", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.005}
 {"ts": "2026-12-16T10:25:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2132971976897839442", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0036}
 {"ts": "2026-12-16T10:25:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2133090442782577109", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0032}
+{"ts": "2026-12-16T10:46:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2133135597921320976", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.0009}
+{"ts": "2026-12-16T10:46:12+00:00", "test_mode": false, "dry_run": false, "post_id": "2132936748799754542", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0034}
