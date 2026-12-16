@@ -1125,3 +1125,7 @@
 {"ts": "2026-12-16T21:37:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2133037911239004643", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.003}
 {"ts": "2026-12-16T21:37:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2133062632328323271", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
 {"ts": "2026-12-16T21:37:50+00:00", "test_mode": false, "dry_run": false, "post_id": "2133273205439676432", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0035}
+{"ts": "2026-12-16T22:00:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2133240176180670852", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
+{"ts": "2026-12-16T22:00:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2133025526218448998", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
+{"ts": "2026-12-16T22:00:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2133297048942440490", "backend": "serper", "outcome": "DATE GATE: time-sensitive claim, source 2026-09-25 is 82 days older than the post", "cost": 0.0159}
+{"ts": "2026-12-16T22:00:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2133246186593161353", "backend": "serper", "outcome": "error", "cost": 0.001}
