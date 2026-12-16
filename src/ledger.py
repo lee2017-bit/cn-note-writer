@@ -87,6 +87,8 @@ class Ledger:
     def add_submitted(self, test_mode: bool) -> None:
         key = f"{today()}:{'test' if test_mode else 'live'}"
         self.data["submitted"][key] = self.data["submitted"].get(key, 0) + 1
+        if not test_mode:
+            self.data.setdefault("live_times", []).append(datetime.now(timezone.utc).isoformat(timespec="seconds"))
 
     def submitted_today(self, test_mode: bool) -> int:
         return self.data["submitted"].get(f"{today()}:{'test' if test_mode else 'live'}", 0)

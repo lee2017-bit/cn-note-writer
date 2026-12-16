@@ -180,6 +180,23 @@ class Run:
 WEEK0 = datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc)  # Dec 11 AoE: scoring weeks start here
 
 
+def _live_since(ledger, start: datetime) -> int:
+    """Live notes submitted since `start`: whole UTC days after start's date from the daily counts, and
+    for start's own date only submissions at/after `start` (from recorded times; none recorded = 0)."""
+    day0 = start.strftime("%Y-%m-%d")
+    whole = sum(v for k, v in ledger.data.get("submitted", {}).items() if k.endswith(":live") and k[:10] > day0)
+    same_day = sum(1 for t in ledger.data.get("live_times", []) if t[:10] == day0 and t >= start.isoformat()[:19])
+    return whole + same_day
+
+
+def _last_live(ledger):
+    times = ledger.data.get("live_times", [])
+    if times:
+        return datetime.fromisoformat(max(times))
+    days = [k[:10] for k, v in ledger.data.get("submitted", {}).items() if k.endswith(":live") and v > 0]
+    return datetime.fromisoformat(max(days) + "T23:59:59+00:00") if days else None
+
+
 def _adaptive_threshold(ledger, remaining_quota: int, base: float) -> float:
     """When the daily quota is the limit, keep only the better-scored notes: raise the evaluate threshold
     as the remaining quota shrinks. Weekly safety: if the 35-notes/week minimum (plus a small buffer)
@@ -188,8 +205,7 @@ def _adaptive_threshold(ledger, remaining_quota: int, base: float) -> float:
     week = int((now - WEEK0).total_seconds() // (7 * 86400))
     start = WEEK0 + timedelta(days=7 * week)
     end = start + timedelta(days=7)
-    done = sum(v for k, v in ledger.data.get("submitted", {}).items()
-               if k.endswith(":live") and k[:10] >= start.strftime("%Y-%m-%d"))
+    done = _live_since(ledger, start)
     days_left = max((end - now).total_seconds() / 86400, 0.25)
     need_per_day = (int(os.getenv("WEEKLY_TARGET", "38")) - done) / days_left
     if need_per_day >= 5:
@@ -230,6 +246,10 @@ def main() -> None:
             # After admission, can_write_notes=False means today's rolling quota is used up, not
             # "not admitted": do not fall back to test notes (they spend searches for nothing).
             print(f"Quota used up (admitted earlier; can_write_notes=False): {quota}. Waiting for quota.")
+            last = _last_live(Ledger())
+            if last and (datetime.now(timezone.utc) - last).total_seconds() > 26 * 3600:
+                # The rolling 24h quota should have reopened by now: flag it (quota cut or eligibility issue).
+                sys.exit(f"ALERT: can_write_notes=False for over 26h since the last live note ({last.isoformat()})")
             return
         print(f"Admission check: can_write_notes={quota.get('can_write_notes')} -> test_mode={test_mode}")
     else:

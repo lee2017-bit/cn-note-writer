@@ -30,6 +30,8 @@ def main() -> None:
         a, b = cache.get(key), backup.get(key)
         if isinstance(a, (int, float)) and isinstance(b, (int, float)):
             merged[key] = max(a, b)
+        elif isinstance(a, list) or isinstance(b, list):
+            merged[key] = sorted(set(a or []) | set(b or []))
         elif isinstance(a, dict) and isinstance(b, dict):
             m = dict(b)
             for k, v in a.items():
