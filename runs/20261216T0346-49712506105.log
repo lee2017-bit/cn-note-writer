@@ -1,0 +1,90 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 19, 3.3 days left, need 5.7/day, remaining quota 2 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19] (of 19)
+19 fetched, 18 to research, submit budget 2
+--- Post 2132993075974988172
+POST これが元に戻せないコンセントです。取り外しはできました。しかし、元のサイズより大きくなっているようで、壁にネジを打ち込む必要があります。不思議です。元々取っただけ。ならば、戻すのはそれほど難しいことではないはずです。何度も試しました。これが成立するのは・・・。何を意味するか分かりますか？コンセントを破壊するやばいやつ。それをライブで配信させる。自分の部屋を壊す錯乱者。しかし、違う。俺はオーナーです。疑う理由があるから外した。これは母親からのラインと合わせて読むとさらに意味深になります。
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132991924508434542
+POST A businessman and his daughter in Bolivia were shot at around 12 times with 9 mm and 5.56 mm rifle rounds while arriving home. None of the bullets penetrated the Cybertruck. https://t.co/bqNlTvasyT
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132963983745601740
+POST We need to have an honest conversation about wifeguys because this is infinitely worse than inceldom https://t.co/GdfcWpSPYY
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132989239742828908
+POST Hey @Fortnite @FortniteStatus @EpicTofuChris , where is my pirate token at? I was about to activate it but then it disappeared after item shop refreshed and now I can’t use it anymore! I really wanted to get Reanimal and TMNT now I don’t think I’ll be able to, what the heck man. https://t.co/VvLv3nJ
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132952305809191203
+POST Esse tipo de situação só acontece uma vez a cada 1 milhão de anos. Existem poucas pessoas como esse motoqueiro aí. Está de parabéns. https://t.co/rgbrMDr716
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132995979330674858
+POST JUST IN: GTA 6 hype has gone down 90% from 2 Million players at peak Vs 50,000 current players
+backend exa searches 1 cost $0.004
+DRAFT 'The ~50,000 figure is Twitch viewers (48,601 across the top 100 streams), not players. GTA 6 launched Nov 19, 2026; as of Dec 16, 2026 concurrent players are estimated at 660K–2.6M, with a November peak of 2.67M. https://gamedata.live/game/grand-theft-auto-vi' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.4685146510601044
+ALT 'As of Dec 16, 2026, GTA 6 concurrent players are estimated at 660K–2.6M, with a November 2026 peak of 2.67M — not 50,000. That ~50,000 number matches Twitch viewers (48,601) across the top 100 streams. https://gamedata.live/game/grand-theft-auto-vi' score=-0.8725746870040894
+SUBMITTED note 2133045709419204668
+--- Post 2132962918819893562
+POST Asmongold reacts to INSANE leaked clips from Marvel’s now-scrapped BLADE MOVIE starring Mahershala Ali, which never made it to theaters after Marvel struggled with the storyline, repeatedly changed directors and rewrote the script. “Am I the only person that is annoyed?” https://t.co/fmwNAN8rnN
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2132932705994043438
+POST 🇮🇩 🚨 ALLEGED: SANGUIS CLAIMS 620,000 RECORDS, INCLUDING KYC DOCUMENTS, FROM INDONESIAN CRYPTO EXCHANGE PINTU One of the two further cases on the leak site of Sanguis, the newly surfaced extortion group we covered earlier today, names Pintu Fintech, the Indonesian crypto exchange Pintu (pintu[.]co[.]
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132947771560751141
+POST i know who satoshi is and i won't make you wait two weeks for it gap in his cv as bitcoin drops first bitcoin sent on his mom's birthday back at work when satoshi leaves it's @jack spent a couple years collecting all the evidence 👇 https://t.co/Ex4yQzW1x2
+backend exa searches 1 cost $0.003
+DRAFT "Satoshi Nakamoto's true identity is unknown; no evidence has established it was Jack Dorsey. The Dorsey theory is circumstantial, and Dorsey has not confirmed it. https://en.wikipedia.org/wiki/Satoshi_Nakamoto" tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.9702789783477783
+ALT "No evidence has confirmed Jack Dorsey as Bitcoin's creator. Wikipedia notes Satoshi Nakamoto's real identity remains unknown, and the case for Dorsey is built on circumstantial links he has not confirmed. https://en.wikipedia.org/wiki/Satoshi_Nakamoto" score=-1.0638697147369385
+REWRITE "No evidence has confirmed Jack Dorsey is Satoshi Nakamoto. Wikipedia says Nakamoto's real identity remains unknown and that candidates are based on circumstantial evidence. https://en.wikipedia.org/wiki/Satoshi_Nakamoto" score=-1.067789077758789
+REJECTED score <= -0.7
+--- Post 2132932020493840463
+POST Esse tremor é bem característico de uma doença ai, mas não sei se acomete as duas mãos ao mesmo tempo! O que será que ele tem gente??? 😳😳😳😳 https://t.co/YkgjpcGuaT
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132886402966946180
+POST Can you tell? https://t.co/ebK4ioZCat
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132961208588218746
+POST COLLEGE SPORTS RULE PASSES 213-211.
+backend exa searches 1 cost $0.009
+REFUSAL NO NOTE NEEDED
+--- Post 2132868522196017281
+POST 🇦🇿🇹🇷🇺🇿🇰🇿🇺🇸After the ceremony concludes, the leaders of Azerbaijan, Turkey, the US, Kazakhstan, and Uzbekistan are seen in an informal, standing conversation. 🇦🇲Meanwhile, Armenia's PM is busy filming himself for social media. https://t.co/G4SsdmYUUi
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132855562484490253
+POST some people are black https://t.co/w1XuuNMbHD
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2132928682721477033
+POST IT'S OVER Thomas Massie just released the names of Epstein's co-conspirators https://t.co/QEaJRMUwWN
+backend exa searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source 2026-09-01 is 105 days older than the post
+--- Post 2132145863153872922
+POST @Antorobert_ Ya makanya bingung, naturally expensive apaan sih? Emang harga pembalut lebih mahal daripada kopi setarbak. Dari awal itu kan cuma keinginan. Skinker, tas bermerek, salon, itu semua bukan kebutuhan. Semua bikinan. Ga natural. Ayolah, cewe sekarang kan udah bisa sekolah.
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2132936423020077543
+POST 🚨 BREAKING: ERDOGAN WAS SPEAKING, XI GOT UP AND LEFT! 🚨 🔥 "ENOUGH! I WILL NOT LISTEN ANYMORE!" 🇹🇷 Erdogan was addressing world leaders at the G20 when Xi Jinping got up to leave. The Chinese president exchanged a few words with his foreign minister, Wang Yi, before heading out. Writer: Oliver WHOLE 
+backend exa searches 1 cost $0.012
+REFUSAL NO NOTE NEEDED
+--- Post 2132754614051062101
+POST Oui, Quentin Deranque était pire qu'eux. Les pratiques criminelles des antifas devront être condamnées, comme des résistants l'ont été après la Libération pour des excès de l'épuration sauvage, mais on ne mettra jamais de signe égal avec ce qu'incarnent les néo-nazis https://t.co/EGYzuwI9yZ
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 16} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 8, 'rejected:score': 1, 'skipped_seen': 1, 'submitted': 1}
+LLM today $0.12/1.5 · total $3.82/40.0 · X est. total $26.35/450.0 · tavily today 0 · asknews total 172

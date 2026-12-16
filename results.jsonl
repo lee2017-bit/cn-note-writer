@@ -948,3 +948,21 @@
 {"ts": "2026-12-16T02:02:32+00:00", "test_mode": true, "dry_run": false, "post_id": "2132796561398628527", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
 {"ts": "2026-12-16T02:02:32+00:00", "test_mode": true, "dry_run": false, "post_id": "2132927709277831246", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0045}
 {"ts": "2026-12-16T02:02:32+00:00", "test_mode": true, "dry_run": false, "post_id": "2132901805533393173", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132993075974988172", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132991924508434542", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132963983745601740", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132989239742828908", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0031}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132995979330674858", "backend": "exa", "outcome": "draft", "cost": 0.0035, "score": -0.4685146510601044, "note": "The ~50,000 figure is Twitch viewers (48,601 across the top 100 streams), not players. GTA 6 launched Nov 19, 2026; as of Dec 16, 2026 concurrent players are estimated at 660K\u20132.6M, with a November peak of 2.67M. https://gamedata.live/game/grand-theft-auto-vi", "note_id": "2133045709419204668"}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132952305809191203", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0003}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132962918819893562", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0031}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132947771560751141", "backend": "exa", "outcome": "draft", "cost": 0.003, "score": -1.0638697147369385, "note": "No evidence has confirmed Jack Dorsey as Bitcoin's creator. Wikipedia notes Satoshi Nakamoto's real identity remains unknown, and the case for Dorsey is built on circumstantial links he has not confirmed. https://en.wikipedia.org/wiki/Satoshi_Nakamoto"}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132932705994043438", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0033}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132932020493840463", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132886402966946180", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0003}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132961208588218746", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0085}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132868522196017281", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132855562484490253", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0004}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132928682721477033", "backend": "exa", "outcome": "DATE GATE: time-sensitive claim, source 2026-09-01 is 105 days older than the post", "cost": 0.0033}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132145863153872922", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132936423020077543", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0119}
+{"ts": "2026-12-16T03:46:16+00:00", "test_mode": false, "dry_run": false, "post_id": "2132754614051062101", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0045}
