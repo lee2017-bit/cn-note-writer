@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 21, 2.9 days left, need 5.9/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 6
+--- Post 2133185456401490078
+POST 🚨EXCL.Leicester City recovering compensation from Chelsea for the latter’s breach of FA and Premier League rules. Liverpool and Tottenham will too. This concerns the period under Roman Abramovich’s ownership. For now, there is no information regarding the amount of compensation. https://t.co/7JEbYhO
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133206407251997127
+POST 🚨 ¡NUBES 🌧️ ARTIFICIALES QUE CREAN TORMENTAS ⛈️, CONTAMINAN A LAS PERSONAS 😷 Y VACUNAS 💉 INCUBADAS CON ABORTOS HUMANOS👶🏻! ‼️ “NUBES ARTIFICIALES QUÍMICAS y ALTERAN el CLIMA y CONTAMINAN A LAS PERSONAS. Esto está FUERTÍSIMO en Argentina 🇦🇷, Brasil 🇧🇷 y Paraguay 🇵🇾” 📹 @Megatv_py
+backend exa searches 2 cost $0.004
+DRAFT 'La siembra de nubes no crea nubes artificiales ni tormentas: es una técnica de modificación del clima que dispersa yoduro de plata o hielo seco en nubes existentes para intentar aumentar la lluvia o nieve. https://es.wikipedia.org/wiki/Siembra_de_nubes' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=2.2642862796783447
+ALT 'Según Wikipedia, la siembra de nubes usa yoduro de plata o hielo seco para intentar aumentar la precipitación de nubes ya formadas; no genera nubes artificiales ni tormentas. https://es.wikipedia.org/wiki/Siembra_de_nubes' score=2.0189850330352783
+SUBMITTED note 2133217459104854128
+--- Post 2133197961865597133
+POST 🚨‼️🇫🇷 URGENT - Selon Challenges, David Lisnard réfléchirait à nommer François Baroin comme Premier ministre s’il est élu Président de la République. (Direct) https://t.co/QeVEULfOjj
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133160207215964323
+POST 👀🚨 ¡EN BUCARAMANGA YA VENDEN LA CAMISA CON DOS ESTRELLAS! 😁🔥 En redes se ha viralizado curioso diseño de camiseta del 'leopardo' 🟢🟡 con las dos estrellas y el mensaje de campeón en este 2026 👏🏻👏🏻 #GolCaracol #Bucaramanga #FutbolColombiano #SantaFe https://t.co/71FZmOgoHP
+backend exa searches 2 cost $0.011
+DRAFT 'Bucaramanga solo ha ganado un título de Primera A (Apertura 2024); según Wikipedia, al 26 de noviembre de 2026 no registraba un segundo campeonato, así que la camiseta de dos estrellas no refleja un título oficial. https://en.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=0.06240785866975784
+ALT 'La camiseta con dos estrellas no corresponde a un segundo título oficial: el Atlético Bucaramanga ha ganado una sola vez la Primera A (Apertura 2024), según Wikipedia al 26 de noviembre de 2026. https://en.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga' score=-0.4967157542705536
+SUBMITTED note 2133217702416367898
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16, 'submitted': 2}
+LLM today $0.43/1.5 · total $4.13/40.0 · X est. total $29.49/450.0 · tavily today 0 · asknews total 172
