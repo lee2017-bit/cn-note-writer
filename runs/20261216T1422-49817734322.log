@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 21, 2.9 days left, need 5.9/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2133070810370003352
+POST 🚨 BREAKING: Trump says he expects $NVDA to reach an $8 TRILLION valuation soon… If so, expect a big announcement for NVIDIA in the near future. Feels like something is brewing. 👀 https://t.co/EpBFi4WZkT
+backend exa searches 1 cost $0.009
+DRAFT 'Trump said "$5 trillion," not $8T. On Dec 15, 2026: "let him go back to making his chips and create another $5 trillion in value." https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html' tags=['factual_error'] date_check=search date
+claim_opinion_score=0.2200179249048233
+ALT 'The $8T figure isn\'t Trump\'s. On Dec 15, 2026 he said: "let him go back to making his chips and create another $5 trillion in value." https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html' score=0.3216741383075714
+SUBMIT 403 AI-note limit (post age 8.9h)
+--- Post 2132964231113039886
+POST Gotye is Australian. He doesn't owe reparations to Doechii. He owes reparations to the Aboriginal woman who didn't pay to license his song. https://t.co/YuP5gEHPio
+backend exa searches 1 cost $0.010
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 18, 'submit_403_ai_note_limit': 1}
+LLM today $0.40/1.5 · total $4.10/40.0 · X est. total $29.29/450.0 · tavily today 0 · asknews total 172
