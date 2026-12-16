@@ -1,0 +1,17 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 10
+--- Post 2132879899757019179
+POST It’s official—DOGE was a complete failure and was never truly about rooting out waste, fraud, and abuse. Elon Musk’s lawless cuts to key federal functions ended up costing much more than they saved. He and his DOGE minions were the only ones who benefited. Now it’s time that we demand accountability
+backend exa searches 1 cost $0.019
+DRAFT "GAO's Aug. 6, 2026 report found DOGE's savings claims unreliable—96% of grant savings unverifiable and 108 of 264 leases already ending—but did not conclude the cuts cost more than they saved. https://www.cnn.com/2026/08/06/politics/doge-savings-gao-report-elon-musk" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-3.289372444152832
+ALT "The post claims DOGE's cuts cost more than they saved. The Aug. 6, 2026 GAO report found savings claims unreliable—96% of grant savings unverifiable—but did not quantify net costs. https://www.cnn.com/2026/08/06/politics/doge-savings-gao-report-elon-musk" score=-3.7100625038146977
+REWRITE "GAO did not conclude DOGE's cuts cost more than they saved; its Aug. 6, 2026 report found 96% of grant savings unverifiable and 108 of 264 leases already ending. https://www.cnn.com/2026/08/06/politics/doge-savings-gao-report-elon-musk" score=-3.311879873275757
+REJECTED score <= -1.5
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'rejected:score': 1, 'skipped_seen': 19}
+LLM today $0.02/1.5 · total $3.72/40.0 · X est. total $25.75/450.0 · tavily today 0 · asknews total 172

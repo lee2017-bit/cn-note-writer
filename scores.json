@@ -13,7 +13,23 @@
     "scoring_status": {
       "has_access": false
     },
-    "status": ""
+    "status": "",
+    "test_result": {
+      "evaluation_outcome": [
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "HarassmentAbuse"
+        },
+        {
+          "evaluator_score_bucket": "High",
+          "evaluator_type": "UrlValidity"
+        },
+        {
+          "evaluator_score_bucket": "Medium",
+          "evaluator_type": "ClaimOpinion"
+        }
+      ]
+    }
   },
   {
     "id": "2132980313332568368",
