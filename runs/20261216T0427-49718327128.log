@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 20, 3.3 days left, need 5.4/day, remaining quota 2 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133010388690341921
+POST O que me dá raiva é a galera cristã tá associando tudo de Nárnia a religião, e não entende que as crônicas de Nárnia não é sobre religião e sim sobre a criação, sobre espiritualidade, para longe da religião cristã. https://t.co/q3IJNn2i30
+backend exa searches 1 cost $0.003
+DRAFT "Lewis said Aslan represents Christ: 'The whole Narnian story is about Christ' (1961 letter). He called the books Christian, not spirituality apart from religion. https://tollelege.net/2023/08/01/the-whole-narnian-story-is-about-christ-by-c-s-lewis/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.29177847504615784
+ALT "The Chronicles of Narnia are Christian in meaning, per their author: Lewis wrote that 'the whole Narnian story is about Christ' and that Aslan is Christ in lion form. https://tollelege.net/2023/08/01/the-whole-narnian-story-is-about-christ-by-c-s-lewis/" score=-0.9239213466644288
+SUBMIT 403 AI-note limit (post age 3.0h)
+--- Post 2132827870800056560
+POST The brother of Brian Thompson, the UnitedHealthcare CEO who was murdered by Luigi Mangione, is furious people celebrated his death. In a statement submitted to the court Mark Thompson writes, “People celebrated this heinous crime, portraying my brother as the bad guy in the story of his own death. T
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 18, 'submit_403_ai_note_limit': 1}
+LLM today $0.14/1.5 · total $3.84/40.0 · X est. total $26.55/450.0 · tavily today 0 · asknews total 172
