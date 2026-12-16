@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 27, 2.5 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133318751777182113
+POST JUST IN - Google Search now requires users to sign in to their Google accounts to view results beyond page 3 of the search results. https://t.co/HxvKoKeqG9
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133084709806625273
+POST 自衛隊員リンチ死亡事件を主宰した「35歳の元自衛官」、掘れば掘るほど“指導者”なんかじゃなかった。 今日報じられた主宰者A氏（35）の素顔 ・兵庫県尼崎市で母と暮らし、ミリタリーショップを営むA氏。近隣住民によると身長170cmほどで小太り、肩から両腕にかけてタトゥーが入っていたという ・そもそも自衛隊にいたのはわずか1〜2年程度の「陸士」レベルで、かつては高級車を販売していた時期もあった。陸自特殊部隊の創設者・荒谷卓氏の道場に出入りしていたが、訓練中に自店の商品を他の受講生に売りつけ注意されていた ・さらに2016年の熊本地震でボランティアに行った際、「火事場泥棒を見たらやってやる」と刃渡り
+backend serper searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2133247528422510993
+POST Feminists keep telling you that there are no differences between men and women. But biology never lies: men hold the monopoly on strength. https://t.co/mbip25YvaK
+backend serper searches 1 cost $0.003
+DRAFT "Feminists advocate equal rights, not that men and women are biologically identical. Formal-equality feminists hold that biological differences shouldn't affect legal, social or economic treatment. https://www.thegazelle.org/issue/109/feminist-equality" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-3.9604685306549072
+ALT "Biological differences between the sexes don't mean feminists claim there are none: formal-equality feminists argue such differences shouldn't affect legal, social or economic treatment, and advocate equal rights. https://www.thegazelle.org/issue/109/feminist-equality" score=-5.083617210388184
+REWRITE "Feminists advocate equal rights, not that men and women are biologically identical; The Gazelle reported formal-equality feminists hold biological differences shouldn't affect legal, social or economic treatment. https://www.thegazelle.org/issue/109/feminist-equality" score=-3.7314376831054688
+REJECTED score <= 0.0
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.75/1.5 · total $4.45/40.0 · X est. total $31.78/450.0 · tavily today 11 · asknews total 172
