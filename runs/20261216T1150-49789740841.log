@@ -1,0 +1,28 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 1 live notes 21, 3.0 days left, need 5.7/day, remaining quota 5 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 5
+--- Post 2133035106713629137
+POST 辺野古転覆事故 要因は「予測困難な波」 琉大名誉教授が推論 沖縄 https://t.co/uxitZC9wTN
+CONTEXT links=['https://ryukyushimpo.jp/national/entry-5639837.html'] alt_text=0
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2133110073853358379
+POST Listen to what apostle Johnson suleman said about pastor bolaji idowu at this preaching yesterday.😳 Johnson suleman mouth nor good at all.😭😭 https://t.co/VQbt0hB73z
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133085620553527642
+POST Brazilian President Lula on Russia-Ukraine War: The other day, I was saying that if everything Putin says is true, that these people speak Russian, have Russian culture and are not Ukrainian, then there is no need for war. Conduct a survey. Hire someone to conduct a survey: Do you want to be Russian
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132681497622753676
+POST ちなみに自分で描いたイラストだからねそれをアイコンにしてだけなんで https://t.co/RvJ8r9Hq7D
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.31/1.5 · total $4.01/40.0 · X est. total $28.59/450.0 · tavily today 0 · asknews total 172
