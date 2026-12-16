@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 20, 3.3 days left, need 5.5/day, remaining quota 2 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 6 to research, submit budget 2
+--- Post 2133010874931769643
+POST Avengers Doomsday End Credits scene https://t.co/TT2WR2phXC
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133029729410130070
+POST That was one of the most heartbreaking things I've ever read; it brought me to tears. Everyone should be supportive of Tamara and critical of the crew. https://t.co/VpfDXs91k3
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133013899159150674
+POST パンチくんの死を、うやむやにするな。 ここまで大事になっているのに、 なぜ園長と担当獣医師は自分の口で説明しないのか。 パンチくんが生まれた年に着任した 動物に無知な事務職上がりで 使命感に駆られて矢面に立ちたいだけの おっさんの説明なんか、誰も聞きたくない。 園長と担当獣医師が、自分の口で説明すべき。 あと、再三異変を知らせる声があったのは事実で それでも手遅れ状態になるまでパンチを放置してたわけだから 「何度も異変を知らせていただいたのに、 対応が遅れました。申し訳ありませんでした」 と、園として謝るべきじゃないの、まず。
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132874886804623622
+POST “ai pq lgbt não pode ir pra igreja” essa sou eu, lésbica servindo ao altar, e na capinha tá a foto minha e da minha namorada 🫰🏻🫰🏻🫰🏻💕💕 https://t.co/rKsf1dNXdo
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133001112206946400
+POST Horários do Lollapalooza 2027 com 99% de precisão Você viu aqui primeiro 🩷 https://t.co/EaiYBWTMPs
+backend exa searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133041062398829022
+POST 𝗧𝗥𝗘𝗡𝗗𝗜𝗡𝗚: Two people benched their lineups in fantasy to force a tie to secure their playoff spots while also eliminating another team from making the playoffs. Thoughts? 🤔 https://t.co/uEJ5UQJN5z
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0206)
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NOT ENOUGH EVIDENCE': 5, 'skipped_seen': 14}
+LLM today $0.16/1.5 · total $3.86/40.0 · X est. total $26.75/450.0 · tavily today 0 · asknews total 172
