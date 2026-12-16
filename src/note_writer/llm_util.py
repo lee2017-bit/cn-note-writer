@@ -43,7 +43,12 @@ def _chat_json_once(system: str, user: str, max_tokens: int):
     }
     headers = {"Authorization": f"Bearer {os.getenv('NEBIUS_API_KEY', '')}", "Content-Type": "application/json"}
     for attempt in range(3):
-        r = requests.post(f"{BASE_URL}/chat/completions", headers=headers, json=payload, timeout=180)
+        try:
+            r = requests.post(f"{BASE_URL}/chat/completions", headers=headers, json=payload, timeout=180)
+        except requests.Timeout:
+            if attempt < 1:
+                continue  # one retry on a read timeout
+            raise Exception("LLM timeout (180s, retried once)")
         if r.status_code in (429, 500, 502, 503, 504, 529) and attempt < 2:
             time.sleep(10 * (attempt + 1))
             continue

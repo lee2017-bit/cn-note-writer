@@ -12,7 +12,7 @@ import subprocess
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Dict, List
 
 import dotenv
@@ -177,6 +177,34 @@ class Run:
             print("\n".join(log), flush=True)
 
 
+WEEK0 = datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc)  # Dec 11 AoE: scoring weeks start here
+
+
+def _adaptive_threshold(ledger, remaining_quota: int, base: float) -> float:
+    """When the daily quota is the limit, keep only the better-scored notes: raise the evaluate threshold
+    as the remaining quota shrinks. Weekly safety: if the 35-notes/week minimum (plus a small buffer)
+    needs 5+ notes per remaining day, stay at the base threshold."""
+    now = datetime.now(timezone.utc)
+    week = int((now - WEEK0).total_seconds() // (7 * 86400))
+    start = WEEK0 + timedelta(days=7 * week)
+    end = start + timedelta(days=7)
+    done = sum(v for k, v in ledger.data.get("submitted", {}).items()
+               if k.endswith(":live") and k[:10] >= start.strftime("%Y-%m-%d"))
+    days_left = max((end - now).total_seconds() / 86400, 0.25)
+    need_per_day = (int(os.getenv("WEEKLY_TARGET", "38")) - done) / days_left
+    if need_per_day >= 5:
+        thr = base
+    elif remaining_quota >= 7:
+        thr = base
+    elif remaining_quota >= 4:
+        thr = max(base, float(os.getenv("THRESHOLD_MID", "-0.4")))
+    else:
+        thr = max(base, float(os.getenv("THRESHOLD_HIGH", "0.0")))
+    print(f"Adaptive threshold: week {week + 1} live notes {done}, {days_left:.1f} days left, "
+          f"need {need_per_day:.1f}/day, remaining quota {remaining_quota} -> score > {thr}")
+    return thr
+
+
 def main() -> None:
     dotenv.load_dotenv()
     p = argparse.ArgumentParser(description="Run the note writer once.")
@@ -197,6 +225,12 @@ def main() -> None:
     if mode == "auto":
         quota = get_quota() or {}
         test_mode = not bool(quota.get("can_write_notes"))
+        admitted_before = any(k.endswith(":live") and v > 0 for k, v in Ledger().data.get("submitted", {}).items())
+        if test_mode and admitted_before:
+            # After admission, can_write_notes=False means today's rolling quota is used up, not
+            # "not admitted": do not fall back to test notes (they spend searches for nothing).
+            print(f"Quota used up (admitted earlier; can_write_notes=False): {quota}. Waiting for quota.")
+            return
         print(f"Admission check: can_write_notes={quota.get('can_write_notes')} -> test_mode={test_mode}")
     else:
         test_mode = mode != "false"
@@ -230,6 +264,8 @@ def main() -> None:
         left = min(left, int(os.getenv("LIVE_MAX_PER_DAY", 65)) - run.ledger.submitted_today(False))
         print(f"Quota: {quota}")
     run.submit_budget = max(0, min(run.submit_budget, left))
+    if not test_mode and os.getenv("ADAPTIVE_THRESHOLD", "1") == "1":
+        run.min_score = _adaptive_threshold(run.ledger, left, run.min_score)
     if run.submit_budget == 0:
         print(f"No submissions left today (test_mode={test_mode}). {run.ledger.summary()}")
         run.ledger.save()
