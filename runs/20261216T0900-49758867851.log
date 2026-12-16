@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 20, 3.1 days left, need 5.8/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 4
+--- Post 2132987522946916410
+POST When fans do MUCH better that an entire studio... https://t.co/bfMv7OvRpr
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133101359738077546
+POST 🚨ANDY BURNHAM GIVES WORST REASON EVER TO JUSTIFY BBC TAX "It would be unfair to ask people using the BBC to pay more so we have to ask people who don't use the BBC to pay instead" WHAT!? https://t.co/eTbMmPGEz0
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133047472960287116
+POST It’s game over for casinos, Astra 6.3 is an AGI. https://t.co/cJExuOeQrL
+backend exa searches 1 cost $0.009
+DRAFT "OpenAI's Dec 11, 2026 release describes GPT-6.3 Astra as a frontier model with benchmark scores, not an AGI. The only AGI mention is Greg Brockman saying GPT-6 'could eventually be seen as' AGI. https://openai.com/index/introducing-gpt-6-3-astra/" tags=['disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=0.0011747553944587708
+ALT "GPT-6.3 Astra is OpenAI's frontier model for coding, design and professional work, per its Dec 11, 2026 release; no AGI designation is given. Brockman said only that GPT-6 'could eventually be seen as' AGI. https://openai.com/index/introducing-gpt-6-3-astra/" score=-1.0511510372161863
+SUBMITTED note 2133125143518228895
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.23/1.5 · total $3.93/40.0 · X est. total $27.80/450.0 · tavily today 0 · asknews total 172
