@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 23, 2.8 days left, need 5.3/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2133215763255132402
+POST Labour is on the side of working people. https://t.co/Har5Aoqqpp
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133149497370837411
+POST 🚨 Tried to pay my TV licence this morning. My bank stopped me. https://t.co/oekjDrjuwQ
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133000299971506503
+POST 九州外の人は知らないかもなんすが 宮崎県って九州の中で唯一 新幹線が通ってないんすよ なので宮崎県民はこの話題になると 新幹線をくれって毎回言うんだけど、 心の中で(場所が無いし無理よな…) ってなるまでがセットなんすわ😭 自然とか観光地はあるけど 交通が都会の人は耐えられないと思う https://t.co/1dmVVv4Wch
+backend tavily searches 2 cost $0.006
+DRAFT '新幹線が通っていない九州の県は宮崎県だけではなく大分県もです。福岡市から大分市附近・宮崎市附近を経て鹿児島市に至る東九州新幹線は1973年決定の基本計画路線のままで、着工していません。 https://ja.wikipedia.org/wiki/東九州新幹線' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.8646845817565918
+ALT '東九州新幹線（福岡市―大分市附近―宮崎市附近―鹿児島市）は1973年に基本計画路線に定められたまま着工しておらず、九州で新幹線が通っていないのは大分県と宮崎県の2県です。 https://ja.wikipedia.org/wiki/東九州新幹線' score=-0.5482397079467773
+SUBMITTED note 2133228222351385002
+--- Post 2133112494176563285
+POST Ningún Gobierno ha dejado unas cuentas y un sistema de pensiones tan sólido y saneado. ➡️ Déficit de la Seguridad Social: 1,4% del PIB en 2018; por debajo del 0,3% en 2026. Y un fondo de reserva que pasa de casi vacío a cerca de 20.000 millones. 📰 Mi tribuna en @LaVanguardia https://t.co/Mk4pwiV12X
+backend tavily searches 2 cost $0.023
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'tavily': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.47/1.5 · total $4.17/40.0 · X est. total $29.69/450.0 · tavily today 4 · asknews total 172
