@@ -999,3 +999,4 @@
 {"ts": "2026-12-16T08:18:35+00:00", "test_mode": false, "dry_run": false, "post_id": "2133086297359306914", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0022}
 {"ts": "2026-12-16T08:18:35+00:00", "test_mode": false, "dry_run": false, "post_id": "2133024903116865899", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0079}
 {"ts": "2026-12-16T08:18:35+00:00", "test_mode": false, "dry_run": false, "post_id": "2133026444678996026", "backend": "exa", "outcome": "error", "cost": 0.0}
+{"ts": "2026-12-16T08:39:10+00:00", "test_mode": false, "dry_run": false, "post_id": "2132978744222732572", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}

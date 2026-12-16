@@ -1,0 +1,15 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 20, 3.1 days left, need 5.7/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 19)
+19 fetched, 1 to research, submit budget 4
+--- Post 2132978744222732572
+POST thighs bigger than her head https://t.co/m5NsoYZ0WI
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.22/1.5 · total $3.92/40.0 · X est. total $27.71/450.0 · tavily today 0 · asknews total 172
