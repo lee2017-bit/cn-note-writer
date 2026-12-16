@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 21, 2.9 days left, need 5.8/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 6
+--- Post 2133104393637773465
+POST 維新の吉村さん、陸自隊員の件での「格闘技」云々で小泉進次郎を責める朝日記者に対して、ド正論で切り返す 「正しい事実関係が大臣に伝わらなければ、大臣単独の判断で（格闘技は嘘と）"察知せよ"は難しいのでは」 「"小泉大臣個人の問題だ"と言うのは僕は違うと思います。小泉大臣以外の大臣でも防げなかったと思う」 「"格闘技のイベントで亡くなった"とある意味ねじ曲げられて情報が上がってきているので、そのねじ曲げられたのはどこで起きて、なぜそうなっているのかをちゃんと分析しないといけない」 「だから小泉大臣個人の事ではなく、上がってくる情報のあり方が間違えている。シビリアンコントロールっていうのはきちっと根
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133172887284846830
+POST The U.S. Senate has been put ON NOTICE over COVID-19 “vaccine” DNA fragments found directly inside HUMAN TUMORS. “We found it directly in the heart tumor that killed this young man. We found it in a bladder cancer in a young woman.” “So it's at the SCENE OF THE CRIME.” https://t.co/KZYbA0T0Ov
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132965146653860351
+POST Seis semanas viviendo con mi pareja después de años viviendo sola. Las cosas de las que nadie me advirtió: * Cuando vivía sola, cenar era abrir la nevera y decidir. Ahora a las siete alguien me pregunta «¿qué cenamos?». Digo «lo que sea». Él dice «a mí me da igual». A las nueve seguimos teniendo exa
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133157717405814939
+POST 躍動の会、党大会の故人写真動画が物議 文書問題で死亡、元県民局長と元県議 斎藤知事も出席【一問一答あり】 https://t.co/pMbaWKThEG 地域政党「躍動の会」が１３日の集会で上映した動画が、ＳＮＳを中心に物議を醸している。
+CONTEXT links=['https://www.kobe-np.co.jp/news/society/202612/0021143131.shtml'] alt_text=0
+backend exa searches 2 cost $0.011
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133120097426251883
+POST No es verdad. La exclusiva que dio origen a toda la investigación de la Gürtel que acabó creando la Kitchen se inició con El País y los compañeros de ese medio la han continuado a lo largo de los años. Aquí la prueba: https://t.co/thzvnYv6fX https://t.co/jgqkSXkjyg
+CONTEXT links=['https://elpais.com/politica/2013/01/30/actualidad/1359583204_085918.html'] alt_text=0
+backend exa searches 2 cost $0.011
+DRAFT 'El caso Gürtel lo inició en noviembre de 2007 la Fiscalía Anticorrupción tras la denuncia del exconcejal José Luis Peñas, no una exclusiva de El País. El artículo enlazado es del 31-1-2013, sobre las cuentas de Bárcenas. https://es.wikipedia.org/wiki/Caso_G%C3%BCrtel' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.9941920042037964
+ALT 'La investigación del caso Gürtel arrancó en noviembre de 2007 con la denuncia de José Luis Peñas ante la Fiscalía Anticorrupción; la exclusiva de El País enlazada es del 31-1-2013, sobre las cuentas de Bárcenas. https://es.wikipedia.org/wiki/Caso_G%C3%BCrtel' score=-1.0808252096176147
+REWRITE 'La investigación del caso Gürtel no nació de una exclusiva de El País: se abrió en 2007 por la denuncia de José Luis Peñas, según la Fiscalía Anticorrupción. El artículo enlazado es de 2013 sobre las cuentas de Bárcenas. https://es.wikipedia.org/wiki/Caso_G%C3%BCrtel' score=-1.192390203475952
+REJECTED score <= -0.7
+Search calls this run: {'exa': 9} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.37/1.5 · total $4.07/40.0 · X est. total $28.99/450.0 · tavily today 0 · asknews total 172
