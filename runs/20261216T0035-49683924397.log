@@ -1,0 +1,29 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 10
+--- Post 2132872387330977863
+POST Reports are right! We’ve made a targeted change to disrupt 2-boxing and the use of “anchor” accounts, which can give players an unfair advantage. https://t.co/rhFJsk4yBR
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132978548554031220
+POST In 1900, white people were 38% worldwide. Today, we are 10%. Nobody talks about it. White people also have the right to exist.
+backend exa searches 0 cost $0.000
+ERROR HTTPSConnectionPool(host='api.tokenfactory.nebius.com', port=443): Read timed out. (read timeout=180)
+--- Post 2132904731060183080
+POST 🚨🚨 The next Bond Girl is reportedly a hugely successful singer, and she is set to both star in and sing the movie's theme song.
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132887774332150241
+POST The Trump administration should sign an executive order requiring all animals to be stunned and unconscious before they are slaughtered for meat consumption in America. This will effectively ban Halal slaughter in America since Muslims don’t stun the animal before they torture it. @POTUS @SecRollins
+backend exa searches 1 cost $0.004
+DRAFT "Halal rules do not universally ban stunning: low-voltage head-only stunning is permitted if the animal isn't killed first, though generally disliked. A stunning mandate would not necessarily ban Halal. https://halalcertification.ie/islamic-method-of-slaughtering/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.970332145690918
+ALT "Halal standards permit low-voltage head-only stunning if the animal isn't killed first, though it is generally disliked. The claim that Muslims don't stun and a mandate would ban Halal is not supported. https://halalcertification.ie/islamic-method-of-slaughtering/" score=-5.256928443908691
+REWRITE 'Halal Certification Ireland states that stunning is permitted in Halal slaughter if the animal is not killed before the throat is cut, so a stunning requirement would not necessarily ban Halal. https://halalcertification.ie/islamic-method-of-slaughtering/' score=-1.6135056018829346
+REJECTED score <= -1.5
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 16}
+LLM today $0.04/1.5 · total $3.74/40.0 · X est. total $25.85/450.0 · tavily today 0 · asknews total 172
