@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 27, 2.5 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2133031964299125133
+POST claude opus 5.5 speed painting ai art is real art. https://t.co/n121Ofx1hV
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133260871480819860
+POST For the next 24 hours, we kindly ask that you refrain from buying our games on Steam. For reasons.
+backend serper searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133254733162770712
+POST Ronaldo scores a clear offside goal and then goes on to threaten the referee into allowing it WHAT A CORRUPT LEAGUE THE SAUDI PRO LEAGUE IS 😭 https://t.co/fq8CWMu6Rf
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133314819964981446
+POST 🚨URGENTE! Flávio Bolsonaro acaba de chegar em São Paulo! https://t.co/LgOhggad8V
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.76/1.5 · total $4.46/40.0 · X est. total $31.88/450.0 · tavily today 11 · asknews total 172
