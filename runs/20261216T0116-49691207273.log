@@ -1,0 +1,21 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 10
+--- Post 2132911678471958791
+POST For years under my predecessor, thousands of Virginia families paid more on their utility bills than they should have. My Administration is making this right. More than 4,100 Virginia households who overpaid hundreds — sometimes even thousands — of dollars are getting refunds in the mail. We are mak
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2132714401262121306
+POST ALLEGED TEXT MESSAGES BETWEEN ETHAN KLEIN AND TAMARA LEAKED! This is getting too crazy now 👀 Read this! 👀🍿 Check out rmandorutherfordz on TikTok https://t.co/Ah1CNJSECx
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132759389518073970
+POST ohh Gaza we will never forget we will never stop sharing https://t.co/BUJrrVf3hh
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO EVIDENCE FOUND': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.05/1.5 · total $3.75/40.0 · X est. total $26.05/450.0 · tavily today 0 · asknews total 172
