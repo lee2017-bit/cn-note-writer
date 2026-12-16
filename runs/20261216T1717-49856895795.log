@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 26, 2.8 days left, need 4.3/day, remaining quota 1 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 1
+--- Post 2133211033686937887
+POST なんでそういう解釈になるんですかね…(笑) 「禁止にしたい」「こういう二次創作はやめてほしい」と思っている原作者さんが、何にもとらわれずその意思を発信できる方が健全だと思うんですけど… https://t.co/F2rHK7kpqF
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133220978712830460
+POST I tried to follow up on my late mum's pension but I was told, when the wife dies the husband can't benefit unless it's the opposite. I was surprised! Wakasema sijui if the last born is above 25( can't remember) there is nothing you can do to claim it. I asked them, what if the husband is a PWD(perso
+backend serper searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133179075623592266
+POST This is actually the darkest theory in the MCU and it makes way too much sense. Strange didn’t look at 14 million timelines to find the one where they beat Thanos, he looked for the one where they beat Thanos AND got rid of Tony. Because think about it, Tony built Ultron in a cave with scraps, he cr
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133226028952903711
+POST SPOILER ALERT!!! Terus kenapa mereka balikin Iron Man lagi? Ini mencederai ending iconic dari Endgame ga si? 😭 Gw ga ngerti lore apa di balik keputusan mengembalikan karakter iron man di ending doomsday dari kacamata komik Anyone berkenan menjelaskan teorinya? Hahaha
+backend serper searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133052411187245122
+POST 同志社終わったな。よりによって一番怒らせてはいけない人を怒らせてしまった https://t.co/TwGVvOtr3I https://t.co/fVdhdAAwv8
+backend serper searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 15}
+LLM today $0.53/1.5 · total $4.23/40.0 · X est. total $30.09/450.0 · tavily today 11 · asknews total 172
