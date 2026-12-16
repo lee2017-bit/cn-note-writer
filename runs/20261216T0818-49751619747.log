@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 20, 3.2 days left, need 5.7/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 4
+--- Post 2133086297359306914
+POST BREAKING: Prime Minister Andy Burnham has told Sky's @BethRigby that every household in the UK will pay £150 towards the BBC. Watch the full interview: https://t.co/wDS93HuWU7 https://t.co/MixpfhOhSZ
+CONTEXT links=['https://news.sky.com/story/politics-latest-burnham-ai-warning-social-care-casey-'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133024903116865899
+POST neuralink just became useless lol https://t.co/UWKTOXt02k
+backend exa searches 1 cost $0.008
+REFUSAL NO NOTE NEEDED
+--- Post 2133026444678996026
+POST 別れて3日後の元彼と、1泊8万円の温泉旅館に泊まってきた。 理由は単純。 キャンセル料が100％だったから。 付き合って5年の記念日に行く予定で、3ヶ月前から予約していた箱根の露天風呂付き客室。 別れ話が終わった後、2人でキャンセル規定を確認して、10分くらい黙った。 「……友達として行く？」 「……行くか」 ということで人生初の元彼との旅行。 新宿駅で待ち合わせ。 いつもなら自然に繋いでいた手を、今日はお互いポケットに入れて歩いた。 ロマンスカーの中では、お互いイヤホンをして別々の動画を見た。 旅館に着いて、客室の露天風呂も別々に入った。 なんかめちゃくちゃ気まずい。 でも夕食でお酒が入ると
+backend exa searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0079)
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 16}
+LLM today $0.22/1.5 · total $3.92/40.0 · X est. total $27.61/450.0 · tavily today 0 · asknews total 172
