@@ -1,0 +1,28 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 26, 2.7 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2133245776939581451
+POST POLITICO POLL: A majority of Americans say the U.S. is ready to elect a female president
+backend serper searches 1 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133181859861336426
+POST In view of direct involvement of the Netherlands in hostile activities against Russia (including operations of NL military), Moscow reserves the right to take any measures it deems necessary. Read attentively: https://t.co/2GhgIm5uZ0 https://t.co/98pxd4ACjn
+CONTEXT links=['https://t.me/embrusnet/3128'] alt_text=0
+backend serper searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133228723574829370
+POST I’ve just looked at the regulations and found the answer. So currently, if we wanted to get a TV licence at home, we’d pay £180 total, split between us. Now, all of us will have to pay £150 each. That’s absolutely insane. I’ve never felt like rebelling against a tax more! https://t.co/UcoQxqvylu htt
+backend serper searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+--- Post 2133202520394830058
+POST キングが今週の騎乗依頼をドタキャンして緊急帰国したらしくて、やむを得ない事情が理由かと思いきや、シンプルに勝てないからというふざけた理由で帰国したの草 もうレーンが通年免許を取る気満々だし、別に来なくてもいいよ
+backend serper searches 2 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16}
+LLM today $0.55/1.5 · total $4.25/40.0 · X est. total $30.29/450.0 · tavily today 11 · asknews total 172
