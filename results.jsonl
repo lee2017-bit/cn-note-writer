@@ -1081,3 +1081,5 @@
 {"ts": "2026-12-16T17:17:32+00:00", "test_mode": false, "dry_run": false, "post_id": "2133179075623592266", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.002}
 {"ts": "2026-12-16T17:17:32+00:00", "test_mode": false, "dry_run": false, "post_id": "2133226028952903711", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0041}
 {"ts": "2026-12-16T17:17:32+00:00", "test_mode": false, "dry_run": false, "post_id": "2133052411187245122", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0063}
+{"ts": "2026-12-16T17:39:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2132945626031903011", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0023}
+{"ts": "2026-12-16T17:39:47+00:00", "test_mode": false, "dry_run": false, "post_id": "2133185565205864607", "backend": "serper", "outcome": "DATE GATE: time-sensitive claim, source 2026-11-18 is 28 days older than the post", "cost": 0.0102}
