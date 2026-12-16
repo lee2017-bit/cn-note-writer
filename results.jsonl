@@ -1114,3 +1114,10 @@
 {"ts": "2026-12-16T20:55:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2133237529344389526", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0026}
 {"ts": "2026-12-16T20:55:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2133227885817151983", "backend": "serper", "outcome": "draft", "cost": 0.0078, "score": -1.8283957242965696, "note": "Saudi Arabia would host Eisenkot only if Israel accepts Saudi terms for normalization, i24NEWS reported, citing Elaph. https://www.i24news.tv/en/news/israel/diplomacy/artc-riyadh-would-host-eisenkot-if-he-accepts-saudi-terms-for-normalization-report"}
 {"ts": "2026-12-16T20:55:33+00:00", "test_mode": false, "dry_run": false, "post_id": "2133208664945184826", "backend": "serper", "outcome": "DATE GATE: time-sensitive claim, source date unknown ('unknown')", "cost": 0.0193}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133270119665320357", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133295113082413421", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133280867325985209", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0008}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133102328559624703", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133221773579571284", "backend": "serper", "outcome": "NO EVIDENCE FOUND", "cost": 0.0007}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133135944433934442", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0056}
+{"ts": "2026-12-16T21:16:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133239262476677513", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0064}

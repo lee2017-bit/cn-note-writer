@@ -1,0 +1,40 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 26, 2.6 days left, need 4.6/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 19)
+19 fetched, 7 to research, submit budget 3
+--- Post 2133270119665320357
+POST El-Natural 🍒 👀 https://t.co/vIJUWcG5l9
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133295113082413421
+POST https://t.co/szR11rdeHr https://t.co/RLVxOfsl35
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133280867325985209
+POST تصرف رونالدو ماكان يهمني لان كان ممكن ان الشخص متقبل، وانا هذا الي توقعته لكن طلع مو متقبل والادمي اصلا صغير بالمتوسط! اعوذ بالله يا اقذر شخصيه رياضيه عرفتها كره القدم https://t.co/0SHdWjEY2Y
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133102328559624703
+POST お、地獄への道は善意で舗装されているじゃん。俺好きなんだよな地獄への道は善意で舗装されている。 https://t.co/6LodLOWUIb
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133221773579571284
+POST Vídeo mostra os seis trabalhadores que morreram ao cair de uma torre de 30 metros de altura fazendo sua última refeição antes da tragédia. Que triste! Que Deus conforte e dê forças às famílias. https://t.co/7YvGVblV8D
+backend serper searches 3 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133135944433934442
+POST 文民統制、小泉防衛相に責任と自民中谷氏 自民党の中谷元・元防衛相は16日、陸上自衛隊3等陸尉の死亡事件に関し「シビリアンコントロールの最大の責任者は小泉進次郎防衛相だ。非常に責任がある」と記者団に述べた。 https://t.co/muy7WllPyV
+CONTEXT links=['https://www.47news.jp/15388327.html'] alt_text=0
+backend serper searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2133239262476677513
+POST JOE RUSSO finally breaks his silence on the shockingly low 51% rotten tomato score for Marvel Studios "𝗔𝗩𝗘𝗡𝗚𝗘𝗥𝗦: 𝗗𝗢𝗢𝗠𝗦𝗗𝗔𝗬" and he did not hold back “It's a clear sign of very low IQ when you allow your opinion of a movie be changed by 40 random people who aren't fans comic book movies” (via: HeyUGuy
+backend serper searches 2 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 5, 'skipped_seen': 12}
+LLM today $0.67/1.5 · total $4.37/40.0 · X est. total $31.18/450.0 · tavily today 11 · asknews total 172
