@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 20, 3.2 days left, need 5.7/day, remaining quota 3 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2132968284257476738
+POST a 15-year-old Japanese kid made $6,000 from one anime cinematic he built in one evening using Claude Fable 5.2 + Kling with zero drawing skills Fable generated every frame - cockpit details, plasma engines, floating cities in the clouds, a pilot girl that looks hand-drawn. Kling animated it all anim
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133018577511067827
+POST sure, the japanese version is odd, even off-putting, but the chinese version is incredible vile because it’s done as a Spectacle of Cruelty rather than out of any necessity for culinary technique or improvement to flavor https://t.co/UmMu9mt4w6 https://t.co/bTSKzUTrk0
+backend exa searches 0 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.21/1.5 · total $3.91/40.0 · X est. total $27.42/450.0 · tavily today 0 · asknews total 172
