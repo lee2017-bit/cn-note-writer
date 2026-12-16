@@ -1092,3 +1092,6 @@
 {"ts": "2026-12-16T18:22:36+00:00", "test_mode": false, "dry_run": false, "post_id": "2132687684942336177", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0018}
 {"ts": "2026-12-16T18:43:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2133241229429424153", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0032}
 {"ts": "2026-12-16T18:43:26+00:00", "test_mode": false, "dry_run": false, "post_id": "2133254709767176656", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
+{"ts": "2026-12-16T19:04:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2133192496683577410", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
+{"ts": "2026-12-16T19:04:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2133201058079936967", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0021}
+{"ts": "2026-12-16T19:04:20+00:00", "test_mode": false, "dry_run": false, "post_id": "2133244146047467621", "backend": "serper", "outcome": "draft", "cost": 0.0029, "score": 1.3225041627883911, "note": "The superconductivity occurs only at 195\u2013268 GPa (roughly 2 million atmospheres) in a diamond anvil cell, per the Nature paper. Nature notes the material is unlikely to have practical applications. https://www.nature.com/articles/s41586-026-11438-y.pdf"}

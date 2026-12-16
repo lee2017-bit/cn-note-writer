@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 26, 2.7 days left, need 4.4/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2133192496683577410
+POST Thor just proved he is the strongest Avenger in the MCU 🚨 Think about it. In Infinity War, he went straight through all six Infinity Stones and almost killed Thanos. In Endgame he actually finished the job and took Thanos's head off. Now in Avengers: Doomsday, Thor goes 1v1 against Doctor Doom and l
+backend serper searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133201058079936967
+POST Could You Create An Infinite Pee Stream? 🤨 https://t.co/3sNeTaxHvv
+backend serper searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133244146047467621
+POST Physicists have achieved a long-held dream: superconductivity around water’s freezing point at 0 °C https://t.co/z3NcICprbA
+CONTEXT links=['https://www.nature.com/articles/d41586-026-04102-y?utm_source=x&utm_medium=socia'] alt_text=0
+backend serper searches 1 cost $0.003
+DRAFT 'The superconductivity occurs only at 195–268 GPa (roughly 2 million atmospheres) in a diamond anvil cell, per the Nature paper. Nature notes the material is unlikely to have practical applications. https://www.nature.com/articles/s41586-026-11438-y.pdf' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=1.3225041627883911
+ALT 'Per the Nature paper, the material superconducts only at 195–268 GPa in a diamond anvil cell — about 2 million times sea-level air pressure — and Nature reports it is unlikely to have practical applications. https://www.nature.com/articles/s41586-026-11438-y.pdf' score=1.1011815071105957
+SUBMIT 403 AI-note limit (post age 2.2h)
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17, 'submit_403_ai_note_limit': 1}
+LLM today $0.57/1.5 · total $4.27/40.0 · X est. total $30.59/450.0 · tavily today 11 · asknews total 172
