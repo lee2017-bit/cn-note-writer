@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 23, 2.9 days left, need 5.3/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2133002826444099668
+POST pagi mules bangwt, tapi kayak gak mau buang tai krena mger ke kmr mndi su asuuuu
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133181589718999415
+POST the crash out over this is laughable. in a uk average household of 3, it works out at just above £4 a month each. people need to get a grip of themselves https://t.co/MbtjRjnY45
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133000166923722827
+POST 🕊️💔 Today is a heartbreaking day. It is with a heavy heart that we say goodbye to someone who will never be forgotten. Rest in Peace, Top G (@ImMrProducer). Words genuinely cannot describe the sadness. You were more than just a username, more than just a profile picture, and more than just another p
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133169575759892564
+POST Until recently, several people had come to the notice of the Forest Department in Gujarat. They had taken land on lease near the Gir forests or used their own land to attract lions by offering them live chickens. During this period, these individuals guaranteed tourists lion sightings from a distanc
+backend exa searches 2 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2021-03-08 is 2109 days older than the post
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16}
+LLM today $0.44/1.5 · total $4.14/40.0 · X est. total $29.59/450.0 · tavily today 0 · asknews total 172
