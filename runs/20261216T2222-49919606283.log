@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 26, 2.6 days left, need 4.7/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2133276953733890187
+POST John Thune pulled the Senate into session at two in the morning with only five members present and teamed up with Schumer to force through the Democrat funding bill before leaving town so the president could not make any recess appointments. This late-night stunt is pure establishment sabotage again
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133193319073402981
+POST え？待ってごめん、、らだおは？？？ 日常組もおらんし？？？ なんで？？？？？？ https://t.co/OeIeXjYuqJ
+backend serper searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133285734929084652
+POST ( معلومة ) ليس كل ما يلمع في السماء هي نجوم بل إنها طائرات مسيّرة متطورة جدا ثابتة في كبد السماء بارتفاعات عالية جدا تراقب كل شاردة وواردة وتطلق صواريخها متى ما أرادت وترسل كل معلوماتها الى المقاتلات الحربية لتنفيذ عملياتها الاستباقية
+backend serper searches 1 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 17}
+LLM today $0.72/1.5 · total $4.42/40.0 · X est. total $31.48/450.0 · tavily today 11 · asknews total 172
