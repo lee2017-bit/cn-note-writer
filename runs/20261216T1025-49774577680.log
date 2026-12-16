@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 21, 3.1 days left, need 5.5/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2132971976897839442
+POST Cenk Uygur made an ad blaming the Jewish state for grocery prices. On purpose. He's still bragging. The Democratic Party I know stood up to hate. It didn't say "you're welcome" for spreading it. #AmericaDidntDeserve911 https://t.co/W9wUKskJQI
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133090442782577109
+POST Prime Minister Andy Burnham has said he plans to introduce a "universal fee" for households to fund the BBC, replacing the current TV licence. On #BBCBreafast he said the £150-a-year charge would be "the first cut in the licence fee in the history of the BBC", down from £180 currently - and told pol
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 18}
+LLM today $0.27/1.5 · total $3.98/40.0 · X est. total $28.19/450.0 · tavily today 0 · asknews total 172
