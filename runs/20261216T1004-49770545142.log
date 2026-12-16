@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 21, 3.1 days left, need 5.5/day, remaining quota 4 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 4
+--- Post 2133050863547756850
+POST 不思議だなぁと思うのは北海道にロシア人の血が混じってそうな容姿の人が特に多いわけでもなく、日本人はみんな日本人なこと アイヌさんはいるかもだが 大陸ではなんとなくグラデーション的な広がりを感じるんだけど、ロシアと日本の間にはそれがない気がしてる 国が形成される前から、人種的にはグラデーション的に交わるもんじゃないの？ 日本は鎖国もそうだけど、歴史的に髪や瞳の色が違う人を排除してきたんだろうなぁ 詳しい人教えて
+backend exa searches 1 cost $0.002
+DRAFT 'Mainland Japanese have dual ancestry—indigenous Jomon and continental East Eurasian immigrants—and genome analysis of a Yayoi individual found three ancestries, including a Northeastern Siberian-related one. https://www.nature.com/articles/s10038-024-01295-w' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.0634958744049072
+ALT 'A 2024 whole-genome study found Japanese carry Jomon, East Asian and Northeastern Siberian-related ancestries, so admixture with continental populations did occur. https://www.nature.com/articles/s10038-024-01295-w' score=-1.0241615772247314
+REWRITE 'Missing from the post: a 2024 Journal of Human Genetics study reported Japanese populations carry Jomon, East Asian and Northeastern Siberian-related ancestries, indicating continental admixture. https://www.nature.com/articles/s10038-024-01295-w' score=-1.1543307304382324
+REJECTED score <= -0.7
+--- Post 2133023157711982971
+POST 【動画】毛沢東のインムキングがハイクオリティ過ぎて日本でも中国でもバズりまくるwwwwwwwww https://t.co/Em0fzFS0Rw ＞朱徳からセイフディンまでサラッと出てくるガチ教養インムキング 一応毛沢東を称賛する内容になってるから消したら反共になるし消さなくても反共になる模様ｗ https://t.co/pSn0K1lcIG
+CONTEXT links=['https://rabitsokuhou.2chblog.jp/archives/69043933.html'] alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.27/1.5 · total $3.97/40.0 · X est. total $28.09/450.0 · tavily today 0 · asknews total 172
