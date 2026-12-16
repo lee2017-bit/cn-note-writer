@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 21, 2.9 days left, need 5.8/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 6
+--- Post 2133034630446202923
+POST リアルに一人暮らし歴が長い人に聞きたいんだけど、 節約のためにケチって後悔したものと、高くても買って本当に良かったものって何？ 私は紙のフェイスタオルにしたら圧倒的に洗濯量が減って楽になった。 お金だけじゃなく、時間と体力まで節約できるものを知りたい。
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133177043315806470
+POST Loki death scene🪼 #AvengersDoomsday https://t.co/250Hno5ryw
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133168459072905394
+POST 【新宿・不凍液事件】顔に不凍液をかけた男、わずか4日で釈放 12/12、新宿区で女性が男に車の不凍液を顔にかけられ、男はその場で現行犯逮捕された。 ↓ しかし本日12/16、男は釈放されたと被害者の女性が投稿。 ・男の釈放を決めたのは裁判官（理由は説明なし） ・男は身柄の拘束がない状態に ・警察の公式発表、テレビ報道はなし これはあまりにもひどい。男が野放し状態なら被害者の安全はどうなるのか。 https://t.co/vnxbFqMlMj
+CONTEXT links=[] alt_text=2
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.38/1.5 · total $4.09/40.0 · X est. total $29.19/450.0 · tavily today 0 · asknews total 172
