@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 26, 2.7 days left, need 4.5/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2133095362525340117
+POST 渡るタイミングいくらなんでも酷くないですか、、、 https://t.co/fu9lqACPdF
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133223193137782985
+POST Doechii and her label, Top Dawg Entertainment, have responded to Gotye’s $10 million lawsuit for ‘Somebody That I Used To Know’: “Prior to the release of ‘Anxiety,’ Top Dawg Entertainment (TDE) and Doechii retained DMG, a licensing agency, and obtained written clearance to include the Gotye sample. 
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133253013456245209
+POST Congress imposed statutory restrictions on the transfer of F-35 fighter jets to Turkey because of its acquisition of the Russian S-400s and the serious national security risks it poses. Even if Turkey agrees to transfer the S-400s to another country, that alone should not automatically open the door
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133195988571414899
+POST A group of University of Georgia runners raised concerns about the online activity of their head coach, Patrick Henner, involving minors in 2023. Days later, Henner was allowed to quietly retire. He went on to privately coach teenagers. One runner said when she brought up Henner’s Instagram activity
+backend serper searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+Search calls this run: {'serper': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16}
+LLM today $0.58/1.5 · total $4.28/40.0 · X est. total $30.69/450.0 · tavily today 11 · asknews total 172
