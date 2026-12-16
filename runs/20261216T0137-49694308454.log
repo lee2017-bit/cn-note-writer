@@ -1,0 +1,30 @@
+Admission check: can_write_notes=False -> test_mode=True
+Submission threshold: claim_opinion_score > -1.5
+Fetching up to 20 x 1 eligible posts (test_mode=True)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 5 to research, submit budget 10
+--- Post 2132995333215158510
+POST Jensen Huang admits to having more affairs with foreign women. Cmon man… https://t.co/jYmjbOla1x
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132934218225164498
+POST 41-year-old Bryan begged a deputy not to send him to jail over his own IBS prescription. The deputy's answer: "This ain't Florida, Bubba. We don't do summons like that." Watch the moment he realizes nobody is listening. "Sir, I've never been to jail. Please don't arrest me." "Sir, I gave you permiss
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132916483600613747
+POST Deebo Samuel on the MVP race: “I mean, Purdy is great, and he’s my quarterback, so I gotta ride with him. But what Jax is doing is once in a lifetime, and as a fellow wide receiver, I lowkey need him to take one home for our position.” https://t.co/GGt08AokdE
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2132606579354538099
+POST An off-duty U.S. Customs and Border Protection officer who fatally shot Olivia Kim Quinn, a special education aide at San Francisco’s Lowell High School, has not been arrested or charged. https://t.co/JPN7bz0AF6
+CONTEXT links=['https://www.ktvu.com/news/olivia-quinn-shooting-san-francisco-what-we-know?taid='] alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 1120480117338398720
+POST All Tesla cars being built today have the hardware necessary for full self-driving: 8 vision cameras, 12 ultrasonic sensors, radar, and this custom-designed beast of a Full Self-Driving Computer https://t.co/jYMAhB5Ooc
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 7} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 14, 'skipped_sensitive': 1}
+LLM today $0.06/1.5 · total $3.76/40.0 · X est. total $26.15/450.0 · tavily today 0 · asknews total 172

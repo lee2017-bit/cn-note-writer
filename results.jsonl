@@ -936,3 +936,8 @@
 {"ts": "2026-12-16T01:16:51+00:00", "test_mode": true, "dry_run": false, "post_id": "2132911678471958791", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.0006}
 {"ts": "2026-12-16T01:16:51+00:00", "test_mode": true, "dry_run": false, "post_id": "2132714401262121306", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
 {"ts": "2026-12-16T01:16:51+00:00", "test_mode": true, "dry_run": false, "post_id": "2132759389518073970", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
+{"ts": "2026-12-16T01:37:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2132995333215158510", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0016}
+{"ts": "2026-12-16T01:37:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2132934218225164498", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0018}
+{"ts": "2026-12-16T01:37:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2132916483600613747", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0021}
+{"ts": "2026-12-16T01:37:38+00:00", "test_mode": true, "dry_run": false, "post_id": "2132606579354538099", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0029}
+{"ts": "2026-12-16T01:37:38+00:00", "test_mode": true, "dry_run": false, "post_id": "1120480117338398720", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0026}
