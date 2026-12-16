@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 1 live notes 21, 3.0 days left, need 5.7/day, remaining quota 5 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 5
+--- Post 2133106951047479739
+POST Holy fuck, that's how fast life can end.... https://t.co/5pqfIpzY8j
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133123868718236034
+POST Good. Current licence payers save £30 a year, licence dodgers have to cough up, and we preserve a treasured national institution and access to trusted information. The BBC doesn’t always get it right, but for the most part they offer impartial news. Important in a sea of slop. 📺 https://t.co/qvAfiOh
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133130484238745847
+POST 12月14日、ビル・ゲイツが自身のブログで「最後のクリスマスを楽しんでください」と述べ、2027年冬までに米国で2億人以上、世界で60億人が死亡するという記事を掲載後、削除したとThe People's Voiceが報じた。真偽は未確認。
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133134582715408701
+POST イラストレーターとの契約でイラストを販促等で使う許可されていることが多いし、 そもそも著作権法第32条で、書評や批評などの『公正な慣行に合致する』ものであれば、 著作権者の許可を得ることなく引用できるんですよ なので皆様、書影を挙げて感想は嬉しいので、どんどん挙げていって下さい✨️ https://t.co/JqSwLGbTLB
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.32/1.5 · total $4.02/40.0 · X est. total $28.69/450.0 · tavily today 0 · asknews total 172
