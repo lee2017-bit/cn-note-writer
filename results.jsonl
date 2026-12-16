@@ -1107,3 +1107,7 @@
 {"ts": "2026-12-16T20:08:27+00:00", "test_mode": false, "dry_run": false, "post_id": "2133269655787577458", "backend": "serper", "outcome": "NO NOTE NEEDED", "cost": 0.0017}
 {"ts": "2026-12-16T20:08:27+00:00", "test_mode": false, "dry_run": false, "post_id": "2133261638891413757", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0017}
 {"ts": "2026-12-16T20:08:27+00:00", "test_mode": false, "dry_run": false, "post_id": "2133081898880569358", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0082}
+{"ts": "2026-12-16T20:32:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2133265607495757852", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
+{"ts": "2026-12-16T20:32:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2133278978047692994", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0032}
+{"ts": "2026-12-16T20:32:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2133230098799349889", "backend": "serper", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
+{"ts": "2026-12-16T20:32:55+00:00", "test_mode": false, "dry_run": false, "post_id": "2133264384814399790", "backend": "serper", "outcome": "draft", "cost": 0.0078, "score": -0.6503109931945801, "note": "Jesus was a Galilean Jew, not a Palestinian Jew. The term 'Palestinian' as a modern national identity did not exist in the 1st century, according to Wikipedia's Historical Jesus article. https://en.wikipedia.org/wiki/Historical_Jesus"}
