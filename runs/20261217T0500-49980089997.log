@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.3 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133245153762844889
+POST 💥Ivan Toney penaltıyı gole çevirdi, formasını çıkardı ve Jack Hendry ile birbirine girdi. 😂😭 Suudi Arabistan’da maç bir anda ringe döndü! https://t.co/o8qARYowqd
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133396803303407640
+POST [#계훈 #민제] 𝒮𝒶𝓃𝓉𝒶 𝒞𝓁𝒶𝓊𝓈 𝒾𝓈 𝒸𝑜𝓂𝒾𝓃𝑔 𝓉𝑜 𝓉𝑜𝓌𝓃🎄 크리스마스 느낌으로 오늘은 저희가 위플립 여러분의 산타가 되어드립니다!🎅🎁 #KickKickTime 🤭🤣🕛 지금부터 위의 멘션 파티 이벤트 해시태그와 함께 어릴 적 크리스마스 추억, 겨울을 보내는 꿀팁을 계훈, 민제에게 알려주세요! 잠시 후 계훈, 민제가 WeFlip 여러분을 찾아옵니다! #킥플립 #KickFlip #Kick_Off
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 18}
+LLM today $0.11/1.5 · total $4.57/40.0 · X est. total $33.38/450.0 · tavily today 0 · asknews total 172
