@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 1.9 days left, need 4.7/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2133394126863511631
+POST 僕は元ケータイ屋の店長だったので、友達が携帯買うとき依頼されて同行したりするんですが先日は酷かった。 不要なオプションを最初入ってもらってますって言われて、僕がそれは強制ですか？って聞いたら、強制ではないですが入って貰ってますの一点張り。
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133512277789753542
+POST Geraldine Tyler: Your Honor, I owed the government $2,300 in property taxes. They took my home, sold it for $40,000 and kept every single dollar. I came here to find out whether the government is above its own laws. Chief Justice John Roberts: Counsel, how did a $2,300 tax debt result in the forfeit
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133380950377873805
+POST @yuumama2_osaka コメント欄がアンチ維新と左派まつりになってしまった…（遠い目）
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133548128250781959
+POST JENNIE and her manager Jeremy just said in a new billboard interview that BLACKPINK is successful cause of BTS She's asslicking BTS crediting all of BP struggles &amp; achievements to them but her fans &amp; blinks were dragging Lisa cause she attended a concert, they're all silent now https://t.co/
+backend exa searches 1 cost $0.004
+DRAFT "Billboard France's Dec. 15, 2026 interview is with Jeremy Erlich alone; JENNIE is not interviewed or quoted. https://fr.billboard.com/jeremy-erlich-propulser-un-artiste-francophone-en-haut-des-classements-internationaux-cest-un-de-mes-objectifs/" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.3413646221160889
+ALT 'JENNIE is not interviewed or quoted in the Dec. 15, 2026 Billboard France piece, which is a Q&A with manager Jeremy Erlich alone. https://fr.billboard.com/jeremy-erlich-propulser-un-artiste-francophone-en-haut-des-classements-internationaux-cest-un-de-mes-objectifs/' score=-1.0777027606964111
+REWRITE 'JENNIE is not interviewed or quoted in the Billboard France interview; it is a Q&A with manager Jeremy Erlich alone. https://fr.billboard.com/jeremy-erlich-propulser-un-artiste-francophone-en-haut-des-classements-internationaux-cest-un-de-mes-objectifs/' score=-0.8556585311889648
+REJECTED score <= 0.0
+--- Post 2133444667492753734
+POST Essa mulher participou de um experimento social em que maquiadores profissionais cobriram todas as suas tatuagens. O resultado surpreendeu a todos e fez ela se arrepender de ter feito! Seria possível a remoção a laser? https://t.co/69ziZolH4E
+backend exa searches 2 cost $0.016
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.40/1.5 · total $4.86/40.0 · X est. total $35.95/450.0 · tavily today 0 · asknews total 172
