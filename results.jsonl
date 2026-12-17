@@ -1194,3 +1194,5 @@
 {"ts": "2026-12-17T05:42:22+00:00", "test_mode": false, "dry_run": false, "post_id": "2133377939467055209", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0014}
 {"ts": "2026-12-17T05:42:22+00:00", "test_mode": false, "dry_run": false, "post_id": "2133387444800376980", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0027}
 {"ts": "2026-12-17T05:42:22+00:00", "test_mode": false, "dry_run": false, "post_id": "2133411422482960492", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0041}
+{"ts": "2026-12-17T06:03:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2133070722218205506", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0003}
+{"ts": "2026-12-17T06:03:42+00:00", "test_mode": false, "dry_run": false, "post_id": "2133301336858853544", "backend": "exa", "outcome": "error", "cost": 0.0}
