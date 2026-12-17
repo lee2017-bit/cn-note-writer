@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 27, 2.5 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133313823318974490
+POST Writing ≠ editing, btw. I am certain Tamara wrote the whole thing. And also, I think she got help editing it. If that’s the little tiny thing you’re stuck on, in my 5 hours of coverage validating her experience, then I know where you’re getting your info. 💜
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133077860994978064
+POST 仮に制服組が大臣に対して虚偽報告をしたら"大臣が"辞任しないといけなくなるとしたら、文民統制が実質的に崩壊することになるのだけど、リベラルの人はそれで良いの？ https://t.co/6opeTT2XP3
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 18}
+LLM today $0.01/1.5 · total $4.47/40.0 · X est. total $31.98/450.0 · tavily today 0 · asknews total 172
