@@ -1175,3 +1175,5 @@
 {"ts": "2026-12-17T03:15:58+00:00", "test_mode": false, "dry_run": false, "post_id": "2133291212409057624", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
 {"ts": "2026-12-17T03:15:58+00:00", "test_mode": false, "dry_run": false, "post_id": "2133275975043387498", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0032}
 {"ts": "2026-12-17T03:15:58+00:00", "test_mode": false, "dry_run": false, "post_id": "2133282484158644479", "backend": "exa", "outcome": "draft", "cost": 0.0043, "score": 0.07694481313228607, "note": "Weights multiply predicted engagement probabilities, not raw counts: X's Dec 15 commit raised PostVideoWeight from 0.0 to 25.0, which is not a flat 25x boost. https://www.smfclearinghouse.com/blog/2026-12-15-x-algorithm-quotes-count-more/", "note_id": "2133400786520662517"}
+{"ts": "2026-12-17T03:36:56+00:00", "test_mode": false, "dry_run": false, "post_id": "2133296559156498866", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0029}
+{"ts": "2026-12-17T03:36:56+00:00", "test_mode": false, "dry_run": false, "post_id": "2133252927787569349", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.007}

@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 28, 2.3 days left, need 4.3/day, remaining quota 1 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2133296559156498866
+POST 💔 | Os papéis se inverteram para Emma Stone e Andrew Garfield! O casal de 'O Espetacular Homem-Aranha' terminou em 2015, depois de quase quatro anos juntos. Na época, uma fonte contou que ele queria começar uma família, mas ela queria priorizar a carreira: "Ela dizia que queria filhos, mas que antes
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133252927787569349
+POST MrBeast brought the Palestinian and Israeli contestants on Beast Games S3 together for a conversation “For some people, it may seem strange that we’re talking, but there’s really only one way to live together; in peace” https://t.co/0OEOdcDhQR
+backend exa searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 18}
+LLM today $0.09/1.5 · total $4.55/40.0 · X est. total $32.98/450.0 · tavily today 0 · asknews total 172
