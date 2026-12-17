@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 27, 2.4 days left, need 4.7/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133291212409057624
+POST The tree's up, the presents are wrapped, Crackshot's Cabin is back and decked out 🎁 Log in each day starting tomorrow through January 8 to unwrap one of 14 presents under the tree. Miss a few days? Don’t sweat it. You can skip up to 8 and still open them all! https://t.co/qTmxeXB4Vi
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133275975043387498
+POST 【話題】中国、地上も走れる「翼のない空飛ぶクルマ」の初飛行に成功 ・最高飛行速度は時速150km ・地上では最高時速80km ・航続距離は300km ・滑走路不要で垂直離着陸が可能 https://t.co/jrpbMnCdJo
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133282484158644479
+POST This is the craziest X algo update and nobody's talking about it Video weight on X just jumped from 0 to 25x boost Double down on video in 2027 and be rewarded https://t.co/9jZpNYQbVC
+backend exa searches 1 cost $0.004
+DRAFT 'The Dec 15 X code change set PostVideoWeight from 0.0 to 25.0, but weights multiply predicted engagement probabilities, not raw counts; it is not a flat 25x boost. https://www.smfclearinghouse.com/blog/2026-12-15-x-algorithm-quotes-count-more/' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-0.0733400285243988
+ALT "Weights multiply predicted engagement probabilities, not raw counts: X's Dec 15 commit raised PostVideoWeight from 0.0 to 25.0, which is not a flat 25x boost. https://www.smfclearinghouse.com/blog/2026-12-15-x-algorithm-quotes-count-more/" score=0.07694481313228607
+SUBMITTED note 2133400786520662517
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.08/1.5 · total $4.54/40.0 · X est. total $32.88/450.0 · tavily today 0 · asknews total 172
