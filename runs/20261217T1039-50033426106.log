@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 2.1 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133488281367228874
+POST 陸自３等陸尉死亡事件は、政権ぐるみの隠蔽である疑いが強くなった。 葉梨国家公安委員長が知っていて、小泉防衛大臣が知らなかったはずがない。 また、官邸の事務を取り仕切る官房副長官は元警察官僚トップ。となれば、高市総理や木原官房長官も知らなかったはずがない。 －－－－－－－－－－－－－－－ 12/17参議院外交防衛委員会。陸自３等陸尉死亡事件について質疑をした。 早朝の逮捕、委員会開催時刻と同時刻（10時）からの長野県警の会見など、外防委員会の印象を薄めるための調整が行われた印象だ。 さらに、小泉防衛大臣がA4のメモ２枚をゆっくり読み上げたことで、質疑時間が大幅に削られてしまった。 それでもわかっ
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133392986331664528
+POST 比亚迪败走巴西，真实原因竟是内鬼员工！ 比亚迪的如意算盘是把中国人贩至巴西，希望中国人还像在国内一样听话。 没想到他们反手就加入了巴西公会当汉奸。 仅仅欠他们3个月工资他们就开始闹事了。 真是忘恩负义。 比亚迪只能大义灭亲和他们划清警线，正式撤出巴西。 巴西以后招商引资难了。
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-10-20 is 58 days older than the post
+--- Post 2133145832459280751
+POST Únicos personajes que le dieron pelea a Doom https://t.co/r61EykPRmW
+backend exa searches 1 cost $0.008
+DRAFT "Doctor Doom has fought dozens of Marvel heroes, not just a handful. Comics Archeology's list of Doom fights includes Thor (Thor #182–183), Hulk, Spider-Man, Captain America and Scarlet Witch, among 70+ heroes." tags=['missing_important_context'] date_check=not time-sensitive
+REJECTED contains a hashtag
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:text_or_link': 1, 'skipped_seen': 17}
+LLM today $0.24/1.5 · total $4.70/40.0 · X est. total $34.95/450.0 · tavily today 0 · asknews total 172

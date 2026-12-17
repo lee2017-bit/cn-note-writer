@@ -1224,3 +1224,6 @@
 {"ts": "2026-12-17T10:18:05+00:00", "test_mode": false, "dry_run": false, "post_id": "2133251391661494376", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
 {"ts": "2026-12-17T10:18:05+00:00", "test_mode": false, "dry_run": false, "post_id": "2133473947068817904", "backend": "exa", "outcome": "DATE GATE: time-sensitive claim, source 2020-02-05 is 2507 days older than the post", "cost": 0.005}
 {"ts": "2026-12-17T10:18:05+00:00", "test_mode": false, "dry_run": false, "post_id": "2133147151517786390", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0091}
+{"ts": "2026-12-17T10:39:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2133488281367228874", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0042}
+{"ts": "2026-12-17T10:39:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2133392986331664528", "backend": "exa", "outcome": "DATE GATE: time-sensitive claim, source 2026-10-20 is 58 days older than the post", "cost": 0.004}
+{"ts": "2026-12-17T10:39:15+00:00", "test_mode": false, "dry_run": false, "post_id": "2133145832459280751", "backend": "exa", "outcome": "draft", "cost": 0.0077}
