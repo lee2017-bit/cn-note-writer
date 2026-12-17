@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.2 days left, need 4.6/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133066611494199338
+POST Dear X please do your magic 🥺 Aku seorang bumil 6 bulan. Aku kemarin full IRT. Dan sekarang suamiku pergi gak bertanggung jawab. Aku ditinggalkan utang, gak punya biaya buat tabungan melahirkan, usg, dan kebutuhan bayi. Pengen jadi bumil yg kuat, tapi aku sering nyeri belakang. https://t.co/7t3hgR5Z
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2133347642830885318
+POST Bueno, lo que cualquier ciudadano común deduciría de esto es que si los homicidios se redujeron en más del 90%, tan errados no estuvieron. https://t.co/Ojl4YluKzJ
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133364525114249549
+POST 特大ブーメラン 無かったことになっている？！ 中谷元・前防衛相が 小泉大臣をこう批判した 「2カ月半も明らかにされず 信じられない」 「誠に無責任な発言」 ごもっともだ だが 中谷さんの大臣時代はどうだったのか 調べてみた パワハラで隊員が自殺 上司の暴力で自殺未遂 PKOで見つかった銃弾を隊長が報告せず持ち帰り 特定秘密の不適切運用が100件超 川崎重工の裏金で93人処分 そしてご本人はこう言った 「私自身も全く気が付いていなかった」😳 え？ 人には「信じられない」 自分は「気が付かなかった」 完全にブーメランだ😤 小泉大臣の責任は当然重い でも批判するならまず自分の時代を振り返ってからにし
+backend exa searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:SKIP SENSITIVE': 2, 'skipped_seen': 17}
+LLM today $0.17/1.5 · total $4.63/40.0 · X est. total $34.15/450.0 · tavily today 0 · asknews total 172
