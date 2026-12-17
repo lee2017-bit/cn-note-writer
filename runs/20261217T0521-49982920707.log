@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.3 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133423600635949523
+POST JUST IN - Trump vetoes Epstein Files Transparency Act II.
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2132053719332094348
+POST @taellimo In Islam, a woman is regarded as a queen—yet people claim Islam is misogynistic; meanwhile, you’re crying over a piece of fabric.
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133369205269696665
+POST Recently became aware of the fact that in the show GOTHAM (2014), the producers were not allowed to use the Joker, but they still wanted to allude to him anyway so they created a new character named Jerome and he looks like this. https://t.co/PDbLOVZ5hn
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.12/1.5 · total $4.58/40.0 · X est. total $33.48/450.0 · tavily today 0 · asknews total 172
