@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.2 days left, need 4.6/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133400866942238956
+POST 何もわかってなくてしぬ。キムスヒョンてほんまくそやばだからね。キムセロンていう女優とチビの頃から付き合ってて依存させてたのにキムセロンが事故した時は見放して借金まで請求しておまけには無理のある成人してから交際してましたーとか言い訳してるがちやばペドだからね？？ https://t.co/E8RgDjaFMn
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2133428913393033445
+POST BREAKING: President Trump has vetoed the Epstein Files Transparency Act II shortly before it was set to become law. Read more: https://t.co/FwWP86lBUC https://t.co/gMVESVJQcV
+CONTEXT links=['https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/sto'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 18}
+LLM today $0.17/1.5 · total $4.63/40.0 · X est. total $34.25/450.0 · tavily today 0 · asknews total 172
