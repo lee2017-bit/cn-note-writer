@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 1.9 days left, need 4.6/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133504693074853908
+POST 本日、金淑賢駐神戸大韓民国総領事とともに、岩津ねぎを使ったキムチづくりをいたしました。朝来市特産の岩津ねぎは先日販売が解禁され、これからまさに旬を迎えます。唐辛子などの調味料でタレ（ヤンニョム）を作り、切ったねぎと混ぜ合わせると、比較的短い時間で完成しました。岩津ねぎの柔らかな食感とみずみずしい辛みが、キムチにすることで一層引き立ちます。 兵庫県の豊かな食材が韓国の食文化と出会うことで、食を通じた相互理解と交流が深まり、県産品の消費拡大にもつながると期待しています。 神戸ポークのサムギョプサル、岩津ねぎと兵庫県産牡蠣のチヂミなども、またいつか躍動キッチンでトライしてみたいと思いました。改めて、
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2133512374510362860
+POST A mosque was attacked last night in Stratford. Anti Muslim hatred is out of control and the politicians, media barons and billionaires fueling it must be held accountable. Our communities are being targeted, govt must act quicker and stronger. @Uma_Kumaran @4Hussain @MPSNewham https://t.co/IxEYlEZMr
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.33/1.5 · total $4.79/40.0 · X est. total $35.75/450.0 · tavily today 0 · asknews total 172
