@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 27, 2.5 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2133259611692020039
+POST These schools getting WEIRD ASF‼️ my nephew’s school called me today because apparently he’s been painting his fingernails, & they have a problem with it. 😭 The family has already talked to him about how some people might feel about boys wearing nail polish, but he likes it, so he keeps doing it. We
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2133311430229103015
+POST I found that one in a million MIL https://t.co/Dg7Yt9Aywz
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133137309742862802
+POST 又一罕见名场面 特朗普喂习主席吃东西 中美关系越来越好了啊😸 https://t.co/MdRCJkQI3f
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133300742475960705
+POST 🚨 NEW: Lisa Nandy has told Sky News that Lee Anderson could end up in jail if he doesn’t pay the £150 BBC household fee "I don't particularly want to see him in jail because he's drained enough from the taxpayer"
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133285219063201807
+POST Caleb, We've never interacted so I have zero idea why you chose to spread lies about my coffee company. You're selling a 12oz bag of coffee for $32 shipped and it appears your logo itself was stolen I understand the frustration but no idea how attacking me helps Best of luck https://t.co/gaG46PmxzL
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 14, 'skipped_sensitive': 1}
+LLM today $0.01/1.5 · total $4.47/40.0 · X est. total $32.08/450.0 · tavily today 0 · asknews total 172
