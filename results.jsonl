@@ -1273,3 +1273,6 @@
 {"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133405064719106445", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}
 {"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133552443174588515", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0026}
 {"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133566408999285096", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0084}
+{"ts": "2026-12-17T15:42:48+00:00", "test_mode": false, "dry_run": false, "post_id": "2133485352937836764", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0004}
+{"ts": "2026-12-17T15:42:48+00:00", "test_mode": false, "dry_run": false, "post_id": "2133519096784330807", "backend": "tavily", "outcome": "NO NOTE NEEDED", "cost": 0.0054}
+{"ts": "2026-12-17T15:42:48+00:00", "test_mode": false, "dry_run": false, "post_id": "2133357612859117586", "backend": "tavily", "outcome": "DATE GATE: time-sensitive claim, source 2026-08-13 is 126 days older than the post", "cost": 0.0117}

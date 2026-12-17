@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 30, 1.8 days left, need 4.3/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2133485352937836764
+POST Visited a public sector bank today. Guess what the response was? "LUNCH TIME, SIR." India is going digital, but some things will never change. 😂 That's it. That's the tweet.
+backend tavily searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133519096784330807
+POST La caracterització masculina de GLENN CLOSE a "HOOK" (1991) va ser tan convincent que fins i tot una dona de l'equip de rodatge va intentar lligar amb ella, sense sospitar que sota aquella barba s'amagava una ACTRIU amb cinc nominacions a l'Oscar! De fet, Close ni tan sols tenia previst aparèixer a 
+backend tavily searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2133357612859117586
+POST 🤯 ¡¡MARQUINHOS AMENAZA EL REINADO DE MESSI!! 🏆 Los futbolistas con más títulos en la historia: 1️⃣ 🇦🇷 Messi — 47 títulos 2️⃣ 🇧🇷 Marquinhos — 45 títulos 🆕 3️⃣ 🇧🇷 Dani Alves — 42 títulos 4️⃣ 🇪🇬 Hossam Hassan — 40 títulos 5️⃣ 🇪🇬 Hossam Ashour — 39 títulos 😱 ¡Con apenas 32 años, el capitán del PSG está 
+backend tavily searches 1 cost $0.012
+REFUSAL DATE GATE: time-sensitive claim, source 2026-08-13 is 126 days older than the post
+Search calls this run: {'tavily': 3} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 17}
+LLM today $0.45/1.5 · total $4.91/40.0 · X est. total $36.35/450.0 · tavily today 5 · asknews total 172
