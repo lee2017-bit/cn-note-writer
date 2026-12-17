@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 30, 1.8 days left, need 4.4/day, remaining quota 4 -> score > -0.4
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2133536396837269942
+POST Best destruction of the decade. https://t.co/oiHevjwQhY
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133538633143476438
+POST 🚨 "Vingadores: Doomsday" teve mais de 1 MILHÃO de ingressos reembolsados no primeiro dia na China, segundo o Maoyan. A taxa foi de 16%, contra 8,5% de "Homem-Aranha: Um Novo Dia" (505 mil reembolsos). Mesmo assim, o filme abriu com cerca de ¥261 milhões (U$ 39 milhões), acima do Homem-Aranha. O aler
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133585970440085907
+POST La propaganda oficial de la dictadura militar cubana acaba de acusarnos al embajador estadounidense Mike Hammer y a mí de estar orquestando la narrativa internacional para una operación contra el régimen. Nos califican como “los seres más despreciables del mundo” (lo cual es un gran honor viendo de 
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133567749263614229
+POST Washington, quit spitting in our faces and telling us it’s raining. We know damn well what rain feels like. Override the veto. Release the files. https://t.co/ZyCIGlUo8l
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133528343404306563
+POST 🚇 La Comunidad de Madrid continúa la ampliación de la Línea 11 de @metro_madrid en el tramo que une el barrio de La Fortuna con Leganés. ✅ Los grandes municipios del sur tendrán tres conexiones con la red del suburbano a través de las líneas 3, 10 y 11. +Info: https://t.co/svkzDramxp
+backend tavily searches 2 cost $0.012
+DRAFT 'El tramo La Fortuna–Leganés no está en obras: el 10-9-2026 la Comunidad anunció que estudiaría la prolongación, con proyecto en 2027 y obras desde 2028. https://es.wikipedia.org/wiki/Anexo:Futuras_ampliaciones_del_Metro_de_Madrid' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.6311880350112915
+ALT 'Según el anuncio de la Comunidad del 10-9-2026, la prolongación de la L11 de La Fortuna a Poza del Agua está en fase de estudio: proyecto en 2027 y obras desde 2028, no en ejecución. https://es.wikipedia.org/wiki/Anexo:Futuras_ampliaciones_del_Metro_de_Madrid' score=-0.43381598591804504
+REWRITE 'La ampliación de la L11 entre La Fortuna y Leganés no está en ejecución: la Comunidad de Madrid anunció el 10-9-2026 que está en fase de estudio, con proyecto en 2027 y obras desde 2028. https://es.wikipedia.org/wiki/Anexo:Futuras_ampliaciones_del_Metro_de_Madrid' score=0.25781092047691345
+SUBMITTED note 2133594373069672522
+Search calls this run: {'tavily': 7} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.47/1.5 · total $4.94/40.0 · X est. total $36.45/450.0 · tavily today 12 · asknews total 172
