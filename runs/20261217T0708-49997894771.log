@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.2 days left, need 4.5/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2133316618705056121
+POST 実家の父親、1年前に自宅近くで転倒してから体がだるまさんのようになっちゃいました😓 脚が縮こまり、開かない伸びない。 オムツを替えるのに4〜５０分かかり、主介護者の母親は日々悪戦苦闘😭 僕がしているのは 母の愚痴を聞くことと、 週に2回車椅子に移乗して外出させていることぐらい。 不謹慎な表現だけど人間楽には死ねない😅 母が健康でいてくれること、介護を一手に引き受けてくれていることに本当に感謝‼️ 週末に89歳になる父。 もはやほとんどのことは理解できない。 それでも嬉しいことや悲しいことはわかるんだよね☺️ お誕生日、おめでとう！と心から祝福しよう‼️
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2133367053071548689
+POST So she’s going viral bc the filter put black eyebrows on her and yall saying she did 2 toned eyebrows- https://t.co/0GOIDtWcOs
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133374303752323565
+POST あおかな、R18の二次創作は禁止となったそうです。 https://t.co/rV7kgUrVI3 https://t.co/WSF56bdEiG
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16}
+LLM today $0.16/1.5 · total $4.62/40.0 · X est. total $33.95/450.0 · tavily today 0 · asknews total 172

@@ -1201,3 +1201,6 @@
 {"ts": "2026-12-17T06:47:28+00:00", "test_mode": false, "dry_run": false, "post_id": "2133432640917401951", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0019}
 {"ts": "2026-12-17T06:47:28+00:00", "test_mode": false, "dry_run": false, "post_id": "2133209484021637240", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0017}
 {"ts": "2026-12-17T06:47:28+00:00", "test_mode": false, "dry_run": false, "post_id": "2133225311907250308", "backend": "exa", "outcome": "draft", "cost": 0.0074, "score": -1.6566739082336426, "note": "The 50 figure refers to detentions, not deaths: a UN report says Taliban enforcers held over 50 women for hijab violations between July 1 and Sept 30, 2026 \u2014 not 50 killed in one day. https://www.integri.app/news/afghanistan/RKVp8AYCokNIsJk2PdGM"}
+{"ts": "2026-12-17T07:08:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2133316618705056121", "backend": "exa", "outcome": "SKIP SENSITIVE", "cost": 0.0008}
+{"ts": "2026-12-17T07:08:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2133367053071548689", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
+{"ts": "2026-12-17T07:08:17+00:00", "test_mode": false, "dry_run": false, "post_id": "2133374303752323565", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0044}
