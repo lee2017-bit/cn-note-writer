@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.1 days left, need 4.7/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2133456613071597915
+POST 🚨just in. ManCity lawyers in the appeal argued that the £8.886M payment made to Mancini (former City coach) which the commission claimed it was off the books and never recorded as a wage expense in Man City's financial accounts, was a completely separate, legitimate commercial agreement for advisory
+backend exa searches 1 cost $0.009
+REFUSAL DATE GATE: breaking-news post, source 2026-12-06 predates it
+--- Post 2133463085314658718
+POST Rihanna went live last night after getting drunk, saying that she had a one night stand with her ex, Drake, last month behind A$AP Rocky’s back. "He's my favourite ex. We had a private dinner last month to settle our differences, but things eventually took an unexpected turn, and we ended up at a ho
+backend exa searches 1 cost $0.009
+DRAFT 'Old Instagram Live of Rihanna making popcorn; captions fabricated. https://poprant.indiatimes.com/trending/fact-check-did-rihanna-go-live-and-claim-she-had-a-one-night-stand-with-nba-youngboy-amid-aap-rocky-cheating-rumours-heres-the-truth/articleshow/131463722.html' tags=['manipulated_media', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.0005914270877838135
+ALT 'Fabricated captions on an old Instagram Live of Rihanna making popcorn https://poprant.indiatimes.com/trending/fact-check-did-rihanna-go-live-and-claim-she-had-a-one-night-stand-with-nba-youngboy-amid-aap-rocky-cheating-rumours-heres-the-truth/articleshow/131463722.html' score=0.12168047577142715
+SUBMITTED note 2133480367013446105
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'skipped_seen': 18, 'submitted': 1}
+LLM today $0.19/1.5 · total $4.65/40.0 · X est. total $34.35/450.0 · tavily today 0 · asknews total 172
