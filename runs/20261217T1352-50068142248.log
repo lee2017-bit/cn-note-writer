@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 1.9 days left, need 4.7/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2133526253408059623
+POST The bill is clearly unconstitutional https://t.co/OuA9swUJWS
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133477330618351731
+POST 梅洛尼这趟G20，给韩国送的是女儿手绘的韩文画，给日本送的是印着“朋友”的能多益榛子酱——两份礼物都不贵，但一份走心，一份走货。 走心的那份，李在明当场张大嘴、笑得合不拢嘴、默默掏手机拍照；走货的那份，高市早苗收到了一罐巧克力酱，顺带谈成了意大利肉制品恢复输日的检疫协议。一个收的是“我爱你们的国家”，一个收的是“朋友”两个字印在罐子上——差别不在礼物，在位置。 李在明那个反应，是真惊喜。梅洛尼女儿吉内芙拉是韩流粉丝，亲手画了李在明夫妇的肖像，用韩文写“我爱你们的国家”，画上并列两国国旗。李在明当场张大嘴，回头还向辛鲍姆展示，镜头切走后默默掏手机拍照——一个总统，收到一幅孩子画的画，高兴得像个收
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133356971004989663
+POST Sai de Doomsday e só consigo pensar: então esse Steve Rodgers sabia de tudo? Ou eles só arruinaram o final de Endgame? Roteiro tosco. https://t.co/StHTEgNzfL
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133517695446581570
+POST これガチ？！来週から大学来なくていいの？！？！ https://t.co/bu44FnKQMw
+backend exa searches 2 cost $0.011
+DRAFT '大学は対象外です。2020年2月27日の要請は小中高・特別支援学校を3月2日から休校にするものでした。https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B2019%E5%B9%B4%E3%82%B3%E3%83%AD%E3%83%8A%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9%E6%84%9F%E6%9F%93%E7%97%87%E3%81%AB%E3%82%88%E3%82%8B%E6%95%99%E8%82%B2%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+REJECTED too long (319 chars)
+--- Post 2133552440548983218
+POST Think about it. The “Epstein Bill” would have made it easier for Democrat congress members and Democrat Attorneys General to sue the DOJ for anything. The veto says if a Constitutional Bill is presented, the President will sign. Otherwise, we’ll always defend the Constitution. https://t.co/Dt6KiIukB
+backend exa searches 1 cost $0.008
+DRAFT "H.R. 185 lets state AGs, district attorneys and victims sue the U.S. AG only over withholding or redacting Epstein files—not Democratic lawmakers suing DOJ 'for anything.' https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.0360252857208252
+ALT "The bill authorizes state AGs, district attorneys and victims to sue over withheld or redacted Epstein records; it does not let Democratic members of Congress sue DOJ 'for anything.' https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm" score=-1.013089656829834
+REWRITE "The bill does not authorize suits 'for anything'; it allows suits over withheld or redacted Epstein records by state AGs, district attorneys, and victims, per bill text. https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm" score=-1.806822419166565
+REJECTED score <= 0.0
+Search calls this run: {'exa': 8} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_seen': 15}
+LLM today $0.37/1.5 · total $4.83/40.0 · X est. total $35.85/450.0 · tavily today 0 · asknews total 172
