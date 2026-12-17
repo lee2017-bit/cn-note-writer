@@ -1267,3 +1267,9 @@
 {"ts": "2026-12-17T14:56:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133447371505696828", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0005}
 {"ts": "2026-12-17T14:56:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133517566371110936", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0015}
 {"ts": "2026-12-17T14:56:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133553089697235100", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0021}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133507284974309670", "backend": "exa", "outcome": "draft", "cost": 0.0039, "score": -0.3760855197906494, "note": "The Historia Augusta, a 4th-century source, tells the blood-bath episode as a popular tale (\"some say\"), not as fact, and historians treat it as fiction; no contemporary source reports it. https://www.persee.fr/doc/rea_0035-2004_1936_num_38_3_2891", "note_id": "2133582432108695962"}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133341514818576496", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0023}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133297813144690704", "backend": "tavily", "outcome": "SKIP SENSITIVE", "cost": 0.0025}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133405064719106445", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0006}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133552443174588515", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0026}
+{"ts": "2026-12-17T15:21:02+00:00", "test_mode": false, "dry_run": false, "post_id": "2133566408999285096", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0084}
