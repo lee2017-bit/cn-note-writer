@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.2 days left, need 4.5/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2133432640917401951
+POST BREAKING: Minutes before midnight deadline, Jeffrey Epstein’s Best Friend, Donald Trump VETOES Epstein Files Transparency Act II. Gee, I can’t imagine why? https://t.co/U8mMYzDIS7
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133209484021637240
+POST 🚨🚨🚨🚨🚨🎥 🗣️ الاسطورة كريستيانو عن احد حراس الأمن عند وصوله: "هو بهذا الحجم [طوله]، صغير جدًا 😂" https://t.co/C1ZMRHRYUc
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133225311907250308
+POST 🚨🚨 The Taliban’s new method of punishing women: the deaths of 50 women have reportedly been claimed in just one day today.😭 https://t.co/3mn2n5fW2M
+backend exa searches 1 cost $0.007
+DRAFT 'The 50 figure refers to detentions, not deaths: a UN report says Taliban enforcers held over 50 women for hijab violations between July 1 and Sept 30, 2026 — not 50 killed in one day. https://www.integri.app/news/afghanistan/RKVp8AYCokNIsJk2PdGM' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-1.6566739082336426
+ALT 'A UN report says Taliban enforcers detained over 50 women for hijab violations between July 1 and Sept 30, 2026 — detentions over three months, not 50 women killed in one day as the post claims. https://www.integri.app/news/afghanistan/RKVp8AYCokNIsJk2PdGM' score=-2.307251214981079
+REWRITE "The post's 50 figure refers to detentions, not deaths: a UN report says Taliban held over 50 women for hijab violations between July 1 and Sept 30, 2026, not 50 killed in one day. https://www.integri.app/news/afghanistan/RKVp8AYCokNIsJk2PdGM" score=-1.902066707611084
+REJECTED score <= 0.0
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 16}
+LLM today $0.15/1.5 · total $4.61/40.0 · X est. total $33.86/450.0 · tavily today 0 · asknews total 172
