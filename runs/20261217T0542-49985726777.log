@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.3 days left, need 4.4/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2133377939467055209
+POST Prices like this are why AI isn't really a choice for me if I want to do anything creative besides novels at the moment. I HAVE to use AI to build a game because a three minute intro for my game would cost 45k for the animation alone if I hired this person. https://t.co/BcIKXgRQpH
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133387444800376980
+POST 📢 CAMILA VALLEJO / "Presidente Kast, este video es para usted: "Usted es el presidente de la república: hágase cargo, deje la obstinación y la desidia, deje de seguir aumentando los privilegios de los que ya tienen suficiente" Agencia Uno Pablo Herrera Los Pulpos Camila Flores https://t.co/6qvAts20b
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133411422482960492
+POST Radar based ADAS with Auto Emergency Braking and Assistance View mode is good to have in North. 😶‍🌫️ https://t.co/eC3lYFh3dV
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.13/1.5 · total $4.59/40.0 · X est. total $33.57/450.0 · tavily today 0 · asknews total 172
