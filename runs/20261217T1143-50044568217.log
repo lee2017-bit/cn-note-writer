@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 2.0 days left, need 4.5/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2133496470653284732
+POST BREAKING: The National Assembly is reportedly considering a ₦10 billion allocation to provide accommodation, welfare and other support for newly arrived Mahamid Arab migrants from Niger Republic currently residing in Yobe State. https://t.co/RT297rtX2K
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133495704513589345
+POST 主催者の自衛隊OBが、被害者が亡くなるまで病院にいた事実が判明。 被害者を運びながら、余計なことを言わせないため、手遅れになる寸前まで「監視」していたのだとしたら？ そして、防衛省が自衛隊OBから聞き取りをしていたことも判明。 事件のアウトラインは、早い段階でつかんでいたのではないか。 だから政権ぐるみで隠蔽を図ったのか？ －－－－－－－－－－－－－－－ 12/17参議院外交防衛委員会。陸自３等陸尉死亡事件について質疑。 以下、わかったことの続きです。 （３）9月24日、青森の病院に上官が駆けつけた際には、主催者の自衛隊OBが病院にいた。そして、自衛隊がOBから聞き取りを行ったと報告されていた
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133483442889195628
+POST 🚨🚨 BREAKING NEWS: ZELENSKYY AGREES TO STEP DOWN AS VALERII ZALUZHNYI PREPARES TO TAKE OVER UKRAINE’S LEADERSHIP! THE PEACE SETTLEMENT IS ON. AND THE WAR MIGHT END TODAY Volodymyr Zelenskyy has reportedly agreed to step aside, paving the way for former Ukrainian military chief Valerii Zaluzhnyi to ta
+backend exa searches 1 cost $0.010
+REFUSAL DATE GATE: breaking-news post, source 2026-12-16 predates it
+--- Post 2133486357758513660
+POST الزنابيل يبون يثيرون ضجة بأي طريقة وكل شوي طالعين لنا بأسلوب جديد ولا يدرون إن السعودي ما يطوفه شي وكل شي عندنا مرصود تشغل VPN ومسوي إنك حساب سعودي يا قني هالحركات ما تعدي علينا 😂 كلهم يكتبون استشهاد أخي وكلهم بنفس الاسم وبعضهم يستغل أسماء حقيقية عشان يوهم الناس إنه من ذويهم لكن تعقبون وتخسون 🇸🇦
+backend exa searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0077)
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'error': 1, 'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.27/1.5 · total $4.73/40.0 · X est. total $35.25/450.0 · tavily today 0 · asknews total 172
