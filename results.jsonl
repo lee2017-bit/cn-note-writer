@@ -1239,3 +1239,6 @@
 {"ts": "2026-12-17T12:04:07+00:00", "test_mode": false, "dry_run": false, "post_id": "2133368830827340129", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
 {"ts": "2026-12-17T12:04:07+00:00", "test_mode": false, "dry_run": false, "post_id": "2133465062652141722", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.002}
 {"ts": "2026-12-17T12:04:07+00:00", "test_mode": false, "dry_run": false, "post_id": "2133477755069325425", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0058}
+{"ts": "2026-12-17T12:25:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133468106773155902", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
+{"ts": "2026-12-17T12:25:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133519150685495748", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
+{"ts": "2026-12-17T12:25:29+00:00", "test_mode": false, "dry_run": false, "post_id": "2133133029895966986", "backend": "exa", "outcome": "draft", "cost": 0.0038, "score": -4.085968017578125, "note": "Bane's call to free Blackgate and redistribute wealth is a ruse in the film. He tells Bruce he will \u201cfeed its people hope to poison their souls\u201d and then destroy Gotham. https://www.moviequotedb.com/movies/dark-knight-rises-the/quote_46775.html"}

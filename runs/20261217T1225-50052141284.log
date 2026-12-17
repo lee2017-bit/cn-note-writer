@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 2.0 days left, need 4.5/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133468106773155902
+POST 個人でウイルス対策ソフトを入れてるやつは情弱だよなｗ バカなのかな？っと正直思う
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133519150685495748
+POST 🚨 BIG UPDATE: Marco Jansen has reportedly warned Cricket South Africa (CSA) that he is seriously considering retiring from international cricket over the ongoing standoff surrounding his PSL No-Objection Certificate (NOC)—after reportedly receiving a massive $2.8M PSL offer. ​According to a report c
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133133029895966986
+POST The Dark Knight Rises is the most fascist film I have ever seen. The hero is a sadistic oligarch, and the villain wants decarceralism and more equitable wealth distribution. https://t.co/drkuAHNWT5
+backend exa searches 1 cost $0.004
+DRAFT "Bane's call to free Blackgate and redistribute wealth is a ruse in the film. He tells Bruce he will “feed its people hope to poison their souls” and then destroy Gotham. https://www.moviequotedb.com/movies/dark-knight-rises-the/quote_46775.html" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-4.085968017578125
+ALT 'In the film, Bane says he will “feed its people hope to poison their souls” before destroying Gotham; his liberation and redistribution rhetoric is part of that ruse. https://www.moviequotedb.com/movies/dark-knight-rises-the/quote_46775.html' score=-4.69154691696167
+REWRITE 'Bane’s call to free Blackgate and redistribute wealth is a ruse in the film. He tells Bruce he will “feed its people hope to poison their souls” and then destroy Gotham. https://www.moviequotedb.com/movies/dark-knight-rises-the/quote_46775.html' score=-4.144914150238037
+REJECTED score <= 0.0
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.29/1.5 · total $4.75/40.0 · X est. total $35.45/450.0 · tavily today 0 · asknews total 172
