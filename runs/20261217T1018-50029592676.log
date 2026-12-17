@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 2.1 days left, need 4.3/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133251391661494376
+POST C'est tellement évident quand c'est bien expliqué, après c'est vrai que l'animateur ne fait pas non plus beaucoup d'effort.... https://t.co/EAwTsX4KsM
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133473947068817904
+POST The BBC provides fair and trusted news in the face of misinformation from Russia and our other adversaries, in an age when our democracy is under attack. We’re backing it while making it £30 cheaper for your household - the first ever cut in license fee history! https://t.co/EpS3RD1WpS
+backend exa searches 1 cost $0.005
+REFUSAL DATE GATE: time-sensitive claim, source 2020-02-05 is 2507 days older than the post
+--- Post 2133147151517786390
+POST ほんとにごめんなんだけど、BTBよりこいつらの方が先に3Dもらえるのは何？ https://t.co/Ras9n6ev2W
+backend exa searches 2 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.23/1.5 · total $4.69/40.0 · X est. total $34.85/450.0 · tavily today 0 · asknews total 172
