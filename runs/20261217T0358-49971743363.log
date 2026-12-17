@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 28, 2.3 days left, need 4.3/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133367825586966956
+POST Superheat has unveiled a water heater powered by two RTX 4090 graphics cards. The GPUs heat your shower water while also running AI workloads. The company says users can rent out the GPUs and earn up to $600 per month, reducing the $799 monthly rental cost to just $199. It also comes with a Ryzen 9 
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2128901799826665660
+POST Hennepin County Attorney Mary Moriarty statement on the fatal shooting of Elko New Market Police Chief Craig Bell: https://t.co/c7UdrJfBx3
+backend exa searches 2 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133292140629233756
+POST When is everyone gonna realize that the whole Castellanos thing is happening because: 1. He played a few snaps in a Bowl game in 2022 as the ONLY QB left on the roster, his 5th game of the season (burning his redshirt). The rule that stops counting bowl games toward eligibility came down in 2024. Th
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0198)
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.09/1.5 · total $4.55/40.0 · X est. total $33.08/450.0 · tavily today 0 · asknews total 172
