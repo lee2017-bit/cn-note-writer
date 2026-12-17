@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 29, 1.9 days left, need 4.8/day, remaining quota 2 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2133447371505696828
+POST Every solid seal protects everything around it. https://t.co/Reayo6CIOv
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133517566371110936
+POST "Not all white people owned slaves." SO WHAT? All white people benefit from what slavery built. America still runs on the same blueprint: Prison labor, wage theft, police brutality, medical racism. They just rebranded the plantation. And "not all white people" helps them do it.
+backend exa searches 1 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133553089697235100
+POST President Trump moments before the deadline VETOED the Epstein 2.0 bill… Everyone is upset… but did anyone bother to read why? There’s a few issues with it, but There’s a poison pill in there. lol It permits any state or State Attorney General to sue the Trump administration for any reason tangentia
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.41/1.5 · total $4.87/40.0 · X est. total $36.15/450.0 · tavily today 0 · asknews total 172
