@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 1 live notes 36, 0.7 days left, daily limit 10, remaining quota 5 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 5
+--- Post 2133761656664789394
+POST So MRNA vaccines may have caused turbo-cancer during Covid, but now they’re gonna CURE cancer instead? https://t.co/oFQRGPP5eT
+backend exa searches 1 cost $0.004
+DRAFT '“Turbo cancer” is not a recognized medical condition; no evidence shows COVID-19 mRNA vaccines cause or accelerate cancer. mRNA vaccines are being studied as cancer treatments. https://fullfact.org/health/prostate-cancer-covid-vaccine/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.005699083209037781
+ALT 'mRNA COVID-19 vaccines are being researched as cancer treatments, but no evidence shows they cause or accelerate cancer; “turbo cancer” is not a recognized medical condition. https://fullfact.org/health/prostate-cancer-covid-vaccine/' score=0.24014364182949063
+SUBMITTED note 2134009455654367552
+--- Post 2133975876870234409
+POST Wow, Anthropic just released its own programming language Rattle, which allows you to write fully verifiable programs proven correct down to x86 bytes with extremely low latency from code change to build (100ms from edit to binary, 10x faster than Rust). I am unreasonably excited by the significance
+backend exa searches 1 cost $0.008
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.27/1.5 · total $5.20/40.0 · X est. total $38.04/450.0 · tavily today 0 · asknews total 172
