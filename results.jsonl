@@ -1332,3 +1332,6 @@
 {"ts": "2026-12-18T16:02:30+00:00", "test_mode": false, "dry_run": false, "post_id": "2133910870040457490", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0024}
 {"ts": "2026-12-18T16:02:30+00:00", "test_mode": false, "dry_run": false, "post_id": "2133898163937329403", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
 {"ts": "2026-12-18T16:02:30+00:00", "test_mode": false, "dry_run": false, "post_id": "2133939475449524403", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0034}
+{"ts": "2026-12-18T16:26:14+00:00", "test_mode": false, "dry_run": false, "post_id": "2133882351708999738", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0028}
+{"ts": "2026-12-18T16:26:14+00:00", "test_mode": false, "dry_run": false, "post_id": "2133890609421471923", "backend": "exa", "outcome": "draft", "cost": 0.0032, "score": 0.6821014881134033, "note": "No official Secret Wars trailer exists: Marvel's Louis D'Esposito said Dec 7, 2026 that filming starts Jan 6, 2027, and the film opens Dec 17, 2027. https://www.9to5marvel.com/avengers-secret-wars-filming-starts-january-6-2027/"}
+{"ts": "2026-12-18T16:26:14+00:00", "test_mode": false, "dry_run": false, "post_id": "2133792182549336394", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0049}
