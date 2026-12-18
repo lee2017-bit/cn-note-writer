@@ -1306,3 +1306,23 @@
 {"ts": "2026-12-18T02:52:00+00:00", "test_mode": false, "dry_run": false, "post_id": "2133725127086928282", "backend": "exa", "outcome": "draft", "cost": 0.0043, "score": 0.8978707790374756, "note": "The clip is Tennessee\u2013Georgia on Oct. 1, 2016, not Georgia\u2013Texas: Joshua Dobbs' 43-yard Hail Mary to Jauan Jennings as time expired gave Tennessee a 34-31 win in Athens. https://georgiadogs.com/news/2016/10/1/Hail_Mary_Pass_Lifts_Vols_Over_Georgia"}
 {"ts": "2026-12-18T03:12:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133729080134791308", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.0005}
 {"ts": "2026-12-18T03:12:53+00:00", "test_mode": false, "dry_run": false, "post_id": "2133582516762075551", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0032}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133897292004434368", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0019}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133913713489187130", "backend": "exa", "outcome": "draft", "cost": 0.0038, "score": -0.823651909828186, "note": "The video does not show Trump learning he cannot veto more than once; it shows him in September 2020 learning from reporters that Justice Ruth Bader Ginsburg had died. https://www.nbcnews.com/video/trump-reacts-to-justice-ginsburg-s-passing-92103749823"}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133906374098821485", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0078}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133884093188452457", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0023}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133859728543666605", "backend": "exa", "outcome": "NO EVIDENCE FOUND", "cost": 0.001}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133857288066933095", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133869946434425198", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0025}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133851009894232229", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0006}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133856701312839699", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0012}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133930159895933188", "backend": "exa", "outcome": "SOURCE TRUST: only unknown sites cited", "cost": 0.0134}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133798651353006406", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0032}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133797383859524054", "backend": "exa", "outcome": "SOURCE TRUST: only unknown sites cited", "cost": 0.0037}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133785481892737134", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0043}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133761922168181163", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0026}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133836916755943794", "backend": "exa", "outcome": "DATE GATE: breaking-news post, source 2026-12-17 predates it", "cost": 0.0105}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133686264264040820", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0004}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133728963549605959", "backend": "exa", "outcome": "SOURCE TRUST: only unknown sites cited", "cost": 0.0029}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133623518952661424", "backend": "exa", "outcome": "NO NOTE NEEDED", "cost": 0.0023}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133891738670620773", "backend": "exa", "outcome": "error", "cost": 0.0027}
+{"ts": "2026-12-18T15:20:44+00:00", "test_mode": false, "dry_run": false, "post_id": "2133760479516561533", "backend": "exa", "outcome": "SOURCE TRUST: only unknown sites cited", "cost": 0.0086}

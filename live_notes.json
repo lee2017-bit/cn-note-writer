@@ -1,0 +1,547 @@
+[
+  {
+    "id": "2133751677664514241",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133498917694443848",
+      "text": "\u65e5\u672c\u306f1964\u5e744\u6708\u306bOECD\u306b\u52a0\u76df\u3057\u3001\u5148\u9032\u56fd\u30af\u30e9\u30d6\u306e\u4e00\u54e1\u3068\u306a\u3063\u3066\u3044\u305f\u30021963\u5e74\u306eGATT11\u6761\u56fd\u79fb\u884c\u30011964\u5e74\u306eIMF8\u6761\u56fd\u79fb\u884c\u3082\u7d4c\u3066\u304a\u308a\u30011965\u5e74\u6642\u70b9\u306e\u65e5\u672c\u306f\u300c\u9014\u4e0a\u56fd\u300d\u3067\u306f\u306a\u3044\u3002 https://www.archives.go.jp/ayumi/kobetsu/s39_1964_02.html http://world-economic-review.jp/impact/article1821.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133751579782066477",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133705018004189593",
+      "text": "\u300c\u6210\u6771\u300d\u306f\u534a\u5cf6\u7cfb\u306e\u540d\u524d\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002\u5343\u8449\u770c\u5c71\u6b66\u5e02\u306e\u65e7\u6210\u6771\u753a\uff08\u306a\u308b\u3068\u3046\u307e\u3061\uff09\u306e\u5730\u540d\u3067\u3001Wikipedia\u306f\u65e5\u672c\u6b66\u5c0a\u306e\u300c\u9cf4\u6fe4\u300d\u4f1d\u8aac\u306b\u7531\u6765\u3059\u308b\u3068\u8a18\u8f09\u3057\u3066\u3044\u307e\u3059\u3002 https://ja.wikipedia.org/wiki/%E6%88%90%E6%9D%B1%E7%94%BA",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133751555341893953",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133638098776977651",
+      "text": "Bears are not immune to bee stings. Their thick fur blocks most stings on the body, but bees sting their faces, snouts and ears, and bears endure the pain to reach the brood comb. https://bear.org/bear-facts/what-do-bears-like-to-eat-in-a-beehive/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_not_helpful"
+  },
+  {
+    "id": "2133594373069672522",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2133528343404306563",
+      "text": "La ampliaci\u00f3n de la L11 entre La Fortuna y Legan\u00e9s no est\u00e1 en ejecuci\u00f3n: la Comunidad de Madrid anunci\u00f3 el 10-9-2026 que est\u00e1 en fase de estudio, con proyecto en 2027 y obras desde 2028. https://es.wikipedia.org/wiki/Anexo:Futuras_ampliaciones_del_Metro_de_Madrid",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133582432108695962",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2133507284974309670",
+      "text": "The Historia Augusta, a 4th-century source, tells the blood-bath episode as a popular tale (\"some say\"), not as fact, and historians treat it as fiction; no contemporary source reports it. https://www.persee.fr/doc/rea_0035-2004_1936_num_38_3_2891",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133480367013446105",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "manipulated_media",
+        "factual_error"
+      ],
+      "post_id": "2133463085314658718",
+      "text": "Fabricated captions on an old Instagram Live of Rihanna making popcorn https://poprant.indiatimes.com/trending/fact-check-did-rihanna-go-live-and-claim-she-had-a-one-night-stand-with-nba-youngboy-amid-aap-rocky-cheating-rumours-heres-the-truth/articleshow/131463722.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133400786520662517",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2133282484158644479",
+      "text": "Weights multiply predicted engagement probabilities, not raw counts: X's Dec 15 commit raised PostVideoWeight from 0.0 to 25.0, which is not a flat 25x boost. https://www.smfclearinghouse.com/blog/2026-12-15-x-algorithm-quotes-count-more/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133332222019351032",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2133219649114235293",
+      "text": "A s\u00e9rie N\u00e1rnia \u00e9 fic\u00e7\u00e3o com temas crist\u00e3os centrais, escrita por C.S. Lewis, um crist\u00e3o convertido. Ele de fato n\u00e3o escreveu a B\u00edblia, mas a obra dialoga diretamente com o cristianismo. https://en.wikipedia.org/wiki/Religion_in_The_Chronicles_of_Narnia",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133244728443290105",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2133108306344280124",
+      "text": "The claim that 100% of the New Testament was written by Jews is disputed: Luke, credited with Luke and Acts, is widely considered a Gentile Christian, though some scholars argue he was a Hellenic Jew. https://en.wikipedia.org/wiki/Authorship_of_Luke%E2%80%93Acts",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133239468027167094",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "manipulated_media",
+        "factual_error"
+      ],
+      "post_id": "2132997971843113385",
+      "text": "Its creator tagged the clip 'Made with AI' on Instagram (Jan 2026); it is not real footage of a Mexico balcony collapse. https://leadstories.com/hoax-alert/2026/07/fact-check-fake-video-shows-a-wedding-party-fall-to%E2%80%94the-street-when-a-balcony-collapses-its-ai.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133228222351385002",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133000299971506503",
+      "text": "\u6771\u4e5d\u5dde\u65b0\u5e79\u7dda\uff08\u798f\u5ca1\u5e02\u2015\u5927\u5206\u5e02\u9644\u8fd1\u2015\u5bae\u5d0e\u5e02\u9644\u8fd1\u2015\u9e7f\u5150\u5cf6\u5e02\uff09\u306f1973\u5e74\u306b\u57fa\u672c\u8a08\u753b\u8def\u7dda\u306b\u5b9a\u3081\u3089\u308c\u305f\u307e\u307e\u7740\u5de5\u3057\u3066\u304a\u3089\u305a\u3001\u4e5d\u5dde\u3067\u65b0\u5e79\u7dda\u304c\u901a\u3063\u3066\u3044\u306a\u3044\u306e\u306f\u5927\u5206\u770c\u3068\u5bae\u5d0e\u770c\u306e2\u770c\u3067\u3059\u3002 https://ja.wikipedia.org/wiki/\u6771\u4e5d\u5dde\u65b0\u5e79\u7dda",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133217702416367898",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2133160207215964323",
+      "text": "Bucaramanga solo ha ganado un t\u00edtulo de Primera A (Apertura 2024); seg\u00fan Wikipedia, al 26 de noviembre de 2026 no registraba un segundo campeonato, as\u00ed que la camiseta de dos estrellas no refleja un t\u00edtulo oficial. https://en.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133217459104854128",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133206407251997127",
+      "text": "La siembra de nubes no crea nubes artificiales ni tormentas: es una t\u00e9cnica de modificaci\u00f3n del clima que dispersa yoduro de plata o hielo seco en nubes existentes para intentar aumentar la lluvia o nieve. https://es.wikipedia.org/wiki/Siembra_de_nubes",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2133125143518228895",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2133047472960287116",
+      "text": "OpenAI's Dec 11, 2026 release describes GPT-6.3 Astra as a frontier model with benchmark scores, not an AGI. The only AGI mention is Greg Brockman saying GPT-6 'could eventually be seen as' AGI. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_not_helpful"
+  },
+  {
+    "id": "2133045709419204668",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132995979330674858",
+      "text": "The ~50,000 figure is Twitch viewers (48,601 across the top 100 streams), not players. GTA 6 launched Nov 19, 2026; as of Dec 16, 2026 concurrent players are estimated at 660K\u20132.6M, with a November peak of 2.67M. https://gamedata.live/game/grand-theft-auto-vi",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_helpful"
+  },
+  {
+    "id": "2132901276086079657",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132861970214772808",
+      "text": "The 1989 date refers to the founding of Poland's Third Republic after communist rule, not to Poland's establishment; independence was regained in 1918. https://guides.loc.gov/poland-manuscripts/timeline",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_helpful"
+  },
+  {
+    "id": "2132890581147795951",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132795997957091653",
+      "text": "An independent commission cleared Paqueta of four spot-fixing charges in July 2025. The FA alleged he deliberately got booked to affect betting markets, not that he placed bets on himself. https://www.bbc.com/sport/football/articles/cx2d0yen5r5o",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132824707900809353",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132767566720282693",
+      "text": "SEGA's official character profile for Sonic lists his species (hedgehog) and gender (male), not a human race or ethnicity. Sonic characters are fictional anthropomorphic animals. https://sonic.sega.jp/SonicChannelOld/chara/sonic/index.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132803240207045077",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2132730825284473109",
+      "text": "Forbes' article itself says critics are split: of 39 first reactions counted, 21 were positive, 9 mixed and 9 negative, with Robert Downey Jr.'s Doctor Doom drawing the most praise. https://www.9to5marvel.com/avengers-doomsday-first-reactions/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132776456606609661",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132713212894191829",
+      "text": "Police sources told ABC7 the three suspects were 'unidentified individuals' and gave no race for them or the victims; the post's Black/Chinese labels aren't in police accounts. https://abc7ny.com/post/licensed-gun-owner-shoots-2-suspected-robbers-queens/20163581/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_not_helpful"
+  },
+  {
+    "id": "2132750277136490539",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2132678545742897423",
+      "text": "The Cinderella redesign was shown publicly at Anime Expo 2026 in July, months before the Dec 14 release. July 5 demo footage already showed her reworked kit and adjusted look. https://www.silverpalacemeta.com/blog/silver-palace-anime-expo-gameplay-cinderella-rework",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132722900381679828",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "factual_error"
+      ],
+      "post_id": "2132548527570157992",
+      "text": "Vlahovi\u0107's 90+3' goal did not change the match's outcome: according to trsuperlig.com, Be\u015fikta\u015f led 2-0 (Oh 74', 78') and 2-1 after Hansen's 87' goal before Vlahovi\u0107 made it 1-3. https://www.trsuperlig.com/en/fixtures/19746528",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132690377576775886",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132670707385749670",
+      "text": "Hemsworth said his Thor tribute post was a thank-you to fans that 'got misconstrued'; a farewell 'was certainly not the intent.' He was starting another chapter as Thor. https://www.digitalspy.com/movies/a65646720/chris-hemsworth-avengers-doomsday-fan-theory/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132679906668466340",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132663400228634818",
+      "text": "No confirmation that Tobey Maguire's Spider-Man dies in Avengers: Doomsday; it's unverified speculation. Film opens Dec 18, 2026. https://www.mcgoo.com.au/his-not-dying-bro-fans-clash-over-claim-tobey-maguires-spider-man-dies-in-avengers-doomsday/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132679846190837842",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132572217682661542",
+      "text": "No study supports the \"95% never sprint after 30\" figure; it's uncited internet lore. Both InsideHook and Art of Manliness, writing in 2023, call the statistic unverifiable and probably made up. https://www.insidehook.com/wellness/sprinting-guide-adults",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132537060930273678",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132525656319692944",
+      "text": "Burnham did confront Putin at the G20 opening in Miami on Dec 14, 2026, calling on him to end the war, Mirror live coverage reports; Putin attended remotely. https://www.mirror.co.uk/news/politics/g20-russia-trump-burnham-putin-37975368",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132524997306470758",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132361463767646263",
+      "text": "\uad6d\ubbfc\uc548\uc80424 \uae30\uc900, 2026\ub144 12\uc6d4 14\uc77c \ubc1c\uc1a1\ub41c \uc7ac\ub09c\ubb38\uc790\ub294 \ubaa8\ub450 \uc9c0\uc5ed \ub2e8\uc704 '\uc548\uc804\uc548\ub0b4'(\ub300\uc124\u00b7\uad50\ud1b5\uc0ac\uace0\u00b7\ub2e8\uc218)\uc774\uba70 \uc804\uad6d \ucd5c\uace0 \ub2e8\uacc4 \ube44\uc0c1 \uacbd\ubcf4\ub294 \ud655\uc778\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. https://safekorea.go.kr/safekorea-kor/ctim/cmsg/calamitySms.do?menuSn=34&firstYn=Y",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132417760831418674",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132239770684166189",
+      "text": "National IQ estimates for Spain range from about 96 to 101, not 85: Lynn and Vanhanen give 96.4 and PISA-calibrated estimates 99\u2013101. These are approximate and method-dependent. https://www.desperateminds.com/blog/average-iq-spain.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132375323023188181",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "outdated_information"
+      ],
+      "post_id": "2132355949805322375",
+      "text": "Azure\u2019s Dec 14, 2026 status: degraded service, 7,760/7,821 components operational, no active incidents\u2014not a worldwide outage. Major Microsoft 365 outage: Nov 12\u201314. https://www.pulsapi.com/services/microsoft-azure https://en.wikipedia.org/wiki/2026_Microsoft_outage",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132364614021361871",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132244118331920649",
+      "text": "G\u00fcler was born in Ankara; BBC T\u00fcrk\u00e7e names his mother as Serap G\u00fcler and his father \u00dcmit G\u00fcler, a Turkish family. No reliable source reports a Spanish mother or Spanish eligibility for him. https://www.bbc.com/turkce/articles/cevl9jg4xdyo",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132312928107851935",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2132151924292251965",
+      "text": "The LA County Medical Examiner-Coroner ruled Aaron Carter's Nov. 5, 2022 death an accidental drowning caused by difluoroethane and alprazolam; no foul play was reported. He was not killed. https://www.cbsnews.com/news/aaron-carter-death-ruled-accidental-drowning",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "currently_rated_not_helpful"
+  },
+  {
+    "id": "2132261742730170851",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2132227013675192469",
+      "text": "Reports that Denzel Washington, 71, has died are a hoax: his representatives said on Dec. 13, 2026, that he is alive and well, and no major outlet carried news of his death. https://en.mediamass.net/people/denzel-washington/deathhoax.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2132185117204365685",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2132138474899730583",
+      "text": "No single official U.S. income-bracket standard exists. A 2026 analysis using Pew's definition puts middle class at about $54,700\u2013$163,200/year for a three-person household, not $4,500\u2013$6,000/month. https://www.compoundladder.com/guides/what-is-middle-class-income-2026",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  }
+]

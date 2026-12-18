@@ -1,0 +1,98 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 34, 0.9 days left, daily limit 5, remaining quota 1 -> score > -0.7 (penalty, but week short of 35 near its end)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 20 to research, submit budget 1
+--- Post 2133897292004434368
+POST Happening On The Lagos Coastal Road👀 https://t.co/0GIN4JGG00
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133913713489187130
+POST The moment Trump learned he can’t Veto more than once. Fucking Gold. https://t.co/mCkbQ4lnQE
+backend exa searches 1 cost $0.004
+DRAFT 'The video does not show Trump learning he cannot veto more than once; it shows him in September 2020 learning from reporters that Justice Ruth Bader Ginsburg had died. https://www.nbcnews.com/video/trump-reacts-to-justice-ginsburg-s-passing-92103749823' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.823651909828186
+ALT 'President Trump’s reaction in the clip is to reporters telling him Justice Ruth Bader Ginsburg died in September 2020, not to any veto limit. https://www.nbcnews.com/video/trump-reacts-to-justice-ginsburg-s-passing-92103749823' score=-1.1488486528396606
+REWRITE 'The video is from September 2020 and shows Trump learning that Justice Ruth Bader Ginsburg had died, not learning he cannot veto more than once, NBC News reported. https://www.nbcnews.com/video/trump-reacts-to-justice-ginsburg-s-passing-92103749823' score=-0.8934133052825928
+REJECTED score <= -0.7
+--- Post 2133906374098821485
+POST HBO executives are reportedly scared ahead of next week’s premiere of ‘HARRY POTTER’ after refusing critic screeners over fears of backlash toward PAAPA ESSIEDU’S Severus Snape. An insider leaked: "Nobody is buying his Snape over Rickman, yet executives are terrified cutting his scenes or recasting 
+backend exa searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133884093188452457
+POST Mauricio Pochettino has spoken to Marcus Rashford about the ‘discipline and rules’ at Man United after the England star was spotted in a London nightclub after Sunday’s defeat at Crystal Palace #mufc https://t.co/usUT2385US via @MailSport
+CONTEXT links=['https://www.dailymail.com/sport/football/article-16379631/Marcus-Rashford-hauled'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133859728543666605
+POST https://t.co/P2m6zBvcOV
+CONTEXT links=['https://krconsulting.pl/lekarze.html'] alt_text=0
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133857288066933095
+POST Abi the whole faculty dey craze 🤷🏽‍♂️🤷🏽‍♂️🤷🏽‍♂️🤷🏽‍♂️ https://t.co/WWnnr4DIC4
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133869946434425198
+POST My twitter feed is free of bullshit conspiracy theories. @aravind, Take rest in Jail. Thank you America 🫡 https://t.co/D8WR9DZv91
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133851009894232229
+POST 一人暮らしするなら絶対に知っておくべきこと ・SUUMOはクソ ・宅配BOXなしは鬼畜 ・ゴミ出し24時間OKはガチで神設備 ・シンクに熱湯はNG。配管が泣く ・6畳は想像以上に狭い。てかほぼベッド ・駅徒歩15分は雨の日地獄 ・木造＆1階はガチでやめとけ ・Uberは無駄金。自炊しろ ・野菜は日持ち重視。肉はとりあえず冷凍 ・風呂トイレ一体型で彼女作ろうと思うなよ 一人暮らしは物件選びで生活の快適さがほぼ決まる。
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133856701312839699
+POST Burnaboy is never beating the allegation 😭😭🔥 https://t.co/0Lki3zhoIn
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133930159895933188
+POST 🚨 Potential January Transfer Targets! 👀 Antonio Nusa — Arsenal/ PSG 30% Endrick — Ac Milan 35% Calvin Bassey — Manchester United 21% M. Simakan — Manchester United 28% Lamine Camara — Chelsea 16% Neymar jr — inter Miami 19% Victor Osimhen — Manchester 8….. love https://t.co/PxWjaye7xW https://t.co/Y
+backend exa searches 1 cost $0.013
+REFUSAL SOURCE TRUST: only unknown sites cited
+--- Post 2133798651353006406
+POST てか映画館でいい加減持ち込み禁止 を辞めろよ💢💢💢 あれのせいで来ない人多いだろ。 映画を毎日3本とか見る度に、コンセッションで飲み物買うとかアホすぎるじゃん。 せめてペットボトルくらい 入れさせろよクソ💢💢💢 この前なんか明らかに小さいカバンでペットボトルなんて入るわけないのに、場内にペットボトルはお持ち込みいただけません。カバンに入れてくださいって舐めてるだろ。 映画館に来るためだけに来てんじゃねーよって話。普通に生活する上でこっちはペットボトル飲んどんねん。 そして、普通に音のならない飲食なら持ち込み解禁してほしい。だって映画館のコンセッションて頭おかしい値段するんだよ。1年に一回しか映
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133797383859524054
+POST GTA 6 has reportedly lost 90% of its players, while 91% of players still haven't finished the game. That means most players stopped playing before completing the story and moved on to other games. It's already dead, and many players couldn't even get a refund because of Sony's terrible return policy
+backend exa searches 1 cost $0.004
+REFUSAL SOURCE TRUST: only unknown sites cited
+--- Post 2133785481892737134
+POST #京都市 #神川中学校 #卒ラン 12月10日、「京都新聞」が京都市の神川中学校において 1年生の複数の生徒が教員へ暴力や暴言を繰り返すなどし、 複数名の教員が退職あるいは長期休養していると報じた。 事案は生徒らが入学した4月から断続的に続き、 警察や消防が駆けつける日まであったという。 https://t.co/pUjOwWbVvf
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133761922168181163
+POST 着物は日本のもの（実は中国由来） 漢字は日本のもの（実は中国由来） 茶道は日本のもの（実は中国由来） 書道は日本のもの（実は中国由来） 仏教は日本のもの（実は中国由来） 漢詩は日本のもの（実は中国由来） 庭園は日本のもの（実は中国由来） 囲碁は日本のもの（実は中国由来） 尺八は日本のもの（実は中国由来） 琵琶は日本のもの（実は中国由来） 餃子は日本のもの（実は中国由来） ラーメンは日本のもの（実は中国由来） 豆腐は日本のもの（実は中国由来） 醤油は日本のもの（実は中国由来） 味噌は日本のもの（実は中国由来） 饅頭は日本のもの（実は中国由来） 肉まんは日本のもの（実は中国由来） チャーハンは日本
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133836916755943794
+POST 🚨 BREAKING: Manchester City to be EXPELLED from the Premier League and UEFA Champions League after BDO found guilty of cooking their books also. THE 115-CHARGE SAGA JUST GOT EVEN BIGGER. 🤯 BDO, the audit giant that scrutinised City’s books, has admitted to a £90 MILLION error in its own accounts aft
+backend exa searches 1 cost $0.011
+REFUSAL DATE GATE: breaking-news post, source 2026-12-17 predates it
+--- Post 2133686264264040820
+POST An antelope unexpectedly falls from a tree in front of a resting lion https://t.co/zNOP3xCx49
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133728963549605959
+POST nih contekan barang kali ada yg lupa sama umurnya di 2027 nanti 1995 = 25 tahun 1996 = 24 tahun 1997 = 23 tahun 1998 = 22 tahun 1999 = 21 tahun 2000 = 20 tahun 2001 = 19 tahun 2002 = 18 tahun 2003 = 17 tahun 2004 = 16 tahun 2005 = 15 tahun
+backend exa searches 1 cost $0.003
+REFUSAL SOURCE TRUST: only unknown sites cited
+--- Post 2133623518952661424
+POST The Duskbloods is FromSoftware's second go at a dedicated PvPvE game, but this time it looks much more full-blooded than Elden Ring Nightreign - will it be 2027's Fortnite for goths? https://t.co/bRwmqt8jO4 https://t.co/CIEIkXs1kk
+CONTEXT links=['https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133891738670620773
+POST No Instagram, os milionários estão desesperados com o CNPJ técnico. Parabéns aos fazuelli, o pai dos pobres taxou as "grandes fortunas". 👏💰 https://t.co/YSwyy0Fyyo
+backend exa searches 1 cost $0.003
+ERROR LLM returned no JSON (cost $0.0227)
+--- Post 2133760479516561533
+POST 我宣布 Mistral 5 永远不可能战胜DeepSeek 为什么呢？ 它们这个可能还不如DeepSeek的模型 必须先花11.99刀，你才有资格体验。。。 不是，我为什么要花12刀去体验一个可能还不如DeepSeek的模型？？ 10刀你去opencode 可以用爽DeepSeek，10刀你去充值API你也可以爽用DeepSeek一阵子。 12刀你去买它的套餐只是为了用Mistral 5，那可能被它当傻波一了。。。🤡
+backend exa searches 1 cost $0.009
+REFUSAL SOURCE TRUST: only unknown sites cited
+Search calls this run: {'exa': 19} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 5, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:SOURCE TRUST': 4, 'rejected:score': 1}
+LLM today $0.16/1.5 · total $5.09/40.0 · X est. total $36.85/450.0 · tavily today 0 · asknews total 172
