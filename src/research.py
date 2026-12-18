@@ -82,6 +82,7 @@ def asknews_search(query: str, max_results: int = 5) -> List[Dict]:
 LOW_QUALITY_HOSTS = (
     "quora.com", "reddit.com", "pinterest.", "facebook.com", "instagram.com", "tiktok.com", "medium.com",
     "factpage.ai", "x.com", "twitter.com", "threads.net", "threads.com", "linkedin.com", "substack.com", "blogspot.",
+    "mediamass.net", "pulsapi.com", "desperateminds.com", "compoundladder.com",
     "bsky.app", "t.me", "tumblr.com", "vk.com", "weibo.com", "youtube.com", "youtu.be",
 )
 
@@ -100,13 +101,22 @@ TRUSTED_HOSTS = (
     "factcheck.org", "politifact.com", "snopes.com", "fullfact.org", "afp.com", "britannica.com", "nature.com",
     "science.org", "scientificamerican.com", "nationalgeographic.com", "smithsonianmag.com", "britannica.com",
     "worldbank.org", "imf.org", "oecd.org", "statista.com", "ourworldindata.org", "pewresearch.org",
+    # Major non-English outlets and wire services (the feed is multilingual)
+    "nhk.or.jp", "asahi.com", "yomiuri.co.jp", "mainichi.jp", "nikkei.com", "jiji.com", "kyodonews.net",
+    "sankei.com", "tokyo-np.co.jp", "elpais.com", "elmundo.es", "rtve.es", "efe.com", "lemonde.fr",
+    "lefigaro.fr", "francetvinfo.fr", "spiegel.de", "zeit.de", "tagesschau.de", "faz.net", "corriere.it",
+    "repubblica.it", "ansa.it", "folha.uol.com.br", "g1.globo.com", "estadao.com.br", "clarin.com",
+    "lanacion.com.ar", "eluniversal.com.mx", "yna.co.kr", "kbs.co.kr", "chosun.com", "joongang.co.kr",
+    "hani.co.kr", "scmp.com", "straitstimes.com", "thehindu.com", "abc.net.au", "cbc.ca", "dpa.com",
+    "aa.com.tr", "bbc.com", "espn.com", "skysports.com", "uefa.com", "fifa.com", "nba.com", "nfl.com",
 )
 
 
 def trust_score(url: str) -> int:
     """2 = official/academic, 1 = established outlet or reference work, 0 = unknown."""
     host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-    if host.endswith(TRUSTED_SUFFIXES) or host.endswith(".gov.kr") or host.endswith(".go.kr"):
+    if host.endswith(TRUSTED_SUFFIXES) or host.endswith((".gov.kr", ".go.kr", ".go.jp", ".gob.es", ".gob.mx",
+                                                          ".gouv.fr", ".gov.br", ".bund.de", ".gov.in")):
         return 2
     if any(host == h or host.endswith("." + h) for h in TRUSTED_HOSTS):
         return 1

@@ -224,6 +224,11 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
     allowed = {r["url"] for r in usable if r.get("page_text")}  # only pages we actually loaded
     if any(u not in allowed for u in extract_urls(note_text)):
         return NoteResult(refusal="URL NOT FROM EVIDENCE", cost_usd=cost, **base)
+    # Source rule: at least one cited page must be an established outlet, reference work or official
+    # source; notes resting only on unknown sites are the likeliest to be rated not helpful.
+    if int(os.getenv("SOURCE_MIN_TRUST", "1")) > 0 and extract_urls(note_text) and max(
+            trust_score(u) for u in extract_urls(note_text)) < int(os.getenv("SOURCE_MIN_TRUST", "1")):
+        return NoteResult(refusal="SOURCE TRUST: only unknown sites cited", cost_usd=cost, **base)
     alt = (out.get("alt_note_text") or "").strip()
     if alt and not all(u in allowed for u in extract_urls(alt)):
         alt = ""

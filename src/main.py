@@ -197,29 +197,34 @@ def _last_live(ledger):
     return datetime.fromisoformat(max(days) + "T23:59:59+00:00") if days else None
 
 
-def _adaptive_threshold(ledger, remaining_quota: int, base: float) -> float:
-    """When the daily quota is the limit, keep only the better-scored notes: raise the evaluate threshold
-    as the remaining quota shrinks. Weekly safety: if the 35-notes/week minimum (plus a small buffer)
-    needs 5+ notes per remaining day, stay at the base threshold."""
+def _adaptive_threshold(ledger, remaining_quota: int, base: float, daily_limit: int = 10) -> float:
+    """Evaluate-threshold rule for live notes.
+    - Penalty (X cut the daily limit below 10 because of recent CRNH notes): prefer quality, since a new
+      CRNH prolongs the penalty; only the last 1.5 days of a week that is still short of 35 use the base.
+    - Otherwise: base until the weekly minimum is safe, then raise as the remaining quota shrinks."""
     now = datetime.now(timezone.utc)
     week = int((now - WEEK0).total_seconds() // (7 * 86400))
     start = WEEK0 + timedelta(days=7 * week)
     end = start + timedelta(days=7)
     done = _live_since(ledger, start)
     days_left = max((end - now).total_seconds() / 86400, 0.25)
+    weekly_min = int(os.getenv("WEEKLY_MIN", "35"))
     need_per_day = (int(os.getenv("WEEKLY_TARGET", "38")) - done) / days_left
-    if done < int(os.getenv("WEEKLY_TARGET", "38")) and need_per_day >= 5:
-        thr = base
-    elif done < int(os.getenv("WEEKLY_MIN", "35")):
-        thr = base  # never tighten before the weekly 35-note minimum is met
+    if daily_limit < 10:
+        if done < weekly_min and days_left <= 1.5:
+            thr, why = base, "penalty, but week short of 35 near its end"
+        else:
+            thr, why = max(base, float(os.getenv("THRESHOLD_PENALTY", "-0.3"))), "penalty (daily limit cut)"
+    elif done < weekly_min or need_per_day >= 5:
+        thr, why = base, "weekly minimum first"
     elif remaining_quota >= 7:
-        thr = base
+        thr, why = base, "quota open"
     elif remaining_quota >= 4:
-        thr = max(base, float(os.getenv("THRESHOLD_MID", "-0.4")))
+        thr, why = max(base, float(os.getenv("THRESHOLD_MID", "-0.4"))), "quota half used"
     else:
-        thr = max(base, float(os.getenv("THRESHOLD_HIGH", "0.0")))
-    print(f"Adaptive threshold: week {week + 1} live notes {done}, {days_left:.1f} days left, "
-          f"need {need_per_day:.1f}/day, remaining quota {remaining_quota} -> score > {thr}")
+        thr, why = max(base, float(os.getenv("THRESHOLD_HIGH", "0.0"))), "quota nearly used"
+    print(f"Adaptive threshold: week {week + 1} live notes {done}, {days_left:.1f} days left, daily limit "
+          f"{daily_limit}, remaining quota {remaining_quota} -> score > {thr} ({why})")
     return thr
 
 
@@ -287,7 +292,8 @@ def main() -> None:
         print(f"Quota: {quota}")
     run.submit_budget = max(0, min(run.submit_budget, left))
     if not test_mode and os.getenv("ADAPTIVE_THRESHOLD", "1") == "1":
-        run.min_score = _adaptive_threshold(run.ledger, left, run.min_score)
+        run.min_score = _adaptive_threshold(run.ledger, left, run.min_score,
+                                            int((quota or {}).get("daily_writing_limit", 10) or 10))
     if run.submit_budget == 0:
         print(f"No submissions left today (test_mode={test_mode}). {run.ledger.summary()}")
         run.ledger.save()
