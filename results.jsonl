@@ -1368,3 +1368,4 @@
 {"ts": "2026-12-18T19:55:37+00:00", "test_mode": false, "dry_run": false, "post_id": "2133949017247920464", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
 {"ts": "2026-12-18T19:55:37+00:00", "test_mode": false, "dry_run": false, "post_id": "2133846381257245110", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.002}
 {"ts": "2026-12-18T19:55:37+00:00", "test_mode": false, "dry_run": false, "post_id": "2133950254919643362", "backend": "exa", "outcome": "NOT ENOUGH EVIDENCE", "cost": 0.0022}
+{"ts": "2026-12-18T20:37:43+00:00", "test_mode": false, "dry_run": false, "post_id": "2133883233540382930", "backend": "exa", "outcome": "draft", "cost": 0.004, "score": -1.3866348266601562, "note": "Dolly Parton married Carl Dean on May 30, 1966, and stayed with him until his death in March 2025 \u2014 one 58-year marriage, not a dating history comparable to Billie Eilish's. https://en.wikipedia.org/wiki/Dolly_Parton"}
