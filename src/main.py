@@ -208,8 +208,10 @@ def _adaptive_threshold(ledger, remaining_quota: int, base: float) -> float:
     done = _live_since(ledger, start)
     days_left = max((end - now).total_seconds() / 86400, 0.25)
     need_per_day = (int(os.getenv("WEEKLY_TARGET", "38")) - done) / days_left
-    if need_per_day >= 5:
+    if done < int(os.getenv("WEEKLY_TARGET", "38")) and need_per_day >= 5:
         thr = base
+    elif done < int(os.getenv("WEEKLY_MIN", "35")):
+        thr = base  # never tighten before the weekly 35-note minimum is met
     elif remaining_quota >= 7:
         thr = base
     elif remaining_quota >= 4:
