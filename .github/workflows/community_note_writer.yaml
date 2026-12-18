@@ -189,8 +189,18 @@ jobs:
             echo "::error::xurl refreshed its OAuth 2.0 token, but the XURL_SECRET_WRITER_TOKEN secret is not set, so the new token could not be saved. The next run will fail until you update XURL_AUTH_YML. See README Option B."
             exit 1
           fi
-          gh secret set XURL_AUTH_YML --repo "$GITHUB_REPOSITORY" < ~/.xurl/auth.yml
-          echo "Saved the refreshed xurl login to the XURL_AUTH_YML secret."
+          # xurl refresh tokens are single-use: if this save fails, the old token is already spent and
+          # every later run fails (12/17: one HTTP 500 from the GitHub API stopped the writer for 8h).
+          for wait in 0 10 30 60 120 240; do
+            sleep $wait
+            if gh secret set XURL_AUTH_YML --repo "$GITHUB_REPOSITORY" < ~/.xurl/auth.yml; then
+              echo "Saved the refreshed xurl login to the XURL_AUTH_YML secret."
+              exit 0
+            fi
+            echo "::warning::Saving XURL_AUTH_YML failed; retrying."
+          done
+          echo "::error::Could not save the refreshed xurl login after 6 tries; the next run will fail until XURL_AUTH_YML is updated."
+          exit 1
         env:
           GH_TOKEN: ${{ secrets.XURL_SECRET_WRITER_TOKEN }}
 
