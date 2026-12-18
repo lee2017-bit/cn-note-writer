@@ -1,0 +1,109 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 31, 1.4 days left, need 5.0/day, remaining quota 6 -> score > -0.7
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 20 to research, submit budget 6
+--- Post 2133713847072751808
+POST People freaking out about olivia rodrigo leaks…. can’t a woman just suck dick!!!!! Who cares!!!!!!!
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2133707296463343885
+POST Meme coin trader turns 25 dollars into $16,000 in seconds but then loses it all https://t.co/16SkKkBnzd
+backend exa searches 2 cost $0.000
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133707693621956714
+POST @news_postseven 食べ物残すな 麺半分にしろよ、マシもやるな もう二度と二郎に行かないで欲しい
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133722553101529559
+POST Trump vetoed the Epstein Transparency Act 2… it’s over.. unrecoverable https://t.co/uMLjtBn4fw
+backend exa searches 1 cost $0.002
+DRAFT 'Trump vetoed the Epstein Files Transparency Act II on Dec 16, 2026, but Congress overrode the veto — the House voted 415-5 and the Senate 98-1 — and the bill became law. https://www.bbc.com/news/articles/c6x2wvzz2ez1o' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-1.017520546913147
+ALT 'Congress overrode Trump\'s Dec 16, 2026 veto of the Epstein Files Transparency Act II (House 415-5, Senate 98-1), so the bill became law rather than being "unrecoverable." https://www.bbc.com/news/articles/c6x2wvzz2ez1o' score=-0.7850340604782104
+REWRITE 'Congress overrode Trump’s veto of the Epstein Files Transparency Act II, so it became law; BBC reported the House voted 415-5 and Senate 98-1. https://www.bbc.com/news/articles/c6x2wvzz2ez1o' score=-1.4680733680725098
+REJECTED score <= -0.7
+--- Post 2133719676928614773
+POST NEW Mandela Effect…and this one is WILD!!! Britney Spears…Baby One More Time video… I mean, if you’re around my age, this video was on like every 20 minutes on MTV… I distinctly remember the red plaid skirt… Evidently in THIS timeline…it was black 👀 https://t.co/KbJoWnq6ZE
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133692340854477201
+POST Pues cabrón, la vivienda es un derecho no un negocio. Y cuando lo entiendan van a dejar de opinar mamadas.
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133671848009195683
+POST #GoBucks #BuckeyeNation #ohiostate https://t.co/f3cLbZ6Vbj
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133690305488797717
+POST Chesterton argued that satire is always (even if unintentionally) conservative, because its mockery impilies a moral standard the object of the satire fails to live up to. And his criticsm of Nietzsche I think applies very much to the liberal comedians and late-night hosts of today: "He is himself m
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133670226164084920
+POST solo zul farrak war fury 300g/h https://t.co/T1rcz2z4xQ
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133679359017791731
+POST يخوان بشكل رسمي تم تغير اغنيه رقصه نينجا بعد تحديث الاخير وشكله لان تكلم عن موضوع فورتنايت😯💔 https://t.co/XPdqMxFboM https://t.co/hOJw6RMobc
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133660866260222125
+POST Heartbreaking story from jury selection for the trial of the US soldier charged with insider trading on Polymarket about the Maduro raid. One prospective juror said she might not be impartial because her teenage son took his college fund, left by his recently deceased grandfather, and "lost all the 
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133641325543141379
+POST okay i think i broke something... I ran GPT-6.3 Astra on the raw 1967 bigfoot footage out of boredom and it just ruled out a suit with 87.8% confidence? the gait and muscle flex numbers it pulled are actually making me a bit uncomfortable lol https://t.co/6WWw4c0XnZ
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133643952393728438
+POST Well that was quick. Epstein victims file the first lawsuit against Todd Blanche minutes after the Epstein Files Transparency Act II becomes law! https://t.co/dz41nDoKHa
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133638098776977651
+POST Eu tenho uma curiosidade meio burra sobre ursos, eles são imunes a picadas de abelha? https://t.co/hMFavzmY4T
+backend exa searches 1 cost $0.003
+DRAFT 'Bears are not immune to bee stings. Their thick fur blocks most stings on the body, but bees sting their faces, snouts and ears, and bears endure the pain to reach the brood comb. https://bear.org/bear-facts/what-do-bears-like-to-eat-in-a-beehive/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=1.855426549911499
+ALT "Bees sting bears' faces, snouts and ears; thick body fur blocks most stings but bears are not immune and endure the pain to reach larvae and honey in a hive. https://bear.org/bear-facts/what-do-bears-like-to-eat-in-a-beehive/" score=1.2463403940200806
+SUBMITTED note 2133751555341893953
+--- Post 2133513095779938473
+POST The book club where a girl asked if any of us would date under 6' &amp; everyone said no except me, so I pointed out only 14.5% of men are 6'+ &amp; they were all shocked, lives rent-free in my mind How do you not notice men aren't tall?!
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2133705018004189593
+POST 自衛官殺害事件 逮捕された現職自衛官の田中成東容疑者。「成東」という名前は半島系です。日本人にはいません。 https://t.co/p7gR2oVfUA
+backend exa searches 1 cost $0.007
+DRAFT '「成東」は千葉県山武市の旧町名・成東町（なるとうまち）で、日本武尊の「鳴濤」伝説に由来する日本の地名。戦国期には千葉氏一族の成東氏もいた。半島由来の名前ではない。 https://ja.wikipedia.org/wiki/%E6%88%90%E6%9D%B1%E7%94%BA' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.7658380270004272
+ALT '千葉県には旧成東町（なるとうまち、現山武市）があり、地名は「鳴濤」に由来する。千葉氏一族には成東氏もいた。したがって「成東」は日本に存在する地名・名字で、日本人にいない名前ではない。 https://ja.wikipedia.org/wiki/%E6%88%90%E6%9D%B1%E7%94%BA' score=-1.2293400764465332
+REWRITE '「成東」は半島系の名前ではありません。千葉県山武市の旧成東町（なるとうまち）の地名で、Wikipediaは日本武尊の「鳴濤」伝説に由来すると記載しています。 https://ja.wikipedia.org/wiki/%E6%88%90%E6%9D%B1%E7%94%BA' score=-0.5077275037765503
+SUBMITTED note 2133751579782066477
+--- Post 2133463210271330687
+POST Switch2格差はなぁ。まぁ完全に任天堂が悪いとは思うけど。高すぎるんだよ。 ぶっちゃけ「子供の玩具」には程遠い価格だしねぇ。ソフトもさ。 そもそも「ゲームを遊ぶ」以外の付加価値も無いしねえ。そこにあの価格帯はなぁ。それに色々とやれる事は有るとは思うけどなぁ。 あのダンボール工作のシリーズもどうしたのかなぁ。 まぁ「親のお下がりスマホ」＋「F2Pスマホゲー」になっちゃうよねぇ。普通の感覚ならさ、どうしても。 なんにせよ子供目線の任天堂はもう無いんだなーってちょっとさみしくなる感じ。
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133288053816828037
+POST Louisville can’t even show up for their two pro teams regularly now. You think they’ll show up for 41 home games? Honestly, your best bet would be pitching Frankfort, Covington, or Newport. The later two would pull from the greater Cincinnati market. https://t.co/LQbeRvGYap
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133498917694443848
+POST 大気汚染がひどいなぁ。このころの日本はやっぱり途上国だったんだろうね。 https://t.co/qYlL0zMQi2
+backend exa searches 1 cost $0.005
+DRAFT '日本は1964年4月にOECDに加盟し、先進国クラブの一員となっていた。1963年のGATT11条国移行、1964年のIMF8条国移行も経ており、1965年時点の日本は「途上国」ではない。 https://www.archives.go.jp/ayumi/kobetsu/s39_1964_02.html http://world-economic-review.jp/impact/article1821.html' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.1649985909461975
+ALT '1965年時点の日本は既に先進国扱いだった。1964年4月のOECD加盟に加え、1963年にGATT11条国、1964年にIMF8条国へ移行している。投稿の「途上国だった」という位置づけは当時の国際的地位と合わない。 https://www.archives.go.jp/ayumi/kobetsu/s39_1964_02.html http://world-economic-review.jp/impact/article1821.html' score=-1.4602468013763428
+SUBMITTED note 2133751677664514241
+--- Post 2133603757489594867
+POST Halal certified products in America. The machine is using Mussolini tactics, using corporations to reshape American society. I, for one, will not be buying. Have a good Thursday, everybody! https://t.co/HHujRhunRd
+backend exa searches 1 cost $0.004
+DRAFT 'Halal certification confirms food meets Islamic dietary rules (no pork/alcohol, ritual slaughter), like kosher rules—a religious standard, not a political campaign. https://ifanca.org/resources/halal-explained-from-food-fundamentals-to-certi%EF%AC%81cation/' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.7508283853530884
+ALT 'A religious dietary standard, not a political campaign: halal certification confirms food follows Islamic rules (no pork/alcohol, ritual slaughter), like kosher certification. https://ifanca.org/resources/halal-explained-from-food-fundamentals-to-certi%EF%AC%81cation/' score=-3.1461896896362305
+REWRITE 'Halal certification is a religious dietary standard, not a corporate political campaign; it verifies Islamic rules (no pork/alcohol, ritual slaughter), IFANCA says. https://ifanca.org/resources/halal-explained-from-food-fundamentals-to-certi%EF%AC%81cation/' score=-1.1632061004638672
+REJECTED score <= -0.7
+Search calls this run: {'exa': 20} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 4, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 5, 'refusal:NOT ENOUGH EVIDENCE': 8, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 2, 'submitted': 3}
+LLM today $0.07/1.5 · total $5.00/40.0 · X est. total $36.55/450.0 · tavily today 0 · asknews total 172
