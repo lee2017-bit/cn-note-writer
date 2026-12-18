@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 35, 0.7 days left, daily limit 10, remaining quota 6 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 6
+--- Post 2133943916240027827
+POST Doing something a little crazy today. We're giving away 10 billion tokens to use with Rakazo. Big thanks to @concentrateai for making this possible. They're a privacy-focused OpenRouter. Reply to this tweet or DM me and I'll send you the credits. Existing @rakazobot users get too!
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133842812906983762
+POST Kai Cenat crashed out after a fan donated him 500 dollars saying he is going to raise the minmum amount to donate to 2000😳 “Chat I’m signing 100 Million dollar deals do you think I have time to waste reading 500 dollar donations if your not donating 2k+ don’t waste your time” https://t.co/pmlRzVyKV8
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133977134075183607
+POST It has been over three years since the 2018 Farm Bill expired. Today, the Senate passed a full, five-year bill to provide real support and certainty for producers across rural America. This Farm Bill expands market access for American commodities, lowers barriers that discourage new and beginning fa
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.23/1.5 · total $5.17/40.0 · X est. total $37.75/450.0 · tavily today 0 · asknews total 172
