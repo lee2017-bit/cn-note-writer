@@ -26,7 +26,34 @@ on:
         description: "Write notes but do not submit them"
         type: boolean
         default: false
-      chain:
+      # Alert without any outside service: when this run's writer failed and so did the two runs before it,
+  # open (or comment on) a GitHub issue. GitHub then notifies the repository owner by email.
+  alert:
+    needs: write_notes
+    if: ${{ always() && needs.write_notes.result == 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Open an issue after 3 failed runs in a row
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          prev=$(gh api "repos/$REPO/actions/workflows/community_note_writer.yaml/runs?per_page=10&status=completed" \
+                   --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.conclusion != "cancelled") | .conclusion][0:2] | join(",")')
+          echo "previous two: $prev"
+          [ "$prev" = "failure,failure" ] || exit 0
+          title="Writer failing: 3+ runs in a row"
+          num=$(gh issue list --repo "$REPO" --state open --search "$title in:title" --json number --jq '.[0].number')
+          body="The note writer failed in 3 or more runs in a row. Latest: $RUN_URL (see the failed step's log)."
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "$REPO" --body "Still failing: $RUN_URL"
+          else
+            gh issue create --repo "$REPO" --title "$title" --body "$body"
+          fi
+
+  chain:
         description: "After this run, wait and start the next run (keeps the writer going without cron)"
         type: boolean
         default: false
@@ -43,6 +70,7 @@ concurrency:
 permissions:
   contents: write
   actions: write
+  issues: write
 
 jobs:
   write_notes:
