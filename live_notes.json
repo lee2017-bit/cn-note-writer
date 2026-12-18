@@ -1,5 +1,21 @@
 [
   {
+    "id": "2134004230440534239",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2133728657055338702",
+      "text": "Grace Jabbari was Jonathan Majors's girlfriend, not his wife. He was convicted in December 2023 of two misdemeanor assault counts against her and ordered into a year-long counseling program. https://www.nbcnews.com/news/us-news/assault-lawsuit-jonathan-majors-dropped-rcna181307",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2133967352849203496",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
