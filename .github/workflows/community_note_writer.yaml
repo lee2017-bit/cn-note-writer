@@ -131,6 +131,8 @@ jobs:
           # Search chain: first backend with a key, quota left and within its daily cap is used.
           # Monthly free quotas (Exa, Tavily) first, spread over the days left; one-time Serper fills gaps.
           SEARCH_ORDER: ${{ vars.SEARCH_ORDER || 'exa,tavily,serper' }}
+          # Cited-source trust rule: off until week 1 has its 35th note (owner, 12/18); then decide with more data.
+          SOURCE_MIN_TRUST: ${{ vars.SOURCE_MIN_TRUST || '0' }}
           ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
           # AskNews free wallet is used up; Tavily only from 12/13.
           SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'tavily' }}
