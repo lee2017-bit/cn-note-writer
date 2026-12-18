@@ -1,0 +1,5 @@
+xurl is not logged in with OAuth 2.0, its refresh token has expired or was already used, or xurl is older than v1.2.0 (check with `xurl version`).
+xurl said: Error: no valid oauth2 token for app "writer": Auth Error: RefreshTokenError (cause: oauth2: "invalid_request" "Value passed for the token was invalid.")
+Run: xurl auth oauth2
+
+Log in again with `xurl auth oauth2` (README step A.1). On GitHub Actions, update the XURL_AUTH_YML secret (README Option B).
