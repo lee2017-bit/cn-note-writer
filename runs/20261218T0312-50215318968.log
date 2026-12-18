@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 1 live notes 34, 1.4 days left, need 2.9/day, remaining quota 3 -> score > 0.0
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2133729080134791308
+POST The Indiana football team has been stuck on the tarmac for the last 3 hours due to a weight imbalance issue. This will be the first of many nightmares they will face this weekend when they play BYU.
+backend exa searches 2 cost $0.000
+REFUSAL NO EVIDENCE FOUND
+--- Post 2133582516762075551
+POST Rep. Nancy Mace gets into it with me after railing against Rep. Sarah McBride in her farewell speech … https://t.co/Z1ZKD2XoQW
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO EVIDENCE FOUND': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.08/1.5 · total $5.01/40.0 · X est. total $36.75/450.0 · tavily today 0 · asknews total 172
