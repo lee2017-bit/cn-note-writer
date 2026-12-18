@@ -19,13 +19,13 @@ from cnapi.xurl_util import check_xurl_ready, run_xurl
 import dotenv
 
 
-def get_all_test_notes_written() -> List[Dict]:
+def get_all_test_notes_written(test_mode: bool = True) -> List[Dict]:
     notes: List[Dict] = []
     pagination_token = None
     while True:
         path = (
             "/2/notes/search/notes_written"
-            "?test_mode=true"
+            f"?test_mode={'true' if test_mode else 'false'}"
             "&max_results=100"
             "&note.fields=id,info,status,test_result"
         )
@@ -72,12 +72,13 @@ if __name__ == "__main__":
     dotenv.load_dotenv()
     parser = argparse.ArgumentParser(description="Show evaluator scores for test-mode notes.")
     parser.add_argument("--json", action="store_true", help="Print the raw notes as JSON")
+    parser.add_argument("--live", action="store_true", help="Live (non-test) notes and their status")
     args = parser.parse_args()
     xurl_problem = check_xurl_ready()
     if xurl_problem:
         sys.exit(xurl_problem)
     try:
-        notes = get_all_test_notes_written()
+        notes = get_all_test_notes_written(test_mode=not args.live)
     except subprocess.CalledProcessError as e:
         sys.exit(
             "Could not fetch your notes. The X API said:\n"
