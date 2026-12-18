@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 37, 0.7 days left, daily limit 10, remaining quota 4 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 4
+--- Post 2133949017247920464
+POST NEWS: Former Memphis QB Marcus Stokes has committed to Florida State, via @PeteNokos Stokes totaled 3,307 passing yards and 35 total touchdowns this season. Glenn Schumann get his QB for 2027 🔥 https://t.co/w7MWfVc0iG
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133846381257245110
+POST I still don't understand why everyone isn't doing this yet. Dropped $50 into Grok Bot before bed. Woke up to $2,199. 8 hours. 40 trades. 29 of them green. Zero picks from me. Overnight it checked 1,916 new memecoins and threw out 1,876 of them. 130 signal threads split into 5 groups, each with a sin
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133950254919643362
+POST En San Martín, un caco robó un auto mientras 5 policías miraban todo y ninguno se animaba a dispararle porque saben q terminan presos. La desidia en la provincia de kicillof es total. https://t.co/95FmWC7U3B
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.27/1.5 · total $5.21/40.0 · X est. total $38.14/450.0 · tavily today 0 · asknews total 172
