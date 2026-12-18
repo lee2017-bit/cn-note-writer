@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 34, 0.8 days left, daily limit 5, remaining quota 1 -> score > -0.7 (penalty, but week short of 35 near its end)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 1
+--- Post 2133653892915421336
+POST as a bisexual she/they with a boyfriend, i think i should be allowed to bring him to dyke night so i can touch on him and look at hot women
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133910870040457490
+POST WOW ❤️❤️❤️❤️❤️❤️❤️❤️ WOW Thank you @iamsrk for replying ❤️ So SRK is supporting #QaziTouqeer𓃵 #BiggBoss20 #BB20 #ScoutArmy #QaziTouqeerForTheWin https://t.co/08qtPBUNxP
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133898163937329403
+POST #ALERTA financiera en el fútbol argentino ⚽💸 11 clubes acumulan $42.181M en deuda bancaria y 1.087 cheques rechazados por más de $20.600M en 2026. Argentinos Juniors (pedido de quiebra y $14.595M en rechazos) y Newell's concentran casi el 86% del monto rechazado. A eso se suman atrasos salariales, i
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133939475449524403
+POST Meanwhile at a Texas mosque: “Muslims have been here before there was an America." https://t.co/hvrmFvBhwz
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16}
+LLM today $0.17/1.5 · total $5.10/40.0 · X est. total $37.05/450.0 · tavily today 0 · asknews total 172
