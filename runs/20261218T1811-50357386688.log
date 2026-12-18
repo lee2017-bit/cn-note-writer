@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 1 live notes 35, 0.7 days left, daily limit 10, remaining quota 6 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2133758794383667480
+POST Men can’t even workout in peace anymore https://t.co/gEKLnB94i6
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133924050632351977
+POST He ran a fake Embassy in India for 8 years without getting caught 😂 Even he took 162 foreign trips🤣🤣 and is linked to an alleged ₹300 crore scam! His name is Harshvardhan Jain. He’s 47. He rented a nice two-storey bungalow in Ghaziabad (near Delhi) and just turned it into an "embassy" for fake count
+backend exa searches 2 cost $0.015
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.23/1.5 · total $5.16/40.0 · X est. total $37.65/450.0 · tavily today 0 · asknews total 172
