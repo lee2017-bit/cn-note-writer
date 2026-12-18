@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 1 live notes 37, 0.6 days left, daily limit 10, remaining quota 4 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2133933949353107691, referenced post 2133718453475307853 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2133929023076176149
+POST RUMOR: MCKENNA GRACE is in talks with HBO to portray FLEUR DELACOUR in the ‘HARRY POTTER’ series. https://t.co/BDriutfaqB
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134029835479499198
+POST Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2. https://t.co/91ynavSdhk
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 18}
+LLM today $0.35/1.5 · total $5.29/40.0 · X est. total $38.62/450.0 · tavily today 0 · asknews total 172
