@@ -1,0 +1,93 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 0, 6.8 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 19 to research, submit budget 1
+--- Post 2134295187224482241
+POST Robert Pattinson is reportedly set to voice Metal Sonic in ‘SONIC THE HEDGEHOG 4’ ahead of its March 19, 2027 theatrical release. https://t.co/QyZYtbPtZ4
+backend exa searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134280288943616337
+POST Paid $950 at Costco for a new fridge specifically because free hookup and haul-away were included. Yesterday afternoon the delivery driver stood in my kitchen and told me he was leaving it boxed in my garage unless I sent him $120 on Zelle. My old fridge had died Wednesday night and I'd already thro
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134274046623678648
+POST 啓之捕が朝倉未来からベルトを渡された 心境を語る 「これは俺にしか分からない気持ちだから、涙堪えてたわ。朝倉未来が出てきたから、THE OUTSIDERで世代交代になっちゃったけど… ちょっと感情深いですね、未来ちゃんからベルトを渡されたっていうのは。」 https://t.co/5s7LJKNZPs
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134293953310531912
+POST “[The Big Ten] came in here and thought they invented college football when we all know where it started. … I’ll be glad to see them gone this afternoon.” 🍿 @finebaum speaks on the Big Ten after Indiana’s loss vs. BYU in the first round of the CFP. https://t.co/tGJE4dOD8S
+backend exa searches 1 cost $0.010
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134297717597721045
+POST "There's nothing like Obidient Movement in NDC anymore. Dickson has destroyed. Dickson said no to it. He is forming his own group. Dickson is Obi's problem in this election. I believe he's been paid off to ***** Obi up..." - Emeka Ike https://t.co/ZcFBNxYFO7
+backend exa searches 2 cost $0.011
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134261597954523167
+POST “Yeah, you should be.” That’s what a Virginia police officer told a U.S. Army lieutenant who’d just said he was afraid to get out of his SUV. Lt. Caron Nazario was still in uniform. He had both hands sticking out of the driver’s window. Two officers had their guns drawn. The reason for the stop? One
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134239147179344271
+POST Chelsea’s Josh Acheampong or Liverpool’s Jérémy Jacquet, who you go pick? #footballvideo #liverpool #chelsea #jacquet #acheampong https://t.co/2Rx7Xiuxbi
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134265173384864168
+POST Galatasaray bugün kazanırsa Turkcell ile arasındaki puan farkını 7’ye, Fenerbahçe’yle 13 puana çıkaracak.
+backend exa searches 2 cost $0.012
+REFUSAL NO NOTE NEEDED
+--- Post 2134200944518725639
+POST 🚨Bad Bunny opens up about why he and Kendall Jenner broke up: 🗣️ “It’s not news that Kendall is richer than me. I’ve always known that, and honestly, I never had a problem with it. But close to the time we broke up, she started asking me for $500,000 weekly as allowance m. I told her the truth, I co
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134259346108567900
+POST 【頭部外傷】 🚑受け入れお願いします。男性、２０代、意識レベルなし。自宅の廊下で倒れているところを母親が発見。 🧑‍⚕️🧑‍⚕️ガスとルート取ってから、12誘導も取って。 👧👧ガスの結果出ました。 🧑‍⚕️🧑‍⚕️laboもガスも意識障害の要因は否定。内服してないからODでもない。CT行くで！ 👧👧OK。先生アンビュー揉んで、心マはこっち（NS）でするわ。 🧑‍⚕️🧑‍⚕️👧👧「うわ。。こらだいぶ打ったな」
+backend exa searches 2 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134151681340571821
+POST Correafd2 enseña a como Domar a los ARGENSIMIOS… https://t.co/zTxAV7iyTn
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134117429026693226
+POST जापान के रेलवे स्टेशन पर इतनी गंदगी में तो सपने में भी नहीं सोच सकती हु https://t.co/lbuD2bJzFM
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134041697130590306
+POST Yall rly think robotic mess Inoue is the best boxer in the world🤣 Punching the gloves on a sh1t high guard like a dumbash, no purpose in finding or creating the openings, no finesse, no smarts. Just a freakish athlete with a mean spirit. Comparing him to Bivol/Shakur is a crime https://t.co/FrIlS6zV
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134200608651391327
+POST Meanwhile our eagle with his 135mph deliveries https://t.co/KtXWPMWfue https://t.co/3VIVrS4zeI
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2134004530274865399
+POST A grande a maioria faz medicina por status e não por amor! Por isso o atendimento SUS, PARTICULAR está desse jeito! Mal olham para sua cara...
+backend exa searches 1 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2134228497107493156
+POST 🚨【朗報】MuseやCodexから「Gemini 4」を無料で呼び出せる時代が来た🤯 Googleがオープンソースで公開した「gemini-api-cli」に、AI Studioの無料APIキーを繋ぐだけ。 実測でなんと50モデルを一発認識した。 これの何がヤバいかというと、ブラウザを行き来せずに「AI同士の最強の分業体制」がターミナル上で完結すること👇 ▼ 役割分担のイメージ ・Muse / Codex：司令塔・コーディング・ローカル操作・自動化ワークフローを担当 ・Gemini 4（Neon / Carbon / Argon / Hydrogen）：超長文ドキュメント読解・ディープリサーチ
+backend exa searches 2 cost $0.008
+DRAFT '無料枠のAPIキーで使えるGemini 4はgemini-4-hydrogenのみです。公式READMEは、既定のgemini-4-neonや画像・動画・音楽生成のコマンドには有料APIキー（課金設定）が必要と明記しています。 https://github.com/google-gemini/gemini-api-cli/commit/d0e46172b769209c6b54e4d0662216c875c9a04f' tags=['missing_important_context', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.6045346260070801
+ALT '公式READMEによると、無料枠で指定できるのはgemini-4-hydrogenだけで、既定のgemini-4-neonや画像・動画・音楽生成は有料APIキー（課金設定）が必要です。無料キーで全モデルと生成機能が使えるわけではありません。 https://github.com/google-gemini/gemini-api-cli/commit/d0e46172b769209c6b54e4d0662216c875c9a04f' score=-1.043010950088501
+REJECTED score <= -0.3
+--- Post 2133908017699754333
+POST Btw you can’t be pro Ukraine and pro Palestine https://t.co/O4QxSfdXp2
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134000835252408561
+POST I honestly wouldn't doubt if this vtuber commissioned this high profile artist with the sole intention to eventually chargeback and farm engagement for themselves off of tarnishing their name. This behavior is disgusting. I cannot fathom how they thought it was okay to initiate a chargeback when so 
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134136369123668219
+POST 世界中のパンチくんファンから託された命 またしても 日本の動物福祉の遅れを示してしまいました ごめんなさい 私たち動物愛護ボランティアの 責任は重いです 償っていきたいです #パンチ君愛しているよ https://t.co/WTw2cr41JL
+backend exa searches 1 cost $0.014
+DRAFT 'パンチくんの死因はまだ特定されていません。市川市動植物園は、9日朝の食欲不振確認後すぐ隔離し、駆虫薬投与や点滴、画像検査、11日には人工呼吸や心臓マッサージを実施したと説明しています。病理検査の結果は約1カ月後です。 https://emogram.sankei.com/125109' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.48673906922340393
+ALT '死因は未特定で、病理検査の結果は約1カ月後です。市川市動植物園によると、パンチくんは9日朝に隔離され駆虫薬や点滴、画像検査を受け、11日には人工呼吸や心臓マッサージなどの救命処置が行われました。 https://emogram.sankei.com/125109' score=0.053679272532463074
+SUBMITTED note 2134333361069887571
+Search calls this run: {'exa': 24} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 6, 'refusal:NOT ENOUGH EVIDENCE': 10, 'rejected:score': 1, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.25/1.5 · total $5.54/40.0 · X est. total $39.87/450.0 · tavily today 0 · asknews total 172
