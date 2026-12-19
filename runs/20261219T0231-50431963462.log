@@ -1,0 +1,87 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 1 live notes 37, 0.4 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 19)
+19 fetched, 18 to research, submit budget 2
+--- Post 2134042269611094419
+POST 🇮🇳 WATCH HOW THIS FAMOUS INDIAN SWEET GETS MADE AND TRY NOT TO GAG. Ughhh. My stomach hurts watching this. Writer: Daniyal https://t.co/m6lZCK3O4h
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134074733528543644
+POST Another Chinese immigrant murdered in New York City. Shao Ling Huang, a 39-year-old mother from China's Guangxi province, was sexually assaulted, robbed and stabbed approximately 77 times while working alone at a massage parlor in Flushing, Queens, on November 6. The suspect, 54-year-old Zhordrack B
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134072743763353836
+POST 🇨🇦 CANADA’S NEW CRYPTO RULES ARE OFFICIALLY LAW. Starting January 1, 2027, you could sell absolutely ZERO crypto and still have thousands of dollars in activity reported to the CRA. Here’s what’s changing 👇 Canada has officially adopted the OECD’s Crypto-Asset Reporting Framework (CARF). Under these
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2134049009593708627
+POST PRESIDENT TRUMP POSTED THIS TODAY: “Trump didn’t lose the midterms! The military RECORDED the whole steal” Something is definitely coming 🔥 https://t.co/PhNxjQpU2Z
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134034017758445841
+POST Nadeshot on how broken Call of Duty is: "I literally have to hire an aerospace engineer to optimize my PC just to play Call of Duty" https://t.co/APBE3e0s7J
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134011755214798850
+POST https://t.co/n8UgxaFuoh
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134020063090888715
+POST We are proud to announce our musical artists for #tailaviv 2027!!! @pentup_pup @russelbuck And headlining our festival space: @bbnomula Cant wait to see everyone there!!! 🐾🇮🇱🐾🇮🇱🐾🇮🇱🐾 https://t.co/LckQjWfsVx
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134011792515101123
+POST 🚨 BREAKING: Air France flight AF92 from Paris to Miami has declared an emergency over the North Atlantic Ocean. The 22-year-old Boeing 777-328ER (F-GSQC), operating under callsign AFR92X, is squawking 7700 and diverting to Keflavík International Airport (KEF), Iceland. The aircraft is currently desc
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2133994693990219867
+POST Made in America, Redmond salt is Halal. WHY?!?!? https://t.co/1oi2HJszcL
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134017026557395398
+POST Un Spiderman muerto y el otro capturado por doom... todos los caminos llevan a el. https://t.co/p05nlC0JLD
+backend exa searches 0 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133973334467731966
+POST You are invited to Cloud &amp; Tifa's Wedding ⛪️ #ff7 #cloti #finalfanasy #ff7revelation #tifa https://t.co/2llS2ZQQRi
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2133980451895189995
+POST مسافر ووصلتك هالرسالة من البنك؟ 😬 ولا تزعل ولا تتضايق الحل موجود بإذن الله 😁 ادري تفكر في التجوال على شريحتك السعودية ( وادري انه يكلف مبلغ واجد) وأنت تقول يا جماعة الخير عندي إنترنت إيش أبغى بالتجوال 🤷🏻‍♂️ طيب يا أيمن المشكلة إني خارج السعودية عندك حل؟ ✋ ابشر وحل من تجربتي أجل وش رايك تكون أنت خارج
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133927692567278013
+POST Discord Phoenix (Sunbird) 0-click RCE https://t.co/cxxyOOtsUY
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133960034144923838
+POST El día que @Samuel_garcias fue a Shark Tank a pedir dinero. Buenísimo el video 👇 https://t.co/HnYMlvfqau
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133848992819925132
+POST まあこれが未来の車の形よな。 しかしこれをポストして叩かれないアメリカはすげえよ。 https://t.co/S6ge4GmNyD
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133873602931961931
+POST there's a mission early in GTA6 related to Tyrone where u have to chase some junkie in a building and it's scripted so u can't catch up to him and he ends up jumping 2 floors down to his death. I retried the checkpoint and put a truck right below him to save him from the fall 1/2
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133900153555968266
+POST Esta es la realidad que sufre el pueblo de El Salvador gracias a las políticas de "seguridad" de Bukele. https://t.co/zi5XCGCMON
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133960675181642160
+POST Wait, how exactly is Tony Stark still alive when we literally watched his funeral and saw his arc reactor floating away down the river? What am I missing here, and how does Marvel expect us to explain this? https://t.co/9gqlbmansN
+backend exa searches 1 cost $0.004
+DRAFT 'RDJ returns as Doctor Doom, not Tony Stark, in Avengers: Doomsday (Dec 18, 2026); Stark died in Endgame (2019). https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.9871079921722412
+ALT "Tony Stark died in Endgame (2019); RDJ's announced return is as Victor von Doom in Avengers: Doomsday, out Dec 18, 2026. https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/" score=-0.9635556936264038
+REWRITE 'Tony Stark is dead; he died in Endgame (2019). Downey Jr. is cast as Victor von Doom, not Stark, in Avengers: Doomsday, Disney says. https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/' score=-0.4701757729053498
+REJECTED score <= -0.3
+Search calls this run: {'exa': 19} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 12, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_sensitive': 1}
+LLM today $0.04/1.5 · total $5.32/40.0 · X est. total $38.72/450.0 · tavily today 0 · asknews total 172
