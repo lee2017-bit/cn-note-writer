@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 38, 0.2 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 1
+--- Post 2100910879143272457
+POST @dfyzator_15 Anarcho-capitalism is literally just fascism without the state though
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134109038212219147
+POST BREAKING .the complete list of Epstein island visitors . NO TRUMP ,but does include joe biden ( no surprise biggest pervert on earth ) barack and michelle obama ,bill clinton .and every single person on this list is a democrat . Your dumb asses wanted it released YOU GOT IT !! Watch how fast MSM bur
+backend exa searches 1 cost $0.007
+REFUSAL DATE GATE: time-sensitive claim, source 2024-02-01 is 1052 days older than the post
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 17}
+LLM today $0.14/1.5 · total $5.43/40.0 · X est. total $39.68/450.0 · tavily today 0 · asknews total 172
