@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.6 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2134366823558824014
+POST 🚨🇪🇺🇺🇦🇷🇺 BREAKING: NATO has now issued an OFFICIAL WARNING to European Companies and Corporations to Prepare for possible WAR with Russia! Deputy Secretary General of NATO Radmila Shekerinska has issued a direct warning to European businesses, urging companies to prepare to maintain operations during
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2134236576724959384
+POST ?😂 https://t.co/3kFne0FcKP https://t.co/PqzTO9ER46
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17, 'skipped_sensitive': 1}
+LLM today $0.36/1.5 · total $5.65/40.0 · X est. total $40.47/450.0 · tavily today 0 · asknews total 172
