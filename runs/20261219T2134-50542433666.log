@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.6 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 6
+--- Post 2134298721139716330
+POST People their countries are most ashamed of.🌍 https://t.co/P9kMkZZ0up
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134373296904790402
+POST 🇪🇸 🇦🇷 Lo que me sorprendió de Argentina siendo español: Tienen un complejo de superioridad europeo ridículo cuando llevan décadas viviendo en una crisis económica tercermundista interminable. La gastronomía está completamente sobrevalorada. Básicamente es harina en veinte presentaciones distintas y 
+backend exa searches 1 cost $0.009
+REFUSAL NO NOTE NEEDED
+--- Post 2134374582287204829
+POST 🚨JD VANCE CRASHES OUT ON STAGE AT AMFEST 🚨 https://t.co/H2g7X69AtU
+backend exa searches 1 cost $0.010
+DRAFT 'At AmericaFest on Dec 19, 2026, JD Vance was booed by audience hecklers; he challenged one to come onstage and gave a 45-minute speech. No outburst was reported. https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-3.4313607215881348
+ALT 'Hecklers in the audience booed JD Vance at AmericaFest on Dec 19, 2026; he invited one onstage and spoke for 45 minutes. The disruption came from the crowd. https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here' score=-3.2385425567626953
+REWRITE 'JD Vance did not crash out on stage at AmericaFest; hecklers in the crowd booed him, and he invited one heckler onstage, Fox News reported. https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here' score=-5.157562732696533
+REJECTED score <= -0.7
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.38/1.5 · total $5.67/40.0 · X est. total $40.57/450.0 · tavily today 0 · asknews total 172
