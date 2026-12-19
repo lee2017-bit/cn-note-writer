@@ -1,0 +1,98 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 1, 6.7 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134275705386959065, referenced post 2134214797931487614 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 19 to research, submit budget 1
+--- Post 2134341394525217228
+POST ‘AVENGERS: DOOMSDAY’ earned $180M in its domestic opening day. The biggest box office opening day OF ALL TIME. https://t.co/sgAaSfQaId
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134336024428028335
+POST No blog: Fim da recuperação judicial muda cenário para Vasco e agência do Fair Play https://t.co/gpTBZTYLzt
+CONTEXT links=['https://www.uol.com.br/esporte/futebol/colunas/mauro-cezar-pereira/2026/12/19/fi'] alt_text=0
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134339505494818914
+POST This is Fascinating Since 1993 the S&amp;P 500 $SPY has been up over 1,300% in after hours As compared to only 15% during regular trading hours. All gains have come during AH trading. https://t.co/qDWCZ2vZUZ
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134351262686609854
+POST 🚨 GRAND FINALE — EXCLUSIVE UPDATE 🔥 LAKSHMIPRIYA — 3RD RUNNER-UP! 👏✨ Congratulations, LP! Wishing you the best beyond the Bigg Boss house! ❤️ @DeadmanxXd @VIGNES_BB @MageshKumarK13 #BiggBossTamil10 #Lakshmipriya https://t.co/5kOLtH52Ha
+backend exa searches 1 cost $0.004
+DRAFT 'Lakshmipriya placed third in Bigg Boss Tamil 10, making her 2nd runner-up, not 3rd runner-up. TTF Vasan won; Jason was 1st runner-up. https://cinema.vikatan.com/television/bigg-boss-tamil-10-ttf-vasan-wins-title' tags=['factual_error'] date_check=search date
+claim_opinion_score=-1.7110657691955566
+ALT 'TTF Vasan won Bigg Boss Tamil 10, with Jason 1st runner-up and Lakshmipriya third (2nd runner-up), not 3rd runner-up as the post says. https://cinema.vikatan.com/television/bigg-boss-tamil-10-ttf-vasan-wins-title' score=-1.8541970252990725
+REWRITE 'Lakshmipriya was 2nd runner-up, not 3rd runner-up, in Bigg Boss Tamil 10, Vikatan reported. TTF Vasan won and Jason was 1st runner-up. https://cinema.vikatan.com/television/bigg-boss-tamil-10-ttf-vasan-wins-title' score=-1.849087595939636
+REJECTED score <= -0.3
+--- Post 2134329461042446661
+POST Just a Stripper performing at James O’Keefe’s “Make America Rave Again” party filled with Turning Point USA Christian Nationalists. Seems a bit hypocritical. https://t.co/ThOFG8KceS
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134290430535803069
+POST Holy fuck, that's how fast life can end https://t.co/w7RgmQHRgu
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134333228500591051
+POST 🚨 POLİSLER İÇİN 5 MADDELİK KANUN TEKLİFİ! MESAİ, MAAŞ, EMEKLİLİK VE ATAMA DÜZENLEMESİ GÜNDEMDE! Emniyet Teşkilat Kanunu’nda değişiklik öngören teklif TBMM’ye sunuldu. 📌 TEKLİFTE ÖNE ÇIKAN 5 DÜZENLEME: • Bağımsız Psikolojik Destek ve Mobbing İncelemesi: İllerde hiyerarşiden bağımsız destek merkezleri
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134279383611281682
+POST มุมกลับถ้าเป็นอีบิว...มึงโดนสับแน่ https://t.co/Hs2vcBFRPj
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134311923617550843
+POST so apparently someone cracked Silver Palace and pulled their config files and such and it's filled with AI model training data, even the audio side have elements directly referencing genshin, hsr and wuwa files, they're saying if you listen to these files from their respective https://t.co/3z7gGSjSG
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134275705386959065
+POST White people will look you dead in your face and say they aren’t racist and say shit like this. This screenshot just the cherry on top. https://t.co/ZJmNyUKSuC https://t.co/J2uRZrZC3M
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134333478598492354
+POST The IIHF welcomes the fact that the Swiss Federal Tribunal will examine the IIHF’s appeal concerning the CAS decision in detail. The #IIHF remains committed to the safety, security and integrity of its competitions. https://t.co/YXeaTugXk2
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+--- Post 2134114122002292815
+POST 猫を撮影していたはずが、 猫型ミサイルの着弾までを記録してしまった。 https://t.co/qF7BcMf2oI
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134073649703620810
+POST 殺された自衛官 性器あたりにスタンガンを当てられていた これ、あの国のやり方ですよね？ 女性器に電気棒を入れて感電させたり ほうきの柄を入れられたまま殺されたり っていう記述を読んだことがある 犯人は帰化人じゃないかという声が出ているのも頷ける
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134290054784942409
+POST XAVIER WOODS IS BACK IN WWE! 😂🤣 The New Day star made a shocking return on SmackDown, catching everyone off guard! After being away from WWE television, Woods is finally back on the Blue Brand! Welcome back, Xavier! 😂 Jokes aside, WHAT THE HELL? This guy looks EXACTLY like Xavier Woods! 🤣
+backend exa searches 1 cost $0.005
+REFUSAL DATE GATE: time-sensitive claim, source 2009-01-01 is 6561 days older than the post
+--- Post 2133975654811017673
+POST Diário de uma apotecaria vc morreu Isso ai nao é minha maomao aroace lesbica da silva, isso ai é um troço estranho Maomao morreu e substituiram ela https://t.co/zuqSMyW68H
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134263316658754018
+POST Has God Emperor Doom ever been defeated in the comics? Doom has gained even more power than he had. So who or what could defeat him? https://t.co/9HlcdHHJGu
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2133611257957912692
+POST Hey @MistralAI, same model (GLM 5.4), same benchmark. We finish a task in 11.4 min. You take 12.7 and fail more (22% more to be exact). Take your time, but we won’t wait. 🚩 GLM 5.4 in early access on our API, $1.30/M input, $4.00/M output 👉 https://t.co/ygWtvSId2L… cc @arthurmensch Merry Xmas
+CONTEXT links=['https://multiversecomputing.com/inference/glm-5-4'] alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134265888593588286
+POST KEVIN FEIGE has reportedly confirmed that an extended cut of ‘AVENGERS: DOOMSDAY’, featuring deleted scenes and the darker sequences will be released as ‘AVENGERS: DOOMSDAY ENCORE’ ahead of ‘AVENGERS: SECRET WARS’ in November https://t.co/r4KxK9i6Fd
+backend exa searches 1 cost $0.005
+DRAFT "The extended cut is 'Avengers: Endgame Encore' — 2019's Endgame with four new scenes — not a Doomsday cut. It streamed on Disney+ Nov 13, 2026; Doomsday opens Dec 18. https://variety.com/2026/film/news/avengers-endgame-encore-disney-streaming-release-date-1236821013/" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.3859347403049469
+ALT "'Avengers: Endgame Encore' — 2019's Endgame plus four new scenes — streamed on Disney+ Nov 13, 2026. No 'Doomsday Encore' cut is confirmed; Doomsday opens Dec 18. https://variety.com/2026/film/news/avengers-endgame-encore-disney-streaming-release-date-1236821013/" score=-2.0540785789489746
+REWRITE "No 'Doomsday Encore' confirmed; Variety reported the extended cut is 'Avengers: Endgame Encore,' 2019's Endgame with four new scenes, streaming on Disney+ Nov. 13, 2026. https://variety.com/2026/film/news/avengers-endgame-encore-disney-streaming-release-date-1236821013/" score=-0.7674534320831299
+REJECTED score <= -0.3
+--- Post 2133851594647351543
+POST なんか2027年に発売するとか聞いたけど 多分耐久試験や経年劣化試験みたいなことはやってないと思う。 多分だけど、結局破れないストッキングは作れなくて「素人が良くやった」とか身内だけでヨイショするのが関の山だと思う。 https://t.co/xnkfnkei0b
+backend exa searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 20} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 8, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 2, 'skipped_sensitive': 1}
+LLM today $0.31/1.5 · total $5.60/40.0 · X est. total $39.97/450.0 · tavily today 0 · asknews total 172
