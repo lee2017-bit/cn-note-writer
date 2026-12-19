@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 38, 0.3 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 1
+--- Post 2134000376428843359
+POST 18 décembre sur Monkey Mountain, les visiteurs ont assisté à un comportement étrange et inquiétant au sommet, plusieurs membres des troupes sautant de manière erratique et sortant des cris profonds, ressemblant à ceux d'un loup, dans l'air. Contrairement à leur routine habituelle, ces mouvements dra
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134037925000359965
+POST Araç takip sistemi, kamera, görüntü kayıt cihazı ve acil durum butonu zorunluluğuna ilişkin tarihler belirlendi. - 2025-2027 model araçlar: 1 Ocak 2028 - 2022-2024 model araçlar: 1 Ocak 2029 - 2018-2021 model araçlar: 1 Ocak 2030 - 2014-2017 model araçlar: 1 Ocak 2031 - 2013 ve öncesi model araçlar:
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.13/1.5 · total $5.42/40.0 · X est. total $39.49/450.0 · tavily today 0 · asknews total 172
