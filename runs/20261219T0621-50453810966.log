@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 38, 0.2 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 1
+--- Post 2134036274889855063
+POST my roommates friends destroyed my stuff while they were drunk https://t.co/E92DDxjoS9
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2133914925261017584
+POST بهترین راه واسه تموم شدن بحث ودعوا بخصوص وقتی مقصری https://t.co/r3q5lPEdkm
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2133939336647459314
+POST 🚨🚨MAJOR UPDATE: CONGRESS WOMAN AOC HAS JUST CONFIRMED SHE WILL BE RUNNING FOR PRESIDENT IN 2028 WHEN ASKED WHAT HER SECRET TO WINNING WAS, SHE SMILED, BLUSHED AND REPLIED "Q" https://t.co/hxgWjCa89v
+backend exa searches 1 cost $0.003
+DRAFT 'AOC said on Dec. 8, 2026, she is running for Senate in 2028, not president, forgoing a presidential bid. https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.26835814118385315
+ALT 'Ocasio-Cortez is forgoing a 2028 presidential run and announced a Senate bid on Dec. 8, 2026. https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid' score=-0.11933766305446623
+SUBMITTED note 2134172358302978388
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.15/1.5 · total $5.44/40.0 · X est. total $39.77/450.0 · tavily today 0 · asknews total 172
