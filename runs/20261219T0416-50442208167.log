@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 38, 0.3 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2133965898625011872
+POST Vou estar querendo os dois https://t.co/2kQdIZEwo9
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134070062277386320
+POST 日本の友人たちへ。そして、KADOKAWAの対応は正しかったと主張する人たちへ。翻訳の対象となっていたのは無料のウェブ小説であり、金銭のやり取りは一切発生していませんでした。それはオンライン上で誰でも無料で閲覧できるものです。 https://t.co/jkC7wrwM90
+backend exa searches 1 cost $0.012
+DRAFT 'WCTは無料ウェブ小説の非営利翻訳でしたが、請願によればKADOKAWAの圧力は翻訳だけでなく、X/Discordでの挿絵共有やファン彩色編集にも及んだとされています。https://www.change.org/p/protect-fan-communities-call-on-kadokawa-to-end-legal-overreach' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.0957468748092651
+ALT '請願によればKADOKAWAの圧力は無料ウェブ小説の翻訳だけでなく、X/Discordでの挿絵共有やファン彩色編集にも及んだとされています。WCTの翻訳が非営利だったことは、対象が翻訳だけだったことを意味しません。https://www.change.org/p/protect-fan-communities-call-on-kadokawa-to-end-legal-overreach' score=-1.5654304027557373
+REWRITE '「無料公開」は翻訳・転載の許諾を意味しません。請願によれば、KADOKAWAの法的措置は翻訳だけでなくX/Discordでの挿絵共有やファン彩色編集にも及びました。https://www.change.org/p/protect-fan-communities-call-on-kadokawa-to-end-legal-overreach' score=-1.4652353525161743
+REJECTED score <= -0.3
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 18}
+LLM today $0.11/1.5 · total $5.39/40.0 · X est. total $39.20/450.0 · tavily today 0 · asknews total 172
