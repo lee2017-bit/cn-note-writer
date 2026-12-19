@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.5 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134253027221799047, referenced post 2134086092043214941 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2134364532587876687
+POST Eu nunca tinha visto um cabelo rosa natural, que lindo esse https://t.co/Hy3QHoDSp7
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134377259863842930
+POST 🔥JD VANCE JUST GOT DESTROYED BY THE CONSERVATIVE CROWD 🤯 HE LOST HIS COOL &amp; STARTED INSULTING THE CROWD https://t.co/AHjkQgIDrO
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.43/1.5 · total $5.71/40.0 · X est. total $41.17/450.0 · tavily today 0 · asknews total 172
