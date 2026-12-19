@@ -47,6 +47,8 @@ class Post(BaseModel):
     lang: Optional[str] = None
     # External links in the post (entities.urls, expanded; X photo/video links excluded)
     links: List[Dict[str, str]] = []
+    # reply_count, retweet_count, like_count, quote_count, impression_count, ... (for later analysis)
+    public_metrics: Dict[str, Any] = {}
 
 
 class PostWithContext(BaseModel):

@@ -87,9 +87,22 @@ class Run:
             result: NoteResult = research_post_and_write_note(pwc)
             with _lock:
                 self.ledger.add_grok(result.cost_usd)
+                pm = pwc.post.public_metrics or {}
                 self.results.append({"post_id": post_id, "backend": result.backend,
                                      "outcome": result.refusal or ("error" if result.error else "draft"),
-                                     "cost": round(result.cost_usd, 4)})
+                                     "cost": round(result.cost_usd, 4),
+                                     # Post features, to compare later with the notes' ratings (no effect on runs)
+                                     "post_created": pwc.post.created_at.isoformat(),
+                                     "post_age_h": round((datetime.now(timezone.utc) - pwc.post.created_at)
+                                                         .total_seconds() / 3600, 2),
+                                     "lang": pwc.post.lang,
+                                     "media": len(pwc.post.media), "links": len(pwc.post.links),
+                                     "note_requests": len(pwc.note_request_suggestions or []),
+                                     "suggested_sources": sum(int(x.get("count", 1) or 1) for x in
+                                                              (pwc.suggested_source_links_with_counts or [])),
+                                     "replies": pm.get("reply_count"), "quotes": pm.get("quote_count"),
+                                     "reposts": pm.get("retweet_count"), "likes": pm.get("like_count"),
+                                     "views": pm.get("impression_count")})
             log.append(f"backend {result.backend} searches {result.search_calls} cost ${result.cost_usd:.3f}")
 
             if result.error:
