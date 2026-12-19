@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.5 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134253027221799047, referenced post 2134086092043214941 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2134253027221799047
+POST This is racist idc https://t.co/AALhHZThaj
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134206474658230541
+POST being an adult and unable to pronounce your r's is insane https://t.co/0FxPuHGkFZ
+backend exa searches 1 cost $0.004
+DRAFT "Difficulty pronouncing r's in adulthood is called rhotacism, a speech sound disorder. It is often persistent and difficult to change. https://ojs.trentu.ca/index.php/just/article/view/475" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.9921600818634032
+ALT 'Rhotacism is a speech sound disorder involving difficulty producing r sounds; it is often persistent and difficult to change. https://ojs.trentu.ca/index.php/just/article/view/475' score=-1.8942101001739504
+REWRITE "Difficulty pronouncing r's in adulthood is not insanity; it is rhotacism, a speech sound disorder that can persist into adulthood, according to a Trent University journal article. https://ojs.trentu.ca/index.php/just/article/view/475" score=-0.9342819452285768
+REJECTED score <= -0.7
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 18}
+LLM today $0.42/1.5 · total $5.71/40.0 · X est. total $41.07/450.0 · tavily today 0 · asknews total 172
