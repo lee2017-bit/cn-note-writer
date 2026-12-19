@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 1 live notes 38, 0.3 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2133919493797933500
+POST 左からの追い抜きは危険⚠️ 今日新東名を走行中、後ろから来たプリウスを抜かさせてから右車線に入り大型を抜かしてる最中に後ろから凄い勢いで迫ってくる車がきたので、大型を抜かし次第中央車線に戻ろうとしました。 https://t.co/98FY8AUcuS
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134110944024510528
+POST Dude Adam Mockler just destroyed Andrew Wilson so bad he can’t even condemn Myron Gaines
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 18}
+LLM today $0.08/1.5 · total $5.37/40.0 · X est. total $39.10/450.0 · tavily today 0 · asknews total 172
