@@ -1,0 +1,28 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 1, 6.7 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134275705386959065, referenced post 2134214797931487614 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2134241207479910795
+POST Então... já posso começar a falar? https://t.co/LCE7mYOHKT
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134320124585034124
+POST Chrisean gets a CPS call over Chrisean Jr.’s alleged neglect, but the officer is actually ON HER SIDE 😳 https://t.co/zPzkFISEkt
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134288003346424182
+POST A new country will probably be created in South America in the next years. It's called "Sul" ("south" in portuguese). This region already declared independence from Brazil in mid XIX century. And the separatist movement is strong again, after Lula/STF regime takeover. https://t.co/G3xSdu2otN
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134364385141493919
+POST JUST IN: 🇺🇸 Virus capable of paralyzing children detected across California. https://t.co/TLl3l9CwY6
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16}
+LLM today $0.32/1.5 · total $5.60/40.0 · X est. total $40.07/450.0 · tavily today 0 · asknews total 172
