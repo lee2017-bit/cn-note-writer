@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.6 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 6
+--- Post 2134297459853857060
+POST 안무연습 이렇게 황홀하게 해도되는거야..? 카리나는 사랑이야..😍 https://t.co/MYiWD3zZj0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2134351991019290910
+POST AfD &amp; BSW haben im Magdeburger Landtag die Kündigung der Medienstaatsverträge auf den Weg gebracht. Doch der Rundfunkbeitrag muss trotzdem gezahlt, anders als von der AfD versprochen. Und auch sonst erzeugt das dilettantische Vorgehen Chaos, statt irgendetwas zu verbessern. https://t.co/SgI0ycoh
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 18}
+LLM today $0.34/1.5 · total $5.63/40.0 · X est. total $40.27/450.0 · tavily today 0 · asknews total 172
