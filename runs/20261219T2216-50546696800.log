@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.6 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 6 to research, submit budget 6
+--- Post 2134381954133086229
+POST Es increíble hasta donde llegan las apuestas deportivas, mira el gol que le regalan a Raphinha. https://t.co/p3i38uyjY7
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134390687575748867
+POST BREAKING: Scientists are getting closer to communicating with animals using AI, raising new ethical concerns. — Bloomberg
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134186250307547283
+POST แชร์เทคนิค กินเลย์แบบไม่เลอะมือ ขอบคุณมากกกกดก https://t.co/7lIXbm2hAj
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134347789135913147
+POST Completely illegal btw https://t.co/T9kXoooSpi
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134327566047629498
+POST Being Somali is not a crime. If someone breaks the law, hold that person accountable. But targeting an entire community because of where they were born is un-American and the opposite of what it means to be from Minneapolis. https://t.co/4VufFOmjr2
+CONTEXT links=['https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3b'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134204016100049121
+POST guys😭😭😭😭😭😭😭 https://t.co/TGDIur2Uzk https://t.co/uRd23Fk373
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 4, 'skipped_seen': 14}
+LLM today $0.41/1.5 · total $5.70/40.0 · X est. total $40.77/450.0 · tavily today 0 · asknews total 172
