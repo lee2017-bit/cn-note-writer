@@ -1,0 +1,28 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 2 live notes 2, 6.6 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 6
+--- Post 2134369483527737826
+POST This pathetic diving should be punished with a yellow card. Barcola’s touch wasn’t even enough to send him down like that. https://t.co/paJqUGOsLG
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134384644745478568
+POST 🚨🇫🇷 ALERTE INFO | UN GARDE DU CORPS D’EMMANUEL MACRON A TUÉ UN HOMME EN LE PERCUTANT AVEC SA VOITURE APRÈS AVOIR DÉPOSÉ LE PRÉSIDENT À SA RÉSIDENCE DE VERSAILLES. (RTL) https://t.co/hTc0HojqfD
+backend exa searches 1 cost $0.005
+DRAFT 'Le piéton tué à Versailles le 18 déc. traversait au rouge ; le conducteur du GSPR roulait à vitesse réglementaire. https://www.rtl.fr/actu/justice-faits-divers/info-rtl-un-gendarme-de-l-elysee-percute-mortellement-un-pieton-qui-traversait-au-rouge-7900709312' tags=['missing_important_context'] date_check=not time-sensitive
+REJECTED HTTP 403 for https://www.rtl.fr/actu/justice-faits-divers/info-rtl-un-gendarme-de-l-elysee-percute-mortellement-un-pieton-qui-traversait-au-rouge-7900709312
+--- Post 2134335269419585856
+POST Kacper Tomasiak na podium Mistrzostw Świata! Brawo ❤️
+backend exa searches 2 cost $0.009
+DRAFT '3. miejsce Tomasiaka 19 grudnia 2026 w Engelbergu to podium Pucharu Świata, nie mistrzostw świata. MŚ w Falun: 25 lutego–6 marca 2027. https://pl.wikipedia.org/wiki/Kacper_Tomasiak https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.5900558233261108
+ALT 'Puchar Świata, nie mistrzostwa świata: 19 grudnia 2026 Tomasiak zajął 3. miejsce w Engelbergu. MŚ w Falun odbędą się 25 lutego–6 marca 2027. https://pl.wikipedia.org/wiki/Kacper_Tomasiak https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup' score=-1.293742537498474
+rewrite failed: LLM returned no JSON (cost $0.0111)
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_seen': 17}
+LLM today $0.40/1.5 · total $5.69/40.0 · X est. total $40.67/450.0 · tavily today 0 · asknews total 172
