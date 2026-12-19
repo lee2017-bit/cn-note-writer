@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 1, 6.7 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134275705386959065, referenced post 2134214797931487614 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2134327449404264730
+POST APC members stole his phone while giving him a flag to hold. Here is the original video but @NGRPresident led by Tinubu is lying and using it for propaganda Omo fear APC o https://t.co/IdAplcjZOh
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134233015094276224
+POST A sleep doctor said: "I can read how stressed your nervous system is from how many minutes it takes you to fall asleep" 1. Under 5 minutes is not a good sign https://t.co/8ygI9UToLM
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134309382393389558
+POST Tom Holland shares a brutally honest reaction after being asked about Marvel’s newly released Avengers: Doomsday. 🗣️ “Honestly, it’s difficult to give my real opinion because many of the actors are close friends of mine. But if I had to rate it, I’d give it a 4/10. The storyline and overall concept 
+backend exa searches 1 cost $0.005
+DRAFT 'Tom Holland never said this. The quote came from X account @Ykbsa11, which labels itself satire; no interview or video shows him rating the film. https://news.meaww.com/fact-check-did-tom-holland-say-im-glad-i-wasnt-part-of-the-movie-about-avengers-doomsday' tags=['factual_error', 'manipulated_media', 'misinterpreted_satire'] date_check=not time-sensitive
+claim_opinion_score=1.354705810546875
+ALT 'No interview, statement or video shows Tom Holland rating Avengers: Doomsday 4/10. The quote traces to @Ykbsa11, an X account that calls itself satire. https://news.meaww.com/fact-check-did-tom-holland-say-im-glad-i-wasnt-part-of-the-movie-about-avengers-doomsday' score=1.284023642539978
+SUBMITTED note 2134380597271580957
+--- Post 2134360703574409461
+POST BOOM! 💥 Declassified files show that Donald Trump was an FBI informant, reporting Epstein’s pedophile networks as early as 2006. https://t.co/muUoLYs8IB
+backend exa searches 1 cost $0.008
+DRAFT "Declassified files do not show Trump was an FBI informant. They record a former Palm Beach police chief saying Trump called police in 2006 to say 'everyone has known' about Epstein. https://www.bbc.co.uk/news/articles/cx2407jrn83o" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.886650800704956
+ALT "An FBI interview summary says a former Palm Beach police chief recalled Trump calling police in 2006 to say 'everyone has known' about Epstein. It does not show Trump was an FBI informant. https://www.bbc.co.uk/news/articles/cx2407jrn83o" score=-3.086121082305908
+REWRITE "No declassified files show Trump was an FBI informant. BBC reported a former Palm Beach police chief said Trump called police in 2006 to say 'everyone has known' about Epstein. https://www.bbc.co.uk/news/articles/cx2407jrn83o" score=-3.1751444339752197
+REJECTED score <= -0.3
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.33/1.5 · total $5.62/40.0 · X est. total $40.17/450.0 · tavily today 0 · asknews total 172
