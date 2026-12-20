@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 6.2 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2134458887537324312
+POST 🚨 EXCLUSIVA | EE. UU. entrena con F-35, F-22 y B-52 operaciones de supresión de defensas antiaéreas y ataque a tierra en Florida, contra objetivos que simulan sistemas defensivos similares a los de Cuba. 🇺🇸🇨🇺 ☢️VIDEO AQUÍ https://t.co/WSLxq6sw2g https://t.co/MApLqmhxb6
+CONTEXT links=['https://www.youtube.com/watch?v=0bWqAB5uwlk'] alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134438001547923489
+POST トランプ大統領が投稿した「各国首脳専用機」の写真。 日本の機体がきれいに外されている。 これはサナ活民は激怒し抗議する案件じゃないの？ 要はトランプ大統領にとって高市さんと日本は どうでも良い国に成り下がったんですよ。 本当に恥ずかしい。 https://t.co/sfZvmPAoPE
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134436785308815419
+POST みなさんすごい、弾丸ですね 私は時間短縮と自身が背負うリスク 自分の運転技能を天秤にかけて、標識通りにしか走らないです。 パンダに乗った犬の前でもその弾丸精神をお持ちになって下さい。 高速道路を時速100キロで走る必要が何故ないのか？ 26分の時間短縮に、約2.2倍の事故リスク、約4.2倍の死亡事故リスク。 高速道路を100km走行した場合の比較。 平均速度70km/hの事故発生リスクを1とした場合の各リスク 【70km/h】 所要時間：86分 事故全体：1.0倍 重大事故：1.0倍 死亡事故：1.0倍 【80km/h】 所要時間：75分 事故全体：1.3倍 重大事故：1.5倍 死亡事故：1.
+backend exa searches 1 cost $0.012
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.26/1.5 · total $5.97/40.0 · X est. total $43.49/450.0 · tavily today 0 · asknews total 172
