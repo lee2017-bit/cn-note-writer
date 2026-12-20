@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 5, 6.4 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2134453756058087926
+POST Breaking down the last 24 hours in geopolitics in 90 seconds 🌍 🇺🇸 United States intelligence reportedly assesses that Russia's military spy agency, the Main Directorate of the General Staff (GRU), was behind the December 12 blasts at Serbia's state-owned Prva Iskra TNT explosives factory near Belgra
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2134433329579450482
+POST I need a comic reader to break this down for me. How exactly does Stark’s solution bring Tony back when he died in Endgame and was given a proper burial? https://t.co/oXPPXXrSR8
+backend exa searches 1 cost $0.008
+DRAFT 'Robert Downey Jr. plays Victor von Doom, not Tony Stark; Marvel announced the role at SDCC on July 28, 2024. https://www.marvel.com/articles/live-events/sdcc-2024-robert-downey-jr-doom-avengers-doomsday-marvel-studios-hall-h-panel' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.0636866092681885
+ALT 'Marvel announced at SDCC (July 28, 2024) that Robert Downey Jr. returns as Victor von Doom, a new role, not Tony Stark. https://www.marvel.com/articles/live-events/sdcc-2024-robert-downey-jr-doom-avengers-doomsday-marvel-studios-hall-h-panel' score=-2.0172786712646484
+REWRITE 'Marvel announced at SDCC that Robert Downey Jr. returns as Victor von Doom in Avengers: Doomsday, not Tony Stark. https://www.marvel.com/articles/live-events/sdcc-2024-robert-downey-jr-doom-avengers-doomsday-marvel-studios-hall-h-panel' score=-1.7174999713897705
+REJECTED score <= -0.7
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.11/1.5 · total $5.82/40.0 · X est. total $41.86/450.0 · tavily today 0 · asknews total 172
