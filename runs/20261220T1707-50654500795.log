@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 10, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2134677446192435256
+POST Marco Rubio privately expressed doubts that any Republican can win the 2028 presidential election — POLITICO https://t.co/dK3uh2eTvP
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134605258768683513
+POST Deutschland enteignet seine Bürger: Neues Gesetz greift ab nächstem Jahr! Haben Sie noch die Rechnung für Omas geerbten Goldschmuck? Wenn nicht, könnte es künftig ungemütlich werden. Unter dem wohlklingenden Namen „Zollfinanzgerechtigkeitsgesetz“ schafft Berlin die Voraussetzungen dafür, dass der St
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134684488492012015
+POST 🚨 BIG BREAKING: Scout Evicted in 3rd Place! 💔 #BiggBoss20 #BB20 #ScoutOP
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 17}
+LLM today $0.51/1.5 · total $6.22/40.0 · X est. total $46.06/450.0 · tavily today 0 · asknews total 172
