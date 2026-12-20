@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 5, 6.3 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2134300353571217910
+POST 嫌われること覚悟で言います。 習近平は独裁者とか、中露は民主主義の敵とかナチュラルに信じてる人たちが、抽象的に戦争反対を掲げて何万人集まっても、911テロや10.7越境攻撃のようなことがあれば、簡単に「平和の敵○○を許すな」に転化するだろう、と思えてなりません。 間違ってるでしょうか。
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134358564919824806
+POST English is losing the world's charts. Share of English-language songs in national top charts, 2010 · 2015 · 2026 In 2015, 70% of Spain's top songs were in English. Today it's 4%. Here's the rest of the world. Latin America went from ~45% English hits to almost zero in a decade. https://t.co/PNobR3Wi
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.13/1.5 · total $5.85/40.0 · X est. total $42.35/450.0 · tavily today 0 · asknews total 172
