@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134660420518703395",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2134628633436131335",
+      "text": "SMA formul\u00f3 cargos contra Anglo American por incumplir la RCA de 2007, no la de 2023, no contra Boric. El Pa\u00eds inform\u00f3 https://elpais.com/chile/2026-12-17/la-superintendencia-de-medio-ambiente-formula-cargos-contra-anglo-american-por-la-contaminacion-del-rio-mapocho.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134543844167319638",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
