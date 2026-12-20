@@ -1,5 +1,21 @@
 [
   {
+    "id": "2134454602603049271",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2134425143501848897",
+      "text": "The Bible names female prophets, including Miriam (Exodus 15:20), Deborah (Judges 4:4), Huldah (2 Kings 22:14) and Anna (Luke 2:36). https://en.wikipedia.org/wiki/Prophets_in_Christianity",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134438755784446152",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
