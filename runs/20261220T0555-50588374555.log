@@ -1,0 +1,15 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 6, 6.3 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 19)
+19 fetched, 1 to research, submit budget 3
+--- Post 2134250878144061816
+POST Le pica la conch@ y se la rasca la sucia.... que ascooooo , observen eso #Wanda #WandaNara https://t.co/4mMP1R8PiQ
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 18}
+LLM today $0.18/1.5 · total $5.89/40.0 · X est. total $42.93/450.0 · tavily today 0 · asknews total 172
