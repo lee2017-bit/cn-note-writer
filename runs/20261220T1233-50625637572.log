@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 6.0 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 2
+--- Post 2134589324679168289
+POST おわった https://t.co/TovTBk8HYQ https://t.co/ho343LCZlL
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134487704339620187
+POST 新東名高速で、レンタカーのプリウスに煽られたドラレコ レンタカーで煽る神経が分からない。返却時に映像見せられても知りませんよ、という話です #ドラレコ #煽り運転 #新東名 https://t.co/ktjEcPaR5s
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134408737758629949
+POST No se crean! Después de cortar los pies y manos a los cristianos en Nigeria bailan. Estos musulmon@s son los que está dejando entrar Europa. Si esos mismos! https://t.co/B1CMhASvC3
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16}
+LLM today $0.35/1.5 · total $6.06/40.0 · X est. total $44.78/450.0 · tavily today 0 · asknews total 172
