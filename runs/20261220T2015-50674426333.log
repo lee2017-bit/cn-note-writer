@@ -1,0 +1,87 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 11, 5.7 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 19 to research, submit budget 1
+--- Post 2134715747436040365
+POST Cry harder liberals. 😂 https://t.co/2PS2G3IxXU
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134720820702548443
+POST Wetin be this abeg? 😭💔 #LoveIslandNigeria https://t.co/ppRnyusHI6
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134690244343767213
+POST اللقطة هذي انحذفت من قنواتهم؟ https://t.co/xp92KYna1C
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134716506344767558
+POST #Bengals WR Tee Higgins goes up and makes a 42-yard TD catch on a play that ended with the Panthers having the ball. The refs ruled it a touchdown, however. https://t.co/QNjpnq481N
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134699895634211315
+POST Two-time Grammy winner Tyla reportedly failed to sell out Austin’s 15,000-capacity Moody Center, with footage appearing to show a NEARLY EMPTY arena. This is what people mean when they say Grammys no longer hold the weight they once did😳Awards don’t always translate to public demand.
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134685888957563383
+POST I agree with Timothée Chalamet. We need to rein in AI. I have a plan to get it done. https://t.co/FzLB1kcLgw
+backend tavily searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134676521377738801
+POST Please join them to call me names and rest. Which fuck ass bully? Who did I bully? All you people do is lie lmao. You don’t like me and my opinions and that’s totally fine, but I am very far from a bully. Rest. https://t.co/93576warv1
+backend tavily searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134685748678860834
+POST Maintenant on sait pourquoi ils sont morts les témoins de l’affaire Epstein sur le sol français pendant tes 10 ans de mandat Monsieur @EmmanuelMacron, c’est dommage qu’il n’y a pas de preuves mais j’en suis sur vous avez quelques chose à voir dans cette histoire et j’en suis sûr que tu es aussi dans
+backend tavily searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134673591639609836
+POST Water balloons https://t.co/mf6bu69Mgj
+backend tavily searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134673610266558491
+POST كثيرون زعلوا من تغريدتي أمس عندما تحدثت عن ضعف الحضور الجماهيري، وتوقعت أن يتكرر المشهد اليوم في لقاء النصر والخلود.. ها هو المقطع أمامكم، الملعب لا تتجاوز نسبة الحضور فيه 20% من طاقته الاستيعابية، رغم وجود الأسطورة كريستيانو رونالدو! والأكثر إثارة للاستغراب، ان 1% فقط من الحاضرين نصراويون،والبقية ح
+backend tavily searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134680115711816112
+POST Crime is down in CT … amirite? https://t.co/qHhl9E8dDf
+backend tavily searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-10-01 is 80 days older than the post
+--- Post 2134673130832437315
+POST MIND BLOWING ALLEGATIONS FROM A Whistleblower And Leaked Documents! Receipts Are Piling Up On Voter Fraud! ♦️🇺🇸♦️🇺🇸♦️🇺🇸♦️🇺🇸♦️🇺🇸♦️🇺🇸♦️ We know something really stinks… https://t.co/6dHhAzLHXk
+backend tavily searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134635833349357829
+POST 에이티즈 우영 최애인 분들은 앞으로 팬싸영통해투 갈 돈으로 마운자로랑 시술해서 인플루언서나 하는게 이득일듯 멍청하게 아이돌 스케에 몇백몇천 쓰면 뭐하노 공방 몇개돌고 가끔 영상올리는 인플은 인스타에 글만 올려도 본체랑 친목 ㅆㄱㄴ인데ㅋㅋㅋ https://t.co/GnSX92q64K https://t.co/oBbCj0WAT3
+backend tavily searches 3 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134556992488501413
+POST um cara bem feio chegou em mim perguntando meu nome e se era solteira… fiquei passada esses horrorosos tão cada vez mais audaciosos
+backend serper searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2134683223611380116
+POST Bon ben pour cette fois, le mouvement nichons de combat a bien raison!!!😅 Une Femen dénonce les discussions des pays européens avec les talibans devant le ministère des Affaires étrangères à Paris. Des discussions ont lieu entre plusieurs pays européens (dont la France) et les talibans, principaleme
+backend tavily searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134486470404780505
+POST I thought being gay was a sin... ??? https://t.co/rYrbeeE4gF
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134629323705651634
+POST I still don’t understand Doctor Doom’s true intentions behind creating Battleworld. Will it actually bring back his dead wife and son, or is there more to his plan than we know? https://t.co/YnytsY3gKE
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134507047173468468
+POST The “Dolly had braces” Mandela Effect from the 1979 James Bond film Moonraker is making the rounds again - and it’s playing out exactly as I remember it. 😁 People will swear on their lives that they saw Dolly wearing braces when she smiled at Jaws. Except Blanche Ravalec, who played Dolly, Richard K
+backend serper searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134499280908161138
+POST 富士山喷发了 https://t.co/p6jq1rzT1z
+backend serper searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'tavily': 13, 'serper': 3} exhausted=[]
+
+Counts: {'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 6, 'refusal:NOT ENOUGH EVIDENCE': 12, 'skipped_sensitive': 1}
+LLM today $0.59/1.5 · total $6.30/40.0 · X est. total $46.36/450.0 · tavily today 13 · asknews total 172
