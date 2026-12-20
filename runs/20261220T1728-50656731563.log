@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 10, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2134586458916708650
+POST Ooh such an brave grandma she saved that dare from the tiger 🥹❤️❤️ https://t.co/ul8sZ9A6yU
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134649511234683160
+POST Compare and contrast with the Sussexes’ card. Altogether different. Of course this isn’t a ‘normal’ family - they are royals. But at least this feels authentic, not staged. https://t.co/pEXPnmEIut
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134533480763818102
+POST ‘재키 리앙 사건’ 이후 더 심각해진 뉴욕 지하철 그 누구도 옆에서 제지하는 사람이 없으며, 거절하면 보복당할까 두려워 마시던 음료를 줌 뉴욕은 이제 아시아인이 편하게 놀러 갈 수 있을까? 이정도면 뉴욕에서 인종 차별로 갈라치기 하는거같음 https://t.co/oNUB9NP5RM
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 17}
+LLM today $0.52/1.5 · total $6.23/40.0 · X est. total $46.16/450.0 · tavily today 0 · asknews total 172
