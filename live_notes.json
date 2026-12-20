@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134438755784446152",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2134383060003291323",
+      "text": "Tommo was convicted of criminal damage, not attempted murder, for slashing a Channel dinghy with a knife in Sept 2026; a rescue worker was aboard. He was jailed for 15 months in Nov 2026. https://www.lbc.co.uk/article/who-danny-tommo-how-long-jailed-5HjdhwW_2/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134380597271580957",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
