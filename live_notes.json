@@ -1,5 +1,21 @@
 [
   {
+    "id": "2134543844167319638",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2134502491584696602",
+      "text": "Miami beat Texas Tech at home, 35-33 in double overtime on Dec 19, 2026, at Hard Rock Stadium. The post's claim that Miami cannot beat Texas Tech at home is contradicted by the box score. https://www.espn.com/college-football/boxscore/_/gameId/401874298",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134533445334528145",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

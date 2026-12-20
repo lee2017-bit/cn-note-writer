@@ -1,0 +1,18 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 7, 6.2 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 18)
+18 fetched, 1 to research, submit budget 3
+--- Post 2134502491584696602
+POST LETS ALL LAUGH AT MIAMI 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣CANNOT BEAT TEXAS TECH AT HOME🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣WHAT A TIME TO BE ALIVE🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳🥳
+backend exa searches 1 cost $0.004
+DRAFT "Miami beat Texas Tech at home, 35-33 in double overtime on Dec 19, 2026, at Hard Rock Stadium. The post's claim that Miami cannot beat Texas Tech at home is contradicted by the box score. https://www.espn.com/college-football/boxscore/_/gameId/401874298" tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.3600735366344452
+ALT 'The Dec 19, 2026 box score shows Miami defeated Texas Tech 35-33 in double overtime at Hard Rock Stadium. The post says Miami cannot beat Texas Tech at home, but Miami won. https://www.espn.com/college-football/boxscore/_/gameId/401874298' score=-0.4088463187217712
+SUBMITTED note 2134543844167319638
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.20/1.5 · total $5.91/40.0 · X est. total $43.21/450.0 · tavily today 0 · asknews total 172
