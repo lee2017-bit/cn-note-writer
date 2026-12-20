@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 6, 6.3 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134463370019455311
+POST the eagles can't even spike the ball correctly #seahawks #eagles #nfl #football https://t.co/jCyFFCEtwD
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134455531301380360
+POST Sparkly and shiny ones https://t.co/UweN1Eqyn4 https://t.co/6POEpKuqcs
+backend exa searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.16/1.5 · total $5.87/40.0 · X est. total $42.65/450.0 · tavily today 0 · asknews total 172
