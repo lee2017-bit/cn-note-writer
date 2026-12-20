@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 6.2 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 18)
+18 fetched, 5 to research, submit budget 2
+--- Post 2134540268003270961
+POST The Protect College Sports Act has passed. The legislative branch just gave the NCAA something nearly no other business in America has: an antitrust exemption making it legal for it to fix prices, limit output, engage in monopolistic behavior and otherwise restrain trade. 1/
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134446702484496607
+POST Everyone at onion just killed themselves https://t.co/jd6sFUrDXM
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134388861593964890
+POST Pero cómo que va a expulsar a Martín por esto? No es serio lo de esta liga de mierda https://t.co/tAaJDxu8XV
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134473805280288984
+POST 女性用ストッキングの相場は、1足あたり約300円〜1,500円前後らしい 元鈴木さんにより「破れないストッキング」が開発されたとなれば、仮に販売価格が3000円位でも安いと僕は思う。 既存品はかなりの頻度で破れてしまうけど、10年20年と永続利用すれば、確実に元は取れるからだ
+backend exa searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134507510224564380
+POST #blackOnAsianViolence #blackCrime #blackFatigue #terrorism The lowlife blacks demanding a boycott of Asian businesses not only never bought anything to begin with, but were terrorizing Asians to feel good about their loser selves. The grotesque part is not the mere vilifying of Asians, who have alwa
+backend exa searches 1 cost $0.019
+DRAFT 'Boycott calls followed Rick Chow’s acquittal in Cyrus Carmack-Belton’s 2023 killing; his store was looted. The Root says such stores earn millions from Black customers. https://www.theroot.com/why-some-immigrant-store-owners-are-facing-a-modern-civ-2000110235' tags=['missing_important_context', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=-3.5684118270874023
+ALT 'The Root says Asian-owned stores earn millions from Black customers. Boycott calls followed Rick Chow’s acquittal in Cyrus Carmack-Belton’s 2023 killing; his store was looted. https://www.theroot.com/why-some-immigrant-store-owners-are-facing-a-modern-civ-2000110235' score=-3.667877674102783
+REWRITE 'The post omits that the boycott calls followed Rick Chow’s acquittal in Cyrus Carmack-Belton’s 2023 killing, The Root reported; such stores earn millions from Black customers. https://www.theroot.com/why-some-immigrant-store-owners-are-facing-a-modern-civ-2000110235' score=-3.656062364578247
+REJECTED score <= -0.7
+Search calls this run: {'exa': 7} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 13}
+LLM today $0.24/1.5 · total $5.95/40.0 · X est. total $43.39/450.0 · tavily today 0 · asknews total 172
