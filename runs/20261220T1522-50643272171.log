@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 9, 5.9 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134310845169664233, referenced post 2134265872974070063 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2134522422590427439
+POST デカ過ぎる海外ニキとマッチしたwwww https://t.co/OK4vxcZIto https://t.co/9DSSZdmFHe
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134612931493118442
+POST 情趣黄网 撸管必备 第一名：https://t.co/M0Hdu4HQ6A 第二名：https://t.co/DxQBKD4UXf 第三名：https://t.co/d0kG0wjyHE 实 战：https://t.co/7wwTM8GBr1 第四名：https://t.co/sqBbZaoNfz 第五名：https://t.co/ZNXf5sDCHr 第六名：https://t.co/1RiEMuViKx
+CONTEXT links=['https://d3rj3wlo5aw6wz.cloudfront.net/?dc=ZRJS106e', 'https://d1g2velgp39eab.cloudfront.net/?dc=huangguo6aa', 'https://d2gp37y88kf9p8.cloudfront.net/?dc=ZRJS106d'] alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 17, 'skipped_sensitive': 1}
+LLM today $0.45/1.5 · total $6.16/40.0 · X est. total $45.56/450.0 · tavily today 0 · asknews total 172
