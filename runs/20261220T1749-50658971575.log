@@ -1,0 +1,40 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 10, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 6 to research, submit budget 1
+--- Post 2134675567748215000
+POST For the first time in 65 years, Congress failed to pass the defense bill because Senate Democrats abandoned our troops so they could rush to the airport. At 3:30 a.m. this morning, they killed it without even allowing a debate. We could have stayed and negotiated until we got the work done. While ma
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134683716383297724
+POST STOP PAYING FOR AI save over $2k in sub fees - 5 MONTHS of Claude Ultra for FREE : https://t.co/aWwiydedNX - 1 MONTH CHATGPT pro : https://t.co/MyKRwuHBMK No need to thank me…
+CONTEXT links=['https://munna-claude-oss.deed.page/', 'https://munna-chatgpt-plus.deed.page/'] alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134660926230102203
+POST 🚨 BREAKING NEWS 🚨 FINALLY, WE HAVE OUR WINNER! 🏆 #QaziTouqeer IS THE WINNER OF #BiggBoss20 BOSS 20! 🎉🔥 The wait is finally over. Congratulations, Qazi! 👑 https://t.co/wiqIoehhCT
+backend exa searches 1 cost $0.003
+REFUSAL URL NOT FROM EVIDENCE
+--- Post 2134644235944992845
+POST 有人没领到上次我发的180个Chatgpt 100刀么？？☹️ 如果没领到，那我在评论区再多发几个吧😎 评论人数的1/5就是我在评论区发的个数，随机发放～‼️ 明天晚上24:00前截止⚠️ 🛒：https://t.co/1rfwotKQ0X
+CONTEXT links=['https://ai-melody.shop'] alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134582766218121451
+POST All blacklisted cosmetics These can never release again How do you feel about this? https://t.co/eoztuTcXwr
+backend exa searches 1 cost $0.008
+DRAFT 'Vaulted Fortnite cosmetics have returned: the plague doctor set was pulled from the Item Shop in 2020 but was back in rotation by early 2023. https://thetab.com/2025/12/12/the-extremely-controversial-fortnite-skins-and-why-some-of-them-can-never-return' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.3945541977882385
+ALT 'The plague doctor set was pulled from the Fortnite Item Shop in 2020 but returned by early 2023, so blacklisted cosmetics are not permanently barred. https://thetab.com/2025/12/12/the-extremely-controversial-fortnite-skins-and-why-some-of-them-can-never-return' score=-0.7148454189300537
+SUBMITTED note 2134707803549753815
+--- Post 2134634926955786339
+POST Hindistan’da ‘uçabildiğini’ iddia eden bir adam, yaptığı ritüel sonrası insanların şaşkın bakışları arasında uçurumdan aşağıya düşerek hayatını kaybetti. https://t.co/idj8k11jWs
+backend exa searches 1 cost $0.012
+REFUSAL DATE GATE: time-sensitive claim, source 2021-08-21 is 1947 days older than the post
+Search calls this run: {'exa': 7} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.55/1.5 · total $6.26/40.0 · X est. total $46.26/450.0 · tavily today 0 · asknews total 172
