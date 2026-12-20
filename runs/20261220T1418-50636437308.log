@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 5.9 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2134529962212573327
+POST 老板 最后那一下是真没忍住! 哈哈哈哈哈哈! https://t.co/9Qdd0vRT9O
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134600166640382007
+POST La Comisión Disciplinaria de la RFEF abrirá un expediente por la celebración de Cancelo con las «gafas», a instancias del Comité Técnico de Árbitros, por desprecio a la propia sanción. El gesto original, dirigido al árbitro en Zaragoza el 15 de diciembre, le costó una tarjeta roja y, posteriormente,
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.40/1.5 · total $6.12/40.0 · X est. total $45.26/450.0 · tavily today 0 · asknews total 172
