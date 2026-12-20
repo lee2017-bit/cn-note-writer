@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 5, 6.4 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2134458497769083286
+POST Some arrivals raise more questions than answers! @grok who is she? https://t.co/gXY7jEHXU6
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134432015340769506
+POST Hexumlite Bags 10/10 Gym Milf After He Ascended with a Haircut and Adderall.👀 “I’m sorry to bother you Madam you fine as hell you’re absolutely stunning” “That takes a lot of balls I see people Staring and they don’t say Hi” https://t.co/I5Ay33V8CG
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134470999244681309
+POST Was a good run Bates https://t.co/OQtKDhcp3a
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 17}
+LLM today $0.13/1.5 · total $5.84/40.0 · X est. total $42.25/450.0 · tavily today 0 · asknews total 172
