@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 5, 6.4 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 3
+--- Post 2134417491699142670
+POST 【生活保護の申請件数 5年で16%増】 https://t.co/oeL3Q2I4A1
+CONTEXT links=['https://news.yahoo.co.jp/pickup/6606884'] alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134290917096059109
+POST The MLS Cup was last night?
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134449088779133383
+POST 🇨🇺 | ALERTA: Se registra un sismo de 5.1 en Cuba. 🚨
+backend exa searches 1 cost $0.004
+DRAFT 'USGS and EMSC list the Dec 20, 2026 quake near Guisa, Cuba as magnitude 4.8, not 5.1. It struck at 00:32 UTC, 43 km south of Guisa, at a depth of 10 km. https://utilities.linxi.com.au/earthquake-tracker/event/emsc%3A20261220_0000017/' tags=['factual_error'] date_check=search date
+claim_opinion_score=1.909636378288269
+ALT 'The earthquake 43 km south of Guisa, Cuba on Dec 20, 2026 measured magnitude 4.8 at 10 km depth according to USGS and EMSC data, not the 5.1 stated in the post. https://earthquake.live/es/earthquakes/today' score=1.1972030401229858
+SUBMIT 403 AI-note limit (post age 1.8h)
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 16, 'submit_403_ai_note_limit': 1}
+LLM today $0.12/1.5 · total $5.83/40.0 · X est. total $41.95/450.0 · tavily today 0 · asknews total 172
