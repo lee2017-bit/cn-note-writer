@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134749927368806886",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2134718152265343057",
+      "text": "Anthropic offers no free year of Claude Max to students. As of Dec 2, 2026 there is no individual student plan or .edu signup; Max costs $100/month. Free access comes only via a university's Claude for Education plan. https://felloai.com/claude-student-discount/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134707803549753815",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
