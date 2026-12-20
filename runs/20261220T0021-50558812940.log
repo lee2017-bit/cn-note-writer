@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 2 live notes 3, 6.5 days left, daily limit 10, remaining quota 5 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134253027221799047, referenced post 2134086092043214941 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 5
+--- Post 2133962522155692358
+POST @NovaNekura @Theleftorwright a fetus is not a baby
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134363060492235083
+POST Didn't get it at first now I can't stop laughing😭 https://t.co/atXSNEfkYd
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134400378430980309
+POST wtf nvidia just quietly dropped a 3B-active open model that beats claude opus 5 on terminal bench 2.1 (85.3% vs 84.6%) > 30B MoE > hybrid mamba > 1M context > only 6 attention layers > runs on a laptop local coding agents are about to get serious. we need models like this post trained on science so 
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.04/1.5 · total $5.76/40.0 · X est. total $41.37/450.0 · tavily today 0 · asknews total 172
