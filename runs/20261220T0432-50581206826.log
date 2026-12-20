@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 6, 6.3 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2134472958873948419
+POST Give him something to deal with next November. https://t.co/y86DrBJ5K9
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134454609137561782
+POST as long as you're not insecure, drop this in your claude (it's free btw) https://t.co/1DsEO55bUy
+CONTEXT links=['https://brutallyranked.ariaradnia.com/'] alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134433260906422281
+POST Breaking: 100+ U.S. Water Systems Hit: What you need to know #breakingnews #news #ateveram #fyp https://t.co/ddd67vQkBY
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: breaking-news post, source 2026-12-09 predates it
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.16/1.5 · total $5.87/40.0 · X est. total $42.55/450.0 · tavily today 0 · asknews total 172
