@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 6, 6.3 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2134382760332869787
+POST Lucia can still fully undress in GTA 6. ​Rockstar noted the fix in the latest patch notes. AI confirmed it. ​Yes, I checked it on my account, it still works. ​Did they forget or leave it on purpose? ​Step-by-step guide in the video. Subscribe so you don't lose these settings. https://t.co/8T0aytvYMB
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134220799905063314
+POST 女って普通に生きてるだけで、 ・月1美容室 ・月1ネイル ・スキンケア ・新作コスメ ・生理用品 ・医療脱毛 ・毎シーズン服 ・ヘアメ代 ・アフヌン みたいなことに毎月お金飛んでくのに、化粧も生理もない男の方が「金ない」って言ってんの謎じゃない❓❓一体何に使ってんの❓❓❓
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134502954061160793
+POST BREAKING: Deranged Groyper Alexander Glaser (aka Alfonso) is currently barricaded in his hotel room in a standoff with police after being kicked out of Nick Fuentes’ Rally III https://t.co/DWUT5kFo3I
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134494607501296067
+POST Emily Maitlis says Will Chamberlain was shouted down at Turning Point's conference defending Trump's Epstein veto: "They are angry with him now... you can't get away with a vote in which only one senator, Tommy Tuberville, takes your side." https://t.co/EB2S8kcKDh
+backend exa searches 1 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 15}
+LLM today $0.18/1.5 · total $5.89/40.0 · X est. total $42.84/450.0 · tavily today 0 · asknews total 172
