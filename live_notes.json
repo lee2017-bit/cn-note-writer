@@ -1,5 +1,21 @@
 [
   {
+    "id": "2134691927576691180",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2134672678615171119",
+      "text": "No GTA 6 story DLC or new chapters for January 2027 have been announced by Rockstar or Take-Two; the game shipped Nov 19, 2026 with a prologue and five chapters. https://retrobroker.com/en-US/us/blog/gta-6-january-dlc-rumor-debunked",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134660420518703395",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

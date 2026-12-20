@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 9, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2134621196586987743
+POST Homeschooling is not a valid form of schooling First off, unless you have a college degree in every subject, you are not qualified to teach your children. Second, school is not only meant to provide an education. Its purpose is also to provide an opportunity for socialization. You cannot properly so
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134672678615171119
+POST 🚨 RUMOR: 'GTA 6' will recieve 5 Brand New Chapters in January 2027! Insiders claim Rockstar Games will expand the campaign from 5 chapters to 10, with new storyline and a possible Niko Bellic connection. #GTAVI #RockstarGames https://t.co/colOcENXIo
+backend exa searches 1 cost $0.003
+DRAFT 'No GTA 6 story DLC or new chapters for January 2027 have been announced by Rockstar or Take-Two; the game shipped Nov 19, 2026 with a prologue and five chapters. https://retrobroker.com/en-US/us/blog/gta-6-january-dlc-rumor-debunked' tags=['factual_error'] date_check=search date
+claim_opinion_score=0.8897582292556763
+ALT 'Rockstar and Take-Two have announced no January 2027 GTA 6 expansion; the Nov 19, 2026 game has a prologue and five chapters, with post-launch patches limited to fixes. https://retrobroker.com/en-US/us/blog/gta-6-january-dlc-rumor-debunked' score=0.8266527652740479
+SUBMITTED note 2134691927576691180
+--- Post 2134662522053529958
+POST Oficiales y soldados de EEUU, @USAARMY, NO Están obligados a obedecer órdenes ilegales como es el crimen de agresión contra cualquier nación, y menos contra Cuba. La objeción de Conciencia debe ser activada incluso por los familiares de militares en Cuba. https://t.co/4Yjjka139d
+backend exa searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.50/1.5 · total $6.22/40.0 · X est. total $45.96/450.0 · tavily today 0 · asknews total 172
