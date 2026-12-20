@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 4, 6.4 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 4
+--- Post 2134419179134489065
+POST คำถามคือชนะน็อคยังไงคะ ก็เจ้าตัวเค้ามาถามดิชั้นว่า “ผมที่ได้ฟิสิกส์ 44 หมอปลอมบ่หนิ” ทั้งๆที่ตัวเองก็มี certificate จากแพทยสภา แบบนี้เค้าเรียก attention seeking เปล่า? เอ็นดูคนไทยในทวิตนะคะ ให้ใบอะไรแบบนี้ก็กดหัวใจกันรัวๆ คงคิดว่ามันสูงส่งมากแหละ 55555555555 https://t.co/ZOMqvlzsFL
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134412283388342292
+POST 🚨 JUST IN: Iran just attack United States of America. Citizens are on the run, authorities should get involved before this get worst. https://t.co/uCRq3Kohe1
+backend exa searches 1 cost $0.004
+DRAFT 'No attack on US soil has been reported. On Dec 19, 2026, reporting described intelligence that Iran was planning possible attacks on US officials in Washington, but no specific plot was identified. https://www.iranintl.com/en/202612195761' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-0.9214905500411988
+ALT 'As of Dec 19, 2026, reports described intelligence assessments that Iran was planning possible attacks on US officials in Washington, with no specific plot identified. No attack on US soil had been reported. https://www.iranintl.com/en/202612195761' score=-1.1026517152786257
+REWRITE 'No attack by Iran on the United States has been reported. Iran International reported Dec. 19, 2026, that intelligence indicated possible Iranian attacks on U.S. officials in Washington, but no specific plot was identified. https://www.iranintl.com/en/202612195761' score=-0.5115525722503662
+SUBMITTED note 2134459969055457471
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17, 'submitted': 1}
+LLM today $0.07/1.5 · total $5.79/40.0 · X est. total $41.67/450.0 · tavily today 0 · asknews total 172

@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134459969055457471",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2134412283388342292",
+      "text": "No attack by Iran on the United States has been reported. Iran International reported Dec. 19, 2026, that intelligence indicated possible Iranian attacks on U.S. officials in Washington, but no specific plot was identified. https://www.iranintl.com/en/202612195761",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134454602603049271",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
