@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 9, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134310845169664233, referenced post 2134265872974070063 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 1
+--- Post 2134435025089429859
+POST Justin Brazeau takes a subtle jab at the Pittsburgh Penguins while discussing his fresh start with the Edmonton Oilers. #LetsGoPens #LetsGoOilers https://t.co/KHTGJTN5ou
+backend exa searches 0 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134647831025594807
+POST Huuummm … 🤔 … So, the Democrats are covering this up just like they did Obama’s drug use and gay lifestyle. Is anyone surprised? You better repost this before X suspends me for this. https://t.co/TwaA56HMSD
+backend exa searches 1 cost $0.004
+DRAFT "No credible evidence supports claims that Obama had a secret 'gay lifestyle' or drug use that Democrats covered up. PolitiFact found the allegations unfounded and tied to debunked rumors and a source with a fraud history. https://politifact.com/article/2023/oct/17/why-barack-obamas-sexuality-became-a-news-story-an/" tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+REJECTED too long (316 chars)
+--- Post 2134371796648341629
+POST Cloudimations I hate you🎀 #bfdi https://t.co/eOIFeuv5XO
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2134671643339374644
+POST 🇫🇷 ALERTE - La DGSI a déjoué un projet d’attentat visant le siège de LFI à Paris. Les 2 suspects, âgés de 17 et 18 ans, auraient prévu d’y envoyer des enveloppes contenant de la ricine, un poison très toxique. Le plus jeune est décrit comme un partisan de l’idéologie néonazie. Le second mêlerait un 
+backend exa searches 1 cost $0.010
+REFUSAL NO NOTE NEEDED
+--- Post 2134660906629878205
+POST Actual fake news. But all that gets reported these days is fake news because it gets clicks and $. To isolate the audio in the way this person claims is actually not possible, especially without source audio files. Anyone with any AV background knows that. Sigh. Can we stop with the anti-TPUSA, anti
+backend exa searches 1 cost $0.004
+DRAFT "NPR reported Vance was met with loud boos and 'Never Vance' chants at AmericaFest on Dec. 19, 2026, and aired the jeering, so the crowd audio reflects a real event. https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-4.045587539672852
+ALT "Vance was booed loudly and met with 'Never Vance' chants at AmericaFest on Dec. 19, 2026, per NPR, which aired the audio — the jeering was a real, documented event. https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest" score=-4.252087593078613
+REWRITE "The audio was not isolated from source files; NPR reported Vance was met with loud boos and 'Never Vance' chants at AmericaFest on Dec. 19, 2026, and aired the jeering. https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest" score=-3.857886791229248
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_seen': 15}
+LLM today $0.49/1.5 · total $6.20/40.0 · X est. total $45.76/450.0 · tavily today 0 · asknews total 172
