@@ -1,5 +1,21 @@
 [
   {
+    "id": "2134533445334528145",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2134339453070246080",
+      "text": "\u897f\u65e5\u672c\u9ad8\u901f\u9053\u8def\u306f\u51cd\u7d50\u304c\u898b\u8fbc\u307e\u308c\u308b\u6642\u3084\u7a4d\u96ea\u3057\u305f\u969b\u306b\u3001\u9664\u96ea\u30fb\u51cd\u7d50\u9632\u6b62\u5264\u6563\u5e03\u3092\u884c\u3046\u96ea\u6c37\u4f5c\u696d\u8eca\u4e21\u3092\u51fa\u52d5\u3055\u305b\u307e\u3059\u3002\u300c\u96ea\u6c37\u5bfe\u7b56\u5b9f\u65bd\u4e2d\u300d\u306f\u9ad8\u901f\u9053\u8def\u306e\u901a\u884c\u6b62\u3081\u3092\u610f\u5473\u3059\u308b\u8868\u793a\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002https://www.yomiuri.co.jp/local/kyushu/news/20251113-OYS1T50043/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134501936455921934",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
