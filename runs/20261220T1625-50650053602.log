@@ -1,0 +1,16 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 9, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134310845169664233, referenced post 2134265872974070063 not found in posts_by_id; skipping.
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 1
+--- Post 2134670185676357798
+POST #QaziTouqeer is the winner of #BiggBoss20 Congratulations to him and his fans. https://t.co/QXncHpnGpc
+backend exa searches 1 cost $0.003
+REFUSAL URL NOT FROM EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:URL NOT FROM EVIDENCE': 1, 'skipped_seen': 19}
+LLM today $0.49/1.5 · total $6.20/40.0 · X est. total $45.86/450.0 · tavily today 0 · asknews total 172
