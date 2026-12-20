@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 6.1 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2134551429524439103
+POST 鹿乃のアカウントが凍結解除されました。 X公式からも「違反は確認されず、」とのメールがありましたことをお知らせいたします。 「鹿乃つのはXの規約違反をしたから凍結された」はアンチ側の憶測から生まれた誤情報です。情報拡散の際は正しい情報を精査していただきますよう、ご注意ください。 https://t.co/eTRHkGYLck https://t.co/sJ8NpVyJyP
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134508636164759584
+POST BREAKING🚨: Severe depression reversed in under 7 days when patients took 125-300 mg of magnesium glycinate with meals and at bedtime. https://t.co/gbptBCyoNB
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 18}
+LLM today $0.27/1.5 · total $5.98/40.0 · X est. total $43.79/450.0 · tavily today 0 · asknews total 172
