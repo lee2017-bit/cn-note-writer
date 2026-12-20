@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 5, 6.3 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2134480163769573878
+POST what could next year's story POSSIBLY be about!?!?! 😭 https://t.co/4IZt0wrDGX
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134459993902793001
+POST Further proof of your fans behavior @IndianaFever https://t.co/pNNl0u0gUO
+backend exa searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2134375171154723212
+POST 🚨 BREAKING HAPPENING NOW: TRUMP JUST WENT INSIDE THE SITUATION ROOM… AND ORDERED 49 “VI... https://t.co/617ZhE3oXX
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-06-11 is 191 days older than the post
+--- Post 2134418612484292794
+POST There seems to be a massive campaign in India enticing Indian men to come to Russia and have children with Russian women to counter the population collapse. Wow, Russia must be doing worse than we thought. https://t.co/yDO9oYobDp
+backend exa searches 1 cost $0.009
+DRAFT "Not a campaign: it traces to Russian writer Maria Arbatova's 2007 proposal to 'import' Indian bridegrooms (Hindustan Times, Sept 12, 2007). No such campaign is documented. https://www.hindustantimes.com/books/marry-indian-save-russia/story-2mH8WOD4g2MOeWn4eUecrJ.html" tags=['missing_important_context', 'outdated_information'] date_check=not time-sensitive
+claim_opinion_score=0.3075464367866516
+ALT 'Russian writer Maria Arbatova suggested in 2007 that Indian men marry Russian women; Hindustan Times reported it Sept 12, 2007. It was one proposal, not a mass campaign. https://www.hindustantimes.com/books/marry-indian-save-russia/story-2mH8WOD4g2MOeWn4eUecrJ.html' score=-0.3508800268173218
+SUBMITTED note 2134501936455921934
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.15/1.5 · total $5.86/40.0 · X est. total $42.45/450.0 · tavily today 0 · asknews total 172

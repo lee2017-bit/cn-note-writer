@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134501936455921934",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "outdated_information"
+      ],
+      "post_id": "2134418612484292794",
+      "text": "Not a campaign: it traces to Russian writer Maria Arbatova's 2007 proposal to 'import' Indian bridegrooms (Hindustan Times, Sept 12, 2007). No such campaign is documented. https://www.hindustantimes.com/books/marry-indian-save-russia/story-2mH8WOD4g2MOeWn4eUecrJ.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134459969055457471",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
