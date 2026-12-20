@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 8, 6.1 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2134555055256658359
+POST Black people will buy a shiddy seat on a plane, threaten you if you don’t give up yours, then call you a bitch when they don’t get what they want. https://t.co/QpgT3GJdst
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134499033301541342
+POST The United States is done playing defense. 🇺🇸 Southeast Asia-based scam centers stole an estimated $18.2 billion from Americans in 2025, and nearly $114 billion from countries across the East Asia and Pacific region. Families are being devastated and retirement savings wiped out. These industrial-sc
+backend exa searches 1 cost $0.010
+DRAFT 'UNODC puts 2025 regional scam losses at $88.3–114.1B, not $114B stolen by SE Asia centers; no $18.2B U.S. figure. https://www.unodc.org/unodc/en/press/releases/2026/July/new-unodc-report-reveals-scale-of-south-east-asias-ever-more-interconnected-criminal-economy.html' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.3195379972457886
+ALT "$114B is UNODC's top 2025 estimate for regional scam losses, not theft by SE Asia centers; no $18.2B U.S. figure. https://www.unodc.org/unodc/en/press/releases/2026/July/new-unodc-report-reveals-scale-of-south-east-asias-ever-more-interconnected-criminal-economy.html" score=-1.4354397058486938
+REWRITE "UNODC's 2025 regional estimate is $88.3–114.1B, not $114B from SE Asia centers; it gives no $18.2B U.S. figure. https://www.unodc.org/unodc/en/press/releases/2026/July/new-unodc-report-reveals-scale-of-south-east-asias-ever-more-interconnected-criminal-economy.html" score=-1.3011627197265625
+REJECTED score <= -0.7
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 18}
+LLM today $0.31/1.5 · total $6.02/40.0 · X est. total $44.19/450.0 · tavily today 0 · asknews total 172
