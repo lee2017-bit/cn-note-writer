@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 14, 5.3 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2134854079734305004
+POST 🚨 Trump’s FDA has greenlit a clinical trial to inject a highly concentrated bleach solution directly into the tumors of up to 100 cancer patients, The Guardian reports. The man behind it, Xuewu Liu, is a Chinese national and self-described “independent inventor” who is not a licensed physician. Frin
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134823849489543268
+POST Esto votan cuando votan a milei, abandono y desidia. https://t.co/4i6MrT1wo7
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134795724030357681
+POST Objectively it’s the Mario speedrun: There have been 2168 human beings to be given the rank of Chess Grandmaster. There has been 1 human being to beat the GD level Grief (still very early). No human being has ever performed a perfect Mario speedrun. https://t.co/wodyVogFKT
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.15/1.5 · total $6.46/40.0 · X est. total $47.84/450.0 · tavily today 0 · asknews total 172
