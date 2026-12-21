@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134629620892758073
+POST Je suis Français, d'origine marocaine, et je vois depuis plusieurs semaines se dessiner à Bruxelles une décision qui m'inquiète, pour le Maroc comme pour la France. Avec son projet « Made in Europe », l'Union européenne veut reconquérir sa souveraineté industrielle. Je partage cet objectif. Mais en 
+backend exa searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2134853259303256205
+POST え…皆聞いてくれ… Xから ・いいね数 ・返信数 ・引用数 ・リポスト数 が消えるらしいぞ… これはイーロン氏が提言してるから、本当だ… つまり、鍵垢での人数を確認できなくなるということか…
+backend exa searches 1 cost $0.003
+DRAFT 'マスク氏が示したのは「メインフィードからエンゲージメント指標を外す」という方針です。いいね・返信・引用・リポスト数は各ポストを開けば引き続き見られ、ユーザーが表示を戻せるオプションも用意されると同氏は述べています。 https://www.zeebiz.com/technology/news-elon-musk-plans-to-hide-likes-replies-quotes-repost-counts-on-xs-main-feed-engagement-metrics-to-be-removed-from-twitter-407400 https://www.daily8.com/en/article/d8_30d748f66e77838eb5d332c9a73081341fb72f579286c1bbafc2912724f792b4' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=0.3013734519481659
+ALT 'いいね・返信・引用・リポスト数が完全に消えるわけではありません。マスク氏の発言はメインフィード上での非表示にとどまり、ポストを開けば数値は確認でき、表示を復活させる選択肢も設けるという内容です。 https://www.daily8.com/en/article/d8_30d748f66e77838eb5d332c9a73081341fb72f579286c1bbafc2912724f792b4 https://www.zeebiz.com/technology/news-elon-musk-plans-to-hide-likes-replies-quotes-repost-counts-on-xs-main-feed-engagement-metrics-to-be-removed-from-twitter-407400' score=0.5011172294616699
+SUBMIT 403 AI-note limit (post age 5.0h)
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 18, 'submit_403_ai_note_limit': 1}
+LLM today $0.20/1.5 · total $6.51/40.0 · X est. total $48.74/450.0 · tavily today 0 · asknews total 172
