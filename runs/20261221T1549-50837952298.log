@@ -1,0 +1,44 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 15, 4.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8] (of 20)
+20 fetched, 8 to research, submit budget 4
+--- Post 2135001669859483940
+POST There's a reason Wizkid compulsorily visits Tony Elemulu Everytime he arrives Nigeria. Wizkid is one of the biggest shareholders in UBA. He invests ₦500 million every year, and receives an interest of ₦200 million every year. He has been a shareholder in The banking firm since 2016, and he has also 
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135014047552848237
+POST I am co-sponsoring the Travel Without Fear Act because ICE agents shouldn’t be targeting Oregonians and people across the country at airports. https://t.co/GrkJojzNMq
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135023093747700173
+POST #RDC : 🚨🛑‼️Guerre dans l‘Est | « Nous allons tous nous installer sur les montagnes de Kiliba. Nous attendrons demain matin pour appeler et demander quelles instructions suivre. Ils nous indiqueront ensuite où nous devons nous rendre », déclare un commandant des #FARDC à ses militaires, lors d’un ret
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135015835156594804
+POST Rep. John McGuire: "Every woman that I've talked in Congress that has read the Epstein files says the more the read, the more it exonerates President Trump" https://t.co/hlIi25pp59
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134992344999174440
+POST IRFAN PATHAN BASHED IPL AND CHOOSE PSL.. He said, "IPL is now just a business &amp; betting hub with no real cricket. While PSL producing talent for Pakistan every year". https://t.co/00txuPLl34
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134930569033351257
+POST 🇮🇳 Caste & Their Population in UP 1. Jatav – 2.52 Crore (10.5%) 2. Yadav – 2.28 Crore (9.5%) 3. Brahmin – 1.80 Crore (7.5%) 4. Rajput – 1.32 Crore (5.5%) 5. Kurmi – 84 Lakh (3.5%) 6. Pasi – 84 Lakh (3.5%) 7. Bania – 84 Lakh (3.5%) 8. Jat – 60 Lakh (2.5%) 9. Lodh – 60 Lakh (2.5%) 10. Maurya – 36 Lakh
+backend exa searches 1 cost $0.008
+DRAFT "India has not counted caste-wise population except SCs/STs since independence. In the 2011 Census, Chamar/Jatav in UP numbered 2.25 crore (54.4% of the state's 4.14 crore SC population), not 2.52 crore." tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+REJECTED no source URL
+--- Post 2134939212185251989
+POST 🍼79位なのわろた 人気減ってきてる 時代はスタダ！みたいな投稿鼻で笑ってたけど安定にみんな興味なくなってきてて面白い #CDTVライブライブ
+backend exa searches 0 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134791149814743289
+POST @CGdoe32 We have more AFC chips than your bumb ass team lil bro. So what does that say about the JAGS. 😂
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0223)
+Search calls this run: {'exa': 10} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'error': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 4, 'rejected:text_or_link': 1, 'skipped_seen': 12}
+LLM today $0.38/1.5 · total $6.69/40.0 · X est. total $50.83/450.0 · tavily today 0 · asknews total 172
