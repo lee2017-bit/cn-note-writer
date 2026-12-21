@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 14, 5.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2134713088968704189
+POST pagode de domingo 😍❤️❤️ https://t.co/LLXh5xYIPV
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2134770537968631835
+POST Assimilation is a two-way street. The white majority ALSO needs to do more to accommodate Somalis. There’s a lot you can learn from us. And not just recipes. 🇸🇴 ☪️
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134845496309305587
+POST ‘I CANNOT REVEAL MY SOURCE’ WATCH: Political analyst Malou Tiquia refuses to reveal the “senator” whom she identified as her source for the claim that senator-judges were allegedly offered P3 billion each to vote for the conviction of Vice President Sara Duterte. Duterte has been ousted as the count
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 3, 'skipped_seen': 17}
+LLM today $0.11/1.5 · total $6.43/40.0 · X est. total $47.26/450.0 · tavily today 0 · asknews total 172
