@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134908505106915626, referenced post 2134857434522960173 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2134871807262134640
+POST HOLY F*CK!!! This lady explains how to get rich off YouTube in 1 minute. Already made $74k Save this. https://t.co/FzMv6J6GnR
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134796601105551617
+POST 33歳シングルマザー、子2人でコレ。そりゃ味しめるよね👅 https://t.co/xeiREyOOaa
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134861420705853521
+POST 今夜6時からは... ３大Fes.第２弾❣️ #CDTVライブライブ クリスマス年間ランキングFes.🏆🎅 本日は ⭐️年間ランキングの発表⭐️なので ネタバレを避け、存分にお楽しみいただく為 タイムテーブルの発表はございません!!! 皆さんぜひ予想しながら ４時間SPをお楽しみください☺️🎄 12/31の年越しカウントダウンFes.については 例年通り出演者発表後、放送当日に タイムテーブルを解禁いたしますので 続報をお待ちください🎍⭐️ #クリスマスと年越しはライブライブで ✨
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2134934062519464247
+POST 小西ひろゆきさんへ。開示請求をしましたので、誠意あるご対応をよろしくお願いいたします。 https://t.co/jzoe3cRfGv @YouTubeより 18時です
+CONTEXT links=['https://www.youtube.com/watch?si=ZUzWduxJ0EM-w658&v=_zdjYuCnLCQ&feature=youtu.be'] alt_text=0
+backend exa searches 1 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 16}
+LLM today $0.28/1.5 · total $6.59/40.0 · X est. total $49.93/450.0 · tavily today 0 · asknews total 172
