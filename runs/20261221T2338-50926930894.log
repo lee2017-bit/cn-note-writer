@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.5 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135123903986983335
+POST The Sims 4 is offering 13 DLCs FREE to players for a limited time (Updated on December 21: two more drops now available) https://t.co/tKdAKOZWqB https://t.co/Ez2UfIfqjD
+CONTEXT links=['https://www.ea.com/games/the-sims/the-sims-4/store'] alt_text=0
+backend serper searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-27 is 24 days older than the post
+--- Post 2135112017736503363
+POST Oops 🤫 Even the WESTERN STANDARD fact-checked Nick Shirley’s Vancouver “exposé.” Just 11% of his claims examined were fully accurate (1 of 9). https://t.co/27cNkvAWXY
+CONTEXT links=['https://www.westernstandard.news/bc/fact-checking-nick-shirleys-vancouver-video-'] alt_text=0
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135057427506802925
+POST This is not fair to Dem voters who should have a right to a primary. We need to fully vet the candidates because whoever gets this seat may be in the Senate for a very long time. Give us the ability to ask the hard questions and understand how these candidates will represent us on the issues importa
+backend serper searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.62/1.5 · total $6.93/40.0 · X est. total $53.09/450.0 · tavily today 13 · asknews total 172
