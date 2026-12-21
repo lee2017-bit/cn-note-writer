@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134908505106915626, referenced post 2134857434522960173 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2134891453608583663
+POST 日本共産党を毛嫌いされている方へ。 その理由は何故ですか？ ①辺野古転覆事故 ②検索ですぐ分かる中国癒着の誤解 ③中国のような一党独裁への恐れ 上記を除いた上で解説してください。 暴言禁止。 誹謗中傷禁止。 具体的且つ論理的意見のみで。
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134908505106915626
+POST そりゃこの漫画の作者って外人達から嫌がらせを受けてアカウント削除したぐらいやし当たり前やろ https://t.co/YmtVp9Lnmi https://t.co/7aMLERbLdX
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134818086889177144
+POST 🚨SPEED、日本の配信で寝落ちした❗️❗️ 中国では数千人に囲まれて、全力で騒いでた男が 日本では車の中で寝てる 路人は誰も話しかけない、誰も一緒に騒がない 飯食って、写真撮って、終わり これ、日本が退屈なんじゃないと思う SPEEDの配信は、周りの熱量で成り立ってる 日本はその熱量を返してくれない国だ 静かすぎて、配信が成立しない 中国と日本の差は、人の距離感そのものだよ
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.27/1.5 · total $6.58/40.0 · X est. total $49.83/450.0 · tavily today 0 · asknews total 172
