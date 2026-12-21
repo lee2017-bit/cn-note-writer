@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 14, 5.3 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2134824677721665887
+POST A theater kid in a suit is still a theater kid. These kids clearly don’t know how to dress well; they look like circus clowns or pimps in their flamboyantly colored, poorly tailored suits. https://t.co/mfOC94I5CY
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134856020287791465
+POST BREAKING: The FAA reports ONLY 1 SNOWPLOW IS OPERATIONAL at Sea-Tac Airport & extended the ground stop to 11 PM ET. All 3 runways were closed during the Christmas travel rush. Yet the Port of Seattle boasts over 50 pieces of snow removal equipment & a 99-person snow team Where are the equipment & st
+backend exa searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0203)
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 17}
+LLM today $0.13/1.5 · total $6.44/40.0 · X est. total $47.55/450.0 · tavily today 0 · asknews total 172
