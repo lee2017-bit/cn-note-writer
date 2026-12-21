@@ -1,5 +1,22 @@
 [
   {
+    "id": "2135061384354218035",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "manipulated_media"
+      ],
+      "post_id": "2135004578546627054",
+      "text": "About 200 people were seen falling from the World Trade Center on Sept. 11, 2001, and the famous image of one of them is a real AP photograph by Richard Drew, taken at 9:41:15 a.m. \u2014 not an AI avatar. https://www.cbsnews.com/news/richard-drew-on-photographing-the-falling-man-on-911/ https://en.wikipedia.org/wiki/The_Falling_Man",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135050562018091111",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 16, 4.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2134923626486886416
+POST How are we sure the carmex is new 🥴 https://t.co/wWypauC6LU
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134935907543531934
+POST “if your life were a 24 hr day, it would only be 7am when you're 30yrs old” https://t.co/G8aZk9UvTc
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135004578546627054
+POST I am very relieved to see that the jumper on 9/11 was an AI avatar and not a real person. https://t.co/86fDqv7fR1
+backend exa searches 1 cost $0.004
+DRAFT "The photo is authentic: AP photographer Richard Drew captured 'The Falling Man' at 9:41:15 a.m. on Sept. 11, 2001 — a real, unidentified man who fell from the North Tower. About 200 people were seen falling from the towers that day. https://www.cbsnews.com/news/richard-drew-on-photographing-the-falling-man-on-911/ https://en.wikipedia.org/wiki/The_Falling_Man" tags=['factual_error', 'manipulated_media'] date_check=not time-sensitive
+claim_opinion_score=-1.1389000415802002
+ALT 'About 200 people were seen falling from the World Trade Center on Sept. 11, 2001, and the famous image of one of them is a real AP photograph by Richard Drew, taken at 9:41:15 a.m. — not an AI avatar. https://www.cbsnews.com/news/richard-drew-on-photographing-the-falling-man-on-911/ https://en.wikipedia.org/wiki/The_Falling_Man' score=-0.3904980421066284
+SUBMITTED note 2135061384354218035
+--- Post 2135014190733746240
+POST Tobey Maguire's Spider-Man, Doctor Octopus &amp; Green Goblin in the Chinese extended version of DOOMSDAY! https://t.co/ONvTWxKRD0
+backend exa searches 1 cost $0.011
+DRAFT "Tobey Maguire's Spider-Man is in the standard cut of Avengers: Doomsday, which opened in mainland China Dec 16, 2026. Doctor Octopus is only a phone voice; Green Goblin's gliders appear without Willem Dafoe. https://adigitalboom.com/culture/avengers-doomsday-cameos/ https://zh.wikipedia.org/zh-hans/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.7855762243270874
+ALT "Avengers: Doomsday's standard cut, out in mainland China Dec 16, 2026, includes Tobey Maguire's Spider-Man. Doctor Octopus is only a phone voice and Green Goblin's gliders appear without Willem Dafoe. https://adigitalboom.com/culture/avengers-doomsday-cameos/ https://zh.wikipedia.org/zh-hans/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7" score=-1.6920320987701416
+rewrite failed: LLM returned no JSON (cost $0.0112)
+REJECTED score <= -0.7
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.44/1.5 · total $6.75/40.0 · X est. total $51.23/450.0 · tavily today 0 · asknews total 172
