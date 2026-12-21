@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135050562018091111",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2134968335246725306",
+      "text": "Sony confirmed in February 2026 that it was closing Bluepoint Games in March 2026, with 70 employees laid off. The studio no longer exists, so it cannot be developing a Demon's Souls sequel for PS6. https://www.gamedeveloper.com/business/report-sony-shutters-studio-bluepoint https://www.gematsu.com/2026/02/sony-interactive-entertainment-to-shut-down-bluepoint-games",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134917764162662792",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

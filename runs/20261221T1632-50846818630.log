@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 15, 4.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134993617785626897, referenced post 2134991609473220723 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2134980435956711462
+POST Não sei nem o que dizer sobre essa confraternização do trabalho https://t.co/l4pJT4iX0n
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134996053908914454
+POST Fake AI-generated women are flooding Instagram, using recycled scripts and different digital identities to appear authentic to different ethnic groups. https://t.co/kPeHhc9QHo
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134968335246725306
+POST Bluepoint Games is reportedly building a complete Demon’s Souls sequel from the ground up, exclusively for PlayStation 6. The game will expand the broken Sixth Archstone into a frozen nightmare realm. Sources say FromSoftware is consulting on boss design, while Bluepoint is pushing next-gen lighting
+backend exa searches 1 cost $0.003
+DRAFT "Sony confirmed in February 2026 that it was closing Bluepoint Games in March 2026, with 70 employees laid off. The studio no longer exists, so it cannot be developing a Demon's Souls sequel for PS6. https://www.gamedeveloper.com/business/report-sony-shutters-studio-bluepoint https://www.gematsu.com/2026/02/sony-interactive-entertainment-to-shut-down-bluepoint-games" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.28530824184417725
+ALT "Bluepoint Games was shut down by Sony in March 2026, announced February 19, 2026, so it is not developing a Demon's Souls sequel for PlayStation 6. https://www.gematsu.com/2026/02/sony-interactive-entertainment-to-shut-down-bluepoint-games https://www.gamedeveloper.com/business/report-sony-shutters-studio-bluepoint" score=-0.8199800252914429
+SUBMITTED note 2135050562018091111
+--- Post 2135012416786403681
+POST Hasan Piker says Zohran Mamdani was actually born in the United States and will run for President: "A lot of people have been lying about it because we were trying to be woke and we were like, 'He's born in Uganda!' Come on... I'm finally coming out and saying it. He will be the next President of th
+backend exa searches 1 cost $0.009
+DRAFT 'Zohran Mamdani was born in Kampala, Uganda, and became a naturalized U.S. citizen in 2018. Under the Constitution’s “natural born citizen” requirement, he is not eligible to be president. https://politifact.com/article/2026/dec/09/zohran-mamdani-uganda-president-aoc-2028/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.390629768371582
+ALT 'Under the Constitution, a president must be a “natural born citizen.” Mamdani was born in Kampala, Uganda, and naturalized as a U.S. citizen in 2018, so he is not eligible for the presidency. https://politifact.com/article/2026/dec/09/zohran-mamdani-uganda-president-aoc-2028/' score=-1.5959765911102295
+REWRITE 'Mamdani was born in Kampala, Uganda, not the United States. PolitiFact reported he was born Oct. 18, 1991, and naturalized as a U.S. citizen in 2018; the Constitution requires presidents to be natural born citizens. https://politifact.com/article/2026/dec/09/zohran-mamdani-uganda-president-aoc-2028/' score=-0.8813889026641846
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.41/1.5 · total $6.72/40.0 · X est. total $51.03/450.0 · tavily today 0 · asknews total 172
