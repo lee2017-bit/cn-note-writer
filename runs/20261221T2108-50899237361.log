@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 18, 4.6 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2135072820514222485
+POST المحتوى السخيف ده نفسي ينقرض قالها تقلع الحجاب مقابل آيفون 18 شوفوا ردة فعلها https://t.co/1aKAxjdIY1
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135071319347614127
+POST לאחר תחקיר ראשוני שביצעה רכבת ישראל בעקבות אירועי מוצאי השבת, ועל רקע פרסומים שגויים ו״ספינים״ שהופצו במהלך האירוע ובימים האחרונים, חשוב לי להביא בפניכם את העובדות הידועות לי כעת: רכבת ישראל נערכה מראש לעומס הצפוי בעקבות ההפגנה בקפלן והקצתה ארבע רכבות כוננות באזור תל אביב, שכן הערכת גורמי המקצוע ברכ
+backend serper searches 3 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135001498551558563
+POST Imagine winning 2 local league titles and pointing fingers at a World Cup winner with 0 Man of the Match awards to your name 😂😭 https://t.co/Q9oMDz5q1e
+backend serper searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0076)
+--- Post 2134838910480232920
+POST @ReemAmirIbrahim @GBNEWS Oh no. 😭 Don’t get stabbed while you’re visiting the Chipotle republic of Britain.
+backend serper searches 1 cost $0.001
+ERROR LLM returned no JSON (cost $0.0223)
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'error': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.56/1.5 · total $6.88/40.0 · X est. total $52.29/450.0 · tavily today 13 · asknews total 172
