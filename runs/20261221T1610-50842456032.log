@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 15, 4.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2135015935090319718
+POST Nature is healing. https://t.co/KzOGp2SsF1
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134891625797324897
+POST I refuse to believe this is just going to stay at 0 considering an entire generation grew up idolizing this brand and is still using it every day.. https://t.co/69L2wtnfF0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135027742693380591
+POST LEGENDARY PICTURES and WARNER BROS. will reportedly release an exclusive 3-hour-and-25-minute R-rated extended cut of 'DUNE: PART THREE' on digital later this month, restoring 55 minutes of brutal battle sequences cut from the 150-minute theatrical version. Sources state the unedited cut restores gr
+backend exa searches 1 cost $0.003
+DRAFT 'No R-rated extended cut of Dune: Part Three has been announced. As of Dec 19, 2026, Warner Bros. had not set a digital release date; the film opened in theaters Dec 18, 2026, with digital expected around February 2027. https://economictimes.indiatimes.com/entertainment/ott/dune-3-digital-streaming-and-physical-release-when-will-new-movie-be-available-on-hbo-max-blu-ray-dvd-4k-ultra-hd-and-rent-or-buy/articleshow/136880179.cms https://www.dunemovie.com/ownitnow/' tags=['factual_error', 'missing_important_context'] date_check=search date
+REJECTED unreachable https://www.dunemovie.com/ownitnow/: SSLError
+--- Post 2135029400639037886
+POST @MatteMoretto Deco 👨‍🍳 https://t.co/y3vMtcGTSU
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134979025462251789
+POST “Hemos conseguido que el pueblo no sea el perjudicado”: De la Espriella celebra tributaria 🔗👇 https://t.co/99LoiT8z65
+CONTEXT links=['https://www.elespectador.com/politica/de-la-espriella-celebra-la-aprobacion-del-'] alt_text=0
+backend exa searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:text_or_link': 1, 'skipped_seen': 15}
+LLM today $0.39/1.5 · total $6.70/40.0 · X est. total $50.93/450.0 · tavily today 0 · asknews total 172
