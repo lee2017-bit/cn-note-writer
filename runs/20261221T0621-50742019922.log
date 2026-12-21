@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 14, 5.2 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134803181498777874
+POST The consequences arrived faster than his brain could process the decision. 😭 https://t.co/ohmy3KBcfL
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134792354649587943
+POST 女子枠、とうとう一般枠より3倍4倍の数がご用意されるようになった。 これが日本人女性たちが望んだ『男女平等』ですか笑 改めて、とんでもない性別だなと思った。 https://t.co/uXyOXYTf9r
+backend exa searches 2 cost $0.015
+REFUSAL DATE GATE: time-sensitive claim, source 2025-05-27 is 572 days older than the post
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18}
+LLM today $0.17/1.5 · total $6.48/40.0 · X est. total $48.14/450.0 · tavily today 0 · asknews total 172
