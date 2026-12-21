@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134731855912186075
+POST 【盗撮被害】【拡散希望】 通っている都立高校で盗撮被害がありました。 犯人は男子生徒です。 学校側は加害者の自殺を懸念して庇い、なんの処分も無しです。大学も合格しているので、そのまま行かせるつもりです 1番被害に合った女子生徒にはこれ以上広めるなと釘をさしていました #拡散希望
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134799813644623994
+POST Ninguno de esos es un error solo cosas que pasan fuera de cámara Lo que nadie me puede explicar es En que universo está Steve y su Familia???? Si los universos que van a chocar son: Xmen 4 fantasticos Vengadores Donde estaba steve si solo quedaban 3 universos? https://t.co/QrgMP6hXOL
+backend exa searches 1 cost $0.010
+DRAFT 'Steve y Peggy no están en un cuarto universo: Loki los reubica en Earth-828, el universo de los Cuatro Fantásticos, donde crían a su hijo. Ese es uno de los universos que aparecen en la película, no uno adicional sin explicar.' tags=['missing_important_context'] date_check=not time-sensitive
+REJECTED no source URL
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:SKIP SENSITIVE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 18}
+LLM today $0.22/1.5 · total $6.53/40.0 · X est. total $48.94/450.0 · tavily today 0 · asknews total 172
