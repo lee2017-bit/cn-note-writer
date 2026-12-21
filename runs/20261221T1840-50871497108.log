@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 18, 4.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2134968501865767159
+POST Holy Shit.. Wtf is this ! https://t.co/veleDVI7gM
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135073414188847203
+POST About 7 in 10 Americans are worried AI will cause a major crisis in the next year. THEY SHOULD BE. It's insane for Big Tech oligarchs to go full steam ahead on a technology they admit they can’t control. The new Democratic majority must pause advanced AI before it’s too late.
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134748254864859173
+POST @PRouge68245 Oui, mais le processus nazi d'extermination systématique n'a été dirigé que contre les juifs, et pas contre aucune autre des populations que vous citez. C'est bien le problème de ne pas voir ça...
+backend exa searches 1 cost $0.011
+DRAFT 'Le processus d’extermination nazi ne visait pas que les Juifs. L’ONU indique que l’Holocauste a tué 500 000 Roms et Sinti; l’USHMM précise que les nazis ont aussi assassiné des personnes handicapées et des prisonniers soviétiques. https://www.un.org/en/holocaustremembrance/permanentexhibition/theholocaust1933-1945 https://encyclopedia.ushmm.org/content/en/article/what-groups-of-people-did-the-nazis-target' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.7482037544250488
+ALT 'L’extermination nazie a aussi visé des Roms et Sinti (environ 500 000 morts selon l’ONU), des personnes handicapées et des prisonniers soviétiques, comme le documente l’USHMM. Elle n’était pas dirigée uniquement contre les Juifs. https://www.un.org/en/holocaustremembrance/permanentexhibition/theholocaust1933-1945 https://encyclopedia.ushmm.org/content/en/article/what-groups-of-people-did-the-nazis-target' score=-1.0376079082489014
+REWRITE 'Faux : l’extermination nazie n’a pas visé que les Juifs. L’ONU indique que 500 000 Roms et Sinti ont été tués; l’USHMM précise que les nazis ont aussi assassiné des personnes handicapées et des prisonniers soviétiques. https://www.un.org/en/holocaustremembrance/permanentexhibition/theholocaust1933-1945 https://encyclopedia.ushmm.org/content/en/article/what-groups-of-people-did-the-nazis-target' score=-1.0550458431243896
+REJECTED score <= -0.7
+--- Post 2135056299746332759
+POST NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 2025 to November 2026, far below DHS's 2.2 million claim, contractor records show. https://t.co/pnFr9UmmO8
+backend exa searches 1 cost $0.019
+REFUSAL DATE GATE: time-sensitive claim, source 2026-01-21 is 334 days older than the post
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.49/1.5 · total $6.80/40.0 · X est. total $51.62/450.0 · tavily today 0 · asknews total 172
