@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2134970925976310089
+POST Mrs Brown’s Boys has been renewed for a new series in 2027 on the BBC. https://t.co/TYv6vdGXs7
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135055912490651894
+POST 🚨 BREAKING: Trump demands huge annual payments from Europe, saying tariff negotiations won't happen until the U.S. is compensated for the past and present. https://t.co/dqwvQURWwS
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135052674617716798
+POST I deleted my kids Trump accounts I don’t want Trump and Musk to have access to their Social Security numbers
+backend serper searches 1 cost $0.003
+DRAFT "Trump Accounts do require a child's Social Security number, but Treasury sets up and administers them and they're held at financial institutions. Nothing in the program gives Trump or Musk personal access to those numbers. https://www.fidelity.com/learning-center/personal-finance/trump-accounts https://www.chase.com/personal/investments/learning-and-insights/article/trump-accounts-for-kids-considerations-for-parents" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.1058831214904785
+ALT "Accounts are created and administered by the Treasury Department and held at financial institutions, not by Trump or Musk personally. A child's Social Security number is required to open a Trump Account. https://www.fidelity.com/learning-center/personal-finance/trump-accounts https://www.chase.com/personal/investments/learning-and-insights/article/trump-accounts-for-kids-considerations-for-parents" score=-1.820702075958252
+REWRITE "Trump and Musk do not personally administer Trump Accounts. Fidelity and Chase say the Treasury Department administers them and a child's SSN is required to open one. https://www.fidelity.com/learning-center/personal-finance/trump-accounts https://www.chase.com/personal/investments/learning-and-insights/article/trump-accounts-for-kids-considerations-for-parents" score=-2.4932849407196045
+REJECTED score <= -0.7
+--- Post 2134868122582839798
+POST @xpGcmSjfPw3T7Ty @hoyaminabe ダメダメ！ 今上陛下に継承され、今は令和。 そこからの世襲です。 アナタが良くても、王朝交代と見なされる可能性がある。 法的に一般人になっており、もう親戚とは言えない人達。 そこからの養子で、更に傍系。 マトモな人が見たら、切れちゃってるw
+backend serper searches 1 cost $0.012
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 16}
+LLM today $0.59/1.5 · total $6.91/40.0 · X est. total $52.49/450.0 · tavily today 13 · asknews total 172
