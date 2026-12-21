@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 14, 5.2 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2134852943291760813
+POST https://t.co/rOzRT09YZs
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134759185778880707
+POST 1 mission. @Bengals @DukeTobin https://t.co/5NIQr2uZVe
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134843265329353169
+POST If you’re job hunting in Abuja, PH, Lagos, Kaduna, Owerri or other 36 state in Nigeria remotely, there’s a new company hiring customers services and other various remote roles. They’re recruiting for both morning and night shifts, with the flexibility to choose your preferred shift. 📍 Location: worl
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134719897687216333
+POST PS公式「子供の頃、クリスマスツリーの下に置かれててとても嬉しかったゲームソフトは何？」 ↓ 海外ニキ「2028年からディスクメディアを廃止してその体験を子供たちから奪おうとしてるのに、頭がおかしいのか？」 ↓ PS公式、ポストを削除 ソニーwwwwwwwwwwwwwwwww
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2134866827843191285
+POST Even Sydney Sweeney can't distract Elon from his mission to Mars. https://t.co/oSDqqWnkYC
+backend exa searches 1 cost $0.003
+DRAFT "Sydney Sweeney is not in this clip. It's from the All-In Podcast, where Elon Musk pulls off his hoodie and jokes about Sweeney's body; she is only mentioned, not interviewed. https://www.uniladtech.com/news/musk-bizarre-comment-sydney-sweeney-boobs-interview-129856-20260428" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.005235778167843819
+ALT "The video comes from the All-In Podcast: Elon Musk removes his hoodie and makes a remark about Sydney Sweeney's body. Sweeney herself never appears in the interview, she is only referenced. https://www.uniladtech.com/news/musk-bizarre-comment-sydney-sweeney-boobs-interview-129856-20260428" score=-1.0046707391738892
+SUBMITTED note 2134917764162662792
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.18/1.5 · total $6.49/40.0 · X est. total $48.54/450.0 · tavily today 0 · asknews total 172
