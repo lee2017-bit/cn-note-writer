@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135092387928252648
+POST Big announcement. I'm officially part of Valve. After years of playing CS2, I can finally say that I've joined the company behind the game I love. Truly a dream come true. https://t.co/NjXlBMRXeg
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135129733411041606
+POST Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company tells ESPN. https://t.co/mtvjOjxrUh
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135042858675486939
+POST 249MW of batteries just went live on an old Kent coal station Richborough closed in 1996. Now the site holds 500MWh of battery storage, next to Thames Estuary wind and the power cable to Europe The old fossil map is becoming the clean grid https://t.co/CkPR924iOd
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'serper': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.60/1.5 · total $6.91/40.0 · X est. total $52.59/450.0 · tavily today 13 · asknews total 172
