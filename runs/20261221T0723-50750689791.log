@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 14, 5.2 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2134642686120665245
+POST なぜ病院でマスクしてほしいという話にそこまで抵抗するのかわからない、という言説がありますが、 私としては、マスクは病院では着用すべきものという扱いにより、感染しないさせないの効果が不明であるマスクに有効性のお墨付きを与えたような社会的評価に見えてしまうのが怖いので反発しています。
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134761474237296948
+POST チラホラと「氷河期が悪いは甘え」というポストを見るが氷河期世代と思われるアカウントがすごい食いついている 氷河期より悪かったと言われるリーマンショック世代は食いつく以前に時代にモンクを言わない この差はなんだ？
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 18}
+LLM today $0.17/1.5 · total $6.48/40.0 · X est. total $48.44/450.0 · tavily today 0 · asknews total 172
