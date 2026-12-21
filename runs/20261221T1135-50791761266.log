@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2134856531891900722
+POST They did him dirty as fuck https://t.co/yOE4R23fN0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134914277307998435
+POST @drmikiya 「はい、お願いします」は聞こえにくいし、察してくださいみたいな雰囲気がでるので、よくないです 「全マシでお願いします！」 もしくは他の人がした、コールの中から、自分の希望に一番近いコールをするのがよいです とにかく、人と同じように振る舞うのが大事です
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.25/1.5 · total $6.57/40.0 · X est. total $49.63/450.0 · tavily today 0 · asknews total 172
