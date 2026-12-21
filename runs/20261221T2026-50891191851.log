@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 18, 4.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 3
+--- Post 2135016846680326350
+POST Yeah we are definitely getting a GTA 6 level AI game in the next year. https://t.co/gQDFnAokZa
+backend tavily searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2134729389661356303
+POST I made a game that tries to guess your age with 10 completely vanilla questions. It got me right https://t.co/WgQiv2YD3R https://t.co/6oOWftho6i
+CONTEXT links=['https://guess-your-age.pages.dev/'] alt_text=0
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134990341044375975
+POST Antes de crear "La Niñera", Fran Drescher fue v*olada a punta de pistola en su casa con su esposo atado en el cuarto de al lado. En pleno ataque memorizó la cara del agresor y lo mandó 150 años a la cárcel, pero callar ese trauma diez años le pasó factura en su propio cuerpo. Dos hombres armados der
+backend tavily searches 2 cost $0.011
+REFUSAL DATE GATE: time-sensitive claim, source 2020-06-18 is 2377 days older than the post
+Search calls this run: {'tavily': 6} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16}
+LLM today $0.55/1.5 · total $6.86/40.0 · X est. total $52.09/450.0 · tavily today 11 · asknews total 172
