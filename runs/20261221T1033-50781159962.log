@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2134897005600317468
+POST 今日イラついたこと。 当社は休憩時間を自由に調整していい。ただし、着信電話に必ず応えられるように、必ず待機者が複数名いる状態にして対応できるようにしてほしいと、もう3度も言っている。 それなのに、今日も「休憩行ってきます」「休憩いってきます」と、周りの状況も見ないで次々と席を立つ。アホか。今何人待機しているのか、今電話が鳴ったら誰が出るのか、何も考えていない。何もわかってないだろ。 着信は、お客様からの大事な電話です。それが売り上げにつながること誰しもわかっている。休憩が自由というのは、何も考えなくていいという意味ではなく、自分で責任を持って調整していいということです。 申し訳ないけれども、チ
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134793470250287448
+POST 2004年、イランは強姦された少女を「純潔違反罪」で公開絞首刑に処した。 そのとき、彼女はわずか16歳だった。 一方で加害者である51歳の元革命防衛隊員アリ・ダラビは、たった95回の鞭打ちを受けただけだった。 クレーンで空高く吊り上げられた16歳の亡骸は、丸々45分間も宙に晒され続け、衆目の前で冷めきった見せ物の標本へと成り果てた。 2004年8月15日早朝、イラン北部ネカの中心広場で、アテフェ・サハレ（Atefeh Sahaaleh）は公衆の面前で処刑された。 1987年生まれの彼女は13歳のとき、少年と車内で二人きりにいただけで道徳警察に連行され、最初の「純潔違反罪」で100回の鞭打ちと短
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2134921818897322349
+POST There is no rift between Downing Street and the Palace. His Majesty is held in the highest regard by his peoples including the Prime Minister. The briefings against the King do not speak for the government or the Labour Party. God save the King. https://t.co/SDi8vDow9n
+CONTEXT links=['https://www.mirror.co.uk/news/politics/king-lords-burnham-briefing-row-37996235'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 17}
+LLM today $0.24/1.5 · total $6.56/40.0 · X est. total $49.34/450.0 · tavily today 0 · asknews total 172
