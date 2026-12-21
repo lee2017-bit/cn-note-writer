@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 18, 4.6 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2134959007655764300
+POST No amount of propaganda is gonna make me feel bad for these ppl. https://t.co/8lPBCBZAz6
+backend serper searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135047836525822402
+POST https://t.co/SPJbwJIkqM https://t.co/gWFDGPAxUJ
+backend serper searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135098716818411540
+POST BREAKING: #Steelers HC Mike McCarthy is giving up play-calling duties to QB Coach Tom Arth (@ChrisHalicke). https://t.co/xjZX2DkfHg
+backend serper searches 1 cost $0.004
+DRAFT 'McCarthy said Dec. 21, 2026 that giving up play-calling "is not in consideration," and DK Pittsburgh Sports\' Dejan Kovacevic retracted the report, saying the team told him the change "hasn\'t happened." He remains the play-caller. https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179872/mike-mccarthy-not-giving-up-play-calling-duties-after-all https://steelersdepot.com/2026/12/mike-mccarthy-says-hes-isnt-giving-up-play-calling-duties/' tags=['factual_error'] date_check=model date only
+claim_opinion_score=0.3106030523777008
+ALT 'Tom Arth is not taking over play-calling: McCarthy said Dec. 21, 2026 that the change "is not in consideration," and DK Pittsburgh Sports retracted its report after the team said it "hasn\'t happened." McCarthy still calls plays. https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179872/mike-mccarthy-not-giving-up-play-calling-duties-after-all https://steelersdepot.com/2026/12/mike-mccarthy-says-hes-isnt-giving-up-play-calling-duties/' score=1.1895735263824463
+SUBMITTED note 2135125497139122459
+--- Post 2134839005623521344
+POST Han embargado todas las propiedades del gerente de Interbank por corrupción https://t.co/kXony8HA6i
+backend serper searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.57/1.5 · total $6.89/40.0 · X est. total $52.39/450.0 · tavily today 13 · asknews total 172

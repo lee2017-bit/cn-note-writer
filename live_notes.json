@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135125497139122459",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135098716818411540",
+      "text": "Tom Arth is not taking over play-calling: McCarthy said Dec. 21, 2026 that the change \"is not in consideration,\" and DK Pittsburgh Sports retracted its report after the team said it \"hasn't happened.\" McCarthy still calls plays. https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179872/mike-mccarthy-not-giving-up-play-calling-duties-after-all https://steelersdepot.com/2026/12/mike-mccarthy-says-hes-isnt-giving-up-play-calling-duties/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135072265662239062",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
