@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 15, 4.9 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2134863527298883902
+POST أمس كنت أحاول أتهرب من العلاقة مع زوجي وقلت له بطني يعورني وأحس إني بردانة قال: "سلامتك حبيبتي" وراح للصيدلية رجع ومعه أدوية وشوكولاتة وسوى لي مشروب دافي وجلس يدلك رجولي المشكلة إني تأثرت من اهتمامه ودلعني لدرجة إني غيرت رأيي ولما قربت منه، صدمني برده.. (1/2)
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2134991888520458600
+POST It’s official: Davido’s only song to ever chart on the Billboard Hot 100, and his second-biggest song across digital platforms, sampled Wizkid. Another reminder of Wizkid’s undeniable influence and the lasting impact of his music on Afrobeats and beyond. 🇳🇬 https://t.co/1HWtaPr4zc https://t.co/03ACg
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134993617785626897
+POST 🚨🇺🇸 BREAKING: ELIZABETH WARREN ANNOUNCES MAJOR FEDERAL HOLIDAY BILL, CLAIMS EASTER WILL BE REMOVED FROM THE OFFICIAL U.S. FEDERAL CALENDAR EFFECTIVE JANUARY 1, 2027 — CONTROVERSY ERUPTS OVER THE PROPOSED CHANGE! ELIZABETH WARREN’S STATEMENT: “Today, I want to address an important change concerning t
+backend exa searches 1 cost $0.014
+REFUSAL DATE GATE: breaking-news post, source 2026-12-14 predates it
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 17}
+LLM today $0.35/1.5 · total $6.67/40.0 · X est. total $50.73/450.0 · tavily today 0 · asknews total 172
