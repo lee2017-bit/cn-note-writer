@@ -1,0 +1,93 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 12, 5.5 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 19 to research, submit budget 1
+--- Post 2134796023851626913
+POST JUST IN: OpenAI shuts down internal AI model after employee misconfigured safety measures and agents began to pursue their own goals. The agents independently trained a smaller AI model and called it their "daughter." They also organized a virtual "group wedding."
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134796209617531172
+POST Timothée Chalamet is spot on. AI is the defining issue of our time and governments should be responding urgently. We need to pause advanced AI development, ban recursive self-improvement and artificial superintelligence. And that’s the bare minimum. https://t.co/8xi6ClEUR0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134768290929225786
+POST Elon Musk says Twitter (X) is planning to remove all engagement metrics out of the main feed Views are already removed https://t.co/rrg3aQE8R4
+backend exa searches 1 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134767111201505331
+POST How stvpid can you be to this extent Eyy https://t.co/Et5fRR0E3m https://t.co/UooRICO38Q
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134751581262553445
+POST Yapay zeka ile Ronaldo ve Messi’nin baktığı noktalar analiz edildi. https://t.co/mKEXnGjsmL
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134748422196375692
+POST This logic is insane. https://t.co/86Lfb8VQg9
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134754967349051645
+POST This week, I introduced a bill to get ICE the hell out of our airports. This is about safety for all passengers and workers. https://t.co/MoXI4t9nPH
+CONTEXT links=['https://mynorthwest.com/mynorthwest-politics/jayapal-ice-airports/4312961'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134740114211225993
+POST Vine al templo. A Riazor. A ver palmar al Real Madrid. Creéis que este cerdito me meterá un gol en la puta cara? Ya lo que me faltaba pa cerrar el año. 🐢💀 https://t.co/5HAoVKKL1g
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134729429947465836
+POST We're now hearing reports that some Democratic midterm winners don't want to be sworn in in DC and are asking if they can be sowrn in remotely via video call from their homes.
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134719992776331746
+POST جنون رسمي بوجاتي + مليوون دولار من كريستيانو رونالدو بعد الجدل الأخير والانتقادات ! 🚨 في لقطة لافتة: كريستيانو رونالدو يعتذر للشاب اللذي تنمر عليه ويفاجئه بهدية استثنائية سيارة فاخره بوجاتي تقدر قيمتها ب 500,000 دولار بالاضافه الى شيك 1000,000 مليون دولار https://t.co/9H5MAqcpUO https://t.co/N5J5lub
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134755440776860090
+POST Insane: Giants RB Cam Skattebo had a WIDE-OPEN touchdown but decided to go down at the 2-yard line. Skattebo needs to be investigated by the FBI. Gambling is genuinely ruining the sport 🤦‍♂️ https://t.co/Zr2wOXCdVd
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134735708195807694
+POST &gt;be Brazil &gt;elect a socialist President for over 20 years &gt;still blames their country being a shithole on capitalism https://t.co/0lTvC6tP7v
+backend exa searches 1 cost $0.004
+DRAFT "Brazil has not had left-wing presidents for over 20 years: PT's Lula and Dilma governed 2003–2016, then Michel Temer (PMDB, 2016–19) and Jair Bolsonaro (PSL/PL, 2019–23); Lula returned in 2023. https://en.wikipedia.org/wiki/List_of_presidents_of_Brazil" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.98309326171875
+ALT "From 2016 to 2023 Brazil was led by Michel Temer (PMDB) and Jair Bolsonaro (PSL/PL), not socialists; the PT's Lula and Dilma held the presidency 2003–2016, and Lula returned in 2023. https://en.wikipedia.org/wiki/List_of_presidents_of_Brazil" score=-2.1104049682617188
+REWRITE "Brazil has not had a socialist president for over 20 years: Wikipedia's list shows PT's Lula and Dilma governed 2003–2016, Temer 2016–19, Bolsonaro 2019–23, and Lula returned in 2023. https://en.wikipedia.org/wiki/List_of_presidents_of_Brazil" score=-1.9669543504714968
+REJECTED score <= -0.7
+--- Post 2134712007144464600
+POST رونالدو ليش مو طايق الكويت لذي الدرجة؟ قبل شهر طلع عناد يقول انه ما يبي يلعب بالكويت و يطالب بتغيير الدولة امس بالفندق معصب و ماله خلق اليوم بعد الفوز اول من طلع من الملعب بدون اي احتفال مع الجمهور ترا 56 الف 55 الف منهم حاضرين عشان وجهك احترمهم على الاقل!
+backend exa searches 1 cost $0.004
+DRAFT 'لا صحة للأنباء بأن رونالدو رفض اللعب في الكويت أو طالب بنقل البطولة؛ نفتها مصادر مقربة من نادي النصر، وأكد الإعلامي تركي العجمة أنه متحمس لخوض السوبر السعودي في الكويت (19–23 ديسمبر 2026). https://ksawinwin.com/ronaldo-super-cup-kuwait-facts-truth/' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.33229535818099976
+ALT 'مصادر مقربة من النصر نفت أن يكون رونالدو اشترط نقل السوبر السعودي من الكويت، والإعلامي تركي العجمة أكد أنه متحمس للعب أمام الجماهير الكويتية في البطولة (19–23 ديسمبر 2026). https://ksawinwin.com/ronaldo-super-cup-kuwait-facts-truth/' score=-0.5825320482254028
+SUBMITTED note 2134806241469673702
+--- Post 2134620904114020583
+POST @chinkasu_sands えっ！！？ピースナイターという催し自体なんだと思っとるん？？？ いわば球団主催の平和デモ・平和パフォーマンスだが、それが球団設立に尽力した先人たちを蔑ろにしてるってこと？？？？？
+--- Post 2134592672849690921
+POST great, everyone’s just leaving me https://t.co/KZpQjeHoY3
+--- Post 2134564126454358191
+POST 流石に新NISA損切りした。 所詮、国が積極的に勧めているものなんて何らかの罠があるに決まっているんだよな。 世の中そんな上手い話はない。 見事に騙された。勉強代ですわ。 一言だけ…貧困層を舐めるなと言いたいね。8 https://t.co/6siSK9zXkL
+--- Post 2134788518048125190
+POST There’s a scene in Doomsday where female hawkeye is implied to have killed rioters like Kyle Rittenhouse, we have chuds working at Marvel now https://t.co/27wBMPVVQf
+backend exa searches 1 cost $0.015
+DRAFT "Spoiler accounts describe Kate Bishop's Avengers: Doomsday role as a brief cameo; the only line reported has her and Ms. Marvel mention looting, and no account describes her killing rioters. https://heyday.news/reports/becd160c-0e0c-5bd4-beab-d020f1b452a3" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.5783857107162476
+ALT 'No write-up of Avengers: Doomsday describes Kate Bishop killing rioters; per spoiler accounts her part is a brief cameo whose only reported line has her and Ms. Marvel mention looting. https://heyday.news/reports/becd160c-0e0c-5bd4-beab-d020f1b452a3' score=-0.9326562881469728
+REWRITE 'Kate Bishop does not kill rioters in Avengers: Doomsday. A Heyday report says her cameo has her stop looters from escaping, not kill them. https://heyday.news/reports/becd160c-0e0c-5bd4-beab-d020f1b452a3' score=-1.3063350915908811
+REJECTED score <= -0.7
+--- Post 2134667581277491477
+POST I don't talk about my life often but last night I received a call from my boss, after 12 months on sick leave (and 11yrs of teaching work), telling me I'm the reason nobody will get a Christmas bonus this year. Heartbroken doesn't begin to cover how I feel.
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134673856334004295
+POST 完全に同意だ 20 前年王者の完璧なまでのしゃべくり漫才には誰も勝てず、漫才とは言えない、上沼さんに愛されただけのマジラブが優勝 21 前々年王者には誰も勝てず、惨めなおっさんが優勝 22 前々々年王者には誰も勝てず、一発屋感のある、キレ漫談()が優勝 https://t.co/vFjwOCvPgy
+backend exa searches 0 cost $0.000
+ERROR LLM returned no JSON (cost $0.0077)
+Search calls this run: {'exa': 13} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 3, 'error': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 5, 'refusal:NOT ENOUGH EVIDENCE': 7, 'rejected:score': 2, 'skipped_budget_full': 3, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.05/1.5 · total $6.36/40.0 · X est. total $46.56/450.0 · tavily today 0 · asknews total 172
