@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2135059692565024781
+POST Jews already know. https://t.co/69HIvhxV7z
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135100695678423306
+POST Two shares of SpaceX is not a meaningful stake in capitalism. It's nothing compared to the billions of shares Elon Musk owns. Please. The only game changing thing about it is that it's illegal under the law to make stock donations like this to Trump Accounts, the Treasury ruling allowing it is legal
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 1} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 18}
+LLM today $0.60/1.5 · total $6.92/40.0 · X est. total $52.69/450.0 · tavily today 13 · asknews total 172
