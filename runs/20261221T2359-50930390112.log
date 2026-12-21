@@ -1,0 +1,57 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.5 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] (of 20)
+20 fetched, 11 to research, submit budget 3
+--- Post 2135113145878270041
+POST LOL this one takes the cake. The AI hype and blatantly false posts are insane to me. So many weather AND non-weather pages posting complete and utter garbage like this. https://t.co/dyDK7YgjKh
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135136856186691694
+POST Measure first, shop second for that new fridge https://t.co/jInIkPd69L
+backend serper searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135107345600663998
+POST what game did this to her 😭 #kronillust https://t.co/BJU3L6KR1p
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135126165769863208
+POST THERE’S AN SB2 TEASER AT THE END OF THE NEW CHARACTER ENCYCLOPEDIA BOOK https://t.co/Jnj4AGarPS
+backend serper searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135139769654952018
+POST Another imported lucky bag bus driver crashed the bus at ikea ballymun https://t.co/Vms2yDIGwR
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135099285721289000
+POST Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️ You get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6! Terms apply https://t.co/xUvbHC5Y9I https://t.co/4kcW8Cnlfs
+CONTEXT links=['https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion'] alt_text=0
+backend serper searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135091839145538035
+POST How legit are these videos? First the Appliance Guy did a face reveal and now the Healthcare Guy. Any AI experts who can weigh in? https://t.co/QQ5NjRtw1i
+backend serper searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135076856546345028
+POST the switch up once he realized he was outnumbered and other men were aligned against him. every timeeeeee https://t.co/VsSin4Nsoh
+backend serper searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135077560111554819
+POST We reveal in Fortune that Disney has withheld the cost of #AvengersDoomsday from its filings. It's the first time Disney has done this in 16 years and more than 50 films/shows. What a coincidence it chose Doomsday when it decided not to be transparent... https://t.co/Samem11u1h
+CONTEXT links=['https://fortune.com/2026/12/21/disney-cost-of-making-avengers-doomsday/'] alt_text=0
+backend serper searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135054514986332322
+POST Ever since I learned Kanye West doesn’t allow black women at his events my love for his music has stopped. Received from a trusted source at that.
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135094202014879953
+POST 🚨FAMOSOS: Ex-namorada do jogador Endrick, a modelo Lívia Tavares aceita se casar com Bruno Diferente. https://t.co/lKyHjIOO3x
+backend serper searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'serper': 6} exhausted=[]
+
+Counts: {'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 8, 'skipped_seen': 9}
+LLM today $0.63/1.5 · total $6.95/40.0 · X est. total $53.19/450.0 · tavily today 13 · asknews total 172
