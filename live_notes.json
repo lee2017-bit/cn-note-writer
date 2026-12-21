@@ -1,5 +1,22 @@
 [
   {
+    "id": "2134822007506337798",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2134637052054360106",
+      "text": "\u30b3\u30eb\u30c1\u30be\u30fc\u30eb\u904e\u5270\u75c7\uff08\u30af\u30c3\u30b7\u30f3\u30b0\u75c7\u5019\u7fa4\uff09\u3067\u898b\u3089\u308c\u308b\u306e\u306f\u4e2d\u5fc3\u6027\u80a5\u6e80\u30fb\u9ad8\u8840\u5727\u30fb\u7cd6\u5c3f\u75c5\u30fb\u7b4b\u529b\u4f4e\u4e0b\u30fb\u9aa8\u7c97\u9b06\u75c7\u306a\u3069\u3067\u3001\u4f4e\u8840\u5727\u3084\u5026\u6020\u611f\u304c\u865a\u5f31\u4f53\u8cea\u8005\u306e9\u5272\u306b\u5171\u901a\u3059\u308b\u3068\u3044\u3046\u8a18\u8f09\u306f\u3042\u308a\u307e\u305b\u3093\u3002https://kompas.hosp.keio.ac.jp/disease/000143/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2134806241469673702",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

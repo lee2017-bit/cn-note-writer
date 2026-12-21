@@ -1,0 +1,57 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 13, 5.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 10, 15] (of 20)
+20 fetched, 10 to research, submit budget 1
+--- Post 2134801006563041606
+POST JAJAJJA COMO VAS A FESTEJARLES UN GOL ASÍ??? ESTÁS LOCO LEO https://t.co/KozO8UDCm7
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134736246304121151
+POST Avengers Secret Wars will be delayed till May 2028. Avengers Doomsday Encore will be out December 2027. Ghost Rider &amp; Black Panther 3 will be delayed. Marvel is restructuring their slate. More coming in the coming weeks. https://t.co/aqyfB4ZS5N
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134731447936151595
+POST Cybertruck loaded up with donated groceries at a Toronto food bank. Each of them carried out full bags, his white plastic, hers brown paper—and those same bags went into the back of the truck. We followed it to a gated mansion, where it pulled up and stopped at the iron gates. The food bank got the 
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134679499132600525
+POST ¿Quién firmó los indultos? https://t.co/yIfal5Hmiu
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134688577250607555
+POST f*cking Grok Bot for free 🫪 https://t.co/0FSHpd42mt thank me later
+CONTEXT links=['https://appu.bot/free'] alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134592672849690921
+POST great, everyone’s just leaving me https://t.co/KZpQjeHoY3
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134564126454358191
+POST 流石に新NISA損切りした。 所詮、国が積極的に勧めているものなんて何らかの罠があるに決まっているんだよな。 世の中そんな上手い話はない。 見事に騙された。勉強代ですわ。 一言だけ…貧困層を舐めるなと言いたいね。8 https://t.co/6siSK9zXkL
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2134689222846018045
+POST #خلود من يسأل عن هذه السيده هي زعيمه في الma اسon نيه https://t.co/4TmC48eP7c
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134637052054360106
+POST ・虚弱体質に9割共通してる特徴 コ ル チ ゾ ー ル が 過 剰 すぐ横になりたくなるのって、自分がだらしないんじゃなくて慢性ストレスや低血糖体質が原因だったらしい。 ・朝は低血圧で起きても体が動かない ・夜の眠りが浅いのに昼寝だけ爆睡 ・昼ずっとだるいのに夜になると冴える ・天気が崩れる前から気圧で頭痛がくる ・胃腸が弱くてすぐムカムカする ・首肩がガチガチで気づくと呼吸が浅い ・やたら喉が渇くのにトイレも近い 世の中には本当に体力がない人がいる。甘えとか気合いの問題じゃない、そういう身体なの…
+backend exa searches 1 cost $0.008
+DRAFT 'コルチゾール過剰症（クッシング症候群）で見られるのは中心性肥満・高血圧・糖尿病・筋力低下・骨粗鬆症などで、低血圧や倦怠感が虚弱体質者の9割に共通するという記載はありません。https://kompas.hosp.keio.ac.jp/disease/000143/' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=0.4698620736598969
+ALT '慶應義塾大学病院の解説では、コルチゾール過剰（クッシング症候群）の症状は中心性肥満・高血圧・糖尿病・筋力低下・骨粗鬆症などとされ、低血圧やだるさが9割に共通するという裏付けは示されていません。https://kompas.hosp.keio.ac.jp/disease/000143/' score=0.2667964696884155
+SUBMITTED note 2134822007506337798
+--- Post 2134781598642159867
+POST https://t.co/Y7uKLw4x8n https://t.co/pDcm7oDQ13
+backend exa searches 2 cost $0.013
+DRAFT "The clip is not from a TPUSA event: it shows James O'Keefe's 'Make America Rave Again' party at The Duce in Phoenix during AmericaFest, per reporting. https://dnyuz.com/2026/12/19/turning-point-crowd-hit-with-maga-fury-over-half-naked-women-at-amfest-weekend-rave/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.10602176189422607
+ALT "Per reporting, the party was James O'Keefe's 'Make America Rave Again' at The Duce in Phoenix, not a TPUSA after-party. https://dnyuz.com/2026/12/19/turning-point-crowd-hit-with-maga-fury-over-half-naked-women-at-amfest-weekend-rave/" score=-0.8704023361206055
+Search calls this run: {'exa': 11} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_budget_full': 1, 'skipped_seen': 10, 'submitted': 1}
+LLM today $0.09/1.5 · total $6.40/40.0 · X est. total $46.66/450.0 · tavily today 0 · asknews total 172
