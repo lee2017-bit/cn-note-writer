@@ -63,13 +63,18 @@ def check_url(url: str, timeout: float = 15.0) -> Tuple[bool, str]:
     return True, "ok"
 
 
+def x_length(text: str) -> int:
+    """Length as X counts it: every URL counts as 23 characters, whatever its real length."""
+    return len(re.sub(r"https?://\S+", "x" * 23, text or ""))
+
+
 def check_note_text(note_text: str, check_links: bool = True) -> Optional[str]:
     """Return None if the note passes, else the reason it fails."""
     text = (note_text or "").strip()
     if not text:
         return "empty note"
-    if len(text) > 280:
-        return f"too long ({len(text)} chars)"
+    if x_length(text) > 280:
+        return f"too long ({x_length(text)} chars, URLs counted as 23)"
     if "#" in text:
         return "contains a hashtag"
     if re.search(r"[\U0001F300-\U0001FAFF☀-➿]", text):

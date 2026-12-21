@@ -25,6 +25,9 @@ TRIAGE_SYSTEM = f"""You screen X posts for a Community Notes writer. Answer with
   "claim": "<the single most important checkable factual claim, one sentence>",
   "queries": ["<web search query 1>", "<optional query 2>"]}}
 - "{NO_NOTE_NEEDED}": ONLY if the post is clearly accurate, pure opinion/prediction, or an obvious joke.
+  Also choose it when the post makes no checkable statement of fact: a question ("is it true that...?"),
+  sarcasm or hyperbole that no reader takes literally, or a vague insinuation ("then they killed X") with no
+  specific factual claim to correct.
   People asked for a note on every post you see, so most contain a claim worth checking: prefer "RESEARCH".
 - "{SKIP_SENSITIVE}": suicide/self-harm, sexual content, minors, graphic violence or casualties of an ongoing
   tragedy, a private (non-public) individual, or medical treatment decisions.
@@ -54,14 +57,17 @@ Dates (check before writing):
 - For current stats, records, standings or counts, state the as-of date in the note (e.g. "As of Dec 1, 2026,
   ..."), so the note stays true as numbers change.
 Note rules:
-- At most 270 characters INCLUDING URLs. Neutral and factual; no opinion, speculation, sarcasm, or words like
+- Length: at most 280 characters, where EVERY URL counts as 23 characters. Use the room: aim for about
+  180-230 characters of text before the URL(s), so the note gives the correct fact with enough context
+  (what actually happened, who said it, when). Neutral and factual; no opinion, speculation, sarcasm, or words like
   "misleading", "lie", "false claim" about the author.
 - First sentence directly addresses the claim; then the correct fact with specifics (numbers, dates, names).
 - Write it so a reader who sees only the post and the note understands what the post gets wrong.
 - alt_note_text: same facts and URLs, different structure (e.g. start with the correct fact, then name the
   post's error).
-- End with 1-2 bare URLs copied exactly from the evidence list, only from items marked "citable".
-  Never invent or alter a URL.
+- End with bare URLs copied exactly from the evidence list, only from items marked "citable". Cite TWO
+  sources from different sites when two citable items support the fact (independent confirmation is rated
+  more helpful); one is fine when only one supports it. Never invent or alter a URL.
 - Prefer "official/academic" or "established outlet" sources. If you attribute a statement to an organization
   ("NASA says"), cite that organization's own page. Cite an "unknown site" only if nothing better supports the fact.
 - No hashtags, emojis, or "Note:"/"Context:" prefix. Choose at least one misleading tag.
@@ -291,7 +297,8 @@ Rewrite it so that:
 - the first words directly state what is wrong or missing in the post's specific claim, as a plain fact;
 - it gives the correct fact with specifics, attributed to the source ("Reuters reported...", "NASA says...");
 - no opinion, speculation, judgement words, or commentary about the author;
-- at most 270 characters including the same URL(s), copied exactly; no other URLs.
+- at most 280 characters with every URL counted as 23 characters; keep the same URL(s), copied exactly;
+  no other URLs. Keep enough context (what actually happened, who said it, when).
 Answer with a JSON object only: {"note_text": "<rewritten note>"}"""
 
 
