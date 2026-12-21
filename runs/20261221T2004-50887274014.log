@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 18, 4.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 3
+--- Post 2135001772154613775
+POST Aadya Kathyayani Desai Konidala 😍 https://t.co/Z1Os663ZCP
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134994624334684651
+POST Karım evde tek başına olduğunu söyleyip gece bana bu fotoğrafı gönderdi. Fotoğrafı dikkatlice inceleyip “Bana anlatmadığın bir şey mi var?” diye sordum. Bir süre sessiz kaldı. Sonra konuyu değiştirmeye çalıştı. Fotoğrafta gördüğüm şey karşısında o gece boşanmaya karar verdim. Sizce fotoğrafta neyi f
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135045920379043950
+POST ⚠️🐓 AGORA: PALMEIRAS OFERECE €3,5 MILHÕES + DOIS JOGADORES POR ALEXSANDER! O Palmeiras avançou pelo volante Alexsander, do Atlético-MG, e apresentou uma proposta que envolve €3,5 milhões (cerca de R$ 22 milhões), além dos jogadores Felipe Anderson e Emiliano Martínez. A diretoria palmeirense tenta c
+backend tavily searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135085866183729548
+POST But it’s fine to have a profile picture with your boobs hanging out. If you can come after women as the fashion police, take your own citation. It’s the hypocrisy for me. https://t.co/7xU4SvQpC3 https://t.co/HTOoNi3vU8
+backend tavily searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135023989798125591
+POST Did nobody proofread the invites for The Masters? Congrats to Rory McIlroy on his invite to the "2020 7" Masters, I guess. https://t.co/tOYX2JUQ9E
+backend tavily searches 2 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'tavily': 4} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 5, 'skipped_seen': 14}
+LLM today $0.53/1.5 · total $6.85/40.0 · X est. total $52.00/450.0 · tavily today 5 · asknews total 172
