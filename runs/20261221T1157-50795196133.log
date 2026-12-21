@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2134903756835701148
+POST Kulislerde konuşulan bilgiyi paylaşıyorum : Galatasaray kulübü trabzonspor yetkililerini arıyor ve akşam bu maçı kazanmayın devre arası transferinde gerekeni yapalım diyor Trabzonspor yetkililerinin kafası karışıyor bakalım nolucak
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134944384605139198
+POST "I'm not in the least bit surprised that evidence is now emerging there was a Russian hand behind it." Former MI6 chief Sir John Sawers on the explosion at a weapons factory in Serbia that killed 16 people. https://t.co/xOcAYLHvJy
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2134961087602950367
+POST 防衛省から小泉防衛相側への“メール報告文面”明らかに https://t.co/SiZJOeoIHU #nhk_news
+CONTEXT links=['https://news.web.nhk/newsweb/na/nd-20261221de95332'] alt_text=0
+backend exa searches 2 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.26/1.5 · total $6.58/40.0 · X est. total $49.73/450.0 · tavily today 0 · asknews total 172
