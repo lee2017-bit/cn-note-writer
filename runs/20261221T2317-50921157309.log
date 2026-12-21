@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 19, 4.5 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 2 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 40)
+40 fetched, 3 to research, submit budget 3
+--- Post 2135123259427369386
+POST 🚨💣BOMBSHELL BREAKING: WASHINGTON GOVERNOR BOB FERGUSON BREAKS HIS SILENCE ON THOMAS MASSIE’S EXPLOSIVE REVELATIONS CONCERNING MELANIA TRUMP AND THE EPSTEIN FILES — VOWS TO EXPOSE MORE ALLEGED DETAILS ABOUT DONALD TRUMP AND HIS WIFE’S REPORTED ASSOCIATIONS WITH EPSTEIN, CALLS ON MASSIE TO JOIN FORCES
+backend serper searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135126583132479508
+POST The idea that a so-called multibillionaire like @TonyOElumelu would frequently deploy his connections, power, and wealth to have fellow Nigerians jailed for frivolous reasons, and even feel comfortable doing so, speaks volumes about his lack of social consciousness and understanding of freedom. This
+backend serper searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135057718918709667
+POST The Paleto Bay Heist in GTA V had more AURA than anything GTA VI could dish out The military literally airlifted a fucking tank to try and stop us Video games are supposed to be fun, not a simulation of our daily lives Realism is only cool up to a point If you don't think this is a valid critique, y
+backend serper searches 2 cost $0.003
+ERROR LLM returned no JSON (cost $0.0202)
+Search calls this run: {'serper': 3} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 37}
+LLM today $0.61/1.5 · total $6.92/40.0 · X est. total $52.99/450.0 · tavily today 13 · asknews total 172
