@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 5.2 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134737996884885564
+POST 👀 Was it a penalty? #manchesterunited #arsenal #manutd #manunited #premierleague https://t.co/JFkGLQdNNH
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134894635676053612
+POST To show how dumb and irrelevant this game is, how tf did one guy score 2 goals on both sides??? https://t.co/gGFnQDat6V
+backend exa searches 1 cost $0.005
+DRAFT 'The player was Carlos Tevez in his farewell match. He played one half for each team and scored twice for both sides, so scoring for both teams was part of the testimonial/exhibition format, not a competitive game. https://en.nogomania.com/read/Four-goals-a-Messi-hat-trick-and-tears-for-Maradona-Carlos-Tevez-says-goodbye https://www.etvbharat.com/en/sports/lionel-messi-scores-hattrick-in-carlos-tevez-farewell-match-apache-xi-beat-boca-juniors-enn26122101646' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.7487637996673584
+ALT "It was Carlos Tevez's farewell testimonial: he played one half for each side and scored two goals for both, which explains the unusual scoreline. The match was an exhibition, not a regular competitive fixture. https://en.nogomania.com/read/Four-goals-a-Messi-hat-trick-and-tears-for-Maradona-Carlos-Tevez-says-goodbye https://www.etvbharat.com/en/sports/lionel-messi-scores-hattrick-in-carlos-tevez-farewell-match-apache-xi-beat-boca-juniors-enn26122101646" score=-1.226729393005371
+REWRITE "This was Carlos Tevez's 2021 farewell match, not a competitive game: ETV Bharat reported he played one half for each team and scored twice for both sides. https://en.nogomania.com/read/Four-goals-a-Messi-hat-trick-and-tears-for-Maradona-Carlos-Tevez-says-goodbye https://www.etvbharat.com/en/sports/lionel-messi-scores-hattrick-in-carlos-tevez-farewell-match-apache-xi-beat-boca-juniors-enn26122101646" score=-0.22137686610221863
+SUBMIT 403 AI-note limit (post age 1.9h)
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18, 'submit_403_ai_note_limit': 1}
+LLM today $0.19/1.5 · total $6.51/40.0 · X est. total $48.64/450.0 · tavily today 0 · asknews total 172
