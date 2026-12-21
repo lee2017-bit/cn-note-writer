@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 14, 5.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2134665058177155364
+POST ASTAGAAA🥹🥹🥹 BERGUNA BANGET BUAT NGANGKAT KOMEDO, SUKA BANGETTT SIHH, Jadi gampang banget jadi bersih dan ngk sakit ❤️ Rekomen sihh 🥹😱 https://t.co/zzLzsWWssh
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134800986153886047
+POST Hard truth but important to recognize: most crypto tokens were noise and speculation. That phase is over. What actually works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages your money. That's the financial system we're building.
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2134808601374208508
+POST 그룹 시그니처(cignature) 해체 이후 ‘지지원(zzone)’이라는 활동명으로 홀로서기에 나선 지원 https://t.co/jE5QUUN3zG
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.10/1.5 · total $6.41/40.0 · X est. total $47.06/450.0 · tavily today 0 · asknews total 172
