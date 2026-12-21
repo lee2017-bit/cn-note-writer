@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 15, 4.9 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2134908505106915626, referenced post 2134857434522960173 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2134874279674048848
+POST oigan yo veo que hay un renacimiento de gente amándolo, realmente se les olvidó que tiene acusaciones de abuso sexual? https://t.co/KKmllSxFch
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2134868587680866314
+POST Just got 20 grams of cannabis for £15 in Thailand 😂😂 Morning 🌞 💚 🇹🇭 https://t.co/oyCxaqzkUm
+backend exa searches 1 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source 2026-08-10 is 133 days older than the post
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_seen': 18}
+LLM today $0.30/1.5 · total $6.62/40.0 · X est. total $50.13/450.0 · tavily today 0 · asknews total 172
