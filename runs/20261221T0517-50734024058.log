@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 14, 5.3 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2134841577055113493
+POST La izquierda está compartiendo un video cortado sobre el tema del mapocho y la mina los bronces acá la parte que los zurdos cortan: https://t.co/m9V4stVXFM
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134675681732862350
+POST 🚨 Not a single Afghan player was picked in the IPL 2027 auction. All went unsold. Pakistan, this is your moment to show what brotherhood actually means. These are our Muslim brothers. We cannot shut our doors on Afghanistan and then complain when our enemies open theirs. If we push our own brothers 
+backend exa searches 1 cost $0.004
+DRAFT 'Six Afghan players entered the IPL 2027 mini-auction and none drew a bid, but Afghanistan still has IPL representation: Rashid Khan (Gujarat Titans) and Noor Ahmad (Chennai Super Kings) were retained, not auctioned. https://arynews.tv/six-afghan-players-go-unsold-in-ipl-2027-auction https://www.dialoguepakistan.com/en/sports/mohammad-nabi--gurbaz--four-other-afghan-players-go-unsold-at-ipl-2027-auction' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.1208362579345703
+ALT 'Rashid Khan (Gujarat Titans) and Noor Ahmad (Chennai Super Kings) were retained and will play IPL 2027. The six Afghan players in the Dec 17 mini-auction — Nabi, Gurbaz, Mujeeb, Farooqi, Ghazanfar, Arab Gul — went unsold. https://arynews.tv/six-afghan-players-go-unsold-in-ipl-2027-auction https://www.dialoguepakistan.com/en/sports/mohammad-nabi--gurbaz--four-other-afghan-players-go-unsold-at-ipl-2027-auction' score=-1.1800391674041748
+REWRITE 'The post omits that Rashid Khan (Gujarat Titans) and Noor Ahmad (Chennai Super Kings) were retained for IPL 2027; six other Afghan players went unsold in the mini-auction, ARY News reported. https://arynews.tv/six-afghan-players-go-unsold-in-ipl-2027-auction https://www.dialoguepakistan.com/en/sports/mohammad-nabi--gurbaz--four-other-afghan-players-go-unsold-at-ipl-2027-auction' score=-2.277763843536377
+REJECTED score <= -0.7
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_seen': 17}
+LLM today $0.14/1.5 · total $6.45/40.0 · X est. total $47.74/450.0 · tavily today 0 · asknews total 172
