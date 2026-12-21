@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 18, 4.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2134857800366924046
+POST #BoletínDePrensa El empleo adecuado en el país pasa a 41,3% en noviembre de 2026 frente al 36,3% de noviembre de 2025. El Instituto Nacional de Estadística y Censos INEC, presenta los resultados de la Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU), correspondientes a noviembre de 2026. 
+backend exa searches 2 cost $0.000
+REFUSAL NO EVIDENCE FOUND
+--- Post 2134861422811025610
+POST Bir adam annesini darbetti. Annesinin polise şikâyette bulunmasının ardından ekipler sabahın erken saatlerinde eve geldi ve adam bu şekilde gözaltına alındı. https://t.co/aSggfrD2B7
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2135057710328766916
+POST Dr. Peter McCullough: "We have MEASLES MANIA going on... 90% of Measles cases in children under age 10 are CAUSED by the MMR Vaccine." Even the vaccine package insert states the 2nd most common adverse event is VACCINE INDUCED MEASLES. But what does the American College of Pediatrics do? —— They ena
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135048157319049689
+POST Can you first return the Kohinoor Diamond you took from PAKISTAN you suar! https://t.co/S69EL7RfSW https://t.co/UxOkhpUWLt
+backend exa searches 1 cost $0.004
+DRAFT 'The UK did not take the Kohinoor from Pakistan. After the Second Anglo-Sikh War, the 1849 Treaty of Lahore required the Sikh Empire to surrender it to Queen Victoria; Pakistan did not exist until 1947. https://www.iranicaonline.org/articles/koh-i-noor/ https://theconversation.com/no-ordinary-diamond-how-the-koh-i-noor-became-an-imperial-possession-200473' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.5504231452941897
+ALT 'Pakistan did not exist when the Kohinoor was acquired. After the Second Anglo-Sikh War, the 1849 Treaty of Lahore required the Sikh Empire to surrender the diamond to Queen Victoria. https://www.iranicaonline.org/articles/koh-i-noor/ https://theconversation.com/no-ordinary-diamond-how-the-koh-i-noor-became-an-imperial-possession-200473' score=-2.681792736053467
+REWRITE 'The UK did not take the Kohinoor from Pakistan: Pakistan did not exist until 1947. Iranica says the 1849 Treaty of Lahore required the Sikh Empire to surrender the diamond to Queen Victoria after the Second Anglo-Sikh War. https://www.iranicaonline.org/articles/koh-i-noor/ https://theconversation.com/no-ordinary-diamond-how-the-koh-i-noor-became-an-imperial-possession-200473' score=-1.6178584098815918
+REJECTED score <= -0.7
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_seen': 15}
+LLM today $0.46/1.5 · total $6.77/40.0 · X est. total $51.52/450.0 · tavily today 0 · asknews total 172
