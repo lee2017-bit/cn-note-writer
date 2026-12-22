@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 3.9 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2135191481585697040
+POST 「アルミホイルで丸い玉作った、ワーイ」みたいのかと思ったらレベル違った https://t.co/0CxZSEqcWr
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135356324313493811
+POST 🚨ES UN ESCÁNDALO Milei acaba de sacar un decreto para regalarle una fortuna a River eximiéndolos de pagar impuestos por la importación de materiales para el estadio. La excusa es el Mundial 2030, aunque la AFA confirmó que se va a jugar en otro estadio. Di Carlo va a seguir lavando guita CON LA NUES
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135315545851629685
+POST Odin seeing Thor in Valhalla 20 min after giving him Odin force😭 https://t.co/Cs1Ftmny9O
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135311809879945689
+POST Pete Hegseth just called the majority of Americans evil and the enemey. This isn't unscripted. This is planned. He is laying the groundwork for using the military against the American people that Trump and MAGA consider the DOMESTIC enemy. We are in uncharted waters... “We’re DONE paying for the pri
+backend exa searches 1 cost $0.000
+ERROR LLM timeout (180s, retried once)
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'error': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 15}
+LLM today $0.29/1.5 · total $7.24/40.0 · X est. total $57.11/450.0 · tavily today 0 · asknews total 172
