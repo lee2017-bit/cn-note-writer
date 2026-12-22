@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 20, 4.5 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2134918067759227175
+POST dont blame me Chrisean Rock lol I didn't do it https://t.co/nZUZCfqHx4
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135119941816762416
+POST A deadly coronavirus has resurfaced in China. Here's what to know https://t.co/ZeojdDCJqW
+CONTEXT links=['https://www.axios.com/2026/12/21/china-mers-virus-cases-who?utm_campaign=mrf-utm'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135012683091227093
+POST 今日一部報道機関にリークされた大臣室宛メールの内容は、2日前の私の見立て（正確には、引用元の見立て）の根拠を揺るがすものです。本件については、少なくとも特別防衛監察の中間報告が出る（早ければ今週末）まで予断を慎まねばなりません。それでもなお小泉大臣には引き続き真相究明、綱紀粛正に全力を挙げてもらいたいと思います。 それにしても、報道されている加害者による凄惨な暴行には「未必の故意」ともいうべき動機が見られます。絶対に許すことはできません。改めて尊い命を奪われた三等陸尉自衛官のご冥福をお祈りし、ご遺族様に心からのお悔やみを申し上げます。
+backend exa searches 1 cost $0.006
+DRAFT '3件の報告メールは、国会の提出要求に応じて防衛省が示すもの。小泉防衛相は12月18日の衆院安保委で「提出すべきは提出する」と述べ、21日には22日の参院審議前に与野党へ内容を示すと公表された。報道機関への「リーク」ではない。' tags=['factual_error', 'missing_important_context'] date_check=model date only
+REJECTED no source URL
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 17}
+LLM today $0.03/1.5 · total $6.97/40.0 · X est. total $53.39/450.0 · tavily today 0 · asknews total 172
