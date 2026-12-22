@@ -1,5 +1,22 @@
 [
   {
+    "id": "2135421064049995888",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "manipulated_media"
+      ],
+      "post_id": "2135285986590691724",
+      "text": "NASA astronauts train underwater in the Neutral Buoyancy Laboratory, a 6.2-million-gallon pool used to simulate microgravity for spacewalk practice. Such training footage doesn't show that missions are faked. https://www.nasa.gov/johnson/neutral-buoyancy-laboratory/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135281045721256158",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
