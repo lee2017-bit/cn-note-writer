@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 21, 4.3 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135222934079787135
+POST Who said Israel is in a civil war? Clubs are fully packed. https://t.co/zoAgkS2fGt
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135208155869303002
+POST 🚨🇺🇸🇨🇺 IS WAR COMING? SOMETHING IS BREWING OFF CUBA! An increasing number of U.S. military flights are being spotted off the coast of Florida, with growing military activity drawing attention toward Cuba. Is Washington preparing for something big in the Caribbean? https://t.co/IPq9ibpQSE
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135057546386030915
+POST ごめん。私もちゃんと確認してなかった！ 【不同意性行等罪】に怯えている男性が多いので 「会社の同僚の誰かが…」 「親戚の誰かが…」 くらいの頻度で訴えられてるならわかるけど…と思ってた 【不同意性交等罪】って元【強姦罪】じゃない… 【不同意】という名称から、後から女性が 「同意していなかった」 と言えば犯罪が成立するようになった❗️ と受け取っている人もいるのでは？ 従来の強姦罪は、暴行・脅迫や抵抗できない状態だったことなどが犯罪成立の要件だったため、 恐怖で固まって抵抗できなかった 上下関係があって拒否できなかった 突然のことで拒否する暇もなかった といったケースで、司法判断にばらつきが生じ
+backend exa searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.13/1.5 · total $7.07/40.0 · X est. total $54.59/450.0 · tavily today 0 · asknews total 172
