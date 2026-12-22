@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 20, 4.4 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6] (of 20)
+20 fetched, 6 to research, submit budget 4
+--- Post 2135137279626686537
+POST Bron bout to show yall the difference between a star and a super star https://t.co/InTiTaYrZ8
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135017692872782089
+POST ये बिहार की कोई रस्म है! जो भी बिहार के है, वो लोग बताने का कष्ट करे कि इस रस्म का मतलब क्या होता है जिसमें लड़की बेचारी... https://t.co/K6Tzf5HRTt
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134953079300853838
+POST バイクと初心者の車があわや衝突寸前の瞬間💥 ・第一車線で加速して抜かそうとするバイク ・第二車線から一気に車線変更してお店の駐車場に入ろうとする車 これどちらの方が悪いですか？ https://t.co/bVWiZ8wOVi
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135080205660139890
+POST 可怜之人必有可恨之处 鳄鱼的眼泪 https://t.co/FiBsFioBwS
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135009391917355453
+POST 【ちゃんみなが訴え 夫が娘連れ去り】 https://t.co/oFPJThKlqH
+CONTEXT links=['https://news.yahoo.co.jp/pickup/6607115'] alt_text=0
+backend exa searches 0 cost $0.002
+REFUSAL SKIP SENSITIVE
+--- Post 2135118112747876533
+POST This 220-Pound Fish Has Strange Blue Meat – Watch How a Japanese Chef Prepares It 🦈😱 https://t.co/H5Orn7LUDB
+backend exa searches 1 cost $0.005
+DRAFT 'The fish is a 220-kilogram bluefin tuna (about 485 lb), not 220 pounds, and its flesh is red — lean akami and fatty toro — not blue. The "blue" comes from the bluefin name and the blue-steel (aogami) knife used to carve it.' tags=['factual_error'] date_check=not time-sensitive
+REJECTED no source URL
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 14}
+LLM today $0.05/1.5 · total $7.00/40.0 · X est. total $53.79/450.0 · tavily today 0 · asknews total 172
