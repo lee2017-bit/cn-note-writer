@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2135223806340018328
+POST 🚨 JUST IN: Sheikh Hasina Safe Evacuation in the Dead of Night! 🇧🇩 See how the Indian government ensured Sheikh Hasina safe passage across the border. 🇮🇳 https://t.co/xiJ1LS0FWE
+backend exa searches 1 cost $0.002
+REFUSAL DATE GATE: time-sensitive claim, source 2024-08-05 is 869 days older than the post
+--- Post 2135144761959088461
+POST こういう誤解も多いんですけど、日本共産党は、誰かを偶像視するようなことはないですね。 田村さんも 小池さんも 山添さんも 宮本さんも はたのさんも、先輩であり同志であって、崇めるような存在ではないですよ。国会議員だからって、偉そうな尊大な態度をとる人もいないですし。 応援演説とか後援会とか原水禁大会とかの場で、お会いすることがありますけど、何というか、拍子抜けするくらい普通の感じですよ。 スターリンとか 毛沢東とか 大日本帝国の大元帥様とか 文鮮明とか 韓鶴子みたいな感じでは全然ないです。
+backend exa searches 2 cost $0.006
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.19/1.5 · total $7.14/40.0 · X est. total $55.57/450.0 · tavily today 0 · asknews total 172
