@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 20, 4.3 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2135008284444627079
+POST 2019年，在迪拜王室发生了一件巨大丑闻，迪拜酋长谢赫的妻子哈雅王妃，携带2.6亿现金和两个孩子成功逃离迪拜王室，这一事件震惊全球。 迪拜酋长谢赫怒不可遏，放话全球：“无论你逃到哪里，我都能找到你。”随后他展开了一系列的追捕和暗杀行动。 然而令人意想不到的是，两年后哈雅不仅成功离婚，还摇身一变，成为了身家50亿的超级富婆。这究竟是怎么回事呢？ 这一切都要从头说起。 哈雅原本是约旦的公主，她在一场马会上与谢赫相识。尽管谢赫当时已有正牌王妃，但面对哈雅的美貌和才华，他依然动了心。 在经过一番热烈的追求后，两人走到了一起。谢赫为她举办了盛大的婚礼，并承诺给她与其他妻子不同的自由。 在这样温馨的承诺中
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135069094185669044
+POST Porque China tiene eso!!! Entonces si murió Tobey 😭 https://t.co/nowX2tdHbA
+backend exa searches 1 cost $0.012
+DRAFT "Tobey Maguire's Spider-Man appears in the standard cut of Avengers: Doomsday, dying in the opening scene; no Chinese extended version has been reported. Doctor Octopus and Green Goblin appear only as a phone call and gliders. https://adigitalboom.com/culture/avengers-doomsday-cameos/" tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=0.12397214770317078
+ALT "Reports from outlets that saw Avengers: Doomsday describe Tobey Maguire's Spider-Man dying in the film's opening scene, with Doctor Octopus only a phone call and Green Goblin only gliders — no Chinese extended version has been reported. https://adigitalboom.com/culture/avengers-doomsday-cameos/" score=-0.45877787470817566
+SUBMITTED note 2135233932396527722
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:search date': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 18, 'submitted': 1}
+LLM today $0.12/1.5 · total $7.06/40.0 · X est. total $54.49/450.0 · tavily today 0 · asknews total 172
