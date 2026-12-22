@@ -1,0 +1,19 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2135312179444306058
+POST تمساح هجم على بزر فرس النهر، بس أمه لحقت عليه في آخر لحظة وعضّت راسه بكل قوتها، والتمساح ما توقع وش بيصير له… قلب الأم ما يرحم أي أحد يقرب من عياله! https://t.co/HbBz8qGUTh
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135142492328632587
+POST If you ever doubted if @MayaJama was for the streets, here you go…. https://t.co/1ggxUQXIv0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.25/1.5 · total $7.20/40.0 · X est. total $56.64/450.0 · tavily today 0 · asknews total 172
