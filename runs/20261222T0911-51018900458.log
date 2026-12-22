@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 3
+--- Post 2135129043255386491
+POST imagine tu met au monde ton enfant pour quant t’il soit adulte il rentre de son plein gré dans une cage https://t.co/FcoOQNbZXp
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135095361467474380
+POST Zohran Mamdani singles out Abdul El-Sayed when asked about 2028 Democrats: 🔵 Gavin Newsom: “Great hair.” 🔵 JB Pritzker: “Seems like a nice guy.” 🔵 Pete Buttigieg: “Very nice.” 🔵 Sara Nelson: “She’s incredible.” 🔵 Abdul El-Sayed: “He’s a great guy. Money out of politics, money in your pocket, Medicar
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135230494568501556
+POST 🚨☎️ BREAKING: LIVERPOOL COULD SIGN ANTHONY GORDON FOR £120M+! 👀🔴 Barcelona are reportedly willing to sell Anthony Gordon to Liverpool in January if the Reds submit an offer exceeding £120 MILLION. 🔄 The replacement plan: Barça would then return to Newcastle United to pursue Harvey Barnes as Gordon's
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 16}
+LLM today $0.21/1.5 · total $7.15/40.0 · X est. total $55.76/450.0 · tavily today 0 · asknews total 172
