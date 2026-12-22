@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 21, 4.2 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2135055403365073246
+POST AUSTIN ABRAMS???????????????????????? WHAT THE FUCK???????????????????? https://t.co/wS5zttZ0Ri
+backend exa searches 1 cost $0.003
+DRAFT 'Austin Abrams is not in the cast of The Exorcist: Martyrs. The film stars Scarlett Johansson, Chiwetel Ejiofor, Diane Lane, Jacobi Jupe, Sasha Calle, Scoot McNairy, Gil Bellows, Laurence Fishburne and John Leguizamo, and opens March 12, 2027.' tags=['factual_error'] date_check=not time-sensitive
+REJECTED no source URL
+--- Post 2135224610161668104
+POST 共産党の山添拓さんの演説前にいきなり警察が来てデモをやめさせようとしたのを 「警察の皆さん、国会議員会館前でデモをやっているのが通例なのに、なぜ今回だけやめさせようとするのですか？」と冷静に一掃してくださったのかっこよすぎて痺れた（その時の山添さんの音声） #議員定数削減反対 #比例定数削減反対
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:text_or_link': 1, 'skipped_seen': 18}
+LLM today $0.15/1.5 · total $7.09/40.0 · X est. total $54.99/450.0 · tavily today 0 · asknews total 172
