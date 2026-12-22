@@ -1,0 +1,38 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 26, 3.7 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2135420672113271145
+POST lang=en chars=145 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135418331892994194
+POST lang=en chars=70 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2135345274306375758
+POST lang=en chars=176 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135451500583211172
+POST lang=en chars=399 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135428353406665107
+POST lang=en chars=126 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.005
+DRAFT 'Bernard Antwi Boasiako, known as Chairman Wontumi, was sentenced to 20 years in prison with hard labour for illegal mining offences in July 2026, the BBC reported. He is serving that sentence, so he could not have attended a December 2026 concert in Nsawam. https://www.bbc.com/news/articles/cpvwnjllwvwo' tags=['missing_important_context', 'factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.5901743173599243
+ALT 'The BBC reported in July 2026 that Chairman Wontumi, Bernard Antwi Boasiako, was jailed for 20 years with hard labour over illegal mining. Footage of him hugging Kweku Smoke at a show cannot show a December 2026 appearance while he is serving that term. https://www.bbc.com/news/articles/cpvwnjllwvwo' score=-2.0617752075195312
+REWRITE 'Chairman Wontumi could not have hugged Kweku Smoke at a December 2026 concert in Nsawam: he is serving a 20-year prison sentence with hard labour for illegal mining offences imposed in July 2026, the BBC reported. https://www.bbc.com/news/articles/cpvwnjllwvwo' score=-0.4390821754932403
+SUBMITTED note 2135458517653848428
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.43/1.5 · total $7.37/40.0 · X est. total $58.57/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 65; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok

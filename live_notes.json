@@ -1,5 +1,22 @@
 [
   {
+    "id": "2135458517653848428",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "factual_error"
+      ],
+      "post_id": "2135428353406665107",
+      "text": "Chairman Wontumi could not have hugged Kweku Smoke at a December 2026 concert in Nsawam: he is serving a 20-year prison sentence with hard labour for illegal mining offences imposed in July 2026, the BBC reported. https://www.bbc.com/news/articles/cpvwnjllwvwo",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135442499925893459",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
