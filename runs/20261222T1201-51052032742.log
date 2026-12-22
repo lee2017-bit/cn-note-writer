@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 19)
+19 fetched, 3 to research, submit budget 3
+--- Post 2135256771778199585
+POST - This video is not from Bangladesh. - This video is not from Africa. - These visuals are from Vishwaguru. - No, this is not from the 1970s. - It's 2026. - They promised us bullet trains. - This is what they gave us. - India is going backwards day by day. https://t.co/HtHWOCql0u
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135305487180800291
+POST @47news_official 年金支給額上げるのが先でしょ。 順番がおかしい。
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135026664832933955
+POST 発達持ちなんちゃう❓不快なのは分かるけどさすがに病気の人を叩くのは可哀想だよ❗️特性を理解してあげよ❗️目指せアイドル界隈の多様性社会❗️ https://t.co/LqgwacrVv2
+backend exa searches 0 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 16}
+LLM today $0.25/1.5 · total $7.19/40.0 · X est. total $56.54/450.0 · tavily today 0 · asknews total 172
