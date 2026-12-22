@@ -1,0 +1,28 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 3.9 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2135337196622090537
+POST 🚨 Na Bahia, dona de quiosque joga mesa de turista porque estava ocupando sua área na praia: “Se está liso, não venha para a praia!” https://t.co/rCa8G2r37r
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135385949647307156
+POST Chris Hemsworth has seemingly confirmed that 'AVENGERS: DOOMSDAY' marks his final time playing THOR, shutting down fan hopes for a RUNE KING comeback in Avengers: Secret Wars. "It has been an absolute honor and a privilege, the highlight of my career. I've grown up alongside this character... I am j
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135336918258729211
+POST 🚨Pep Guardiola on the insane tactics he would have implemented with Cristiano Ronaldo and Erling Haaland: “If Cristiano had joined City in 2021, I would still have signed Haaland in 2022 because, in all my years as a manager, I have never had the opportunity to play a proper 4-4-2 with two world-cla
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135118112030908517
+POST Los imperios más poderosos de la historia... 10.º. 🇲🇳 Imperio Mongol - 162 años de existencia 9.º. 🇵🇹 Imperio Portugués - 584 años de existencia 8.º. 🇪🇸 Imperio Español - 585 años de existencia 7.º. 🇫🇷 Imperio Francés - 600 años de existencia 6.º. 🇬🇧 Imperio Británico - 399 años de existencia 5.º. 🇷
+backend exa searches 1 cost $0.008
+DRAFT 'El Imperio español se data entre 1492 y 1976, es decir, unos 484 años, no 585. Su inicio se sitúa en la colonización de América y su fin en la retirada del Sáhara Occidental en 1976.' tags=['factual_error'] date_check=not time-sensitive
+REJECTED no source URL
+Search calls this run: {'exa': 4} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:text_or_link': 1, 'skipped_seen': 15}
+LLM today $0.31/1.5 · total $7.26/40.0 · X est. total $57.39/450.0 · tavily today 0 · asknews total 172
