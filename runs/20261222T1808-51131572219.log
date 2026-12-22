@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 2 live notes 23, 3.7 days left, daily limit 10, remaining quota 5 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 19)
+19 fetched, 4 to research, submit budget 5
+--- Post 2135339999868711198
+POST lang=es chars=180 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135254118495043957
+POST lang=en chars=215 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135372278795759795
+POST lang=en chars=90 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "In Avengers: Doomsday, Ant-Man (Scott Lang) dies while disarming a cannon from the inside, and he does not kill Kang. Kang was written out of the MCU after Jonathan Majors' departure, so no such death scene exists in the film. https://www.slashfilm.com/2350400/avengers-doomsday-ant-man-death-explained/" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.19052353501319885
+ALT "Kang was dropped from the MCU after Jonathan Majors' legal issues, and Avengers: Doomsday does not show Ant-Man killing him; instead, Scott Lang dies while disarming a cannon from within. https://www.slashfilm.com/2350400/avengers-doomsday-ant-man-death-explained/" score=-0.3186200261116028
+SUBMITTED note 2135437089839718781
+--- Post 2135406199382151271
+POST lang=en chars=247 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.007
+DRAFT 'The appeal hearing has concluded but no verdict has been issued: the three-member panel has 30 days to rule, with a decision expected by the end of January. Any sanction would be determined only if the appeal fails. https://www.bbc.com/sport/football/articles/cr5yy32pv89po https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.2832587659358978
+ALT 'No appeal outcome has been announced yet — the panel must deliver its decision within 30 days of the hearing, expected by late January. Sanctions would be set only if the appeal is unsuccessful. https://www.bbc.com/sport/football/articles/cr5yy32pv89po https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches' score=-0.497099369764328
+SUBMITTED note 2135437206571422008
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 15, 'submitted': 2}
+LLM today $0.39/1.5 · total $7.33/40.0 · X est. total $58.17/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 63; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok

@@ -1,5 +1,38 @@
 [
   {
+    "id": "2135437206571422008",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2135406199382151271",
+      "text": "The appeal hearing has concluded but no verdict has been issued: the three-member panel has 30 days to rule, with a decision expected by the end of January. Any sanction would be determined only if the appeal fails. https://www.bbc.com/sport/football/articles/cr5yy32pv89po https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2135437089839718781",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135372278795759795",
+      "text": "In Avengers: Doomsday, Ant-Man (Scott Lang) dies while disarming a cannon from the inside, and he does not kill Kang. Kang was written out of the MCU after Jonathan Majors' departure, so no such death scene exists in the film. https://www.slashfilm.com/2350400/avengers-doomsday-ant-man-death-explained/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135421064049995888",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
