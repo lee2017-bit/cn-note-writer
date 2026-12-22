@@ -1,0 +1,140 @@
+"""Offline tests for the draft format path: links, language, length, health check. Run: python -m pytest tests -q"""
+
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+import health  # noqa: E402
+import note_writer.write_note as wn  # noqa: E402
+from data_models import Post, PostWithContext  # noqa: E402
+from guard import check_note_text, extract_urls, x_length  # noqa: E402
+from language import is_english, mismatch  # noqa: E402
+
+A = "https://en.wikipedia.org/wiki/Mercury_(planet)"
+B = "https://www.reuters.com/world/some-story-2026-12-20/"
+C = "https://blocked.example.com/page"
+EVIDENCE = [
+    {"url": A, "title": "a", "page_text": "text a", "date": "2026-12-20"},
+    {"url": C, "title": "c", "snippet": "only a snippet", "page_text": "", "date": ""},
+    {"url": B, "title": "b", "page_text": "text b", "date": "2026-12-20"},
+]
+NOTE = "The planet has no moons. NASA lists Mercury and Venus as the only planets in the solar system without one."
+
+
+def run(monkeypatch, replies, text="Mercury has two moons", lang="en"):
+    """Run the writer with stubbed model replies; returns (result, prompts sent)."""
+    sent, queue = [], [{"decision": "RESEARCH", "claim": "c", "queries": ["q"]}] + list(replies)
+
+    def fake(system, user, max_tokens=0):
+        sent.append((system, user))
+        return queue.pop(0), 0.001
+    monkeypatch.setattr(wn, "chat_json", fake)
+    monkeypatch.setattr(wn, "_gather_evidence", lambda *a: ([dict(e) for e in EVIDENCE], 1))
+    post = Post(post_id="1", author_id="2", created_at=datetime(2026, 12, 21, tzinfo=timezone.utc), text=text, media=[], lang=lang)
+    return wn.research_post_and_write_note(PostWithContext(post=post)), sent
+
+
+def draft(**kw):
+    return {"decision": "WRITE NOTE", "confidence": "high", "time_sensitive": False, "source_date": "2026-12-20",
+            "source_ids": [1], "note_text": NOTE, "alt_note_text": "", "misleading_tags": ["factual_error"], **kw}
+
+
+@pytest.mark.parametrize("ids,urls", [([1], [A]), (["[3]"], [B]), ([3, 1], [B, A]), ([1, 1], [A]), (3, [B]), ([1, 3, 1, 2], [A, B]), ([B], [B])])
+def test_ids_become_links(monkeypatch, ids, urls):
+    r, _ = run(monkeypatch, [draft(source_ids=ids, alt_note_text="Alt. " + NOTE)])
+    assert r.note.note_text == f"{NOTE} {' '.join(urls)}" and extract_urls(r.note.note_text) == urls
+    assert extract_urls(r.alt_note_text) == urls and check_note_text(r.note.note_text, check_links=False) is None
+
+
+def test_model_writes_link_anyway(monkeypatch):
+    r, _ = run(monkeypatch, [draft(source_ids=[], note_text=f"{NOTE} Source: {B}")])
+    assert r.note.note_text == f"{NOTE} {B}"
+    r, _ = run(monkeypatch, [draft(source_ids=[1], note_text=f"{NOTE} https://invented.example.com/x")])
+    assert r.note.note_text == f"{NOTE} {A}"
+
+
+def test_missing_source_is_repaired_or_refused(monkeypatch):
+    r, sent = run(monkeypatch, [draft(source_ids=[]), {"source_ids": [3]}])
+    assert extract_urls(r.note.note_text) == [B] and len(sent) == 3
+    for ids in ([], [2], [9]):  # none / not citable / not existing
+        r, _ = run(monkeypatch, [draft(source_ids=[2]), {"source_ids": ids}])
+        assert r.refusal == "NO CITABLE SOURCE" and "source_ids" in r.raw_output
+
+
+def test_date_gate_sees_appended_links(monkeypatch):
+    r, _ = run(monkeypatch, [draft(time_sensitive=True, source_date="unknown")])
+    assert r.note and r.date_check == "search date"
+    monkeypatch.setitem(EVIDENCE[0], "date", "2026-03-01")
+    r, _ = run(monkeypatch, [draft(time_sensitive=True, source_date="2026-12-20")])
+    assert r.refusal.startswith("DATE GATE")
+
+
+JA_POST = "水星には二つの月があることが分かったそうです。すごい発見ですね。"
+JA_NOTE = "水星に衛星はありません。NASAによると、太陽系で衛星を持たない惑星は水星と金星だけです。"
+PT_POST = "Eu tenho uma curiosidade meio burra sobre ursos, eles são imunes a picadas de abelha?"
+PT_NOTE = "Mercúrio não tem luas. Segundo a NASA, Mercúrio e Vênus são os únicos planetas sem satélites naturais."
+
+
+def test_language(monkeypatch):
+    r, sent = run(monkeypatch, [draft(), {"note_text": JA_NOTE}], JA_POST, "ja")
+    assert r.note.note_text == f"{JA_NOTE} {A}" and "Post language: Japanese" in sent[1][1]
+    r, _ = run(monkeypatch, [draft(), {"note_text": NOTE}], JA_POST, "ja")
+    assert r.refusal.startswith("NOTE LANGUAGE")  # certain mismatch: refuse
+    r, _ = run(monkeypatch, [draft(), {"note_text": PT_NOTE}], PT_POST, "pt")
+    assert r.note.note_text == f"{PT_NOTE} {A}"
+    r, _ = run(monkeypatch, [draft(), {"note_text": NOTE}], PT_POST, "pt")
+    assert r.note  # Latin-script guess: never refuse
+
+
+@pytest.mark.parametrize("lang,post,note,want", [
+    ("ja", JA_POST, JA_NOTE, None), ("ja", JA_POST, NOTE, "script"), ("ja", "Top 10 Israeli foods you must try", NOTE, None),
+    ("en", "The planet has two moons", NOTE, None), ("en", "The planet has two moons", JA_NOTE, "script"),
+    ("pt", PT_POST, NOTE, "english"), ("pt", PT_POST, PT_NOTE, None), ("zxx", "", NOTE, None), ("und", "x", NOTE, None), (None, "x", NOTE, None),
+    ("es", "The planet has two moons and it is not in the list of planets", NOTE, None)])
+def test_mismatch(lang, post, note, want):
+    assert mismatch(lang, post, note) == want
+
+
+def test_english_detector():
+    assert is_english(NOTE) and not is_english(PT_NOTE)
+    for t in ["Le niveau d'acting est vraiment mauvais dans ce film, je ne sais pas pourquoi il est aussi populaire",
+              "Der Planet hat keine Monde und die NASA nennt nur Merkur und Venus als Planeten ohne Monde in der Liste",
+              "El Imperio español se data entre 1492 y 1976, es decir, unos 484 años, no 585 como dice la publicación",
+              "Bu video Çin'de değil, Tayland'da çekilmiş. Tabelalarda Tayca yazı ve 10 baht fiyatı var",
+              "Il pianeta non ha lune e la NASA indica solo Mercurio e Venere come pianeti senza satelliti"]:
+        assert not is_english(t), t
+
+
+def test_urls_and_length():
+    assert extract_urls(f"See ({A}). Also {B}.") == [A, B]
+    assert x_length("a" * 270 + " " + "https://example.com/" + "b" * 200) == 272
+    assert "too long" in check_note_text("a" * 281 + " " + B, check_links=False)
+
+
+def test_rewrite_keeps_links(monkeypatch):
+    monkeypatch.setattr(wn, "chat_json", lambda s, u, max_tokens=0: ({"note_text": "Mercury has no moons."}, 0.0))
+    assert wn.rewrite_note("post", f"{NOTE} {A} {B}")[0] == f"Mercury has no moons. {A} {B}"
+
+
+class FakeLedger:
+    grok_total_cap, x_total_cap = 40, 450
+
+    def __init__(self, **data):
+        self.data = data
+
+
+def test_health():
+    now = datetime(2026, 12, 24, 12, tzinfo=timezone.utc)
+    ok_times = [(now - timedelta(hours=3 * i)).isoformat() for i in range(38)]
+    good = [{"outcome": "draft", "score": 0.1}] * 30
+    causes = lambda led, rows: [c for c, _ in health.find_problems(led, rows, now)]  # noqa: E731
+    assert causes(FakeLedger(live_times=ok_times), good) == []
+    assert causes(FakeLedger(live_times=ok_times), good[:20] + [{"outcome": "draft", "format_fail": "no source URL"}] * 16) == ["format failures"]
+    assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "SCORE", "test_mode": True, "format_fail": "x"}] * 30) == []
+    assert "no note for 24 h" in causes(FakeLedger(live_times=[(now - timedelta(hours=30)).isoformat()]), good)
+    assert "weekly minimum" in causes(FakeLedger(live_times=ok_times[:6]), good)
+    assert causes(FakeLedger(live_times=ok_times, grok_total=41), good) == ["total LLM cap"]
+    assert causes(FakeLedger(live_times=ok_times), [{"outcome": "draft", "score": None}] * 8) == ["evaluate_note"]

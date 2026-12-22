@@ -69,6 +69,7 @@ class NoteResult(BaseModel):
     alt_note_text: Optional[str] = None
     search_calls: int = 0
     refusal: Optional[str] = None
+    raw_output: Optional[str] = None  # model output kept when a draft fails a format check
     error: Optional[str] = None
     post: Optional[PostWithContext] = None
     context_description: Optional[str] = None

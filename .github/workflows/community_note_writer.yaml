@@ -147,6 +147,28 @@ jobs:
           uv run src/check_scores.py --json > "$RUNNER_TEMP/scores.json" || true
           uv run src/check_scores.py --json --live > "$RUNNER_TEMP/live_notes.json" || true
 
+      # Problems that leave the run green (drafts without links, spend caps, no notes sent) open one issue
+      # per cause per day, so GitHub emails the owner. Never fails the run.
+      - name: Health check
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE_NOTES: ${{ runner.temp }}/live_notes.json
+          LLM_TOTAL_CAP_USD: ${{ vars.LLM_TOTAL_CAP_USD || '40' }}
+          X_TOTAL_CAP_USD: ${{ vars.X_TOTAL_CAP_USD || '450' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          uv run src/health.py "$RUNNER_TEMP/problems.tsv" 2>&1 | tee -a "$RUNNER_TEMP/run.log"
+          [ -s "$RUNNER_TEMP/problems.tsv" ] && [ "$DRY_RUN" != "true" ] || exit 0
+          gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 50 --json title --jq '.[].title' > "$RUNNER_TEMP/titles.txt"
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          while IFS=$'\t' read -r cause message; do
+            title="Writer problem: ${cause} ($(date -u +%F))"
+            grep -qxF "$title" "$RUNNER_TEMP/titles.txt" && continue
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "${message} Run: ${RUN_URL}"
+          done < "$RUNNER_TEMP/problems.tsv"
+
       # Keep a copy of the run log and per-post results on the "results" branch (private repo),
       # so runs can be reviewed without the Actions UI. Contains drafts and counts only, no keys.
       - name: Publish run log to results branch
@@ -257,5 +279,12 @@ jobs:
             echo "STOP_CHAIN present on main; not starting another run."
             exit 0
           fi
-          gh workflow run community_note_writer.yaml --repo "$GITHUB_REPOSITORY" --ref main -f chain=true
-          echo "Next run requested."
+          for wait in 0 15 60 180 300; do
+            sleep $wait
+            if gh workflow run community_note_writer.yaml --repo "$GITHUB_REPOSITORY" --ref main -f chain=true; then
+              echo "Next run requested."
+              exit 0
+            fi
+            echo "::warning::Could not start the next run; retrying."
+          done
+          exit 1

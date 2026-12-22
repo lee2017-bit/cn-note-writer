@@ -24,6 +24,7 @@ from cnapi.xurl_util import check_xurl_ready
 from data_models import NoteResult, PostWithContext
 from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
+from language import mismatch
 import research
 from note_writer.write_note import research_post_and_write_note, rewrite_note
 
@@ -63,6 +64,12 @@ class Run:
         with _lock:
             self.counts[key] = self.counts.get(key, 0) + 1
 
+    def _tag_result(self, post_id: str, **fields) -> None:
+        with _lock:
+            for r in self.results:
+                if r["post_id"] == post_id:
+                    r.update(fields)
+
     def process(self, pwc: PostWithContext) -> None:
         post_id = pwc.post.post_id
         log: List[str] = [f"--- Post {post_id}", "POST " + " ".join(pwc.post.text.split())[:300]]
@@ -78,12 +85,10 @@ class Run:
                 if cap:
                     self.counts["skipped_spend_cap"] = self.counts.get("skipped_spend_cap", 0) + 1
                     return
-                self.seen.add(post_id)
-
-            with _lock:
-                if not research.available_backends():
+                if not research.available_backends():  # before marking the post seen, so it is not lost
                     self.counts["skipped_search_budget"] = self.counts.get("skipped_search_budget", 0) + 1
                     return
+                self.seen.add(post_id)
             result: NoteResult = research_post_and_write_note(pwc)
             with _lock:
                 self.ledger.add_grok(result.cost_usd)
@@ -108,24 +113,39 @@ class Run:
             if result.error:
                 self.count("error")
                 log.append(f"ERROR {result.error[:300]}")
+                if result.error.startswith(("LLM error", "LLM timeout")) or "ConnectionError" in result.error \
+                        or "Max retries" in result.error:
+                    with _lock:  # the model was unavailable, not the post: try it again, at most twice
+                        tries = self.ledger.data.setdefault("retries", {})
+                        tries[post_id] = tries.get(post_id, 0) + 1
+                        if tries[post_id] <= 2:
+                            self.seen.discard(post_id)
+                        for old in sorted(tries)[:-200]:
+                            tries.pop(old)
                 return
             if result.refusal:
                 self.count(f"refusal:{result.refusal.split(':')[0]}")
                 log.append(f"REFUSAL {result.refusal}")
+                if result.refusal.startswith("NO CITABLE SOURCE"):
+                    self._tag_result(post_id, format_fail="no source", raw_output=result.raw_output)
                 return
 
             note = result.note
             log.append(f"DRAFT {note.note_text!r} tags={[t.value for t in note.misleading_tags]} date_check={result.date_check}")
             self.count(f"date_check:{result.date_check}")
+            alt = result.alt_note_text
             problem = check_note_text(note.note_text, check_links=self.check_links)
+            if problem and alt and not check_note_text(alt, check_links=self.check_links):
+                log.append(f"DRAFT failed ({problem}); using the alternative version {alt!r}")
+                note.note_text, alt, problem = alt, None, None
             if problem:
                 self.count("rejected:text_or_link")
+                self._tag_result(post_id, format_fail=problem[:80])
                 log.append(f"REJECTED {problem}")
                 return
 
             score = evaluate_note(post_id, note.note_text)
             log.append(f"claim_opinion_score={score}")
-            alt = result.alt_note_text
             if alt and not check_note_text(alt, check_links=False):
                 alt_score = evaluate_note(post_id, alt)
                 log.append(f"ALT {alt!r} score={alt_score}")
@@ -138,6 +158,7 @@ class Run:
                     with _lock:
                         self.ledger.add_grok(c)
                     if new_text and set(extract_urls(new_text)) <= set(extract_urls(note.note_text)) \
+                            and not mismatch(pwc.post.lang, pwc.post.text, new_text) \
                             and not check_note_text(new_text, check_links=False):
                         new_score = evaluate_note(post_id, new_text)
                         log.append(f"REWRITE {new_text!r} score={new_score}")
@@ -235,7 +256,7 @@ def _adaptive_threshold(ledger, remaining_quota: int, base: float, daily_limit: 
     elif remaining_quota >= 4:
         thr, why = max(base, float(os.getenv("THRESHOLD_MID", "-0.4"))), "quota half used"
     else:
-        thr, why = max(base, float(os.getenv("THRESHOLD_HIGH", "0.0"))), "quota nearly used"
+        thr, why = max(base, float(os.getenv("THRESHOLD_HIGH", "-0.4"))), "quota nearly used"
     print(f"Adaptive threshold: week {week + 1} live notes {done}, {days_left:.1f} days left, daily limit "
           f"{daily_limit}, remaining quota {remaining_quota} -> score > {thr} ({why})")
     return thr

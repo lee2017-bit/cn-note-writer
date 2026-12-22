@@ -5,6 +5,7 @@ Two-step writer on an open-weight model (bonus-eligible):
      citing only URLs we actually fetched.
 """
 
+import json
 import os
 import re
 from datetime import datetime, timezone
@@ -12,6 +13,7 @@ from typing import Dict, List
 
 from data_models import MisleadingTag, NoteResult, PostWithContext, ProposedMisleadingNote
 from guard import extract_urls
+from language import lang_name, mismatch
 from note_writer.llm_util import chat_json
 from research import backend_for, fetch_page_text, search, trust_score, trusted_search, wikipedia_search
 
@@ -41,8 +43,9 @@ rate them helpful. Use ONLY the evidence provided. Answer with a JSON object onl
   "confidence": "high" | "medium" | "low",
   "time_sensitive": true | false,
   "source_date": "<YYYY-MM-DD publication/as-of date of the cited source, from its Date field or page text, or unknown>",
-  "note_text": "<note or empty>",
-  "alt_note_text": "<a second version of the note in a different wording, or empty>",
+  "source_ids": [<numbers of the 1-2 evidence items, marked citable, that directly show the note is right>],
+  "note_text": "<the note's sentences only, without any URL, or empty>",
+  "alt_note_text": "<a second version of the note in a different wording, also without URLs, or empty>",
   "misleading_tags": [<zero or more of {TAGS}>]}}
 Write a note only if the evidence directly and clearly shows the post's key claim is false, outdated, or missing
 context that changes its meaning. Otherwise choose "{NO_NOTE_NEEDED}" (post is accurate) or "{NOT_ENOUGH_EVIDENCE}".
@@ -57,17 +60,16 @@ Dates (check before writing):
 - For current stats, records, standings or counts, state the as-of date in the note (e.g. "As of Dec 1, 2026,
   ..."), so the note stays true as numbers change.
 Note rules:
-- Length: at most 280 characters, where EVERY URL counts as 23 characters. Use the room: aim for about
-  180-230 characters of text before the URL(s), so the note gives the correct fact with enough context
-  (what actually happened, who said it, when). Neutral and factual; no opinion, speculation, sarcasm, or words like
-  "misleading", "lie", "false claim" about the author.
+- Write in the language of the post (given as "Post language"), whatever the language of the sources: the people
+  who read the post must be able to read the note.
+- One or two complete sentences, usually 150-230 characters and never more than 270. No padding. Neutral and
+  factual; no opinion, speculation, sarcasm, or words like "misleading", "lie", "false claim" about the author.
 - First sentence directly addresses the claim; then the correct fact with specifics (numbers, dates, names).
 - Write it so a reader who sees only the post and the note understands what the post gets wrong.
-- alt_note_text: same facts and URLs, different structure (e.g. start with the correct fact, then name the
+- alt_note_text: same facts and sources, different structure (e.g. start with the correct fact, then name the
   post's error).
-- End with bare URLs copied exactly from the evidence list, only from items marked "citable". Cite TWO
-  sources from different sites when two citable items support the fact (independent confirmation is rated
-  more helpful); one is fine when only one supports it. Never invent or alter a URL.
+- Never put a URL in note_text or alt_note_text: the program adds the links from source_ids. source_ids must not be
+  empty for a note. Pick the item that states the note's facts most directly; add a second only if it is needed.
 - Prefer "official/academic" or "established outlet" sources. If you attribute a statement to an organization
   ("NASA says"), cite that organization's own page. Cite an "unknown site" only if nothing better supports the fact.
 - No hashtags, emojis, or "Note:"/"Context:" prefix. Choose at least one misleading tag.
@@ -77,6 +79,7 @@ Note rules:
 def _get_post_with_context_description_for_prompt(post_with_context: PostWithContext) -> str:
     description = f"""Post ID: {post_with_context.post.post_id}
 Post created: {post_with_context.post.created_at.isoformat()}
+Post language: {lang_name(post_with_context.post.lang) or "same as the post text"}
 Post text:
 ```
 {post_with_context.post.text}
@@ -212,7 +215,33 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         return NoteResult(refusal=str(out.get("decision")), cost_usd=cost, **base)
     if out.get("confidence") == "low":
         return NoteResult(refusal="LOW CONFIDENCE", cost_usd=cost, **base)
-    cited = set(extract_urls(out.get("note_text") or ""))
+    # The model names its sources by number and the code adds the links, so a link can be neither lost nor
+    # altered. (On 12/21-22 the model left the URL out of 16 of 35 drafts, and all of them were discarded.)
+    urls = _source_urls(out, usable)
+    if not urls:
+        urls, c = _repair_sources(out.get("note_text") or "", usable)
+        cost += c
+    if not urls:
+        return NoteResult(refusal="NO CITABLE SOURCE", raw_output=json.dumps(out, ensure_ascii=False)[:1500],
+                          cost_usd=cost, **base)
+    for key in ("note_text", "alt_note_text"):
+        body = strip_urls(out.get(key) or "")
+        out[key] = f"{body} {' '.join(urls)}" if body else ""
+    post = post_with_context.post
+    kind = mismatch(post.lang, post.text, out["note_text"])
+    if kind:
+        try:
+            fixed, c = translate_note(out["note_text"], lang_name(post.lang))
+            cost += c
+            if fixed and mismatch(post.lang, post.text, fixed) is None:
+                out["note_text"], out["alt_note_text"], kind = fixed, "", None
+        except Exception as e:  # noqa: BLE001
+            print(f"[{post_id}] translation failed: {e}")
+        if kind == "script":
+            return NoteResult(refusal="NOTE LANGUAGE: could not write in the post's language", cost_usd=cost, **base)
+    if out["alt_note_text"] and mismatch(post.lang, post.text, out["alt_note_text"]):
+        out["alt_note_text"] = ""
+    cited = set(urls)
     cited_dates = [r.get("date", "") for r in usable if r.get("url") in cited]
     stale = _stale_source(out, post_with_context.post.created_at, post_with_context.post.text, cited_dates)
     if not (out.get("time_sensitive") or TIME_WORDS.search(post_with_context.post.text or "")):
@@ -245,6 +274,63 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         cost_usd=cost,
         **base,
     )
+
+
+def strip_urls(text: str) -> str:
+    """The note's sentences without URLs or the brackets/labels left around them."""
+    t = re.sub(r"[\(\[<]?\s*https?://\S+", " ", text or "")
+    t = re.sub(r"(?i)\s*(sources?|via|link)\s*:\s*$", "", t.strip())
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _citable(usable: List[Dict]) -> Dict[int, str]:
+    return {i: r["url"] for i, r in enumerate(usable, 1) if r.get("page_text")}  # numbering of _evidence_block
+
+
+def _ids_to_urls(ids, usable: List[Dict]) -> List[str]:
+    citable, urls = _citable(usable), []
+    for x in ids if isinstance(ids, (list, tuple)) else [ids]:
+        m = re.search(r"\d+", str(x)) if not str(x).startswith("http") else None
+        url = citable.get(int(m.group(0))) if m else (str(x) if str(x) in citable.values() else None)
+        if url and url not in urls:
+            urls.append(url)
+    return urls[:2]
+
+
+def _source_urls(out: Dict, usable: List[Dict]) -> List[str]:
+    """URLs for the chosen source_ids; falls back to citable URLs the model wrote into the text anyway."""
+    urls = _ids_to_urls(out.get("source_ids") or [], usable)
+    return urls or [u for u in extract_urls(out.get("note_text") or "") if u in _citable(usable).values()][:2]
+
+
+SOURCE_SYSTEM = """You check which evidence supports a draft Community Note. Answer with a JSON object only:
+{"source_ids": [<numbers of the 1-2 citable items whose text directly states the note's facts>]}
+Use an empty list if no citable item directly supports the note. Do not guess."""
+
+
+def _repair_sources(note_text: str, usable: List[Dict]) -> (List[str], float):
+    """One short call when a draft names no usable source. It may answer with an empty list."""
+    if not note_text.strip() or not _citable(usable):
+        return [], 0.0
+    try:
+        out, cost = chat_json(SOURCE_SYSTEM, f"DRAFT NOTE:\n{note_text}\n\nEVIDENCE:\n{_evidence_block(usable)}", max_tokens=800)
+        return _ids_to_urls(out.get("source_ids") or [], usable), cost
+    except Exception as e:  # noqa: BLE001
+        print(f"source repair failed: {e}")
+        return [], 0.0
+
+
+TRANSLATE_SYSTEM = """Rewrite the Community Note in the requested language. Keep every fact, name, number and date;
+add nothing. Natural, neutral wording, one or two sentences, at most 270 characters, no URLs.
+Answer with a JSON object only: {"note_text": "<note>"}"""
+
+
+def translate_note(note_text: str, language: str) -> (str, float):
+    """The note in `language`, with its links put back unchanged."""
+    urls = extract_urls(note_text)
+    out, cost = chat_json(TRANSLATE_SYSTEM, f"Language: {language}\nNOTE:\n{strip_urls(note_text)}", max_tokens=1200)
+    body = strip_urls(out.get("note_text") or "")
+    return (f"{body} {' '.join(urls)}" if body else ""), cost
 
 
 MAX_SOURCE_AGE_DAYS = int(os.getenv("MAX_SOURCE_AGE_DAYS", "21"))
@@ -297,12 +383,14 @@ Rewrite it so that:
 - the first words directly state what is wrong or missing in the post's specific claim, as a plain fact;
 - it gives the correct fact with specifics, attributed to the source ("Reuters reported...", "NASA says...");
 - no opinion, speculation, judgement words, or commentary about the author;
-- at most 280 characters with every URL counted as 23 characters; keep the same URL(s), copied exactly;
-  no other URLs. Keep enough context (what actually happened, who said it, when).
+- the same language as the draft;
+- one or two complete sentences, at most 270 characters, without any URL (the program adds the links back).
 Answer with a JSON object only: {"note_text": "<rewritten note>"}"""
 
 
 def rewrite_note(post_description: str, note_text: str) -> (str, float):
     """One rewrite attempt for a draft that scored poorly on evaluate_note."""
-    out, cost = chat_json(REWRITE_SYSTEM, f"{post_description}\nDRAFT NOTE:\n{note_text}", max_tokens=1500)
-    return (out.get("note_text") or "").strip(), cost
+    urls = extract_urls(note_text)
+    out, cost = chat_json(REWRITE_SYSTEM, f"{post_description}\nDRAFT NOTE:\n{strip_urls(note_text)}", max_tokens=1500)
+    body = strip_urls(out.get("note_text") or "")
+    return (f"{body} {' '.join(urls)}" if body else ""), cost

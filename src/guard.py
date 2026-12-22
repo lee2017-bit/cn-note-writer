@@ -12,7 +12,7 @@ from typing import List, Optional, Tuple
 
 import requests
 
-URL_RE = re.compile(r"https?://[^\s)\]>\"']+")
+URL_RE = re.compile(r"https?://[^\s\"<>]+")
 
 # Topics where an automated note is too risky. Matched case-insensitively on post text.
 # Kept deliberately broad: skipping a post only costs one candidate.
@@ -40,8 +40,16 @@ def sensitive_reason(text: str, possibly_sensitive: bool) -> Optional[str]:
     return None
 
 
+def _trim_url(url: str) -> str:
+    """Drop sentence punctuation after a URL but keep balanced brackets, e.g. .../wiki/Mercury_(planet)."""
+    while url and (url[-1] in ".,;:!?'" or (url[-1] == ")" and url.count(")") > url.count("("))
+                   or (url[-1] == "]" and url.count("]") > url.count("["))):
+        url = url[:-1]
+    return url
+
+
 def extract_urls(note_text: str) -> List[str]:
-    return [u.rstrip(".,;:!?") for u in URL_RE.findall(note_text)]
+    return [_trim_url(u) for u in URL_RE.findall(note_text or "")]
 
 
 def _host(url: str) -> str:
@@ -64,8 +72,9 @@ def check_url(url: str, timeout: float = 15.0) -> Tuple[bool, str]:
 
 
 def x_length(text: str) -> int:
-    """Length as X counts it: every URL counts as 23 characters, whatever its real length."""
-    return len(re.sub(r"https?://\S+", "x" * 23, text or ""))
+    """Length as X counts it for notes: each URL counts as one character (contest page: "URLs don't count";
+    X's own writer: "counting each source URL as a single character")."""
+    return len(re.sub(r"https?://\S+", "x", text or ""))
 
 
 def check_note_text(note_text: str, check_links: bool = True) -> Optional[str]:
@@ -74,7 +83,7 @@ def check_note_text(note_text: str, check_links: bool = True) -> Optional[str]:
     if not text:
         return "empty note"
     if x_length(text) > 280:
-        return f"too long ({x_length(text)} chars, URLs counted as 23)"
+        return f"too long ({x_length(text)} chars, each URL counted as 1)"
     if "#" in text:
         return "contains a hashtag"
     if re.search(r"[\U0001F300-\U0001FAFF☀-➿]", text):
