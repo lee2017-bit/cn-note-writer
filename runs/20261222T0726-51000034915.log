@@ -1,0 +1,16 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 21, 4.2 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 3
+--- Post 2135119616602984628
+POST Elon Musk is worth about $890 billion. Today tens of millions of American kids woke up to 2 SpaceX shares in their accounts. $304 each. That's 1 / 2.9 billionth of his fortune per child. And no kid can sell a single share for years. Here's how it works. SpaceX shares opened Monday at $151.98. Every 
+backend exa searches 1 cost $0.015
+DRAFT 'Shares were deposited into more than 9 million claimed Trump Accounts, not tens of millions. About 70 million accounts exist, but only ~9 million had been claimed as of Dec 21, 2026, Treasury Secretary Bessent said.' tags=['factual_error', 'missing_important_context'] date_check=model date only
+REJECTED no source URL
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'rejected:text_or_link': 1, 'skipped_seen': 19}
+LLM today $0.17/1.5 · total $7.11/40.0 · X est. total $55.29/450.0 · tavily today 0 · asknews total 172
