@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 20, 4.4 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2135098778311069976
+POST Megyn Kelly: “Trump cheated on all three wives” … ‘and I still voted for him 3 times, and if he illegally runs in 2028, I’ll vote for him again.’ She absolutely will, no doubt about it. https://t.co/QrKKGNmrXu
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135131949270221180
+POST カズレーザーが通算50勝を達成した 「Qさま!!」で2027年からの 出演休止を発表。そこで芸能界の 頭脳派30人をまとめてみた。 高IQ、MENSA会員、難関大学卒、 クイズ王…中には意外すぎる人物も。 https://t.co/v7QPgTQjIz
+backend exa searches 2 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2134948609200382304
+POST WhatsApp for Android got liquid glass pill without liquid glass https://t.co/U6XT0H1qCn
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.07/1.5 · total $7.01/40.0 · X est. total $53.89/450.0 · tavily today 0 · asknews total 172
