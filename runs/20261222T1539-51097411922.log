@@ -1,0 +1,41 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 3.9 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7] (of 19)
+19 fetched, 7 to research, submit budget 3
+--- Post 2135381546328838246
+POST Price drops expected from AGI https://t.co/LbHrxei2D2 https://t.co/5iiwU9ItMG
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135251936739762536
+POST A team full of alcoholics smh 😞 https://t.co/OmKFnHF0fH https://t.co/cP3I6AIDIn
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135365066195345477
+POST 🚨 Bayley’s WWE Contract Set To Expire In A Few Weeks https://t.co/sSmxnPYNvS
+CONTEXT links=['https://www.wrestleops.com/bayleys-wwe-contract-set-to-expire-in-a-few-weeks/'] alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135080514444730749
+POST Gente justificando la paliza a Mazón... ¿En qué nos hemos convertido???
+backend exa searches 2 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2135192260551614881
+POST No hay que buscarle las 5 patas al gato. MI PADRE es SAGRADO para mi. Y a todo el que tenga rabo de paja que se atreva a decir algo malo de ÉL, por supuesto que le brincaré COMO UNA LEONA para defender a MI GIGANTE! Digan, hablen, inventen lo que quieran de mi, NO ME IMPORTA. Por mi padre, TODO Y MÁ
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135176108425588755
+POST @EtherealFalls_ @alwaysgrowan collective punishment is against geneva's convention you know lol
+backend exa searches 1 cost $0.002
+DRAFT "The Geneva Conventions' ban on collective punishment (Fourth Geneva Convention Art. 33, Additional Protocol II Art. 4) applies to international and non-international armed conflicts, not to moderation decisions in online communities." tags=['missing_important_context'] date_check=not time-sensitive
+REJECTED no source URL
+--- Post 2135350216765124911
+POST It’s my understanding that Elon Musk has offered 2 shares of SpaceX stock for each child enrolled in a Trump account, one that he personally will fund, and one that SpaceX will fund. Here’s my question: Did SPCX shareholders approve a $1.3B dilution of shares?
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 6, 'rejected:text_or_link': 1, 'skipped_seen': 12}
+LLM today $0.32/1.5 · total $7.27/40.0 · X est. total $57.49/450.0 · tavily today 0 · asknews total 172
