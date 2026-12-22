@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 22, 3.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2135377988954857517
+POST @Nigel_Farage Oh yes, they don't, Nigel, and that is exactly my point: crime is not chewing gum for populist politics. Given the hard time Andy is giving you, you may soon claim the Home Office has been infiltrated by Albanian criminals, but its own figures show far fewer illegal Albanian arrivals a
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135373576853475573
+POST Important update for the $ONDO community 🚨 We confirm the rumour that @cburniske’s fund has committed $100m at $0.3 with a 3-year vesting cliff. Turns out Christopher and Jimmy Kutcher shared a dorm room. Onchain data shows @cburniske sold all his $TIA to stay focused. https://t.co/fsEYz1ZS9p
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135358075133370611
+POST Impressive SpaceX grift from Elon. Gives two shares out like jangling keys, they can’t be touched until age 18 (a concept most Republicans don’t understand) then turn into an IRA so can’t be withdrawn for 40+ years without penalties. But it keeps his share price higher. And that’s all that really ma
+backend exa searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.35/1.5 · total $7.29/40.0 · X est. total $57.79/450.0 · tavily today 0 · asknews total 172
