@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 25, 3.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2135398901205143674
+POST lang=en chars=53 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135389305983938812
+POST lang=fr chars=216 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135204904893583726
+POST lang=ja chars=68 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135308675309056364
+POST lang=tr chars=75 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "2027 Yılı Cumhurbaşkanlığı Yıllık Programı'nda okulların uzaktan eğitime geçmesine dair bir karar yok. Program yalnızca olağanüstü durumlarda eğitimin kesintiye uğramasına karşı uzaktan eğitim altyapısının iyileştirilmesini ve ölçme-değerlendirmenin elektronik ortama taşınmasını öngörüyor. https://www.aa.com.tr/tr/gundem/meb-ogrencilerin-beceri-duzeylerini-okul-tabanli-izlemeyle-belirleyecek/4107796 https://www.turkiyegazetesi.com.tr/gundem/okullarda-yeni-sistem-meb-duyurdu-elektronik-ortama-tasinacak-1826445" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+DRAFT failed (too long (294 chars, each URL counted as 1)); using the alternative version "MEB'in 2027 programı okulların uzaktan eğitime geçişini değil, olağanüstü durumlara karşı uzaktan eğitim altyapısının güçlendirilmesini ve ölçme-değerlendirmenin dijitalleştirilmesini içeriyor; uzaktan eğitime geçiş kararı bulunmuyor. https://www.aa.com.tr/tr/gundem/meb-ogrencilerin-beceri-duzeylerini-okul-tabanli-izlemeyle-belirleyecek/4107796 https://www.turkiyegazetesi.com.tr/gundem/okullarda-yeni-sistem-meb-duyurdu-elektronik-ortama-tasinacak-1826445"
+claim_opinion_score=2.220986843109131
+SUBMITTED note 2135442499925893459
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.39/1.5 · total $7.34/40.0 · X est. total $58.27/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 64; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok

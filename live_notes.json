@@ -1,5 +1,22 @@
 [
   {
+    "id": "2135442499925893459",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2135308675309056364",
+      "text": "MEB'in 2027 program\u0131 okullar\u0131n uzaktan e\u011fitime ge\u00e7i\u015fini de\u011fil, ola\u011fan\u00fcst\u00fc durumlara kar\u015f\u0131 uzaktan e\u011fitim altyap\u0131s\u0131n\u0131n g\u00fc\u00e7lendirilmesini ve \u00f6l\u00e7me-de\u011ferlendirmenin dijitalle\u015ftirilmesini i\u00e7eriyor; uzaktan e\u011fitime ge\u00e7i\u015f karar\u0131 bulunmuyor. https://www.aa.com.tr/tr/gundem/meb-ogrencilerin-beceri-duzeylerini-okul-tabanli-izlemeyle-belirleyecek/4107796 https://www.turkiyegazetesi.com.tr/gundem/okullarda-yeni-sistem-meb-duyurdu-elektronik-ortama-tasinacak-1826445",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135437206571422008",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
