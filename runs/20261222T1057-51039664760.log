@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2135193299015115252
+POST У мультимиллионной компании нет денег на дешевые коммишки у художников, как же так емае, надо срочно сливать миллиарды в нейронку(((( Пойду проверю сплешки персонажей, не удивлюсь если ещё и они тест заливкой не пройдут. https://t.co/kwHRaLbAuc
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135147361999729092
+POST 일론 머스크가 수천만 명의 미국 애들을 전부 스페이스X $SPCX 주주로 만들어버렸다는 걸 뒤늦게 깨달은 AOC(오카시오-코르테즈)의 실시간 표정 ㄷㄷ 억만장자 타도 외치면서 세금 뜯어내려던 게 본업인데, 정작 미래 유권자들이 전부 머스크 형님 주주명부에 올라가 버린 상황임 ㅋㅋ 역시 정치인들 말빨보다 자본주의 참교육 한 방이 젤 묵직하긴 하네ㅋ https://t.co/AkB4Lpz01N
+backend exa searches 2 cost $0.005
+DRAFT '2026년 12월 21일 기준 스페이스X 주식 2주(회사 1주+머스크 매칭 1주)가 입금된 곳은 청구가 완료된 900만여 개 트럼프 계좌입니다. 약 7,000만 계좌가 개설됐지만 대부분 부모가 청구하지 않아 아직 주식을 받지 못했으므로, 수천만 명이 전부 주주가 된 것은 아닙니다.' tags=['factual_error', 'missing_important_context'] date_check=model date only
+REJECTED no source URL
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'date_check:model date only': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:text_or_link': 1, 'skipped_seen': 18}
+LLM today $0.23/1.5 · total $7.18/40.0 · X est. total $56.25/450.0 · tavily today 0 · asknews total 172
