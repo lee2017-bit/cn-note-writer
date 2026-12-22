@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 21, 4.2 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 4
+--- Post 2135262280053039597
+POST Heard the news of break up of #ScoutOP and #Kaashvi . Congratulations to #LoveGill and @scouttanmay for your future. Homebreaker indeed 👏🏼👏🏼 Congratulations to @KaashviH for getting rid of toxicity. Have a bright future ahead. Loads of pyaar ♥️.
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135247568196034586
+POST MARVEL STUDIOS is allegedly eyeing a 4-hour "Unredacted Multiverse Cut" of 'AVENGERS: DOOMSDAY' for streaming next month, restoring 70 minutes of deleted Doctor Doom lore and cameo entrances after its 40% critics score clashed with its $975M opening weekend. The rumored cut adds an extended council 
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135098308955648381
+POST @quibingambino why would i care about some chinese dude?
+backend exa searches 1 cost $0.003
+DRAFT 'Hayao Miyazaki is Japanese, not Chinese. The Japan Foundation lists him as an animated film director born in Tokyo in 1941, and Wikipedia describes him as a Japanese animator and filmmaker. https://www.jpf.go.jp/e/about/award/archive/2005/profile.html https://en.wikipedia.org/wiki/Hayao_Miyazaki' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.5035010576248169
+ALT 'Born in Tokyo in 1941, Hayao Miyazaki is a Japanese animator and filmmaker; the post calls him Chinese. The Japan Foundation identifies him as an animated film director from Japan. https://www.jpf.go.jp/e/about/award/archive/2005/profile.html https://en.wikipedia.org/wiki/Hayao_Miyazaki' score=-0.6236045360565186
+SUBMITTED note 2135281045721256158
+--- Post 2135244297381331374
+POST Look at Niagara Falls! Frozen. https://t.co/HiwxPSSNzo
+backend exa searches 1 cost $0.005
+DRAFT "Niagara Falls hasn't frozen over. Ice builds on the banks and in the mist, giving a frozen appearance, but water keeps flowing underneath; the only documented halt was in March 1848, when an ice jam upstream stopped the river." tags=['factual_error'] date_check=not time-sensitive
+REJECTED no source URL
+--- Post 2135117062741569866
+POST This absolute banger is currently #20 in the British charts and the BBC are refusing to play it. https://t.co/eYRhsM0WVO
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 6} exhausted=[]
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:text_or_link': 1, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.19/1.5 · total $7.13/40.0 · X est. total $55.38/450.0 · tavily today 0 · asknews total 172
