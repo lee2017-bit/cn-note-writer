@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 3.8 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135393536644124756
+POST The fake news wants you to believe that I’m some hateful monster and not just a normal guy who refused to be a victim of cancel culture and censorship. They want you to think that everywhere I go people hate me and want to exile me. Aura is aura. https://t.co/mJMgQm8dcc
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135190174879596915
+POST Today, the House passed my resolution with @CongressmanRaja to officially designate July as Indian American Heritage Month. This is an important recognition of the contributions of Indian Americans across this country!
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135375962669732343
+POST Breaking‼️Tinubu TODAY in Lagos. After Peter Obi's successful campaign at Trade fair yesterday, Tinubu copied PO template but were met with CHANTS OF OBI OBI OBI!😆 APC forced traders to lock shop &amp; come out, YET, the people shouted OBI, OBI.🤣🤣 https://t.co/e6eiiKOm3z
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.33/1.5 · total $7.28/40.0 · X est. total $57.69/450.0 · tavily today 0 · asknews total 172
