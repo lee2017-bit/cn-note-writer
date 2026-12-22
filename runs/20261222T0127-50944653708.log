@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 20, 4.4 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 4
+--- Post 2134962431243768213
+POST اقسم بالله قشعر جسمي وقلبي عورني https://t.co/GAECVfWiz2
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2134968621260804345
+POST 韓国の方には知ってもらいたいが、日本がインバウンドに力を入れ出してから、金欲しさに安全性についてや板前の知識もなくパフォーマンスとSNSだけでぼったくるごみみたいな店が増えたからSNSには騙されないで欲しい。 この店とか、工業用硅砂を焼き場に使ってて、これは塵肺や肺がんを引き起こす。 https://t.co/6H00pwc66U
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2134865380581711881
+POST ใช้มือกินข้าว แต่ทำไมดูสะอาดสะอ้านดีจัง มุมแบบนี้ไม่ค่อยได้เห็น เมนูอาหารตรงหน้าคืออะไร ทำไมไม่มีเนื้อสัตว์เลย https://t.co/aBvPx1PmIw
+backend exa searches 0 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_seen': 17}
+LLM today $0.04/1.5 · total $6.98/40.0 · X est. total $53.59/450.0 · tavily today 0 · asknews total 172
