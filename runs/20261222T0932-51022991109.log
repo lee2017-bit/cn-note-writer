@@ -1,0 +1,20 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.1 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2135224452447162649
+POST BREAKING: The Philadelphia Eagles brass, including Howie Roseman, Jeffrey Lurie, Sean Mannion, Vic Fangio, and Nick Sirianni, had a meeting tonight that lasted an hour. Vic Fangio and Nick Sirianni will both be fired after the season. Sean Mannion keeps his job. The Eagles will now look for a new he
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135226385413333351
+POST 高市首相が報道写真展を鑑賞 自身の写真に「日本列島を強く豊かに」 https://t.co/NP4wT9rKB8 日本橋三越本店で開催中の「2026年報道写真展」は22日まで、27日以降は東京都中央区の銀座三越や横浜市のニュースパーク（新聞博物館）でも順次開催されます。 https://t.co/i1F4hBJBiq
+CONTEXT links=['https://www.asahi.com/articles/ASVDQ0F0JVDQUTFK002M.html'] alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 17}
+LLM today $0.21/1.5 · total $7.15/40.0 · X est. total $55.86/450.0 · tavily today 0 · asknews total 172
