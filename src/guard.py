@@ -1,6 +1,5 @@
 """
-Checks every draft must pass before it is submitted. These apply to the pipeline as a whole;
-no human looks at or picks individual notes.
+Checks every draft must pass before it is submitted. They apply to the pipeline as a whole.
 
 - skip posts flagged possibly_sensitive or matching sensitive topics
 - note length, at least one URL, no hashtags/emojis

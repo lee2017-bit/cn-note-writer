@@ -1,9 +1,9 @@
 """
 One run of the note writer:
-  fetch eligible posts -> skip seen / sensitive -> research and draft with Grok ->
+  fetch eligible posts -> skip seen / sensitive -> research and draft with an open-weight model ->
   check text and links -> score with evaluate_note -> submit the ones that pass, within quota and spend caps.
 
-Everything here is a rule applied to all posts; no human reviews or picks individual notes.
+Everything here is a rule applied to all posts.
 """
 
 import argparse
@@ -26,6 +26,7 @@ from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
 from language import mismatch
 import research
+from note_writer import llm_util
 from note_writer.write_note import research_post_and_write_note, rewrite_note
 
 
@@ -41,8 +42,8 @@ def _xurl_error_details(exc: Exception) -> str:
 def _check_setup() -> None:
     if not os.getenv("NEBIUS_API_KEY"):
         sys.exit("NEBIUS_API_KEY is not set.")
-    if not (os.getenv("TAVILY_API_KEY") or os.getenv("ASKNEWS_API_KEY")):
-        sys.exit("Set TAVILY_API_KEY and/or ASKNEWS_API_KEY.")
+    if not any(os.getenv(f"{b.upper()}_API_KEY") for b in research.SEARCH_ORDER):
+        sys.exit(f"Set the API key of at least one search service in SEARCH_ORDER ({', '.join(research.SEARCH_ORDER)}).")
     xurl_problem = check_xurl_ready()
     if xurl_problem:
         sys.exit(xurl_problem)
@@ -72,10 +73,10 @@ class Run:
 
     def process(self, pwc: PostWithContext) -> None:
         post_id = pwc.post.post_id
-        log: List[str] = [f"--- Post {post_id}", "POST " + " ".join(pwc.post.text.split())[:300]]
-        if pwc.post.links or any(m.alt_text for m in pwc.post.media):
-            log.append(f"CONTEXT links={[l['url'][:80] for l in pwc.post.links]} "
-                       f"alt_text={sum(1 for m in pwc.post.media if m.alt_text)}")
+        # The log is public: it identifies the post by its id and never repeats its text or links.
+        log: List[str] = [f"--- Post {post_id}",
+                          f"POST lang={pwc.post.lang} chars={len(pwc.post.text)} links={len(pwc.post.links)} "
+                          f"media={len(pwc.post.media)} alt_text={sum(1 for m in pwc.post.media if m.alt_text)}"]
         try:
             with _lock:
                 if self.submit_budget <= 0:
@@ -91,7 +92,7 @@ class Run:
                 self.seen.add(post_id)
             result: NoteResult = research_post_and_write_note(pwc)
             with _lock:
-                self.ledger.add_grok(result.cost_usd)
+                self.ledger.add_llm(result.cost_usd)
                 pm = pwc.post.public_metrics or {}
                 self.results.append({"post_id": post_id, "backend": result.backend,
                                      "outcome": result.refusal or ("error" if result.error else "draft"),
@@ -156,7 +157,7 @@ class Run:
                 try:
                     new_text, c = rewrite_note(result.context_description or "", note.note_text)
                     with _lock:
-                        self.ledger.add_grok(c)
+                        self.ledger.add_llm(c)
                     if new_text and set(extract_urls(new_text)) <= set(extract_urls(note.note_text)) \
                             and not mismatch(pwc.post.lang, pwc.post.text, new_text) \
                             and not check_note_text(new_text, check_links=False):
@@ -383,6 +384,8 @@ def main() -> None:
         for b in research.EXHAUSTED:
             run.count(f"search_quota_exhausted:{b}")
         print(f"Search calls this run: {research.USAGE} exhausted={sorted(research.EXHAUSTED)}")
+        run.ledger.add_models(llm_util.SERVED)
+        print(f"Model calls this run (id named in the responses): {dict(llm_util.SERVED)}")
         run.ledger.save()
         if not args.dry_run:
             save_seen(run.seen)

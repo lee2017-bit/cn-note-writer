@@ -1,6 +1,9 @@
 """
 Spend ledger and run state, stored as JSON under STATE_DIR (restored/saved by the Actions cache).
 
+The stored keys "grok" and "grok_total" hold the spending on the open-weight model. The names date from the first
+draft of this file; no Grok or xAI API is called. They are kept so that the running totals and caps carry over.
+
 Caps come from environment variables so they can be changed without code edits:
   LLM_DAILY_CAP_USD    (default 1.5)  stop calling the model once today's spend reaches this
   LLM_TOTAL_CAP_USD    (default 40)   stop for good once total model spend reaches this
@@ -40,8 +43,8 @@ class Ledger:
         self.data: Dict = {"grok_total": 0.0, "x_total": 0.0, "daily": {}, "submitted": {}}
         if LEDGER_PATH.exists():
             self.data.update(json.loads(LEDGER_PATH.read_text()))
-        self.grok_daily_cap = _f("LLM_DAILY_CAP_USD", 1.5)
-        self.grok_total_cap = _f("LLM_TOTAL_CAP_USD", 40)
+        self.llm_daily_cap = _f("LLM_DAILY_CAP_USD", 1.5)
+        self.llm_total_cap = _f("LLM_TOTAL_CAP_USD", 40)
         self.asknews_max = _f("ASKNEWS_MAX_CALLS", 200)
         self.tavily_daily_max = _f("TAVILY_DAILY_MAX", 120)
         self.x_total_cap = _f("X_TOTAL_CAP_USD", 450)
@@ -50,9 +53,16 @@ class Ledger:
     def _day(self) -> Dict:
         return self.data["daily"].setdefault(today(), {"grok": 0.0, "x": 0.0})
 
-    def add_grok(self, usd: float) -> None:
+    def add_llm(self, usd: float) -> None:
         self.data["grok_total"] += usd
         self._day()["grok"] += usd
+
+    def add_models(self, calls: Dict[str, int]) -> None:
+        """Calls per day and model id, as named by the provider in each response (flat, so state merging works)."""
+        models = self.data.setdefault("models", {})
+        for name, n in calls.items():
+            key = f"{today()} {name}"
+            models[key] = models.get(key, 0) + n
 
     def add_search(self, backend: str, n: int) -> None:
         self.data[f"{backend}_total"] = self.data.get(f"{backend}_total", 0) + n
@@ -94,10 +104,10 @@ class Ledger:
         return self.data["submitted"].get(f"{today()}:{'test' if test_mode else 'live'}", 0)
 
     def cap_reason(self) -> str:
-        if self.data["grok_total"] >= self.grok_total_cap:
-            return f"LLM total cap reached (${self.data['grok_total']:.2f} >= ${self.grok_total_cap})"
-        if self._day()["grok"] >= self.grok_daily_cap:
-            return f"LLM daily cap reached (${self._day()['grok']:.2f} >= ${self.grok_daily_cap})"
+        if self.data["grok_total"] >= self.llm_total_cap:
+            return f"LLM total cap reached (${self.data['grok_total']:.2f} >= ${self.llm_total_cap})"
+        if self._day()["grok"] >= self.llm_daily_cap:
+            return f"LLM daily cap reached (${self._day()['grok']:.2f} >= ${self.llm_daily_cap})"
         if self.data["x_total"] >= self.x_total_cap:
             return f"X API cap reached (${self.data['x_total']:.2f} >= ${self.x_total_cap})"
         return ""
@@ -105,8 +115,8 @@ class Ledger:
     def summary(self) -> str:
         d = self._day()
         return (
-            f"LLM today ${d['grok']:.2f}/{self.grok_daily_cap} · total ${self.data['grok_total']:.2f}/"
-            f"{self.grok_total_cap} · X est. total ${self.data['x_total']:.2f}/{self.x_total_cap}"
+            f"LLM today ${d['grok']:.2f}/{self.llm_daily_cap} · total ${self.data['grok_total']:.2f}/"
+            f"{self.llm_total_cap} · X est. total ${self.data['x_total']:.2f}/{self.x_total_cap}"
             f" · tavily today {d.get('tavily', 0)} · asknews total {self.data.get('asknews_total', 0)}"
         )
 

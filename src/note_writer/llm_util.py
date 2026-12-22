@@ -7,7 +7,9 @@ Default model: deepseek-ai/DeepSeek-V4.1-Flash-1017 (named on the WSDM Cup regis
 import json
 import os
 import re
+import threading
 import time
+from collections import Counter
 from typing import Tuple
 
 import requests
@@ -16,6 +18,9 @@ BASE_URL = os.getenv("NEBIUS_BASE_URL", "https://api.tokenfactory.nebius.com/v1"
 MODEL = os.getenv("LLM_MODEL", "deepseek-ai/DeepSeek-V4.1-Flash-1017")
 _IN_PER_M = float(os.getenv("LLM_INPUT_USD_PER_M", "0.30"))
 _OUT_PER_M = float(os.getenv("LLM_OUTPUT_USD_PER_M", "1.20"))
+
+SERVED: Counter = Counter()  # calls per model id, as named in the responses (saved in the ledger for the audit)
+_served_lock = threading.Lock()
 
 
 def chat_json(system: str, user: str, max_tokens: int = 1500) -> Tuple[dict, float]:
@@ -56,6 +61,8 @@ def _chat_json_once(system: str, user: str, max_tokens: int):
     if r.status_code != 200:
         raise Exception(f"LLM error {r.status_code}: {r.text[:300]}")
     data = r.json()
+    with _served_lock:
+        SERVED[str(data.get("model") or "not named in the response")] += 1
     usage = data.get("usage") or {}
     cost = (usage.get("prompt_tokens", 0) or 0) / 1e6 * _IN_PER_M + (usage.get("completion_tokens", 0) or 0) / 1e6 * _OUT_PER_M
     msg = data["choices"][0]["message"]

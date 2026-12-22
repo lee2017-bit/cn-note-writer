@@ -27,8 +27,8 @@ def _recent_drafts(rows: List[dict], n: int = 40) -> List[dict]:
 def find_problems(ledger: Ledger, rows: List[dict], now: datetime) -> List[Tuple[str, str]]:
     out: List[Tuple[str, str]] = []
     d = ledger.data
-    if d.get("grok_total", 0) >= ledger.grok_total_cap:
-        out.append(("total LLM cap", f"LLM spending reached the total cap (${ledger.grok_total_cap}); the writer has stopped."))
+    if d.get("grok_total", 0) >= ledger.llm_total_cap:
+        out.append(("total LLM cap", f"LLM spending reached the total cap (${ledger.llm_total_cap}); the writer has stopped."))
     if d.get("x_total", 0) >= ledger.x_total_cap:
         out.append(("total X cap", f"The estimated X API spending reached the cap (${ledger.x_total_cap}); the writer has stopped."))
 

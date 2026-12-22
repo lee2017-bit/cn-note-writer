@@ -51,7 +51,7 @@ def check_xurl_ready() -> Optional[str]:
         after it all reuse the same fresh access token instead of racing to refresh it.
     """
     if shutil.which("xurl") is None:
-        return "xurl is not installed, or its folder is not on your PATH. See step A.1 of the README."
+        return "xurl is not installed, or its folder is not on your PATH. See step A.1 of the STARTER_GUIDE.md."
 
     try:
         result = subprocess.run(
@@ -64,7 +64,7 @@ def check_xurl_ready() -> Optional[str]:
             "xurl is not logged in with OAuth 2.0, its refresh token has expired or was already used, "
             "or xurl is older than v1.2.0 (check with `xurl version`).\n"
             f"xurl said: {(result.stderr or result.stdout).strip()}\n\n"
-            "Log in again with `xurl auth oauth2` (README step A.1). "
-            "On GitHub Actions, update the XURL_AUTH_YML secret (README Option B)."
+            "Log in again with `xurl auth oauth2` (STARTER_GUIDE.md step A.1). "
+            "On GitHub Actions, update the XURL_AUTH_YML secret (STARTER_GUIDE.md Option B)."
         )
     return None

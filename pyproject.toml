@@ -1,7 +1,7 @@
 [project]
 name = "cn-starter-note-writer"
 version = "0.1.0"
-description = "Starter API Note Writer, adapted from the Community Notes Template API Note Writer"
+description = "AI Note Writer for X Community Notes on an open-weight model, based on the WSDM Cup 2027 starter writer"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"

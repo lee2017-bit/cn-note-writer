@@ -79,14 +79,14 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/xdevplatform/xurl/main/install.sh | bash
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
-      # OAuth 2.0 login (README Option B). The XURL_AUTH_YML secret holds your ~/.xurl/auth.yml:
+      # OAuth 2.0 login (STARTER_GUIDE.md Option B). The XURL_AUTH_YML secret holds your ~/.xurl/auth.yml:
       # your app's Client ID and Secret plus the OAuth 2.0 access and refresh tokens.
       # (The old OAuth 1.0a login, `xurl auth oauth1` with X_API_KEY etc., is retired:
       # X stops accepting OAuth 1.0a on January 31, 2027.)
       - name: Restore xurl OAuth 2.0 login
         run: |
           if [ -z "$XURL_AUTH_YML" ]; then
-            echo "::error::The XURL_AUTH_YML secret is not set. See README Option B."
+            echo "::error::The XURL_AUTH_YML secret is not set. See STARTER_GUIDE.md Option B."
             exit 1
           fi
           mkdir -p ~/.xurl && chmod 700 ~/.xurl
@@ -134,8 +134,6 @@ jobs:
           # Cited-source trust rule: off until week 1 has its 35th note (owner, 12/18); then decide with more data.
           SOURCE_MIN_TRUST: ${{ vars.SOURCE_MIN_TRUST || '0' }}
           ASKNEWS_API_KEY: ${{ secrets.ASKNEWS_API_KEY }}
-          # AskNews free wallet is used up; Tavily only from 12/13.
-          SEARCH_BACKEND: ${{ vars.SEARCH_BACKEND || 'tavily' }}
           # Variable, stored under Settings > Secrets and variables > Actions > Variables.
           # auto = test notes until X reports admission (quota), then live notes automatically.
           TEST_MODE: ${{ vars.TEST_MODE || 'auto' }}
@@ -169,8 +167,8 @@ jobs:
             gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "${message} Run: ${RUN_URL}"
           done < "$RUNNER_TEMP/problems.tsv"
 
-      # Keep a copy of the run log and per-post results on the "results" branch (private repo),
-      # so runs can be reviewed without the Actions UI. Contains drafts and counts only, no keys.
+      # Keep a copy of the run log and per-post results on the "results" branch, so runs can be
+      # reviewed without the Actions UI. Public: post ids, our own drafts and counts only; no post text, no keys.
       - name: Publish run log to results branch
         if: always()
         env:
@@ -214,7 +212,7 @@ jobs:
             exit 0
           fi
           if [ -z "$GH_TOKEN" ]; then
-            echo "::error::xurl refreshed its OAuth 2.0 token, but the XURL_SECRET_WRITER_TOKEN secret is not set, so the new token could not be saved. The next run will fail until you update XURL_AUTH_YML. See README Option B."
+            echo "::error::xurl refreshed its OAuth 2.0 token, but the XURL_SECRET_WRITER_TOKEN secret is not set, so the new token could not be saved. The next run will fail until you update XURL_AUTH_YML. See STARTER_GUIDE.md Option B."
             exit 1
           fi
           # xurl refresh tokens are single-use: if this save fails, the old token is already spent and

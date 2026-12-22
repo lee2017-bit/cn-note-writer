@@ -1,12 +1,11 @@
 """
 Evidence gathering with retrieval-only tools (no closed-model research APIs, per the bonus-prize rules):
-  - Tavily search (raw results only; include_answer is off)
-  - AskNews news search (article title/url/date/summary text)
-  - our own page fetch (plain HTTP GET, HTML stripped)
-Backend is chosen per post: SEARCH_BACKEND = tavily | asknews | ab (ab = split by post id, for comparison).
+  - web search (Exa, Tavily, Serper): links, titles, snippets and dates only; no generated answers
+  - Wikipedia search, and our own page fetch (plain HTTP GET, HTML stripped)
+  - AskNews news search: used 12/12-12/13 only, now left out of SEARCH_ORDER
+The first service in SEARCH_ORDER with a key and quota left is used.
 """
 
-import hashlib
 import html
 import os
 import re
@@ -15,18 +14,6 @@ from typing import Dict, List
 import requests
 
 _HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; note-writer-research/1.0)"}
-
-
-FORCE: Dict[str, str] = {}  # post_id -> backend, set when the preferred backend is out of budget
-
-
-def backend_for(post_id: str) -> str:
-    if post_id in FORCE:
-        return FORCE[post_id]
-    mode = os.getenv("SEARCH_BACKEND", "tavily").strip().lower()
-    if mode in ("tavily", "asknews"):
-        return mode
-    return "tavily" if int(hashlib.sha1(post_id.encode()).hexdigest(), 16) % 2 == 0 else "asknews"
 
 
 def tavily_search(query: str, max_results: int = 5, include_domains: List[str] = None) -> List[Dict]:

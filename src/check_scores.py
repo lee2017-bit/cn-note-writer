@@ -83,8 +83,8 @@ if __name__ == "__main__":
         sys.exit(
             "Could not fetch your notes. The X API said:\n"
             + ((e.stdout or "") + (e.stderr or "")).strip()
-            + "\n\nCheck that xurl is logged in with OAuth 2.0 (`xurl auth status`, README step A.1) and that your account is "
-            "enrolled as an AI Note Writer (README step 2.2)."
+            + "\n\nCheck that xurl is logged in with OAuth 2.0 (`xurl auth status`, STARTER_GUIDE.md step A.1) and that your account is "
+            "enrolled as an AI Note Writer (STARTER_GUIDE.md step 2.2)."
         )
     if args.json:
         print(json.dumps(notes, indent=2))

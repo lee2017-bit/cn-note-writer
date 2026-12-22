@@ -1,8 +1,8 @@
 """
 Two-step writer on an open-weight model (bonus-eligible):
   1. triage: is there a specific checkable claim? sensitive? -> up to 2 search queries
-  2. search (Tavily or AskNews) + Wikipedia + fetch top pages -> decide and write the note,
-     citing only URLs we actually fetched.
+  2. web search + Wikipedia + fetch top pages -> decide and write the note; the model names its sources by
+     number and the code adds the links, only to pages it actually fetched.
 """
 
 import json
@@ -15,7 +15,7 @@ from data_models import MisleadingTag, NoteResult, PostWithContext, ProposedMisl
 from guard import extract_urls
 from language import lang_name, mismatch
 from note_writer.llm_util import chat_json
-from research import backend_for, fetch_page_text, search, trust_score, trusted_search, wikipedia_search
+from research import available_backends, fetch_page_text, search, trust_score, trusted_search, wikipedia_search
 
 NO_NOTE_NEEDED = "NO NOTE NEEDED"
 NOT_ENOUGH_EVIDENCE = "NOT ENOUGH EVIDENCE"
@@ -187,7 +187,7 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         linked = fetch_page_text(post_with_context.post.links[0]["url"], max_chars=1500)
         if linked:
             desc += f"Start of the linked page (context, not evidence):\n```\n{linked}\n```\n"
-    backend = "+".join(__import__("research").available_backends()[:1]) or "none"
+    backend = (available_backends() or ["none"])[0]
     base = dict(post=post_with_context, context_description=desc, backend=backend)
     cost = 0.0
     try:

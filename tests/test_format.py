@@ -8,10 +8,13 @@ import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 import health  # noqa: E402
+import main  # noqa: E402
 import note_writer.write_note as wn  # noqa: E402
-from data_models import Post, PostWithContext  # noqa: E402
+from data_models import NoteResult, Post, PostWithContext  # noqa: E402
 from guard import check_note_text, extract_urls, x_length  # noqa: E402
 from language import is_english, mismatch  # noqa: E402
+from ledger import Ledger  # noqa: E402
+from note_writer import llm_util  # noqa: E402
 
 A = "https://en.wikipedia.org/wiki/Mercury_(planet)"
 B = "https://www.reuters.com/world/some-story-2026-12-20/"
@@ -119,8 +122,35 @@ def test_rewrite_keeps_links(monkeypatch):
     assert wn.rewrite_note("post", f"{NOTE} {A} {B}")[0] == f"Mercury has no moons. {A} {B}"
 
 
+def test_public_log_has_no_post_text(monkeypatch, capsys):
+    monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
+    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
+    r = main.Run(True, True, 5, -1.5, False)
+    post = Post(post_id="77", author_id="2", created_at=datetime(2026, 12, 21, tzinfo=timezone.utc), text="A private sentence",
+                media=[], lang="en", links=[{"url": "https://example.com/linked"}])
+    r.process(PostWithContext(post=post))
+    out = capsys.readouterr().out
+    assert "--- Post 77" in out and "REFUSAL" in out and "private sentence" not in out and "example.com" not in out
+
+
+def test_served_model_is_recorded(monkeypatch):
+    class Reply:
+        status_code = 200
+
+        def json(self):
+            return {"model": "org/served-id", "usage": {}, "choices": [{"message": {"content": '{"a": 1}'}}]}
+    monkeypatch.setattr(llm_util.requests, "post", lambda *a, **k: Reply())
+    llm_util.SERVED.clear()
+    assert llm_util.chat_json("s", "u")[0] == {"a": 1} and llm_util.SERVED == {"org/served-id": 1}
+    led = Ledger()
+    led.add_models(llm_util.SERVED)
+    led.add_models(llm_util.SERVED)
+    assert list(led.data["models"].values()) == [2] and list(led.data["models"])[0].endswith(" org/served-id")
+    assert led.data["grok_total"] == 0.0  # key name kept: renaming it would reset the spend cap
+
+
 class FakeLedger:
-    grok_total_cap, x_total_cap = 40, 450
+    llm_total_cap, x_total_cap = 40, 450
 
     def __init__(self, **data):
         self.data = data
