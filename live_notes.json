@@ -1,5 +1,22 @@
 [
   {
+    "id": "2135479744787362270",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2135450373569548376",
+      "text": "Los expertos del Instituto Geol\u00f3gico y Minero de Espa\u00f1a recuerdan que los terremotos son \u00abimpredecibles\u00bb: no se puede saber cu\u00e1ndo ocurrir\u00e1 uno, tampoco en zonas activas como Granada. No existe un plazo agotado ni una fecha esperada para un se\u00edsmo destructivo. https://www.rtve.es/play/audios/las-mananas-de-rne/no-podemos-predecir-terremotos-pero-si-prevenir-estar-preparados/17195201/ https://www.rtve.es/noticias/20210127/imposible-predecir-terremoto-granada/2069982.shtml",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135458517653848428",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

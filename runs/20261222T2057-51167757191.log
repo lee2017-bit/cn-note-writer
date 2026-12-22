@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 27, 3.6 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 1
+--- Post 2135008922679357560
+POST lang=en chars=208 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135450373569548376
+POST lang=es chars=182 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+DRAFT 'Los expertos del Instituto Geológico y Minero de España recuerdan que los terremotos son «impredecibles»: no se puede saber cuándo ocurrirá uno, tampoco en zonas activas como Granada. No existe un plazo agotado ni una fecha esperada para un seísmo destructivo. https://www.rtve.es/play/audios/las-mananas-de-rne/no-podemos-predecir-terremotos-pero-si-prevenir-estar-preparados/17195201/ https://www.rtve.es/noticias/20210127/imposible-predecir-terremoto-granada/2069982.shtml' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=1.0950301885604858
+ALT 'No hay base científica para anunciar un terremoto destructivo «de un momento a otro» en Granada: el Instituto Geológico y Minero de España subraya que estos fenómenos son impredecibles y que lo útil es la prevención, no anticipar fechas. https://www.rtve.es/play/audios/las-mananas-de-rne/no-podemos-predecir-terremotos-pero-si-prevenir-estar-preparados/17195201/ https://www.rtve.es/noticias/20210127/imposible-predecir-terremoto-granada/2069982.shtml' score=0.7822638750076294
+SUBMITTED note 2135479744787362270
+--- Post 2135451171242606782
+POST lang=en chars=279 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135425247482716392
+POST lang=en chars=159 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'Reports on Dec 22, 2026 describe an oil tanker disabled by a mine in the Strait of Hormuz and two vessels hit by unidentified projectiles off the UAE. They do not report an Iranian attack on a US ship. https://aa.com.tr/en/middle-east/iran-says-oil-tanker-catches-fire-immobilized-after-hitting-mine-in-strait-of-hormuz/4166835 https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=0.09207867085933684
+ALT 'The Dec 22, 2026 incidents reported in the Strait of Hormuz involved an oil tanker hitting a mine and two vessels struck by unidentified projectiles off the UAE, not a US ship attacked by Iran’s military. https://aa.com.tr/en/middle-east/iran-says-oil-tanker-catches-fire-immobilized-after-hitting-mine-in-strait-of-hormuz/4166835 https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063' score=0.0494069866836071
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 7}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_budget_full': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.47/1.5 · total $7.42/40.0 · X est. total $58.97/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 66; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok
