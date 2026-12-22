@@ -1,0 +1,15 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1] (of 20)
+20 fetched, 1 to research, submit budget 3
+--- Post 2135314225455153313
+POST 🚨 BREAKING: PGMOL admits Manchester United should NOT have been awarded a penalty against Arsenal. Following a review of the controversial incident involving Harry Maguire and Gabriel Magalhães, PGMOL has reportedly acknowledged that the penalty decision was incorrect, with Maguire already on his wa
+backend exa searches 1 cost $0.003
+REFUSAL DATE GATE: breaking-news post, source 2026-12-21 predates it
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:DATE GATE': 1, 'skipped_seen': 19}
+LLM today $0.24/1.5 · total $7.18/40.0 · X est. total $56.35/450.0 · tavily today 0 · asknews total 172
