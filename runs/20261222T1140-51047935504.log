@@ -1,0 +1,24 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 22, 4.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135273934543372353
+POST Bhai ye desh barbaad hai https://t.co/BzP8KStiUZ
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135315104166211796
+POST lan canlı yayında çocuk götünü açıyor siz kafayı mı yediniz amk https://t.co/9NTaGNNuaX
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2135328757150105738
+POST 【速報】定数削減法案、23日成立の公算 https://t.co/jTm27cNA5j
+CONTEXT links=['https://www.47news.jp/15418303.html?utm_source=twitter&utm_medium=social&utm_cam'] alt_text=0
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 1} exhausted=[]
+
+Counts: {'refusal:NO NOTE NEEDED': 2, 'refusal:SKIP SENSITIVE': 1, 'skipped_seen': 17}
+LLM today $0.24/1.5 · total $7.19/40.0 · X est. total $56.45/450.0 · tavily today 0 · asknews total 172
