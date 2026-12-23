@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 29, 3.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 2 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 9, 15, 16, 17, 19, 21] (of 39)
+39 fetched, 3 to research, submit budget 1
+--- Post 2135530595425964154
+POST lang=en chars=321 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135543565233344606
+POST lang=en chars=299 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135503861548810695
+POST lang=pt chars=314 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 3, 'skipped_old_post': 7, 'skipped_seen': 29}
+LLM today $0.08/1.5 · total $7.56/40.0 · X est. total $60.66/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 7 of 67; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 7
+health: ok
