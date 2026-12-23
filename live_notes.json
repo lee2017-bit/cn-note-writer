@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135819228372496675",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135798613179576591",
+      "text": "The $5 trillion figure comes from a CSIS study of Chinese government support for all companies from 2019 to 2024, not subsidies to the auto industry alone. The study estimates total support at $2.69 trillion to $5 trillion. https://www.financialmarkets.com/article/china-spent-as-much-as-5-trillion-propping-up-its-industries-in-six-years-a-stud",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135797032346394713",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
