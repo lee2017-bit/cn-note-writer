@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135733826525512066",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135677721619398719",
+      "text": "Only one of Moscow's major burnings, in 1571, was by the Crimean Khan Devlet I Giray, an Ottoman ally. The others were by Mongols in 1238 and 1382, Polish-Lithuanian forces and Napoleon, not five Turkish burnings. https://www.russiabeyond.com/history/329543-who-pillaged-burned-moscow https://en.wikipedia.org/wiki/Sack_of_Moscow_(1571)",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135711943449039090",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

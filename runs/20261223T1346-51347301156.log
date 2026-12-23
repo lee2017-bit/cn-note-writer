@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 30, 2.9 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 12, 14] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2135592185395585436
+POST lang=ja chars=99 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135682095997755602
+POST lang=es chars=281 links=1 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135677721619398719
+POST lang=en chars=122 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.009
+DRAFT "Only one of Moscow's major burnings, in 1571, was by the Crimean Khan Devlet I Giray, an Ottoman ally. The others were by Mongols in 1238 and 1382, Polish-Lithuanian forces and Napoleon, not five Turkish burnings. https://www.russiabeyond.com/history/329543-who-pillaged-burned-moscow https://en.wikipedia.org/wiki/Sack_of_Moscow_(1571)" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=1.056452393531799
+ALT "Historical accounts list Moscow's burnings as Mongol (1238, 1382), Crimean Khan Devlet I Giray (1571), Polish-Lithuanian and Napoleonic, so the claim of five Turkish burnings is not supported; only the 1571 raid was by an Ottoman-allied Crimean Khan. https://www.russiabeyond.com/history/329543-who-pillaged-burned-moscow https://en.wikipedia.org/wiki/Sack_of_Moscow_(1571)" score=-0.29414135217666626
+SUBMITTED note 2135733826525512066
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_old_post': 3, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.32/1.5 · total $7.80/40.0 · X est. total $63.72/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 7 of 69; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 7
+health: ok
