@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 34, 2.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 8] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2135814293677379822
+POST lang=en chars=349 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135783223649063412
+POST lang=en chars=829 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135778166283129124
+POST lang=en chars=213 links=1 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "The article comes from thenewsmax.us, an impostor domain registered Dec 22, 2026, not the real Newsmax.com, and NDR, cited as the original source, published no matching report. The video's narration was AI-generated. https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html" tags=['factual_error', 'manipulated_media'] date_check=not time-sensitive
+claim_opinion_score=0.402491956949234
+ALT 'No matching report exists on NDR, the outlet the article names as its source, and the "Newsmax" page is fake: thenewsmax.us was registered on Dec 22, 2026, a day before publication. The video\'s voiceover was AI-cloned. https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html' score=1.2858011722564695
+SUBMIT 403 AI-note limit (post age 3.1h)
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_old_post': 2, 'skipped_seen': 15, 'submit_403_ai_note_limit': 1}
+LLM today $0.47/1.5 · total $7.96/40.0 · X est. total $64.62/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 72; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
