@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135739137810412016",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135709249594638689",
+      "text": "Walang isyu sa trabaho sina Kathryn Bernardo at Alden Richards. Sa panayam noong Hulyo 2019, sinabi ni Bernardo na \"weird\" lang ang unang eksena nila dahil bago ito sa kanya, pero naging maayos ang lahat at naging maingat at magalang si Alden sa kanya. https://www.gmanetwork.com/news/showbiz/chikaminute/700531/kathryn-bernardo-on-doing-first-scene-with-alden-richards-weird-sobrang-weird-nakakapanibago/story/ https://peopleasia.ph/kathryn-bernardo-long-may-she-reign/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135733826525512066",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
