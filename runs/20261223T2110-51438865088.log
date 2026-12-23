@@ -1,0 +1,46 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 34, 2.6 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2135799035734773865, referenced post 2135666100490903843 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 7, 14, 20] (of 20)
+20 fetched, 7 to research, submit budget 4
+--- Post 2135813027312107724
+POST lang=en chars=1377 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT "No appeal decision has been published. The Appeal Board hearing on Manchester City's appeal concluded around 22 December 2026, and the Premier League said the decision is expected in the new year; any sanction would be decided separately. https://www.premierleague.com/en/news/4787008 https://twentyclubs.com/man-city-charges" tags=['factual_error', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.10919007658958436
+ALT "Manchester City's appeal is still undecided: the Premier League said on 6 December 2026 that the Appeal Board's ruling is expected in the new year, and as of 22 December 2026 no decision had been published. https://www.premierleague.com/en/news/4787008 https://twentyclubs.com/man-city-charges" score=-1.1054378747940063
+SUBMITTED note 2135845606039892440
+--- Post 2135639552983245263
+POST lang=tr chars=1316 links=0 media=1 alt_text=0
+SKIPPED old post (13.6h, 3 slots left)
+--- Post 2135606267381248374
+POST lang=en chars=146 links=0 media=1 alt_text=0
+SKIPPED old post (15.9h, 3 slots left)
+--- Post 2135603897515626706
+POST lang=en chars=88 links=0 media=0 alt_text=0
+SKIPPED old post (16.0h, 3 slots left)
+--- Post 2135792540523565422
+POST lang=en chars=591 links=0 media=2 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135804232892907822
+POST lang=en chars=43 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT 'Women can perform this movement: the pectoralis major is present in all people and can be voluntarily contracted, which pulls on the non-contractile breast tissue and makes the chest appear to flex. Breast tissue itself does not contract like a muscle. https://biologyinsights.com/can-women-flex-their-boobs-the-science-explained/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.673984169960022
+ALT 'The movement comes from voluntarily contracting the pectoralis major, a chest muscle present in both women and men; the breast tissue is pulled along passively rather than contracting itself, so women are not anatomically unable to do it. https://biologyinsights.com/can-women-flex-their-boobs-the-science-explained/' score=-0.6786932945251465
+SUBMITTED note 2135845621122605281
+--- Post 2135841878721589325
+POST lang=en chars=2792 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 5} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 9}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 3, 'skipped_seen': 13, 'submitted': 2}
+LLM today $0.52/1.5 · total $8.00/40.0 · X est. total $65.02/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 74; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
