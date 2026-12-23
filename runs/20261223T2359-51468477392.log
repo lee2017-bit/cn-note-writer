@@ -1,0 +1,42 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 37, 2.5 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 17] (of 20)
+20 fetched, 7 to research, submit budget 1
+--- Post 2135752035333181949
+POST lang=en chars=105 links=0 media=1 alt_text=0
+backend tavily searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135739467126161592
+POST lang=en chars=215 links=0 media=2 alt_text=0
+backend tavily searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135833509273162173
+POST lang=en chars=50 links=0 media=0 alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135756967658308019
+POST lang=en chars=126 links=0 media=1 alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135729738882953264
+POST lang=en chars=363 links=0 media=1 alt_text=0
+backend tavily searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135720246946435443
+POST lang=ja chars=251 links=0 media=1 alt_text=0
+backend tavily searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135822833167315037
+POST lang=en chars=285 links=0 media=2 alt_text=0
+backend tavily searches 1 cost $0.010
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'tavily': 6} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 13}
+
+Counts: {'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_old_post': 1, 'skipped_seen': 11, 'skipped_sensitive': 1}
+LLM today $0.59/1.5 · total $8.07/40.0 · X est. total $65.82/450.0 · tavily today 10 · asknews total 172
+ratings: helpful 1, not helpful 6 of 75; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
