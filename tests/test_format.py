@@ -149,6 +149,28 @@ def test_served_model_is_recorded(monkeypatch):
     assert led.data["grok_total"] == 0.0  # key name kept: renaming it would reset the spend cap
 
 
+@pytest.mark.parametrize("age,free,short,want", [(3, 1, False, True), (11.9, 1, False, True), (12, 3, False, False), (12, 4, False, True),
+                                                 (25, 10, False, False), (25, 1, True, True), (15, 1, True, True)])
+def test_old_post_rule(age, free, short, want):
+    assert main.old_post_ok(age, free, short) is want
+
+
+def test_old_post_is_skipped_but_not_marked_seen(monkeypatch):
+    monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
+    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
+    old = PostWithContext(post=Post(post_id="88", author_id="2", created_at=datetime.now(timezone.utc) - timedelta(hours=15), text="x", media=[]))
+    for test_mode, budget, researched in ((False, 3, False), (False, 4, True), (True, 3, True)):
+        r = main.Run(test_mode, True, budget, -0.7, False)
+        r.process(old)
+        assert ("88" in r.seen) is researched and bool(r.counts.get("skipped_old_post")) is not researched
+
+
+def test_week_short(monkeypatch):
+    for left, done, want in ((1.9, 34, True), (1.9, 35, False), (2.1, 10, False)):
+        monkeypatch.setattr(main, "_week_state", lambda led: (1, done, left))
+        assert main._week_short(None) is want
+
+
 class FakeLedger:
     llm_total_cap, x_total_cap = 40, 450
 

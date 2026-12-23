@@ -23,6 +23,8 @@ December 22, 2026). In that file, `grok` and `grok_total` are old key names for 
 ## What one run does
 
 1. Fetch the eligible posts, newest first. Skip posts already handled, flagged as sensitive, or on sensitive topics (`src/guard.py`).
+   Posts of 12 hours or more are used only while at least four of the day's slots are free, and never after 24 hours. This
+   limit is lifted when two days or less are left in a scoring week that is still under 35 notes.
 2. **Triage** (one model call): is there a specific, checkable claim? If so, write one or two search queries.
    Suggestions and links from people who requested a note are given to the model as unverified hints.
 3. **Research**: search, sort the results by source type (official, established outlet, unknown), and load the top pages.

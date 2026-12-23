@@ -55,6 +55,7 @@ class Run:
         self.dry_run = dry_run
         self.submit_budget = submit_budget
         self.min_score = min_score
+        self.week_short = False  # set in main() for live runs
         self.check_links = check_links
         self.ledger = Ledger()
         self.seen = load_seen()
@@ -89,6 +90,10 @@ class Run:
                 if not research.available_backends():  # before marking the post seen, so it is not lost
                     self.counts["skipped_search_budget"] = self.counts.get("skipped_search_budget", 0) + 1
                     return
+                if not self.test_mode and not old_post_ok(_age_h(pwc), self.submit_budget, self.week_short):
+                    self.counts["skipped_old_post"] = self.counts.get("skipped_old_post", 0) + 1
+                    log.append(f"SKIPPED old post ({_age_h(pwc):.1f}h, {self.submit_budget} slots left)")
+                    return  # not marked seen: it may still be used if slots open up
                 self.seen.add(post_id)
             result: NoteResult = research_post_and_write_note(pwc)
             with _lock:
@@ -212,6 +217,18 @@ class Run:
             print("\n".join(log), flush=True)
 
 
+def _age_h(pwc: PostWithContext) -> float:
+    return (datetime.now(timezone.utc) - pwc.post.created_at).total_seconds() / 3600
+
+
+def old_post_ok(age_h: float, free_slots: int, week_short: bool) -> bool:
+    """Notes on posts of 12 h or more became helpful half as often as on newer ones (3.3% against 6.9% of the
+    contest teams' notes, Dec 12-22), so such posts only get slots that would probably stay empty."""
+    if age_h < float(os.getenv("OLD_POST_HOURS", "12")) or week_short:
+        return True
+    return age_h < float(os.getenv("MAX_POST_HOURS", "24")) and free_slots >= int(os.getenv("OLD_POST_FREE_SLOTS", "4"))
+
+
 WEEK0 = datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc)  # Dec 11 AoE: scoring weeks start here
 
 
@@ -222,6 +239,20 @@ def _live_since(ledger, start: datetime) -> int:
     whole = sum(v for k, v in ledger.data.get("submitted", {}).items() if k.endswith(":live") and k[:10] > day0)
     same_day = sum(1 for t in ledger.data.get("live_times", []) if t[:10] == day0 and t >= start.isoformat()[:19])
     return whole + same_day
+
+
+def _week_state(ledger):
+    """(week number from 0, live notes so far this week, days left in it)"""
+    now = datetime.now(timezone.utc)
+    week = int((now - WEEK0).total_seconds() // (7 * 86400))
+    start = WEEK0 + timedelta(days=7 * week)
+    return week, _live_since(ledger, start), (start + timedelta(days=7) - now).total_seconds() / 86400
+
+
+def _week_short(ledger) -> bool:
+    """Two days or less left and still under the 35 notes a scoring week needs."""
+    _, done, days_left = _week_state(ledger)
+    return done < int(os.getenv("WEEKLY_MIN", "35")) and days_left <= 2
 
 
 def _last_live(ledger):
@@ -237,12 +268,8 @@ def _adaptive_threshold(ledger, remaining_quota: int, base: float, daily_limit: 
     - Penalty (X cut the daily limit below 10 because of recent CRNH notes): prefer quality, since a new
       CRNH prolongs the penalty; only the last 1.5 days of a week that is still short of 35 use the base.
     - Otherwise: base until the weekly minimum is safe, then raise as the remaining quota shrinks."""
-    now = datetime.now(timezone.utc)
-    week = int((now - WEEK0).total_seconds() // (7 * 86400))
-    start = WEEK0 + timedelta(days=7 * week)
-    end = start + timedelta(days=7)
-    done = _live_since(ledger, start)
-    days_left = max((end - now).total_seconds() / 86400, 0.25)
+    week, done, days_left = _week_state(ledger)
+    days_left = max(days_left, 0.25)
     weekly_min = int(os.getenv("WEEKLY_MIN", "35"))
     need_per_day = (int(os.getenv("WEEKLY_TARGET", "38")) - done) / days_left
     if daily_limit < 10:
@@ -329,6 +356,7 @@ def main() -> None:
     if not test_mode and os.getenv("ADAPTIVE_THRESHOLD", "1") == "1":
         run.min_score = _adaptive_threshold(run.ledger, left, run.min_score,
                                             int((quota or {}).get("daily_writing_limit", 10) or 10))
+    run.week_short = not test_mode and _week_short(run.ledger)
     if run.submit_budget == 0:
         print(f"No submissions left today (test_mode={test_mode}). {run.ledger.summary()}")
         run.ledger.save()
@@ -358,6 +386,9 @@ def main() -> None:
         if reason:
             run.count("skipped_sensitive")
             run.seen.add(pwc.post.post_id)
+            continue
+        if not test_mode and not old_post_ok(_age_h(pwc), run.submit_budget, run.week_short):
+            run.count("skipped_old_post")  # not marked seen: it may still be used if slots open up
             continue
         candidates.append(pwc)
     # Newest first: fresh posts pass far more often and other AI writers fill them quickly
