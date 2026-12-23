@@ -1,0 +1,39 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 33, 2.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 19, 20] (of 20)
+20 fetched, 5 to research, submit budget 3
+--- Post 2135746296669413722
+POST lang=en chars=102 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135693758671032527
+POST lang=en chars=42 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135746647355212216
+POST lang=pt chars=92 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135743670582198546
+POST lang=en chars=294 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'As of Dec 16, 2026, the $2,000 annual X Ultra plan includes Grok Bot usage in the price rather than giving it free, and that usage is a 50× Plus weekly pool with spending caps and paid top-ups, not unlimited. https://docs.grok.com/x-subscription/pricing' tags=['factual_error', 'missing_important_context'] date_check=search date
+REJECTED X/Twitter link not accepted as a source: https://docs.grok.com/x-subscription/pricing
+--- Post 2135774996824006835
+POST lang=en chars=290 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.019
+DRAFT "SpaceX's Dec. 23 statement separates commercial Starlink from government-owned Starshield/SDN: U.S. government access to Starlink was temporary and under separate contracts while SDN was built, not military use of commercial Starlink. https://teslanorth.com/2026/12/23/spacex-starlink-starshield-ukraine-statement/ https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/" tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-1.0030901432037354
+ALT 'The quoted U.S. government access was temporary and under separate federal contracts while the government-owned SDN/Starshield network was being built; SpaceX says commercial Starlink remains for peaceful use and is distinct from Starshield. https://teslanorth.com/2026/12/23/spacex-starlink-starshield-ukraine-statement/ https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/' score=-1.2381086349487305
+REWRITE 'The post omits that the quoted SpaceX statement says U.S. government access to Starlink was temporary and for carefully defined non-civilian uses while SDN was being built; SpaceX says commercial Starlink remains for peaceful use and prohibits military use. https://teslanorth.com/2026/12/23/spacex-starlink-starshield-ukraine-statement/ https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/' score=-2.6394429206848145
+REJECTED score <= -0.7
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 13}
+
+Counts: {'date_check:search date': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_old_post': 2, 'skipped_seen': 13}
+LLM today $0.45/1.5 · total $7.94/40.0 · X est. total $64.32/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 71; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
