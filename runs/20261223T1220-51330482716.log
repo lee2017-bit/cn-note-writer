@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 29, 3.0 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 13, 14] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2135559768806998052
+POST lang=en chars=53 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135549607325352149
+POST lang=en chars=139 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135639519554875432
+POST lang=ja chars=114 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'WHOによると、中国新疆ウイグル自治区ウルムチ市で確認されたMERS感染は2026年12月18日報告の3例（うち1人死亡）で、接触者367人の追跡でも二次感染は確認されておらず、大規模な流行ではありません。中国当局はこの3例をWHOに通報しており、感染拡大を否定したとの事実は確認できません。 https://www.who.int/china/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-0.26101234555244446
+ALT '中国当局は2026年12月18日、ウルムチ市で確認されたMERS感染者3人（1人死亡）をWHOに通報しました。WHOによれば接触者367人の追跡で二次感染は確認されておらず、大規模な流行ではなく、当局が拡大を否定したとの記述も裏付けられません。 https://www.who.int/china/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638' score=-0.17275364696979523
+SUBMITTED note 2135711943449039090
+--- Post 2135655728543400052
+POST lang=ja chars=148 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 7}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_old_post': 3, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.27/1.5 · total $7.75/40.0 · X est. total $63.32/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 7 of 68; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 7
+health: ok
