@@ -1,0 +1,86 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 32, 2.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 16 to research, submit budget 1
+--- Post 2135766761400066286
+POST lang=en chars=298 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135770024086536605
+POST lang=en chars=269 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "Andre Drummond's claim about Cleveland's seeding is incorrect: the Cavaliers finished the 2019-20 season 19-46 and last in the Eastern Conference, not 5th or 6th. https://www.nba.com/2019-20-season-reset-cavs https://www.basketball-reference.com/teams/CLE/2020.html" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.6975945234298706
+ALT 'The Cavaliers were 19-46 and finished last in the Eastern Conference in 2019-20, not 5th or 6th as Andre Drummond says. https://www.nba.com/2019-20-season-reset-cavs https://www.basketball-reference.com/teams/CLE/2020.html' score=0.25266385078430176
+SUBMIT 403 AI-note limit (post age 1.1h)
+--- Post 2135745023782064566
+POST lang=ja chars=82 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135731794599366838
+POST lang=th chars=33 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135734617160188107
+POST lang=en chars=87 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135754127401783628
+POST lang=en chars=852 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "The post omits Hegseth’s response: he called Tucker Carlson’s Iran-plan allegations 'fake garbage' and a 'false & shameless smear,' and Newsweek could not independently verify them as of Dec 23, 2026. https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-pushing-for-iran-war-escalation-12858654" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-3.38070011138916
+ALT "Hegseth publicly denied the reported Iran bombing plan as 'fake garbage' and a 'shameless smear'; as of Dec 23, 2026, Newsweek said it could not independently verify Carlson’s account. https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-pushing-for-iran-war-escalation-12858654" score=-3.464350938796997
+REWRITE "Hegseth called Tucker Carlson’s reported Iran bombing plan 'fake garbage' and a 'false & shameless smear,' Newsweek reported; Newsweek said it could not independently verify the claim as of Dec. 23, 2026. https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-pushing-for-iran-war-escalation-12858654" score=-4.300981044769287
+REJECTED score <= -0.7
+--- Post 2135725329004081206
+POST lang=en chars=588 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135736749531734221
+POST lang=en chars=222 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135698432035570039
+POST lang=en chars=65 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135729323411959874
+POST lang=ja chars=153 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135705775666577912
+POST lang=tr chars=194 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135669324195271095
+POST lang=en chars=67 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135725109986185466
+POST lang=en chars=97 links=1 media=0 alt_text=0
+backend exa searches 0 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135686899759190432
+POST lang=tr chars=93 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135653088971395323
+POST lang=en chars=118 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'The SNP guidance does not explicitly ban carol singing; it says religious observance in non-denominational schools should not include worship and that pupils should not be asked to express a particular religious belief through readings or songs. Reports describe carols as potentially affected under the proposal, not as a stated SNP ban. https://www.gbnews.com/politics/snp-carol-singing-schools-replaced-acts-of-mindfulness' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+REJECTED too long (340 chars, each URL counted as 1)
+--- Post 2135686761665962265
+POST lang=ja chars=98 links=0 media=6 alt_text=0
+backend exa searches 1 cost $0.007
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 14} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 32}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 2, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 6, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_old_post': 4, 'submit_403_ai_note_limit': 1}
+LLM today $0.37/1.5 · total $7.85/40.0 · X est. total $63.92/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 70; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
