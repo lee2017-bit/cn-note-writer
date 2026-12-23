@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135797032346394713",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2135677368328978530",
+      "text": "Las estatuas de Isabel y Fernando est\u00e1n en el hemiciclo del Congreso desde 1862, seg\u00fan el Congreso de los Diputados, por lo que la referencia del diputado no alude a una presencia ajena o reciente en la C\u00e1mara. https://www.rtve.es/play/videos/parlamento/parlamento-conoce-parlamento-arte-hemiciclo-del-congreso-30-04-2022/6524988/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135739137810412016",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
