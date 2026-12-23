@@ -1,0 +1,65 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 28, 3.5 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] (of 20)
+20 fetched, 11 to research, submit budget 1
+--- Post 2135511315590582459
+POST lang=en chars=298 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2135510024659288521
+POST lang=en chars=91 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2135517011761324370
+POST lang=en chars=453 links=0 media=2 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135502136100217302
+POST lang=en chars=312 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2135465414373019798
+POST lang=en chars=88 links=1 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135404620113424485
+POST lang=es chars=94 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2135430183720976857
+POST lang=en chars=99 links=1 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2135411675675414890
+POST lang=ja chars=40 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135218334652326050
+POST lang=en chars=97 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'The Christmas ham tradition is thought to have evolved from the Germanic pagan Yule boar sacrifice (sonargöltr), a pre-Christian ritual, not from a practice intended to make Muslims cry. https://en.wikipedia.org/wiki/Christmas_ham https://en.wikipedia.org/wiki/Sonarg%C3%B6ltr' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.2745845317840576
+ALT 'The custom of eating ham at Christmas predates Islam in Northern Europe and is linked to the pagan Yule boar sacrifice, sonargöltr; it did not originate as a way to provoke Muslims. https://en.wikipedia.org/wiki/Christmas_ham https://en.wikipedia.org/wiki/Sonarg%C3%B6ltr' score=-2.514927625656128
+REWRITE 'Wikipedia says the Christmas ham tradition is linked to the pre-Christian Germanic Yule boar sacrifice (sonargöltr), which predates Islam, not to making Muslims cry. https://en.wikipedia.org/wiki/Christmas_ham https://en.wikipedia.org/wiki/Sonarg%C3%B6ltr' score=-3.3961479663848877
+REJECTED score <= -0.7
+--- Post 2135351937692488007
+POST lang=ja chars=574 links=0 media=4 alt_text=4
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2135303950257807361
+POST lang=ja chars=79 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.023
+DRAFT '産経ニュース（2026年12月22日）によると、第16弾・第17弾の「チャームミニフィギュア（ランダム3種）」の絵柄は「まだひみつ」で、公式には公開されていません。御三家＋セイレーンという組み合わせは発表されておらず、投稿者が画像の色味を調整して推測したものです。 https://www.sankei.com/article/20261222-NID34MHCVRL7NFCOYLW2N3QHG4/?outputType=theme_oriconnews' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.13639190793037417
+ALT '第17弾「チャームミニフィギュア（ランダム3種）」の絵柄は、2026年12月22日時点の公式発表では「まだひみつ」とされています。御三家＋セイレーンという内容は公式に発表されたものではなく、画像の色調補正による推測です。 https://www.sankei.com/article/20261222-NID34MHCVRL7NFCOYLW2N3QHG4/?outputType=theme_oriconnews' score=-1.2687201499938965
+SUBMITTED note 2135527184861462859
+Search calls this run: {'exa': 8} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 21}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 6, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 2, 'rejected:score': 1, 'skipped_seen': 9, 'submitted': 1}
+LLM today $0.04/1.5 · total $7.53/40.0 · X est. total $59.77/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 67; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok
