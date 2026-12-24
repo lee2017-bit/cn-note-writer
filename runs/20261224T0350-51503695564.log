@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 37, 2.3 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 6, 9, 11, 12] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2135909398614831444
+POST lang=es chars=232 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005
+DRAFT 'Según Disney, Doctor Strange in the Multiverse of Madness costó 414,9 millones de dólares brutos (350,6 millones netos), no 200 millones. Su coste fue igual o mayor que los 400 millones que el post atribuye a Avengers: Doomsday. https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness https://www.boxofficemojo.com/title/tt9419884/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.39447876811027527
+ALT 'El presupuesto de Doctor Strange in the Multiverse of Madness fue de 414,9 millones de dólares brutos (350,6 netos) según Disney, no 200 millones; esa cifra es comparable o superior a los 400 millones de Avengers: Doomsday. https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness https://www.boxofficemojo.com/title/tt9419884/' score=0.026562277227640152
+SUBMITTED note 2135946031913205917
+--- Post 2135867231267696892
+POST lang=es chars=291 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.008
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 5, 'skipped_seen': 13, 'submitted': 1}
+LLM today $0.08/1.5 · total $8.15/40.0 · X est. total $66.92/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 6 of 76; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2135946031913205917",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2135909398614831444",
+      "text": "Seg\u00fan Disney, Doctor Strange in the Multiverse of Madness cost\u00f3 414,9 millones de d\u00f3lares brutos (350,6 millones netos), no 200 millones. Su coste fue igual o mayor que los 400 millones que el post atribuye a Avengers: Doomsday. https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness https://www.boxofficemojo.com/title/tt9419884/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135861588968235121",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
