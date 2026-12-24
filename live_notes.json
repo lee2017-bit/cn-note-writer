@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136008743372370192",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2135876298417328437",
+      "text": "Terminal 2 at Jomo Kenyatta International Airport, a permanent building serving low-cost and regional airlines, handles Kenya Airways' Mogadishu flights, per the airline's February 2024 announcement; there is no dedicated tent for Somalia flights. https://corporate.kenya-airways.com/en/news-press-release/2024/february/kenya-airways-resumes-nonstop-flights-to-mogadishu-fostering-regional-connectivity/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2135946031913205917",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

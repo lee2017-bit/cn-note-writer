@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 38, 2.2 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 8, 15] (of 18)
+18 fetched, 3 to research, submit budget 1
+--- Post 2135934932732043772
+POST lang=en chars=118 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135831217501286532
+POST lang=en chars=102 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135876298417328437
+POST lang=en chars=370 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "Kenya Airways' Nairobi–Mogadishu flights operate from Terminal 2 at Jomo Kenyatta International Airport, a permanent terminal used by low-cost and regional carriers, not a dedicated tent. The airline set this out when it resumed the route in February 2024. https://corporate.kenya-airways.com/en/news-press-release/2024/february/kenya-airways-resumes-nonstop-flights-to-mogadishu-fostering-regional-connectivity/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.48630520701408386
+ALT "Terminal 2 at Jomo Kenyatta International Airport, a permanent building serving low-cost and regional airlines, handles Kenya Airways' Mogadishu flights, per the airline's February 2024 announcement; there is no dedicated tent for Somalia flights. https://corporate.kenya-airways.com/en/news-press-release/2024/february/kenya-airways-resumes-nonstop-flights-to-mogadishu-fostering-regional-connectivity/" score=0.5428693294525146
+SUBMITTED note 2136008743372370192
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 3, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.13/1.5 · total $8.20/40.0 · X est. total $68.05/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 77; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
