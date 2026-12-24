@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 37, 2.4 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 15, 20] (of 20)
+20 fetched, 1 to research, submit budget 2
+--- Post 2135802631230734434
+POST lang=ar chars=98 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'لا توجد منظمة ماسونية عالمية واحدة يرأسها زعيم أو زعيمة واحدة. الماسونية تتكوّن من عشرات المحافل الكبرى المستقلة ذات السيادة، لكل منها نطاق قضائي خاص (مدينة أو ولاية أو دولة) ويرأس كل محفل كبير "أستاذ أكبر" خاص به. https://en.wikipedia.org/wiki/Grand_Lodge https://en.wikipedia.org/wiki/Freemasonry' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.6688482761383057
+ALT 'المحافل الكبرى الماسونية مستقلة وذات سيادة، ويترأس كل واحد منها أستاذ أكبر خاص به، ولا توجد هيئة مركزية واحدة تحكم الماسونية في العالم؛ فلا وجود لزعيمة عالمية واحدة للماسونية. https://en.wikipedia.org/wiki/Grand_Lodge https://en.wikipedia.org/wiki/Freemasonry' score=-1.724104881286621
+REWRITE 'لا توجد منظمة ماسونية عالمية واحدة يرأسها زعيم أو زعيمة؛ وفقًا للمحفل الكبير المتحد لإنجلترا، تتكوّن الماسونية من محافل كبرى مستقلة، لكل منها نطاق قضائي خاص ويرأسها أستاذ أكبر. https://en.wikipedia.org/wiki/Grand_Lodge https://en.wikipedia.org/wiki/Freemasonry' score=-0.5926196575164795
+REJECTED score <= -0.4
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'rejected:score': 1, 'skipped_old_post': 4, 'skipped_seen': 15}
+LLM today $0.04/1.5 · total $8.11/40.0 · X est. total $66.62/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 6 of 75; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
