@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136167769280233599",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2136134627207057514",
+      "text": "Chris Hemsworth is still listed among the MCU cast for Avengers: Doomsday (December 18, 2026), while the cast announced for Avengers: Secret Wars does not include Alan Ritchson. There is no record of Hemsworth announcing a handover of the role. https://en.wikipedia.org/wiki/Avengers:_Secret_Wars https://en.wikipedia.org/wiki/Avengers_Doomsday",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136135164543557994",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

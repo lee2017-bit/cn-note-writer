@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 41, 1.7 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 18] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2136150989786746956
+POST lang=en chars=301 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136134627207057514
+POST lang=en chars=981 links=0 media=3 alt_text=0
+backend exa searches 2 cost $0.003
+DRAFT 'Alan Ritchson does not appear in the announced cast of Avengers: Secret Wars, and Chris Hemsworth is credited in Avengers: Doomsday, released December 18, 2026. No announcement of Hemsworth stepping down as Thor has been made. https://en.wikipedia.org/wiki/Avengers:_Secret_Wars https://en.wikipedia.org/wiki/Avengers_Doomsday' tags=['factual_error'] date_check=search date
+claim_opinion_score=-0.24202847480773929
+ALT 'Chris Hemsworth is still listed among the MCU cast for Avengers: Doomsday (December 18, 2026), while the cast announced for Avengers: Secret Wars does not include Alan Ritchson. There is no record of Hemsworth announcing a handover of the role. https://en.wikipedia.org/wiki/Avengers:_Secret_Wars https://en.wikipedia.org/wiki/Avengers_Doomsday' score=-0.01315995305776596
+SUBMITTED note 2136167769280233599
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 2, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.28/1.5 · total $8.35/40.0 · X est. total $69.76/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 80; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
