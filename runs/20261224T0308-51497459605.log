@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 37, 2.4 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 6, 18] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2135870027714986165
+POST lang=in chars=50 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135867943611478251
+POST lang=ja chars=136 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.019
+DRAFT '犯罪したことだけを理由に退学を強制することはできませんが、学校教育法施行規則は、高等学校の生徒が性行不良で改善の見込みがないと認められる場合などに校長が退学をさせることができると定めています。犯罪行為が性行不良と評価されれば公立高校でも退学処分の対象になり得るため、「学校が生徒を退学させることはできない」という一般化は正確ではありません。 https://laws.e-gov.go.jp/law/322M40000080011' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.9093358516693115
+ALT '学校教育法施行規則は、高等学校の生徒が性行不良で改善の見込みがないと認められる場合などに校長が退学をさせることができると定めており、犯罪行為が性行不良と評価されれば公立高校でも退学処分の対象になり得ます。犯罪したことだけを理由に退学を強制できないとしても、「学校が生徒を退学させることはできない」と一般化するのは正確ではありません。 https://laws.e-gov.go.jp/law/322M40000080011' score=-2.9569528102874756
+REWRITE '「学校が生徒を退学させることはできません」とは限りません。学校教育法施行規則第26条は、高等学校の生徒が性行不良で改善の見込みがないと認められる場合などに校長が退学させることができると定めており、犯罪行為が性行不良と評価されれば公立高校でも退学処分の対象になり得ます。 https://laws.e-gov.go.jp/law/322M40000080011' score=-1.4783835411071775
+REJECTED score <= -0.4
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 4, 'skipped_seen': 14}
+LLM today $0.06/1.5 · total $8.13/40.0 · X est. total $66.72/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 6 of 75; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
