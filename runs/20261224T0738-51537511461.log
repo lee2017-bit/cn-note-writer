@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 38, 2.2 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 4, 11, 18] (of 18)
+18 fetched, 2 to research, submit budget 1
+--- Post 2135947502658724062
+POST lang=en chars=270 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135897019139133789
+POST lang=en chars=127 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'In GTA 6, Strength and Cardio only slip after workout windows are skipped for a few in-game days, and characters show visible wear after several days without sleep or rest — not after a single in-game day of shopping, robbing and exploring. https://gta.tech4gamers.com/gta-6/gameplay/character-stats/ https://gta.exputer.com/gta-6/gameplay/weight-exercise-and-sleep/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.4711990356445312
+ALT 'Visible wear and stat loss in GTA 6 build up over several in-game days: Strength and Cardio fall only once workout windows go unfilled for a few days, and fatigue marks come from days without sleep, so one day of ordinary activity is not enough. https://gta.tech4gamers.com/gta-6/gameplay/character-stats/ https://gta.exputer.com/gta-6/gameplay/weight-exercise-and-sleep/' score=-3.7691359519958496
+REWRITE 'GTA 6 does not lower Strength and Cardio after a single in-game day of shopping, robbing and exploring; Rockstar says those stats only slip after a few in-game days without workouts, and visible wear requires several days without sleep or rest. https://gta.tech4gamers.com/gta-6/gameplay/character-stats/ https://gta.exputer.com/gta-6/gameplay/weight-exercise-and-sleep/' score=-1.4638073444366455
+REJECTED score <= -0.4
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 3, 'skipped_seen': 13}
+LLM today $0.13/1.5 · total $8.19/40.0 · X est. total $67.96/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 76; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
