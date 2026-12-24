@@ -1,0 +1,61 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 44, 1.6 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 17] (of 20)
+20 fetched, 11 to research, submit budget 2
+--- Post 2136188421810917726
+POST lang=en chars=569 links=0 media=2 alt_text=0
+backend exa searches 2 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136190039616815450
+POST lang=pt chars=350 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136176444506075265
+POST lang=pt chars=608 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136180623031083108
+POST lang=en chars=419 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'This claim traces to a satirical post from the Paradox account, which presents fictional stories rather than transfer news; no reliable source confirms an Al Nassr agreement for Bruno Fernandes. He remains under contract at Manchester United until summer 2028. https://www.eremnews.com/sports/q201h9c' tags=['factual_error', 'misinterpreted_satire'] date_check=search date
+claim_opinion_score=0.3723709285259247
+ALT 'No reliable source confirms that Al Nassr have agreed a deal for Bruno Fernandes; the report originated from a satirical X account that posts fictional stories. Fernandes is contracted to Manchester United until summer 2028. https://www.eremnews.com/sports/q201h9c' score=-0.12154494225978851
+SUBMITTED note 2136210306091176339
+--- Post 2136174406653088098
+POST lang=en chars=1207 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136171270764941478
+POST lang=en chars=251 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136106982914601198
+POST lang=en chars=69 links=0 media=14 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136130026747932881
+POST lang=en chars=727 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136135853269205371
+POST lang=en chars=67 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136057101156044904
+POST lang=tr chars=299 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136137573311656059
+POST lang=en chars=80 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 16} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 21}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 8, 'skipped_old_post': 2, 'skipped_seen': 7, 'submitted': 1}
+LLM today $0.33/1.5 · total $8.40/40.0 · X est. total $70.24/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 83; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

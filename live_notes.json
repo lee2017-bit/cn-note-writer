@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136210306091176339",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "misinterpreted_satire"
+      ],
+      "post_id": "2136180623031083108",
+      "text": "This claim traces to a satirical post from the Paradox account, which presents fictional stories rather than transfer news; no reliable source confirms an Al Nassr agreement for Bruno Fernandes. He remains under contract at Manchester United until summer 2028. https://www.eremnews.com/sports/q201h9c",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136189292234076223",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
