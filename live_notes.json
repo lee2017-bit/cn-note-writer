@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136123869144498680",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2136095163265019964",
+      "text": "Paapa Essiedu is still playing Severus Snape: in a Dec. 19, 2026 interview at the Season 1 premiere, he said Season 2 was already \"halfway through\" filming with him in the role. No departure or recasting has been announced. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136008743372370192",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

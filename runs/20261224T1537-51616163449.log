@@ -1,0 +1,38 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 39, 1.8 days left, daily limit 10, remaining quota 3 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2135868833520885977, referenced post 2135791795380326758 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 5, 10, 14, 15, 16] (of 19)
+19 fetched, 4 to research, submit budget 3
+--- Post 2136097414398247086
+POST lang=en chars=502 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136095163265019964
+POST lang=en chars=498 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Paapa Essiedu is still playing Severus Snape: in a Dec. 19, 2026 interview at the Season 1 premiere, he said Season 2 was already "halfway through" filming with him in the role. No departure or recasting has been announced. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.4413844645023346
+ALT "Season 2 of HBO's Harry Potter was already halfway through filming as of Dec. 19, 2026, with Paapa Essiedu still in the role of Snape, he said at the Season 1 premiere. There is no announced exit or recasting. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/" score=-0.14930707216262817
+SUBMITTED note 2136123869144498680
+--- Post 2136045276758728809
+POST lang=en chars=83 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2136030591795552281
+POST lang=es chars=299 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.005
+DRAFT 'La demanda citada alega que el Autopilot no frenó ni avisó al conductor ante el camión; no sostiene que Tesla programe la desconexión para culparlo. https://www.bbc.com/urdu/articles/c9vgg474kgmlo' tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.120152711868286
+ALT 'Según la demanda, el Autopilot detectó el camión y no frenó ni alertó; la acusación no es que Tesla desconecte el sistema a propósito para responsabilizar al conductor. https://www.bbc.com/urdu/articles/c9vgg474kgmlo' score=-2.768423080444336
+REWRITE 'La demanda citada no alega que Tesla programe la desconexión del Autopilot para culpar al conductor; alega que el sistema no frenó ni avisó antes del impacto y se desactivó cuando ya era tarde. https://www.bbc.com/urdu/articles/c9vgg474kgmlo' score=-1.3811750411987305
+REJECTED score <= -0.4
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 5, 'skipped_seen': 10, 'submitted': 1}
+LLM today $0.21/1.5 · total $8.28/40.0 · X est. total $69.01/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 78; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
