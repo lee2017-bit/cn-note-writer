@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 45, 1.6 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 9, 10, 19] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2136204532912890247
+POST lang=en chars=113 links=0 media=4 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136128318181130440
+POST lang=ar chars=272 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'توقّف تصدير الكهرباء الإيرانية إلى العراق عبر خطوط النقل الأربعة منذ أكثر من عام بسبب العقوبات الأمريكية، والغاز يصل بنصف الكميات التعاقدية (25 من 50 مليون م³ يوميًا) وتُقطع الإمدادات شتاءً. فالتزويد لم يكن متواصلًا من 2018 إلى 2026. https://www.rudaw.net/english/categories/iraq/1078347/iraq-owes-2-billion-in-previous-gas-imports-amid-continued-reliance-on-iranian-energy' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.328831434249878
+ALT 'لم يكن التزويد الإيراني للعراق بالطاقة متواصلًا بين 2018 و2026: خطوط الكهرباء الأربعة متوقفة منذ أكثر من عام بفعل العقوبات الأمريكية، وإمدادات الغاز تبلغ نصف الكميات المتفق عليها وتتوقف في أشهر الشتاء. https://www.rudaw.net/english/categories/iraq/1078347/iraq-owes-2-billion-in-previous-gas-imports-amid-continued-reliance-on-iranian-energy' score=-1.3952956199645996
+REWRITE 'لم يكن تزويد إيران العراق بالطاقة متواصلًا من 2018 إلى 2026: فقد ذكرت رويترز أن تصدير الكهرباء عبر خطوط النقل توقف منذ أكثر من عام بسبب العقوبات الأمريكية، وأن الغاز يصل بنحو نصف الكميات التعاقدية (25 من 50 مليون م³ يوميًا) وتُقطع الإمدادات شتاءً. https://www.rudaw.net/english/categories/iraq/1078347/iraq-owes-2-billion-in-previous-gas-imports-amid-continued-reliance-on-iranian-energy' score=-1.3109827041625977
+REJECTED score <= -0.4
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 6, 'skipped_seen': 12}
+LLM today $0.34/1.5 · total $8.41/40.0 · X est. total $70.54/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 83; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
