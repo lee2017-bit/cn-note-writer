@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 43, 1.7 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 13, 18] (of 20)
+20 fetched, 4 to research, submit budget 1
+--- Post 2136173678593458182
+POST lang=en chars=107 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136129778986164582
+POST lang=en chars=226 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136032736410271954
+POST lang=es chars=357 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136164668565565503
+POST lang=en chars=346 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Paapa Essiedu is still playing Snape in Season 2. In a Dec. 19, 2026 interview he said production was "halfway through series two," and HBO renewed the show for a second season in May 2026. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/ https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)' tags=['factual_error', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.4829418957233429
+ALT 'HBO renewed Harry Potter for a second season in May 2026, and Paapa Essiedu said on Dec. 19, 2026 that filming was "halfway through series two" — he has not left the role of Snape. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/ https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)' score=-1.467281937599182
+REWRITE 'The post\'s claim that Paapa Essiedu will not return for Season 2 is incorrect: in a Dec. 19, 2026 interview, he said production was "halfway through series two," and HBO renewed the show for a second season in May 2026. https://screenrant.com/harry-potter-season-2-filming-update-paapa-essiedu/ https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)' score=-0.3095357120037079
+SUBMITTED note 2136189292234076223
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 10}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 3, 'skipped_old_post': 3, 'skipped_seen': 13, 'submitted': 1}
+LLM today $0.30/1.5 · total $8.37/40.0 · X est. total $70.14/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 82; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
