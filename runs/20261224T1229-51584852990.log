@@ -1,0 +1,86 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 39, 2.0 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 16 to research, submit budget 1
+--- Post 2136030604710068262
+POST lang=ja chars=39 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136051861689934288
+POST lang=en chars=131 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136011762080354425
+POST lang=th chars=129 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136025126806446367
+POST lang=zh chars=68 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136019431943770497
+POST lang=en chars=704 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136010973399875613
+POST lang=en chars=98 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135992013254426971
+POST lang=hi chars=145 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135992647961751808
+POST lang=en chars=35 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136010735142539412
+POST lang=en chars=103 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135988641985868169
+POST lang=pl chars=90 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135943309973696967
+POST lang=ja chars=94 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135948632717488285
+POST lang=ja chars=58 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.005
+DRAFT '「トワツガイ」は公式に「女性向け」を売り文句として掲げた作品ではなく、ジャンルは百合・ファンタジー・RPGで、スクウェア・エニックスのスマートフォン向けRPGとして2023年2月16日に配信開始、2024年7月23日にサービスを終了しました。終了理由を「女性向け」として売り出したこととする公式の説明は確認できません。 https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AF%E3%83%84%E3%82%AC%E3%82%A4' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.6183760166168213
+ALT 'スクウェア・エニックスの「トワツガイ」は百合・ファンタジー・RPGとして2023年2月16日から配信され、2024年7月23日にサービスを終了した作品です。「女性向け」を公式の売り文句としていた事実や、それを理由としたサービス終了を示す情報はありません。 https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AF%E3%83%84%E3%82%AC%E3%82%A4' score=-1.8577795028686523
+REWRITE '「トワツガイ」は公式に「女性向け」と銘打った作品ではなく、スクウェア・エニックスが百合やストーリーを重視する層向けに配信した作品です。同社は2024年7月23日にサービスを終了したと発表しています。 https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AF%E3%83%84%E3%82%AC%E3%82%A4' score=-1.460652470588684
+REJECTED score <= -0.4
+--- Post 2135918022363930967
+POST lang=ja chars=160 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2135938134181605591
+POST lang=en chars=57 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2135940204641075558
+POST lang=ja chars=144 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.006
+DRAFT '陸上自衛隊は2026年12月17日付で陸上幕僚長をトップとする調査組織を設置し、同21日には一部の内部調査結果を公表しています。衛生隊員が「訓練」を目撃し血圧を測定したことや、阿部容疑者の会社との契約3件も明らかにされており、「何も動いていない」とは言えません。 https://www.jiji.com/jc/article?g=soc&k=2026122100672 https://www.yomiuri.co.jp/national/incident/20261221-GYT1T00310/' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-0.9486194849014282
+ALT '2026年12月21日、陸上自衛隊は一部の内部調査結果を公表し、同17日付で陸上幕僚長をトップとする調査組織も設置したと明らかにしました。内部調査が「何も動いていない」状態だとする投稿の前提は、この時点の公表内容と合いません。 https://www.jiji.com/jc/article?g=soc&k=2026122100672 https://www.yomiuri.co.jp/national/incident/20261221-GYT1T00310/' score=-1.892857313156128
+REWRITE '「何も動いていない」は事実と異なります。陸上自衛隊の発表によると、同隊は2026年12月17日に陸上幕僚長をトップとする調査組織を設置し、同21日に一部の内部調査結果を公表しており、衛生隊員が「訓練」を目撃し血圧を測定したことや阿部容疑者の会社との契約3件も明らかにされています。 https://www.jiji.com/jc/article?g=soc&k=2026122100672 https://www.yomiuri.co.jp/national/incident/20261221-GYT1T00310/' score=-0.4955883324146271
+REJECTED score <= -0.4
+--- Post 2136014758419767518
+POST lang=hi chars=73 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.001
+ERROR LLM returned no JSON (cost $0.0259)
+Search calls this run: {'exa': 13} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 29}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'error': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 9, 'rejected:score': 2, 'skipped_old_post': 4}
+LLM today $0.17/1.5 · total $8.23/40.0 · X est. total $68.15/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 77; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
