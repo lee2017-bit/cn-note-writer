@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136178539879661917",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2136161084432372077",
+      "text": "Google's Gemini app model guide lists only Gemini Helium, Neon, and Carbon; there is no \"Gemini 4 Neon 2\" model. As of Dec. 24, 2026, Google's published lineup and release list contain no such name, so the model credited in the post isn't one Google offers. https://support.google.com/gemini/answer/18648722?co=GENIE.Platform%3DAndroid&hl=en https://en.wikipedia.org/wiki/Google_Gemini",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136167769280233599",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

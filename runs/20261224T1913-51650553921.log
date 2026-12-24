@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 42, 1.7 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 12] (of 19)
+19 fetched, 4 to research, submit budget 1
+--- Post 2136128495499583739
+POST lang=pt chars=57 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136154023371637026
+POST lang=en chars=405 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2136153604725633305
+POST lang=tr chars=303 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136161084432372077
+POST lang=en chars=395 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'Google\'s Gemini app model guide lists only Gemini Helium, Neon, and Carbon; there is no "Gemini 4 Neon 2" model. As of Dec. 24, 2026, Google\'s published lineup and release list contain no such name, so the model credited in the post isn\'t one Google offers. https://support.google.com/gemini/answer/18648722?co=GENIE.Platform%3DAndroid&hl=en https://en.wikipedia.org/wiki/Google_Gemini' tags=['factual_error'] date_check=model date only
+claim_opinion_score=-0.1788545846939087
+ALT 'As of Dec. 24, 2026, the models Google lists for the Gemini app are Helium, Neon, and Carbon, and its release list shows no "Gemini 4 Neon 2." The post credits the video to a model name that doesn\'t appear in Google\'s own documentation. https://support.google.com/gemini/answer/18648722?co=GENIE.Platform%3DAndroid&hl=en https://en.wikipedia.org/wiki/Google_Gemini' score=-1.033692717552185
+SUBMITTED note 2136178539879661917
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:model date only': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 2, 'skipped_seen': 13, 'submitted': 1}
+LLM today $0.29/1.5 · total $8.36/40.0 · X est. total $69.95/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 81; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
