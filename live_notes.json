@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136576835873837248",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136522016056627342",
+      "text": "The link goes to a third-party page that requires following @theasadanwar, not to Spotify. Spotify's 3-month free Premium trial is redeemed only directly with Spotify, requires a payment method, and is limited to new Premium subscribers. https://www.spotify.com/uk/legal/premium-individual-3-month-trial-terms/ https://www.spotify.com/us/legal/intro-offer-terms-and-conditions/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136483376047722595",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

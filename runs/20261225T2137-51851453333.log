@@ -1,0 +1,92 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 54, 0.6 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 18 to research, submit budget 1
+--- Post 2136528816206221639
+POST lang=en chars=97 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136532938690891778
+POST lang=en chars=181 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136523414797967609
+POST lang=en chars=214 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136525287404011922
+POST lang=en chars=834 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136527203689279538
+POST lang=en chars=183 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136516254030811183
+POST lang=en chars=389 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136534147128758503
+POST lang=en chars=97 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'The 48% was an early snapshot taken right after debut; Rotten Tomatoes now lists a 76% audience score (Popcornmeter) from 100+ ratings, and CBR reported it had already climbed to 75% as more reviews came in. https://www.cbr.com/hbo-harry-potter-season-1-rotten-tomatoes-score/ https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone/s01' tags=['outdated_information', 'missing_important_context'] date_check=search date
+claim_opinion_score=-1.7684128284454346
+ALT "Rotten Tomatoes currently shows a 76% audience score for HBO's Harry Potter from 100+ ratings, up from the 48% early figure the post cites, which CBR noted had risen to 75% as ratings accumulated. https://www.cbr.com/hbo-harry-potter-season-1-rotten-tomatoes-score/ https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone/s01" score=-1.6647526025772097
+REWRITE "The post's 48% audience score was an early figure based on very few ratings; Rotten Tomatoes now lists a 76% audience score for HBO's Harry Potter from over 100 ratings, CBR reported. https://www.cbr.com/hbo-harry-potter-season-1-rotten-tomatoes-score/ https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone/s01" score=-2.533824920654297
+REJECTED score <= -0.4
+--- Post 2136515795194884107
+POST lang=en chars=300 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136497521803272639
+POST lang=en chars=661 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136496281149444418
+POST lang=en chars=77 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136492008772702633
+POST lang=fr chars=78 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136490140885450947
+POST lang=en chars=61 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136522016056627342
+POST lang=en chars=78 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.007
+DRAFT "The link goes to a third-party page that requires following @theasadanwar, not to Spotify. Spotify's 3-month free Premium trial is redeemed only directly with Spotify, requires a payment method, and is limited to new Premium subscribers. https://www.spotify.com/uk/legal/premium-individual-3-month-trial-terms/ https://www.spotify.com/us/legal/intro-offer-terms-and-conditions/" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.9712260961532592
+ALT "Spotify's 3-month free Premium trial must be claimed directly from Spotify, needs valid payment details, and is open only to people who have never had Premium; the linked page is a third-party site that first asks you to follow @theasadanwar. https://www.spotify.com/uk/legal/premium-individual-3-month-trial-terms/ https://www.spotify.com/us/legal/intro-offer-terms-and-conditions/" score=0.7424113750457764
+SUBMITTED note 2136576835873837248
+--- Post 2136466440987496596
+POST lang=en chars=77 links=0 media=0 alt_text=0
+--- Post 2136454962074808804
+POST lang=en chars=65 links=1 media=0 alt_text=0
+--- Post 2136479091880788445
+POST lang=en chars=1777 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136506722051109195
+POST lang=en chars=1101 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+--- Post 2136491114538631577
+POST lang=en chars=178 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.008
+DRAFT 'Ovulation usually occurs about 14 days before the next period begins, not 14 days after a period ends; the fertile window runs from about 5 days before ovulation to 1 day after. ACOG puts typical-use pregnancy rates for fertility awareness at 12–24 in 100. https://www.acog.org/womens-health/faqs/fertility-awareness-based-methods-of-family-planning https://www.acog.org/womens-health/experts-and-stories/the-latest/trying-to-get-pregnant-heres-when-to-have-sex' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=1.015150785446167
+ALT 'ACOG notes the fertile window spans about 5 days before ovulation through 1 day after, and typical-use fertility awareness leads to 12–24 pregnancies per 100 women in the first year. Ovulation is counted 14 days before the next period, not 14 days after one ends. https://www.acog.org/womens-health/faqs/fertility-awareness-based-methods-of-family-planning https://www.acog.org/womens-health/experts-and-stories/the-latest/trying-to-get-pregnant-heres-when-to-have-sex' score=0.9119305610656738
+Search calls this run: {'exa': 11} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 30}
+
+Counts: {'date_check:not time-sensitive': 2, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 7, 'refusal:NOT ENOUGH EVIDENCE': 6, 'rejected:score': 1, 'skipped_budget_full': 3, 'skipped_old_post': 2, 'submitted': 1}
+LLM today $0.51/1.5 · total $8.93/40.0 · X est. total $74.32/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 8 posts, outcomes ['NO NOTE NEEDED', 'NO NOTE NEEDED', 'NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE', 'NOT ENOUGH EVIDENCE', 'NO NOTE NEEDED', 'NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE'], passed 0; so far 51 posts, 10 passed, $0.200 of $1.0
+ratings: helpful 1, not helpful 5 of 93; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
