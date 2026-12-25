@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 15, 'notes_written_in_past_24_hours': 11, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 50, 1.1 days left, daily limit 15, remaining quota 4 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 1 to research, submit budget 4
+--- Post 2136070761580302538
+POST lang=en chars=43 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.009
+DRAFT "Panettone is one of Italy's best-selling Christmas products: Italians bought over 50 million of them in the 2022 season alone, up 19.5% year on year, and roughly 95 million panettone and pandoro combined are sold nationwide each Christmas. https://www.ansa.it/canale_terraegusto/notizie/ortofrutta/2022/12/27/boom-vendite-per-panettone-50mln-di-pezzi-in-tutta-italia_0440580d-18ae-436e-9cdb-d3c7d59f3b94.html https://en.ilsole24ore.com/art/panettone-and-pandoro-christmas-sales-forecast-positive-AG4uDJGB" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.3702005743980408
+ALT "Italians buy tens of millions of panettone every Christmas — more than 50 million pieces in the 2022 season, a 19.5% rise on the year before — so the linked column's premise that Italians don't eat it is contradicted by sales data. https://www.ansa.it/canale_terraegusto/notizie/ortofrutta/2022/12/27/boom-vendite-per-panettone-50mln-di-pezzi-in-tutta-italia_0440580d-18ae-436e-9cdb-d3c7d59f3b94.html https://en.ilsole24ore.com/art/panettone-and-pandoro-christmas-sales-forecast-positive-AG4uDJGB" score=-0.691297173500061
+SUBMITTED note 2136390916017369407
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'date_check:not time-sensitive': 1, 'skipped_old_post': 1, 'skipped_seen': 18, 'submitted': 1}
+LLM today $0.29/1.5 · total $8.71/40.0 · X est. total $72.74/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 22 posts so far
+ratings: helpful 2, not helpful 6 of 89; last 20 notes: 1 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok

@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136390916017369407",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2136070761580302538",
+      "text": "Panettone is one of Italy's best-selling Christmas products: Italians bought over 50 million of them in the 2022 season alone, up 19.5% year on year, and roughly 95 million panettone and pandoro combined are sold nationwide each Christmas. https://www.ansa.it/canale_terraegusto/notizie/ortofrutta/2022/12/27/boom-vendite-per-panettone-50mln-di-pezzi-in-tutta-italia_0440580d-18ae-436e-9cdb-d3c7d59f3b94.html https://en.ilsole24ore.com/art/panettone-and-pandoro-christmas-sales-forecast-positive-AG4uDJGB",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136385576311939421",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
