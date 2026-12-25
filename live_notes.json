@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136274055124635978",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2136110934372364318",
+      "text": "Silinen dosyalar her zaman geri getirilemez: dosya silindi\u011finde disk k\u00fcmeleri yeniden kullan\u0131m i\u00e7in i\u015faretlenir ve \u00fczerine yaz\u0131l\u0131rsa kurtarma imk\u00e2ns\u0131z hale gelir. TestDisk gibi ara\u00e7lar ancak k\u00fcmeler yeniden kullan\u0131lmam\u0131\u015fsa dosyalar\u0131 kurtarabilir. https://tr.wikipedia.org/wiki/TestDisk",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136210306091176339",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
