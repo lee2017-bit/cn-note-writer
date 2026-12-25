@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 46, 1.4 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 12, 13, 19] (of 20)
+20 fetched, 1 to research, submit budget 1
+--- Post 2136180443674288460
+POST lang=en chars=314 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT 'Tapping out is not a way to end a wrestling match. Under United World Wrestling rules, a wrestler who taps or shouts while held in a danger position does not stop the bout, and the referee may instead call a fall. https://sportsmaze.com/sports/wrestling/rules/freestyle/the-fall' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-2.665675163269043
+ALT "Under United World Wrestling rules, tapping or shouting while held in a danger position does not stop a wrestling bout, and the referee may instead call a fall. The post's premise that a wrestler can tap out to end a match is not how the sport works. https://sportsmaze.com/sports/wrestling/rules/freestyle/the-fall" score=-3.724211215972901
+REWRITE 'There is no tapping out in wrestling; under United World Wrestling rules, a wrestler who taps or shouts while held in a danger position does not stop the bout, and the referee may instead call a fall. https://sportsmaze.com/sports/wrestling/rules/freestyle/the-fall' score=-3.2712244987487793
+REJECTED score <= -0.4
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'rejected:score': 1, 'skipped_old_post': 4, 'skipped_seen': 15}
+LLM today $0.07/1.5 · total $8.49/40.0 · X est. total $71.74/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 84; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
