@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 46, 1.4 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 8, 9, 15] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2136219441256124507
+POST lang=ar chars=153 links=0 media=3 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136224360453275889
+POST lang=en chars=63 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'As of Dec 24, 2026, Prime Video has released no trailer for Hazbin Hotel Season 3 and has announced no release date for it. The "Charlie Meets Kirk" video is fan-made content, not an official trailer. https://adigitalboom.com/culture/hazbin-hotel-season-3/' tags=['manipulated_media', 'missing_important_context'] date_check=search date
+claim_opinion_score=-1.3499900102615356
+ALT 'No official Hazbin Hotel Season 3 trailer exists: as of Dec 24, 2026, Prime Video has announced neither a season 3 trailer nor a release date, so the "Charlie Meets Kirk" clip is fan work rather than an official trailer. https://adigitalboom.com/culture/hazbin-hotel-season-3/' score=-0.5880742073059082
+REWRITE "The post's clip is not an official Hazbin Hotel Season 3 trailer: Prime Video's official listings show no Season 3 trailer or release date as of Dec. 24, 2026, and the 'Charlie Meets Kirk' clip is AI-generated fan content. https://adigitalboom.com/culture/hazbin-hotel-season-3/" score=-1.4756064414978027
+REJECTED score <= -0.4
+--- Post 2136108080685576440
+POST lang=ja chars=81 links=0 media=4 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_old_post': 3, 'skipped_seen': 14}
+LLM today $0.06/1.5 · total $8.48/40.0 · X est. total $71.54/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 84; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
