@@ -1,5 +1,39 @@
 [
   {
+    "id": "2136483376047722595",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2136379047349297498",
+      "text": "No such confirmation exists. Coverage of Avengers: Doomsday's deleted scenes labels the Deadpool/Green Goblin and Doctor Octopus material as leaked or rumored, not confirmed by Marvel Studios, and describes Deadpool fighting Doc Ock or Green Goblin, not Magneto. https://epicstream.com/article/7-major-scenes-marvel-cut-from-avengers-doomsday https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2136483355629879417",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2136422020862595078",
+      "text": "According to GOV.UK, a TV Licence is needed only to watch or record live TV on any channel or to use BBC iPlayer, so households that only use streaming services, on-demand TV or DVDs do not pay the \u00a3180 fee. https://www.gov.uk/find-licences/tv-licence",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136478030713540655",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

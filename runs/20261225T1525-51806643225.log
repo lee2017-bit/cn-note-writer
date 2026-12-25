@@ -1,0 +1,41 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 15, 'notes_written_in_past_24_hours': 13, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 52, 0.9 days left, daily limit 15, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 8, 15, 20] (of 20)
+20 fetched, 5 to research, submit budget 2
+--- Post 2136409121427538144
+POST lang=en chars=144 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136457704252313932
+POST lang=tr chars=118 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136422020862595078
+POST lang=en chars=133 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT 'The TV licence is not paid by all households. GOV.UK says you need one only to watch or record live TV on any channel or to use BBC iPlayer; it is not required for streaming services, on-demand TV or DVDs. https://www.gov.uk/find-licences/tv-licence' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.31455370783805847
+ALT 'According to GOV.UK, a TV Licence is needed only to watch or record live TV on any channel or to use BBC iPlayer, so households that only use streaming services, on-demand TV or DVDs do not pay the £180 fee. https://www.gov.uk/find-licences/tv-licence' score=-0.21730780601501465
+SUBMITTED note 2136483355629879417
+--- Post 2136379047349297498
+POST lang=en chars=335 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "No such confirmation exists. Coverage of Avengers: Doomsday's deleted scenes labels the Deadpool/Green Goblin and Doctor Octopus material as leaked or rumored, not confirmed by Marvel Studios, and describes Deadpool fighting Doc Ock or Green Goblin, not Magneto. https://epicstream.com/article/7-major-scenes-marvel-cut-from-avengers-doomsday https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/" tags=['factual_error', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.251360148191452
+ALT "As of Dec 22, 2026, reporting lists the Deadpool, Green Goblin and Doctor Octopus scenes among Doomsday's rumored cuts, with no confirmation from Marvel Studios; the described fights involve Deadpool, not Magneto. https://epicstream.com/article/7-major-scenes-marvel-cut-from-avengers-doomsday https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/" score=-0.98186993598938
+SUBMITTED note 2136483376047722595
+--- Post 2136412918665121856
+POST lang=en chars=46 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 9}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_old_post': 4, 'skipped_seen': 11, 'submitted': 2}
+LLM today $0.46/1.5 · total $8.88/40.0 · X est. total $74.22/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 3 posts, outcomes ['NOT ENOUGH EVIDENCE', 'draft', 'draft'], passed 2; so far 43 posts, 10 passed, $0.186 of $1.0
+ratings: helpful 2, not helpful 6 of 92; last 20 notes: 1 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok
