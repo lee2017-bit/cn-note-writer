@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136478030713540655",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2136363108260041044",
+      "text": "The steak-cooking clip is not from Christmas 2026; it appears in Erling Haaland's YouTube debut episode, filmed in early October 2025 and published on 23 October 2025, which shows him and Isabel Johansen cooking tomahawk steak. https://www.bbc.co.uk/sport/football/articles/c740n38ve9yo https://www.telegraph.co.uk/football/2025/10/23/erling-haaland-eating-steak-hands-raw-milk-life-youtube/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136390916017369407",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
