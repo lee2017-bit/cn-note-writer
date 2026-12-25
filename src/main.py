@@ -7,6 +7,7 @@ Everything here is a rule applied to all posts.
 """
 
 import argparse
+import json
 import os
 import subprocess
 import sys
@@ -61,6 +62,7 @@ class Run:
         self.seen = load_seen()
         self.counts: Dict[str, int] = {}
         self.results: List[Dict] = []
+        self.refused_media: List[Dict] = []  # input of the image trial (src/shadow_media.py)
 
     def count(self, key: str) -> None:
         with _lock:
@@ -132,6 +134,9 @@ class Run:
             if result.refusal:
                 self.count(f"refusal:{result.refusal.split(':')[0]}")
                 log.append(f"REFUSAL {result.refusal}")
+                if pwc.post.media and result.refusal.startswith(("NOT ENOUGH EVIDENCE", "NO NOTE NEEDED", "NO EVIDENCE FOUND")):
+                    with _lock:
+                        self.refused_media.append({"refusal": result.refusal, "post": pwc.model_dump(mode="json")})
                 if result.refusal.startswith("NO CITABLE SOURCE"):
                     self._tag_result(post_id, format_fail="no source", raw_output=result.raw_output)
                 return
@@ -290,6 +295,18 @@ def _adaptive_threshold(ledger, remaining_quota: int, base: float, daily_limit: 
     return thr
 
 
+def _write_shadow_queue(posts: List[Dict], test_mode: bool) -> None:
+    """Hand refused posts with media to the image trial through a file on the runner (never published)."""
+    path = os.getenv("SHADOW_QUEUE")
+    if not path or test_mode:
+        return
+    try:
+        with open(path, "w") as f:
+            json.dump(posts, f)
+    except Exception as e:  # noqa: BLE001  (the trial must never disturb the writer)
+        print(f"image trial queue not written: {type(e).__name__}")
+
+
 def main() -> None:
     dotenv.load_dotenv()
     p = argparse.ArgumentParser(description="Run the note writer once.")
@@ -421,6 +438,7 @@ def main() -> None:
         if not args.dry_run:
             save_seen(run.seen)
         append_results(run.results, test_mode, args.dry_run)
+        _write_shadow_queue(run.refused_media, test_mode)
 
     summary = f"Counts: {dict(sorted(run.counts.items()))}\n{run.ledger.summary()}"
     print("\n" + summary)
