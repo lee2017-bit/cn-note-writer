@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 46, 1.4 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 15, 16] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2136190180046356735
+POST lang=en chars=426 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136255095105020027
+POST lang=en chars=185 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136226563465334886
+POST lang=en chars=545 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "ADOR's Dec 8, 2026 announcement said NewJeans will return in the first half of 2027 with only Haerin and Hyein; it mentioned no new trainees or five-member lineup, and said Minji and Hanni remain open to future group activities. https://en.yna.co.kr/view/AEN20261208005651315 https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o" tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-0.014392472803592682
+ALT 'No trainee additions or five-member rebuild were announced: ADOR said on Dec 8, 2026 that only Haerin and Hyein will release the first-half 2027 NewJeans album, with Minji pursuing acting and Hanni going solo while both stay open to future group work. https://en.yna.co.kr/view/AEN20261208005651315 https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o' score=0.545377254486084
+SUBMITTED note 2136295182249214308
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_old_post': 3, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.07/1.5 · total $8.49/40.0 · X est. total $71.84/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 85; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

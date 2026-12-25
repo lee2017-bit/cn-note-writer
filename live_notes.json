@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136295182249214308",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136226563465334886",
+      "text": "No trainee additions or five-member rebuild were announced: ADOR said on Dec 8, 2026 that only Haerin and Hyein will release the first-half 2027 NewJeans album, with Minji pursuing acting and Hanni going solo while both stay open to future group work. https://en.yna.co.kr/view/AEN20261208005651315 https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136274055124635978",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
