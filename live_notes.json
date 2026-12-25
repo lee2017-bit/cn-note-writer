@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136332582765711644",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136162424126628083",
+      "text": "Um layout gerado por IA n\u00e3o substitui um projeto arquitet\u00f4nico: a Lei 12.378/2010 inclui projeto e especifica\u00e7\u00e3o entre as atribui\u00e7\u00f5es do arquiteto e urbanista, profissional habilitado a assumir a responsabilidade t\u00e9cnica. https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12378.htm",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136295182249214308",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

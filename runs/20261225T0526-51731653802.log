@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 47, 1.3 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 11, 13, 15, 16] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2136276994241286325
+POST lang=zh chars=125 links=0 media=3 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136162424126628083
+POST lang=pt chars=138 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'A Lei 12.378/2010 regula o exercício da Arquitetura e Urbanismo e inclui projeto e especificação entre as atribuições do arquiteto e urbanista. Um layout gerado por IA, sem responsabilidade técnica de profissional habilitado, não equivale a um projeto arquitetônico. https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12378.htm' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.6273677349090576
+ALT 'Uma planta gerada por IA não substitui um projeto arquitetônico: a Lei 12.378/2010 regula a profissão de arquiteto e urbanista e inclui projeto e especificação entre suas atribuições. https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12378.htm' score=-0.8019429445266724
+REWRITE 'Um layout gerado por IA não substitui um projeto arquitetônico: a Lei 12.378/2010 inclui projeto e especificação entre as atribuições do arquiteto e urbanista, profissional habilitado a assumir a responsabilidade técnica. https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12378.htm' score=-0.2771743834018707
+SUBMITTED note 2136332582765711644
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 4, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.13/1.5 · total $8.55/40.0 · X est. total $72.34/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 1 posts, outcomes ['draft'], passed 1; so far 7 posts, 2 passed, $0.027 of $1.0
+ratings: helpful 1, not helpful 6 of 86; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
