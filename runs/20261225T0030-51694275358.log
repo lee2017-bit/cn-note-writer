@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 45, 1.5 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 5, 18] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2136201341097619681
+POST lang=en chars=187 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136085019823075356
+POST lang=en chars=62 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Matthew 1:25 says Joseph had no union with Mary until she gave birth. The verse covers only the time before the birth and says nothing about what followed, so it neither affirms nor denies that Mary remained a virgin afterward. https://tips.translation.bible/story/translation-commentary-on-matthew-125/ https://openwordbible.org/mat/1/25/' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.8674463033676147
+REWRITE 'Matthew 1:24-25 does not state that Mary did not remain a virgin; Matthew 1:25 says Joseph had no union with her until she gave birth, which addresses only the time before the birth. https://tips.translation.bible/story/translation-commentary-on-matthew-125/ https://openwordbible.org/mat/1/25/' score=-1.3454391956329346
+REJECTED score <= -0.4
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_old_post': 2, 'skipped_seen': 16}
+LLM today $0.04/1.5 · total $8.46/40.0 · X est. total $71.14/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 83; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
