@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136385576311939421",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136221378340655397",
+      "text": "The list is incomplete: on Dec. 24, 2026, 9to5Mac reported that Bad Sisters was among nine Apple TV shows cancelled or not renewed, but the post omits it while calling the list complete. https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136374326039290070",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

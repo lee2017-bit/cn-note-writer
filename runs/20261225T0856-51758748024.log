@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 15, 'notes_written_in_past_24_hours': 10, 'remaining_quota': 5}
+Adaptive threshold: week 2 live notes 49, 1.1 days left, daily limit 15, remaining quota 5 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2] (of 20)
+20 fetched, 1 to research, submit budget 5
+--- Post 2136221378340655397
+POST lang=en chars=653 links=0 media=20 alt_text=0
+backend exa searches 1 cost $0.011
+DRAFT 'The list is incomplete: on Dec. 24, 2026, 9to5Mac reported that Bad Sisters was among nine Apple TV shows cancelled or not renewed, but the post omits it while calling the list complete. https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=0.15754076838493347
+ALT 'Bad Sisters is missing from this “every cancelled show” list; 9to5Mac reported on Dec. 24, 2026 that it was one of nine Apple TV shows Apple cancelled or chose not to renew. https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/' score=-0.5335633754730225
+SUBMITTED note 2136385576311939421
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'date_check:search date': 1, 'skipped_old_post': 1, 'skipped_seen': 18, 'submitted': 1}
+LLM today $0.28/1.5 · total $8.70/40.0 · X est. total $72.64/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 22 posts so far
+ratings: helpful 2, not helpful 6 of 88; last 20 notes: 1 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok
