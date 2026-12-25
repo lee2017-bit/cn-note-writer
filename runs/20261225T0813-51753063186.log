@@ -1,0 +1,71 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 48, 1.2 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 20)
+20 fetched, 13 to research, submit budget 1
+--- Post 2136325755995119694
+POST lang=en chars=162 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136312190689063245
+POST lang=th chars=241 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136297919255109955
+POST lang=en chars=78 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136279654465945681
+POST lang=en chars=52 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136276080445255983
+POST lang=en chars=195 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT 'The Miami Heat said the dancer who collapsed during the Dec. 23 halftime performance was "awake and alert" and undergoing further evaluation, treating it as a medical incident. The team did not attribute the collapse to a performance mistake or embarrassment. https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/' tags=['factual_error', 'missing_important_context', 'other'] date_check=not time-sensitive
+claim_opinion_score=1.7113285064697266
+ALT 'The incident was handled as a medical matter: the Heat said the dancer who went down during the Dec. 23 halftime show was "awake and alert" and being further evaluated, not that she simply stumbled out of embarrassment. https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/' score=1.1555310487747192
+SUBMIT 403 AI-note limit (post age 6.5h)
+--- Post 2136327117554196519
+POST lang=ja chars=133 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.013
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136248145567007180
+POST lang=en chars=71 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136237613946220848
+POST lang=en chars=119 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136283529914806691
+POST lang=en chars=90 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.006
+DRAFT 'The attempted PIT maneuver was made by Tennessee Highway Patrol troopers, not Kingsport Police Department. THP said troopers tried to stop the stolen semi-truck and that multiple THP vehicles were damaged, with one trooper suffering a minor injury. https://wcyb.com/news/local/tractor-trailer-pursuit-ends-in-sullivan-county https://www.wvlt.tv/2026/12/25/tractor-trailer-chase-east-tennessee-ends-with-suspect-custody-sheriffs-office-says/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.9916447401046752
+ALT 'Tennessee Highway Patrol, not Kingsport PD, pursued the stolen semi-truck and attempted the PIT; THP reported several of its own vehicles damaged and one trooper injured. The chase passed through Kingsport around 2:32 p.m. Thursday. https://wcyb.com/news/local/tractor-trailer-pursuit-ends-in-sullivan-county https://www.wvlt.tv/2026/12/25/tractor-trailer-chase-east-tennessee-ends-with-suspect-custody-sheriffs-office-says/' score=0.7217861413955688
+SUBMITTED note 2136374326039290070
+--- Post 2136222774880567347
+POST lang=en chars=80 links=0 media=1 alt_text=0
+--- Post 2136228464164508098
+POST lang=ja chars=146 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136274913191411829
+POST lang=ar chars=72 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136274975996985807
+POST lang=ja chars=161 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 9} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 22}
+
+Counts: {'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 7, 'skipped_budget_full': 1, 'skipped_old_post': 6, 'skipped_seen': 1, 'submit_403_ai_note_limit': 1, 'submitted': 1}
+LLM today $0.17/1.5 · total $8.59/40.0 · X est. total $72.44/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 7 posts, outcomes ['NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE', 'NO NOTE NEEDED', 'draft', 'NOT ENOUGH EVIDENCE', 'NO NOTE NEEDED', 'draft'], passed 1; so far 14 posts, 3 passed, $0.090 of $1.0
+ratings: helpful 1, not helpful 6 of 87; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

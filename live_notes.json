@@ -1,5 +1,22 @@
 [
   {
+    "id": "2136374326039290070",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2136283529914806691",
+      "text": "The attempted PIT maneuver was made by Tennessee Highway Patrol troopers, not Kingsport Police Department. THP said troopers tried to stop the stolen semi-truck and that multiple THP vehicles were damaged, with one trooper suffering a minor injury. https://wcyb.com/news/local/tractor-trailer-pursuit-ends-in-sullivan-county https://www.wvlt.tv/2026/12/25/tractor-trailer-chase-east-tennessee-ends-with-suspect-custody-sheriffs-office-says/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136332582765711644",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
