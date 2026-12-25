@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 15, 'notes_written_in_past_24_hours': 12, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 51, 1.0 days left, daily limit 15, remaining quota 3 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 6, 10, 17, 19] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2136332036969218216
+POST lang=en chars=57 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136405124952317995
+POST lang=tr chars=196 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.010
+DRAFT 'Diplomayı veren VUB, İmamoğlu\'nun kabul şartlarını karşıladığını ve Flaman mevzuatı ile üniversite kuralları uyarınca programa kaydedildiğini, "diploma almak için gerekli akademik koşulların değiştirilmediğini" açıkladı. Savcılığın sahtecilik soruşturması sürüyor. https://www.dw.com/tr/i%CC%87mamo%C4%9Flunun-diplomas%C4%B1-savc%C4%B1l%C4%B1ktan-soru%C5%9Fturma-bel%C3%A7ikadan-teyit/a-80096780 https://www.bbc.com/turkce/articles/cjp3vxe706e9o' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.5681624412536621
+REWRITE "VUB'nin açıklamasına göre İmamoğlu, programa kabul şartlarını karşıladı ve Flaman mevzuatı ile üniversite kuralları uyarınca kaydedildi; diploma için gerekli akademik koşullar değiştirilmedi. Savcılığın sahtecilik soruşturması sürüyor. https://www.dw.com/tr/i%CC%87mamo%C4%9Flunun-diplomas%C4%B1-savc%C4%B1l%C4%B1ktan-soru%C5%9Fturma-bel%C3%A7ikadan-teyit/a-80096780 https://www.bbc.com/turkce/articles/cjp3vxe706e9o" score=-0.6699061393737793
+REJECTED score <= -0.4
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 4, 'skipped_seen': 14}
+LLM today $0.37/1.5 · total $8.79/40.0 · X est. total $73.44/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 1 posts, outcomes ['NO NOTE NEEDED'], passed 0; so far 32 posts, 5 passed, $0.139 of $1.0
+ratings: helpful 2, not helpful 6 of 89; last 20 notes: 1 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 4 / 6
+health: ok
