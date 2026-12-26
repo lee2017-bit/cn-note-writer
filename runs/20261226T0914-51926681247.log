@@ -1,0 +1,23 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 2 live notes 57, 0.2 days left, daily limit 10, remaining quota 3 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 6, 10] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2136629519700419003
+POST lang=zxx chars=23 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL It is not possible to determine the claim from the post text alone; the post contains only a shortened link and an attached image that cannot be viewed.
+--- Post 2136647224603873563
+POST lang=ar chars=68 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL No Note Needed
+Search calls this run: {} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 2}
+
+Counts: {'refusal:It is not possible to determine the claim from the post text alone; the post contains only a shortened link and an attached image that cannot be viewed.': 1, 'refusal:No Note Needed': 1, 'skipped_old_post': 4, 'skipped_seen': 14}
+LLM today $0.27/1.5 · total $9.21/40.0 · X est. total $76.49/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 80 posts so far
+ratings: helpful 1, not helpful 5 of 95; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
