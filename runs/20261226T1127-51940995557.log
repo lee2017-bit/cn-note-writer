@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 2 live notes 57, 0.2 days left, daily limit 10, remaining quota 4 -> score > -0.4 (quota half used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 19)
+19 fetched, 5 to research, submit budget 4
+--- Post 2136757287880421510
+POST lang=en chars=70 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL It is a scam
+--- Post 2136753295112937759
+POST lang=en chars=44 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL No NOTE NEEDED
+--- Post 2136710098873618803
+POST lang=ja chars=42 links=1 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL None
+--- Post 2136703530131923194
+POST lang=en chars=261 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL No NOTE NEEDED
+--- Post 2136632435505074262
+POST lang=en chars=302 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL ['RESEARCH']
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'refusal:It is a scam': 1, 'refusal:No NOTE NEEDED': 2, 'refusal:None': 1, "refusal:['RESEARCH']": 1, 'skipped_seen': 14}
+LLM today $0.30/1.5 · total $9.25/40.0 · X est. total $77.08/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 82 posts so far
+ratings: helpful 1, not helpful 5 of 95; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
