@@ -39,9 +39,10 @@ December 22, 2026). In that file, `grok` and `grok_total` are old key names for 
 The threshold follows a fixed rule on the week's note count, the days left and the remaining quota (`_adaptive_threshold`
 in `src/main.py`). All rules apply to every post.
 
-**Trial, December 25-27, 2026** (`src/shadow_media.py`): the writer does not look at images. For up to 48 hours or $1, posts with
-photos or videos that it has just refused are drafted again by the same model with the images attached. These drafts are
-stored for evaluation and never submitted.
+**A trial that did not pass, December 25-26, 2026:** posts with photos or videos that the writer had refused were drafted again by
+the same model with the images attached (code in commit 8b4b7ea, results in `shadow.jsonl` on the `results` branch). Nothing was
+submitted. Two independent AI reviewers found 5 and 6 of the 12 drafts wrong, against a limit of 10% fixed beforehand, so
+the code was removed. The writer does not look at images.
 
 ## Limits, state and monitoring
 

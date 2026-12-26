@@ -147,24 +147,6 @@ jobs:
           # Variable, stored under Settings > Secrets and variables > Actions > Variables.
           # auto = test notes until X reports admission (quota), then live notes automatically.
           TEST_MODE: ${{ vars.TEST_MODE || 'auto' }}
-          SHADOW_QUEUE: ${{ runner.temp }}/shadow_queue.json
-
-      # Image-reading trial, December 25-27, 2026: drafts for posts the writer has just refused, never submitted
-      # (the script has no submit call). Stops by itself after 48 h or $1. It cannot fail the run, but adds a minute
-      # or two to it while it lasts.
-      - name: Image trial (drafts only)
-        if: ${{ !cancelled() && inputs.dry_run != true }}
-        continue-on-error: true
-        timeout-minutes: 8
-        run: |
-          set -o pipefail
-          timeout 420 uv run src/shadow_media.py "$RUNNER_TEMP/shadow_queue.json" 2>&1 | tee -a "$RUNNER_TEMP/run.log"
-        env:
-          NEBIUS_API_KEY: ${{ secrets.NEBIUS_API_KEY }}
-          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
-          LLM_DAILY_CAP_USD: ${{ vars.LLM_DAILY_CAP_USD || '1.5' }}
-          LLM_TOTAL_CAP_USD: ${{ vars.LLM_TOTAL_CAP_USD || '40' }}
-          SOURCE_MIN_TRUST: ${{ vars.SOURCE_MIN_TRUST || '0' }}
 
       # Evaluator results (admission buckets) for all test notes written so far
       - name: Fetch test-note scores
@@ -212,7 +194,6 @@ jobs:
           STAMP="$(date -u +%Y%m%dT%H%M)-${GITHUB_RUN_ID}"
           [ -f "$RUNNER_TEMP/run.log" ] && cp "$RUNNER_TEMP/run.log" "runs/${STAMP}.log" || echo "no log (failed before the writer ran)" > "runs/${STAMP}.log"
           [ -f "$GITHUB_WORKSPACE/state/results.jsonl" ] && cp "$GITHUB_WORKSPACE/state/results.jsonl" results.jsonl || true
-          [ -f "$GITHUB_WORKSPACE/state/shadow.jsonl" ] && cp "$GITHUB_WORKSPACE/state/shadow.jsonl" shadow.jsonl || true
           [ -f "$GITHUB_WORKSPACE/state/ledger.json" ] && cp "$GITHUB_WORKSPACE/state/ledger.json" ledger.json || true
           [ -f "$GITHUB_WORKSPACE/state/seen_posts.json" ] && cp "$GITHUB_WORKSPACE/state/seen_posts.json" seen_posts.json || true
           [ -f "$RUNNER_TEMP/scores.json" ] && cp "$RUNNER_TEMP/scores.json" scores.json || true
