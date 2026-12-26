@@ -1,5 +1,39 @@
 [
   {
+    "id": "2136900187356627114",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2136794907734081775",
+      "text": "Elon Musk cannot become U.S. president: he was born in Pretoria, South Africa, in 1971, and Article II of the Constitution requires the president to be a natural-born U.S. citizen. He became a U.S. citizen in 2002. https://www.snopes.com/fact-check/trump-musk-president/ https://politifact.com/factchecks/2024/dec/05/threads-posts/elon-musk-has-been-a-us-citizen-since-2002/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
+    "id": "2136899599688438008",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "manipulated_media",
+        "missing_important_context"
+      ],
+      "post_id": "2136860641390666162",
+      "text": "The clip is an AI-generated recreation, not real footage of Marcelo visiting Neymar at Christmas. The original video, published Dec. 21, shows Manuk and Gonza Hovaghimian passing the ball over a roof. https://www.marca.com/mx/futbol/2026/12/26/marcelo-neymar-jr-pasan-navidad-brasil-video.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136888540009320824",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

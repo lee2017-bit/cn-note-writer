@@ -1,0 +1,36 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 5, 6.7 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2136860775603908968
+POST lang=en chars=280 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136884750820487411
+POST lang=en chars=183 links=1 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136860641390666162
+POST lang=en chars=80 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'The clip is an AI-generated recreation, not real footage of Marcelo visiting Neymar at Christmas. The original video, published Dec. 21, shows Manuk and Gonza Hovaghimian passing the ball over a roof. https://www.marca.com/mx/futbol/2026/12/26/marcelo-neymar-jr-pasan-navidad-brasil-video.html' tags=['manipulated_media', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.7520884275436401
+ALT 'According to MARCA, the original video posted Dec. 21 shows Manuk and Gonza Hovaghimian exchanging passes over a house roof; the version with Marcelo and Neymar is an AI recreation, not real Christmas footage. https://www.marca.com/mx/futbol/2026/12/26/marcelo-neymar-jr-pasan-navidad-brasil-video.html' score=-0.09526489675045012
+SUBMITTED note 2136899599688438008
+--- Post 2136794907734081775
+POST lang=en chars=58 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.008
+DRAFT 'Elon Musk cannot become U.S. president: he was born in Pretoria, South Africa, in 1971, and Article II of the Constitution requires the president to be a natural-born U.S. citizen. He became a U.S. citizen in 2002. https://www.snopes.com/fact-check/trump-musk-president/ https://politifact.com/factchecks/2024/dec/05/threads-posts/elon-musk-has-been-a-us-citizen-since-2002/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.14540372788906095
+ALT 'Article II requires the president to be a natural-born U.S. citizen; Musk was born in Pretoria, South Africa, in 1971 and naturalized in 2002, so he is not eligible to become president. https://www.snopes.com/fact-check/trump-musk-president/ https://politifact.com/factchecks/2024/dec/05/threads-posts/elon-musk-has-been-a-us-citizen-since-2002/' score=-0.4767021238803863
+SUBMITTED note 2136900187356627114
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 9}
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 2, 'skipped_seen': 16, 'submitted': 2}
+LLM today $0.50/1.5 · total $9.44/40.0 · X est. total $78.96/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 102; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
