@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 55, 0.4 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 10, 14, 15, 16, 19] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2136644942361710866
+POST lang=en chars=69 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136653967291756722
+POST lang=en chars=300 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.010
+DRAFT "Takilya's box-office estimates through Dec. 25, 2026 put The Greatest Showdown first at about ₱44.0M, but Haunted Carnival second at ₱18.8M and 2nd Miracle in Cell No. 7 third at ₱15.6M; Amir (₱10.1M) also outgrossed A Perfect Marriage (₱8.7M). https://takilya.ph/box-office" tags=['factual_error'] date_check=model date only
+claim_opinion_score=-1.8313119411468504
+ALT "Per Takilya's estimates for Dec. 25, 2026, the Day 1 order was The Greatest Showdown (₱44.0M), Haunted Carnival (₱18.8M), 2nd Miracle in Cell No. 7 (₱15.6M), Amir (₱10.1M) and A Perfect Marriage (₱8.7M). https://takilya.ph/box-office" score=-2.8244335651397705
+REWRITE "The post's Day 1 rankings and figures differ from Takilya's Dec. 25 estimates: The Greatest Showdown is first at ₱44.0M, Haunted Carnival second at ₱18.8M, and 2nd Miracle in Cell No. 7 third at ₱15.6M; Amir (₱10.1M) also outgrossed A Perfect Marriage (₱8.7M). https://takilya.ph/box-office" score=-2.140627861022949
+REJECTED score <= -0.4
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 7}
+
+Counts: {'date_check:model date only': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 5, 'skipped_seen': 13}
+LLM today $0.12/1.5 · total $9.06/40.0 · X est. total $74.92/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 64 posts so far
+ratings: helpful 1, not helpful 5 of 93; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
