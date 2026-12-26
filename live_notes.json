@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136880231323484521",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2136799793167086022",
+      "text": "The claim that AI token costs equal or exceed normal production costs is contradicted by the developer\u2019s reported $10,000 token spend; Reuters reported conventional production would have cost several million dollars. https://startupfortune.com/a-solo-coder-spent-10000-in-ai-tokens-to-build-a-gta-clone-of-taipei/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136874244214566954",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

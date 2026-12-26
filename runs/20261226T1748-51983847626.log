@@ -1,0 +1,41 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 3 live notes 3, 6.8 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 4
+--- Post 2136835006438011025
+POST lang=en chars=53 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136819656438546672
+POST lang=en chars=143 links=1 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136781696737448146
+POST lang=en chars=295 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+DRAFT 'The building in the video is King Power Mahanakhon in Bangkok, Thailand, not a Chinese project. It was designed by German architect Ole Scheeren, with Arup as structural engineer and Bouygues Thai as main contractor. https://en.wikipedia.org/wiki/King_Power_Mahanakhon https://en.wikipedia.org/wiki/Pace_Development' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=2.369868755340576
+ALT 'King Power Mahanakhon, the Bangkok tower shown, was designed by German architect Ole Scheeren, engineered by Arup and built by Bouygues Thai — a Thai development, not Chinese engineering. https://en.wikipedia.org/wiki/King_Power_Mahanakhon https://en.wikipedia.org/wiki/Pace_Development' score=0.6999400854110718
+SUBMIT 403 AI-note limit (post age 6.5h)
+--- Post 2136799793167086022
+POST lang=en chars=285 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'The developer of the Taipei GTA clone reported spending about $10,000 on AI tokens, far less than the several million dollars conventional production would have cost. https://startupfortune.com/a-solo-coder-spent-10000-in-ai-tokens-to-build-a-gta-clone-of-taipei/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.0909643173217771
+ALT 'Conventional production of the game would have cost several million dollars, while the solo developer spent only about $10,000 on AI tokens, according to reports. https://startupfortune.com/a-solo-coder-spent-10000-in-ai-tokens-to-build-a-gta-clone-of-taipei/' score=-1.232466697692871
+REWRITE 'The claim that AI token costs equal or exceed normal production costs is contradicted by the developer’s reported $10,000 token spend; Reuters reported conventional production would have cost several million dollars. https://startupfortune.com/a-solo-coder-spent-10000-in-ai-tokens-to-build-a-gta-clone-of-taipei/' score=0.007516443729400635
+SUBMITTED note 2136880231323484521
+--- Post 2136823119625031972
+POST lang=en chars=958 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.001
+ERROR LLM timeout (180s, retried once)
+Search calls this run: {'exa': 5} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 10}
+
+Counts: {'date_check:not time-sensitive': 2, 'error': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_seen': 15, 'submit_403_ai_note_limit': 1, 'submitted': 1}
+LLM today $0.46/1.5 · total $9.40/40.0 · X est. total $78.66/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 99; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
