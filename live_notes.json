@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136683007197004086",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136670785292931215",
+      "text": "Rowling n\u00e3o declarou apoio ao regime iraniano: em 8 de janeiro de 2026, ela manifestou solidariedade aos manifestantes que lutam contra o governo, dizendo que \"o Ir\u00e3 est\u00e1 excepcionalmente cheio de grifin\u00f3rios\" em refer\u00eancia \u00e0 coragem deles. https://iranmediabridge.com/news/jk-rowling-the-courage-of-iranians-is-a-light-in-the-darkness-of-the-world https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1217821-0/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136576835873837248",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 2 live notes 55, 0.3 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 9] (of 20)
+20 fetched, 4 to research, submit budget 2
+--- Post 2136661673075429824
+POST lang=en chars=72 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136626890588966945
+POST lang=en chars=67 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'On Oct. 19, 2020, the Chiefs beat Josh Allen and the Bills 26–17 in the regular season. That means Kansas City did beat Allen in a regular-season game. https://www.espn.com/nfl/game/_/gameId/401220117/chiefs-bills' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.32531946897506714
+ALT 'Josh Allen was Buffalo’s quarterback in a 26–17 regular-season loss to Kansas City on Oct. 19, 2020, so the Chiefs have beaten him in the regular season. https://www.espn.com/nfl/game/_/gameId/401220117/chiefs-bills' score=0.7138880491256714
+SUBMIT 403 AI-note limit (post age 3.7h)
+--- Post 2136670785292931215
+POST lang=pt chars=312 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Rowling não declarou apoio ao regime iraniano: em 8 de janeiro de 2026, ela manifestou solidariedade aos manifestantes que lutam contra o governo, dizendo que "o Irã está excepcionalmente cheio de grifinórios" em referência à coragem deles. https://iranmediabridge.com/news/jk-rowling-the-courage-of-iranians-is-a-light-in-the-darkness-of-the-world https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1217821-0/' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.9674414396286012
+ALT 'A declaração de Rowling, de 8 de janeiro de 2026, apoiava os manifestantes iranianos que se opõem ao regime, não o país ou o governo: ela os comparou a grifinórios por sua coragem. https://iranmediabridge.com/news/jk-rowling-the-courage-of-iranians-is-a-light-in-the-darkness-of-the-world https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1217821-0/' score=0.14640231430530548
+SUBMITTED note 2136683007197004086
+--- Post 2136654162163343610
+POST lang=en chars=54 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.006
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 9}
+
+Counts: {'date_check:not time-sensitive': 2, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_old_post': 1, 'skipped_seen': 15, 'submit_403_ai_note_limit': 1, 'submitted': 1}
+LLM today $0.16/1.5 · total $9.10/40.0 · X est. total $75.22/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 2 posts, outcomes ['draft', 'draft'], passed 2; so far 70 posts, 12 passed, $0.258 of $1.0
+ratings: helpful 1, not helpful 5 of 94; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
