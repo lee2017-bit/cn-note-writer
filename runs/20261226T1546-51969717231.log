@@ -1,0 +1,65 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 7}
+Adaptive threshold: week 3 live notes 0, 6.8 days left, daily limit 10, remaining quota 7 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] (of 20)
+20 fetched, 12 to research, submit budget 7
+--- Post 2136821450082501045
+POST lang=en chars=54 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136827236724748324
+POST lang=es chars=132 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136738564889075865
+POST lang=en chars=84 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136744996564853213
+POST lang=en chars=224 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136779887067410856
+POST lang=en chars=467 links=0 media=2 alt_text=0
+backend exa searches 2 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136664931013677518
+POST lang=ja chars=35 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136803544745566407
+POST lang=ja chars=455 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL NO NOTE NEEDED
+--- Post 2136662776646873361
+POST lang=ja chars=383 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136626165435748699
+POST lang=ja chars=140 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136602338357821847
+POST lang=pt chars=245 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Centros de dados de IA usam grandes volumes de água para resfriar servidores: um data center típico consome cerca de 1,1 milhão de litros por dia — o equivalente a mil residências — e os maiores chegam a 19 milhões de litros diários, como uma cidade de até 50 mil habitantes. https://www.brookings.edu/articles/ai-data-centers-and-water/ https://www.eesi.org/articles/view/data-centers-and-water-consumption/' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=1.1328611373901367
+ALT 'Um data center típico usa cerca de 1,1 milhão de litros de água por dia, o consumo de aproximadamente 1.000 residências, e os maiores chegam a 19 milhões de litros diários, como uma cidade de até 50 mil habitantes — por isso a IA é associada ao consumo de água. https://www.brookings.edu/articles/ai-data-centers-and-water/ https://www.eesi.org/articles/view/data-centers-and-water-consumption/' score=0.5781739950180054
+SUBMITTED note 2136850902589829550
+--- Post 2136707966094934251
+POST lang=es chars=87 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.007
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136687656029556750
+POST lang=en chars=157 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.007
+REFUSAL DATE GATE: time-sensitive claim, source 2026-03-01 is 300 days older than the post
+Search calls this run: {'exa': 8} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 22}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 4, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_seen': 8, 'submitted': 1}
+LLM today $0.39/1.5 · total $9.34/40.0 · X est. total $78.16/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 5 of 96; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok

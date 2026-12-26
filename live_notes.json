@@ -1,5 +1,21 @@
 [
   {
+    "id": "2136850902589829550",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2136602338357821847",
+      "text": "Centros de dados de IA usam grandes volumes de \u00e1gua para resfriar servidores: um data center t\u00edpico consome cerca de 1,1 milh\u00e3o de litros por dia \u2014 o equivalente a mil resid\u00eancias \u2014 e os maiores chegam a 19 milh\u00f5es de litros di\u00e1rios, como uma cidade de at\u00e9 50 mil habitantes. https://www.brookings.edu/articles/ai-data-centers-and-water/ https://www.eesi.org/articles/view/data-centers-and-water-consumption/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2136736641289261274",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
