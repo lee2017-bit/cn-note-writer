@@ -1,0 +1,79 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 2 live notes 55, 0.4 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 15 to research, submit budget 1
+--- Post 2136595390858399834
+POST lang=en chars=66 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136585811965677779
+POST lang=en chars=123 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136575067978973586
+POST lang=en chars=83 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136555318784168400
+POST lang=en chars=137 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136553351932186835
+POST lang=es chars=66 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136586304108519500
+POST lang=ar chars=202 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.003
+REFUSAL SKIP SENSITIVE
+--- Post 2136608007383588949
+POST lang=ja chars=126 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136548776575709420
+POST lang=ar chars=116 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136543010812997968
+POST lang=en chars=137 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2136579526696292507
+POST lang=en chars=272 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2022-05-05 is 1695 days older than the post
+--- Post 2136529549156614522
+POST lang=en chars=267 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source 2026-08-11 is 136 days older than the post
+--- Post 2136520568858177997
+POST lang=fr chars=183 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136534158688325957
+POST lang=en chars=114 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136508028232798458
+POST lang=en chars=3880 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.001
+REFUSAL NO EVIDENCE FOUND
+--- Post 2136522398820176004
+POST lang=es chars=140 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'El Ejército israelí amplió el 22 de diciembre de 2026 los horarios de paso en Belén y el cruce de Rachel para facilitar la entrada de cristianos palestinos a Jerusalén en Navidad. Las congestiones se debieron a controles militares en Hizma y Qalandiya. https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas https://khabarna.ps/en/post?id=7177&slug=israeli-military-tightens-measures-obstructing-movement-north-of-jerusalem' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-1.8438076972961424
+ALT 'Las congestiones en los accesos a Jerusalén registradas el 24 de diciembre de 2026 provinieron de controles militares en Hizma y Qalandiya, y COGAT había ampliado los horarios de paso en Belén para que los cristianos palestinos pudieran entrar a celebrar la Navidad. https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas https://khabarna.ps/en/post?id=7177&slug=israeli-military-tightens-measures-obstructing-movement-north-of-jerusalem' score=-1.5148801803588867
+REWRITE 'El bloqueo no impedía a los cristianos celebrar la Navidad: COGAT informó que amplió los horarios de paso en Belén para que los cristianos palestinos pudieran entrar, y las congestiones en Jerusalén se debieron a controles militares en Hizma y Qalandiya. https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas https://khabarna.ps/en/post?id=7177&slug=israeli-military-tightens-measures-obstructing-movement-north-of-jerusalem' score=-1.438516616821289
+REJECTED score <= -0.4
+Search calls this run: {'exa': 10} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 26}
+
+Counts: {'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 2, 'refusal:NO EVIDENCE FOUND': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 7, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_old_post': 5}
+LLM today $0.03/1.5 · total $8.98/40.0 · X est. total $74.42/450.0 · tavily today 0 · asknews total 172
+Image trial (never submits): 7 posts, outcomes ['NO NOTE NEEDED', 'NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE', 'NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE', 'NO NOTE NEEDED', 'NOT ENOUGH EVIDENCE'], passed 0; so far 58 posts, 10 passed, $0.224 of $1.0
+ratings: helpful 1, not helpful 5 of 93; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
