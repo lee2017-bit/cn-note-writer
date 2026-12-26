@@ -127,6 +127,23 @@ Post text:
 
 
 
+def _decide(system: str, user: str, max_tokens: int, allowed) -> (Dict, float):
+    """The model's JSON with a decision from `allowed`, or None after two tries. Anything else is a broken answer, not
+    a judgement about the post: on 12/26 such answers passed as refusals for 7 hours."""
+    cost = 0.0
+    for _ in range(2):
+        out, c = chat_json(system, user, max_tokens=max_tokens)
+        cost += c
+        d = out.get("decision")
+        d = d[0] if isinstance(d, list) and len(d) == 1 else d
+        if isinstance(d, str) and d.strip().upper() in allowed:
+            return {**out, "decision": d.strip().upper()}, cost
+    return None, cost
+
+
+BROKEN_ANSWER = "LLM error: no valid decision in the answer"  # main.py tries such a post again
+
+
 def _gather_evidence(backend: str, queries: List[str], post_id: str) -> (List[Dict], int):
     """
     Search economically: first query; a second query only if the first found fewer than 3 results or
@@ -191,8 +208,10 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
     base = dict(post=post_with_context, context_description=desc, backend=backend)
     cost = 0.0
     try:
-        triage, c = chat_json(TRIAGE_SYSTEM, desc, max_tokens=1000)
+        triage, c = _decide(TRIAGE_SYSTEM, desc, 1000, ("RESEARCH", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE))
         cost += c
+        if triage is None:
+            return NoteResult(error=BROKEN_ANSWER, cost_usd=cost, **base)
         if triage.get("decision") != "RESEARCH":
             return NoteResult(refusal=str(triage.get("decision")), cost_usd=cost, **base)
         queries = [q for q in (triage.get("queries") or []) if isinstance(q, str) and q.strip()]
@@ -206,8 +225,10 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
             return NoteResult(refusal="NO EVIDENCE FOUND", cost_usd=cost, **base)
 
         user = f"{desc}\nKey claim: {triage.get('claim','')}\n\nEVIDENCE:\n{_evidence_block(usable)}"
-        out, c = chat_json(WRITE_SYSTEM, user, max_tokens=2500)
+        out, c = _decide(WRITE_SYSTEM, user, 2500, ("WRITE NOTE", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE))
         cost += c
+        if out is None:
+            return NoteResult(error=BROKEN_ANSWER, cost_usd=cost, **base)
     except Exception as e:  # noqa: BLE001
         return NoteResult(error=str(e)[:500], cost_usd=cost, **base)
 

@@ -44,7 +44,8 @@ def _chat_json_once(system: str, user: str, max_tokens: int):
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         "temperature": 0.2,
         "max_tokens": max_tokens,
-        "response_format": {"type": "json_object"},
+        # No "response_format": on 12/26 from about 08:30 UTC the provider's JSON mode turned good answers into
+        # {"decision": null, ...} (0 of 16 valid, against 16 of 16 without it). The prompts ask for JSON anyway.
     }
     headers = {"Authorization": f"Bearer {os.getenv('NEBIUS_API_KEY', '')}", "Content-Type": "application/json"}
     for attempt in range(3):

@@ -67,6 +67,35 @@ def test_missing_source_is_repaired_or_refused(monkeypatch):
         assert r.refusal == "NO CITABLE SOURCE" and "source_ids" in r.raw_output
 
 
+@pytest.mark.parametrize("bad", [None, False, "That is not enough evidence.", ["RESEARCH", "x"], "", "WRITE NOTE"])
+def test_broken_decision_is_an_error_to_retry_not_a_refusal(monkeypatch, bad):
+    sent = []
+    monkeypatch.setattr(wn, "chat_json", lambda s, u, max_tokens=0: (sent.append(1), ({"decision": bad}, 0.001))[1])
+    post = Post(post_id="1", author_id="2", created_at=datetime(2026, 12, 21, tzinfo=timezone.utc), text="x", media=[])
+    r = wn.research_post_and_write_note(PostWithContext(post=post))
+    assert r.refusal is None and r.error.startswith("LLM error") and len(sent) == 2 and r.cost_usd == pytest.approx(0.002)
+
+
+def test_harmless_variants_of_a_decision_are_read(monkeypatch):
+    r, _ = run(monkeypatch, [draft(decision="Write Note")])
+    assert r.note
+    r, _ = run(monkeypatch, [draft(decision=["No Note Needed"])])
+    assert r.refusal == "NO NOTE NEEDED"
+
+
+def test_request_has_no_json_mode(monkeypatch):
+    seen = {}
+
+    class Reply:
+        status_code = 200
+
+        def json(self):
+            return {"model": "m", "usage": {}, "choices": [{"message": {"content": '{"a": 1}'}}]}
+    monkeypatch.setattr(llm_util.requests, "post", lambda *a, **k: (seen.update(k["json"]), Reply())[1])
+    llm_util.chat_json("s", "u")
+    assert "response_format" not in seen
+
+
 def test_date_gate_sees_appended_links(monkeypatch):
     r, _ = run(monkeypatch, [draft(time_sensitive=True, source_date="unknown")])
     assert r.note and r.date_check == "search date"
@@ -188,5 +217,11 @@ def test_health():
     assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "SCORE", "test_mode": True, "format_fail": "x"}] * 30) == []
     assert "no note for 24 h" in causes(FakeLedger(live_times=[(now - timedelta(hours=30)).isoformat()]), good)
     assert "weekly minimum" in causes(FakeLedger(live_times=ok_times[:6]), good)
+    late = [(now - timedelta(hours=11 + 2 * i)).isoformat() for i in range(38)]
+    assert "no note for 10 h" in causes(FakeLedger(live_times=late), good)
+    full = [(now - timedelta(hours=11 + i)).isoformat() for i in range(38)]  # the day's quota is used up: waiting is normal
+    assert "no note for 10 h" not in causes(FakeLedger(live_times=full), good)
+    assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "error"}] * 5) == ["model answers"]
+    assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "error"}] * 4) == []
     assert causes(FakeLedger(live_times=ok_times, grok_total=41), good) == ["total LLM cap"]
     assert causes(FakeLedger(live_times=ok_times), [{"outcome": "draft", "score": None}] * 8) == ["evaluate_note"]

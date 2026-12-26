@@ -2,8 +2,9 @@
 Health check after each run. Prints rating counts for the log and writes one line per problem
 ("cause<TAB>message") to the file given as argv[1]; the workflow opens one GitHub issue per cause per day.
 
-It exists because the writer has failed three times while its runs looked successful or nobody was told:
-12/15 (test notes instead of waiting for quota), 12/17 (lost login, 8 h) and 12/21-22 (drafts without a link, 39 h).
+It exists because the writer had failed three times while its runs looked successful or nobody was told:
+12/15 (test notes instead of waiting for quota), 12/17 (lost login, 8 h) and 12/21-22 (drafts without a link, 39 h);
+12/26 added a fourth (the provider's JSON mode broke every answer, 7 h).
 Causes that clear by themselves or are normal (daily spend cap, low scores, date gate) never alert.
 """
 
@@ -36,6 +37,16 @@ def find_problems(ledger: Ledger, rows: List[dict], now: datetime) -> List[Tuple
     times = sorted(datetime.fromisoformat(t) for t in d.get("live_times", []))
     if times and now - times[-1] > timedelta(hours=24):
         out.append(("no note for 24 h", f"The last live note was sent at {times[-1]:%m-%d %H:%M} UTC."))
+
+    # Slots stay open for hours although posts come in: twice (12/23, 12/26) something had quietly stopped the drafts.
+    used = sum(now - t <= timedelta(hours=24) for t in times)
+    if times and timedelta(hours=10) < now - times[-1] <= timedelta(hours=24) and used <= 7:
+        out.append(("no note for 10 h", f"Last live note {times[-1]:%m-%d %H:%M} UTC, only {used} in 24 h."))
+
+    last = [r for r in rows if not r.get("test_mode") and not r.get("dry_run")][-12:]
+    broken = sum(r.get("outcome") == "error" for r in last)
+    if len(last) == 12 and broken >= 5:
+        out.append(("model answers", f"{broken} of the last 12 posts ended in an error of the model or its service."))
 
     drafts = _recent_drafts(rows)
     bad = [r for r in drafts if r.get("format_fail")]
