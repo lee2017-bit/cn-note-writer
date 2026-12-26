@@ -1,0 +1,31 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 3 live notes 0, 6.9 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2136755322073296984
+POST lang=en chars=173 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL It is not possible to determine whether the video is real or AI-generated without viewing it.
+--- Post 2136799896850063695
+POST lang=en chars=291 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL ['RESEARCH']
+--- Post 2136718155099652487
+POST lang=en chars=212 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL None
+--- Post 2136637776322044392
+POST lang=en chars=146 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL No NOTE NEEDED
+Search calls this run: {} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'refusal:It is not possible to determine whether the video is real or AI-generated without viewing it.': 1, 'refusal:No NOTE NEEDED': 1, 'refusal:None': 1, "refusal:['RESEARCH']": 1, 'skipped_seen': 16}
+LLM today $0.33/1.5 · total $9.27/40.0 · X est. total $77.56/450.0 · tavily today 0 · asknews total 172
+Image trial: nothing to do (no refused posts with media); 84 posts so far
+ratings: helpful 1, not helpful 5 of 95; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 5
+health: ok
