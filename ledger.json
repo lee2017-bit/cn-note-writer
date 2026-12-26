@@ -87,17 +87,17 @@
    "x": 3.385000000000002
   },
   "2026-12-26": {
-   "exa": 13,
-   "grok": 0.07078840000000002,
-   "serper": 7,
-   "x": 0.4
+   "exa": 15,
+   "grok": 0.10192280000000004,
+   "serper": 9,
+   "x": 0.5
   }
  },
  "deleted": {
   "2132133490959454224": "2026-12-13T17:00:38+00:00"
  },
- "exa_total": 1503,
- "grok_total": 9.015293999999992,
+ "exa_total": 1505,
+ "grok_total": 9.046428399999993,
  "live_times": [
   "2026-12-16T03:45:01+00:00",
   "2026-12-16T09:00:40+00:00",
@@ -180,9 +180,9 @@
   "2026-12-23 deepseek-ai/DeepSeek-V4.1-Flash-1017": 353,
   "2026-12-24 deepseek-ai/DeepSeek-V4.1-Flash-1017": 264,
   "2026-12-25 deepseek-ai/DeepSeek-V4.1-Flash-1017": 301,
-  "2026-12-26 deepseek-ai/DeepSeek-V4.1-Flash-1017": 53
+  "2026-12-26 deepseek-ai/DeepSeek-V4.1-Flash-1017": 66
  },
- "serper_total": 267,
+ "serper_total": 269,
  "submitted": {
   "2026-12-12:test": 29,
   "2026-12-13:live": 3,
@@ -202,5 +202,5 @@
   "2026-12-25:live": 10
  },
  "tavily_total": 896,
- "x_total": 74.72499999999991
+ "x_total": 74.8249999999999
 }
