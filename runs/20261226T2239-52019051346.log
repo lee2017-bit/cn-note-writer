@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 7, 6.6 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 16, 18] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2136898231338516507
+POST lang=ar chars=283 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2136789605051682951
+POST lang=en chars=106 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136907318092869713
+POST lang=en chars=407 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004
+DRAFT 'Saičić told Reuters it was “irresponsible and superficial, I would even say immoral” to discuss who was to blame before the cause of the Dec. 12 blasts was established, not specifically that blaming Russia was immoral. https://www.dw.com/ru/kandidat-v-prezidenty-serbii-ne-spesit-svazyvat-vzryvy-na-zavode-s-rf/a-80296572' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-1.660949945449829
+ALT 'The quote referred to assigning blame before the cause was known: Saičić said it was “immoral” to discuss culprits while the cause of the Dec. 12 explosions had not been established. https://www.dw.com/ru/kandidat-v-prezidenty-serbii-ne-spesit-svazyvat-vzryvy-na-zavode-s-rf/a-80296572' score=-1.3567137718200684
+REWRITE 'Saičić did not say it was “immoral” to blame Russia; he said it was “immoral” to discuss culprits before the cause of the Dec. 12 explosions was established, Reuters reported. https://www.dw.com/ru/kandidat-v-prezidenty-serbii-ne-spesit-svazyvat-vzryvy-na-zavode-s-rf/a-80296572' score=-1.0394140481948853
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 7}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'rejected:score': 1, 'skipped_old_post': 4, 'skipped_seen': 13}
+LLM today $0.54/1.5 · total $9.49/40.0 · X est. total $79.26/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 102; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
