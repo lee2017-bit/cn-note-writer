@@ -1,0 +1,41 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 4, 6.7 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5] (of 20)
+20 fetched, 5 to research, submit budget 3
+--- Post 2136810761586700331
+POST lang=zxx chars=23 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136789818768023978
+POST lang=fr chars=248 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136801965791162835
+POST lang=pt chars=233 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136837592293204161
+POST lang=zh chars=779 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT '截至2026年12月26日，上海市政府官网仍将王华杰列为现任副市长，其"我的工作"栏并刊有12月26日发布的市政府常务会议报道。官方渠道未发布任何关于王华杰去世的消息，帖文所称死讯仅来自未具名人士的说法。 https://www.shanghai.gov.cn/wanghuajie/index.html' tags=['disputed_claim_as_fact'] date_check=model date only
+claim_opinion_score=-0.9420503377914428
+ALT '上海市政府官网的副市长页面显示王华杰仍在任，并列出2026年12月26日发布的市政府常务会议相关报道；目前没有官方渠道公布其去世。帖文以两位未具名"高层领导"的说法宣称王华杰跳楼自杀，与官方公开记录相冲突。 https://www.shanghai.gov.cn/wanghuajie/index.html' score=-1.1525862216949463
+REWRITE '帖文所称“王华杰跳楼自杀”未获官方证实；上海市政府官网仍将王华杰列为现任副市长，并刊有《解放日报》关于其12月25日出席市政府常务会议的报道。官方渠道未发布王华杰去世消息，帖文死讯仅来自未具名人士的说法。 https://www.shanghai.gov.cn/wanghuajie/index.html' score=-1.4587867259979248
+REJECTED score <= -0.7
+--- Post 2136847000595525773
+POST lang=en chars=96 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.008
+DRAFT "A 2019 systematic review of 12 studies found testosterone levels decreased after alcohol consumption following resistance exercise, not increased. It does not support the post's claim of a 62% rise. https://www.mdpi.com/2411-5142/4/3/41" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.14912456274032593
+ALT 'The claim of a 62% testosterone increase is not supported by a 2019 systematic review of 12 studies, which found testosterone decreased after alcohol consumption following resistance exercise. https://www.mdpi.com/2411-5142/4/3/41' score=0.5382523536682129
+SUBMITTED note 2136888540009320824
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 10}
+
+Counts: {'date_check:model date only': 1, 'date_check:not time-sensitive': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'rejected:score': 1, 'skipped_seen': 15, 'submitted': 1}
+LLM today $0.47/1.5 · total $9.42/40.0 · X est. total $78.76/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 100; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
