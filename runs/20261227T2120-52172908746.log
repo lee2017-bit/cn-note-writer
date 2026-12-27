@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 14, 5.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 9, 15] (of 20)
+20 fetched, 4 to research, submit budget 3
+--- Post 2137221671752978664
+POST lang=fr chars=301 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2137255517970186542
+POST lang=en chars=234 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL DATE GATE: time-sensitive claim, source 2026-04-27 is 244 days older than the post
+--- Post 2137234096233370084
+POST lang=en chars=286 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'The Illinois Economic Policy Institute study behind this proposal projects a 3% surtax on income over $1 million would raise roughly $3–4 billion in fiscal 2028 and up to $5 billion by fiscal 2033, not $4–10 billion. https://news.wttw.com/2026/04/08/millionaire-s-tax-could-raise-billions-annual-revenue-illinois-study https://capitolnewsillinois.com/news/moore-new-study-lays-out-case-for-illinois-millionaires-tax/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.2528395652770996
+ALT "Projected revenue from a 3% Illinois millionaires' surtax reaches about $5 billion a year by fiscal 2033, according to an April 2026 Illinois Economic Policy Institute study; the post's $4B–$10B range exceeds that estimate. https://news.wttw.com/2026/04/08/millionaire-s-tax-could-raise-billions-annual-revenue-illinois-study https://capitolnewsillinois.com/news/moore-new-study-lays-out-case-for-illinois-millionaires-tax/" score=-1.9110326766967771
+REWRITE "The $4B–$10B range is higher than the Illinois Economic Policy Institute's projection that a 3% surtax on income over $1 million would raise about $3–4 billion in fiscal 2028 and up to $5 billion by fiscal 2033. https://news.wttw.com/2026/04/08/millionaire-s-tax-could-raise-billions-annual-revenue-illinois-study https://capitolnewsillinois.com/news/moore-new-study-lays-out-case-for-illinois-millionaires-tax/" score=-1.6231480836868286
+REJECTED score <= -0.7
+--- Post 2137237633361440816
+POST lang=en chars=160 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 3, 'skipped_seen': 13}
+LLM today $0.28/1.5 · total $9.77/40.0 · X est. total $81.84/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 109; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
