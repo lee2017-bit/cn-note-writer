@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 15, 5.5 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 9, 14, 17, 18] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2137262294312870194
+POST lang=en chars=157 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2137156560195342646
+POST lang=en chars=551 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'Benue State does have an airport: Makurdi Airport (IATA: MDI), a civil/military domestic airport serving Makurdi, the state capital, with a 3,000 m concrete runway. It began operations in 1983. https://en.wikipedia.org/wiki/Makurdi_Airport https://centreforaviation.com/data/profiles/airports/makurdi-airport-mdi' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-1.4751710891723633
+ALT "Makurdi Airport (MDI/DNMK) is a domestic airport serving Makurdi, the capital of Benue State, Nigeria, with a 3,000-metre runway and operations dating to 1983. The post's claim that Benue has no airport is incorrect. https://en.wikipedia.org/wiki/Makurdi_Airport https://centreforaviation.com/data/profiles/airports/makurdi-airport-mdi" score=-0.9371168613433838
+REWRITE 'Benue has an airport: Makurdi Airport (MDI/DNMK) serves Makurdi, the capital of Benue State. Nigeria’s Federal Airports Authority of Nigeria lists Makurdi Airport among the country’s airports. https://en.wikipedia.org/wiki/Makurdi_Airport https://centreforaviation.com/data/profiles/airports/makurdi-airport-mdi' score=-1.5047428607940674
+REJECTED score <= -0.7
+--- Post 2137243576967057558
+POST lang=en chars=179 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source 2024-06-21 is 919 days older than the post
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_old_post': 6, 'skipped_seen': 10, 'skipped_sensitive': 1}
+LLM today $0.32/1.5 · total $9.81/40.0 · X est. total $82.54/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 110; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
