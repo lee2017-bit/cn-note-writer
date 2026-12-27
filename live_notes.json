@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137217625918775449",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137155196178370902",
+      "text": "Il n'existe aucune limite de dur\u00e9e pour le RSA : Service Public indique qu'il n'y a pas d'\u00e2ge maximum pour le percevoir, les droits \u00e9tant maintenus tant que les conditions de ressources et de r\u00e9sidence sont respect\u00e9es, jusqu'\u00e0 l'\u00e2ge l\u00e9gal de la retraite. https://www.service-public.gouv.fr/particuliers/vosdroits/F19778 https://www.aide-sociale.fr/rsa-duree/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137108491793736167",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

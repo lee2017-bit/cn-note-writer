@@ -1,0 +1,71 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 10, 5.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 15 to research, submit budget 1
+--- Post 2137183295821476281
+POST lang=in chars=184 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137179327410159746
+POST lang=en chars=326 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2137187593947136422
+POST lang=en chars=122 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL DATE GATE: time-sensitive claim, source 2026-10-07 is 81 days older than the post
+--- Post 2137168621793165467
+POST lang=en chars=171 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137156355400269883
+POST lang=zxx chars=47 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137180160826962360
+POST lang=en chars=369 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137178456467394678
+POST lang=en chars=315 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137153400920059938
+POST lang=es chars=105 links=1 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2137155196178370902
+POST lang=fr chars=120 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "Le RSA n'a pas de durée maximale : selon Service Public, il n'y a pas d'âge maximum pour en bénéficier et l'allocation est versée tant que les conditions de ressources et de résidence sont remplies, jusqu'à l'âge de la retraite, où l'ASPA peut prendre le relais. https://www.service-public.gouv.fr/particuliers/vosdroits/F19778 https://www.aide-sociale.fr/rsa-duree/" tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.35667556524276733
+ALT "Il n'existe aucune limite de durée pour le RSA : Service Public indique qu'il n'y a pas d'âge maximum pour le percevoir, les droits étant maintenus tant que les conditions de ressources et de résidence sont respectées, jusqu'à l'âge légal de la retraite. https://www.service-public.gouv.fr/particuliers/vosdroits/F19778 https://www.aide-sociale.fr/rsa-duree/" score=-0.16303342580795288
+SUBMITTED note 2137217625918775449
+--- Post 2137056061475672323
+POST lang=ja chars=152 links=0 media=0 alt_text=0
+--- Post 2137044655355441235
+POST lang=en chars=121 links=0 media=0 alt_text=0
+--- Post 2137042499202068959
+POST lang=ko chars=129 links=0 media=17 alt_text=0
+--- Post 2137060287140475069
+POST lang=ja chars=86 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2137154190342266946
+POST lang=pl chars=568 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137090426079228330
+POST lang=ko chars=71 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.005
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-26 is 31 days older than the post
+Search calls this run: {'exa': 11} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 21}
+
+Counts: {'date_check:not time-sensitive': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 2, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 6, 'skipped_budget_full': 3, 'skipped_old_post': 5, 'submitted': 1}
+LLM today $0.17/1.5 · total $9.66/40.0 · X est. total $80.74/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 106; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
