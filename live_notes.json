@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137308199866827191",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2137279347538940355",
+      "text": "The footage shows the traditional year-end Conga de Los Hoyos parade in Santiago de Cuba, not a new protest. The chant \u201cConmigo no, con los americanos\u201d has been documented since at least 2002. https://www.14ymedio.com/cuba/no-americanos-vieja-conga-santiaguera_1_1135023.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137286105426731356",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
