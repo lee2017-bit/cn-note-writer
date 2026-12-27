@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 7, 6.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 9, 11, 12, 16, 18] (of 20)
+20 fetched, 4 to research, submit budget 1
+--- Post 2136940123283714508
+POST lang=en chars=168 links=0 media=2 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2136994960213737740
+POST lang=pt chars=286 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2136899296364466176
+POST lang=en chars=46 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "JYP Entertainment denied dating rumors between TWICE's Mina and GOT7's BamBam on March 13, 2017, saying the two are simply colleagues and the photo was a candid taken without reserve. The agency pledged strict legal action against defamation of its artists. https://www.joongang.co.kr/article/21364456 https://www.koreajoongangdaily.com/korea/jyp-denies-mina-and-bambam-are-dating/11038283" tags=['disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.2583253085613251
+ALT "The two are simply colleagues, JYP Entertainment said on March 13, 2017, after a candid photo of TWICE's Mina and GOT7's BamBam circulated online; the agency denied dating rumors and said it would strictly deal with defamation. https://www.joongang.co.kr/article/21364456 https://www.koreajoongangdaily.com/korea/jyp-denies-mina-and-bambam-are-dating/11038283" score=-0.4861144721508026
+SUBMITTED note 2137015290223300973
+--- Post 2136980026814030009
+POST lang=ja chars=65 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.011
+DRAFT '外国人住民の納税義務は日本人と完全に同じではありません。住民税は1月1日時点で住所があれば外国人も課税されますが、所得税では「非永住者」に該当する外国人は国外源泉所得の一部が課税対象外です。 https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html https://sup.bureau.tohoku.ac.jp/en/life-e/tax-income-tax-and-resident-tax/' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.632256269454956
+ALT '「同じ納税義務」という前提は正確ではありません。所得税は居住者区分で課税範囲が異なり、非永住者の外国人は国外源泉所得の一部が課税対象外ですが、住民税は住所があれば外国人も納税義務を負います。 https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html https://sup.bureau.tohoku.ac.jp/en/life-e/tax-income-tax-and-resident-tax/' score=-1.3073406219482422
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_budget_full': 1, 'skipped_old_post': 6, 'skipped_seen': 10, 'submitted': 1}
+LLM today $0.06/1.5 · total $9.55/40.0 · X est. total $80.34/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 103; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
