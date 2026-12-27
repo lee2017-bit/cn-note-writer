@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 3 live notes 12, 5.7 days left, daily limit 10, remaining quota 5 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4] (of 20)
+20 fetched, 3 to research, submit budget 5
+--- Post 2136985162218918234
+POST lang=en chars=210 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NO NOTE NEEDED
+--- Post 2137231893955305653
+POST lang=en chars=297 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NO NOTE NEEDED
+--- Post 2137139640054268122
+POST lang=en chars=134 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "The claim that Justin Trudeau is Fidel Castro's son is unfounded. The rumor, which Snopes traced to a 2016 Reddit post, rests on a misreading of a Globe and Mail article; Castro and Pierre Trudeau first met in 1970, a year before Justin was born. https://www.snopes.com/fact-check/trudeau-castro/" tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=0.5903433561325073
+ALT "Snopes rates as unfounded the theory that Justin Trudeau is Fidel Castro's son, which began with a 2016 Reddit post that misread a Globe and Mail article; Castro and Pierre Trudeau first met in 1970, a year before Justin's birth. https://www.snopes.com/fact-check/trudeau-castro/" score=-0.9418442249298096
+SUBMITTED note 2137274272221692194
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'date_check:not time-sensitive': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_old_post': 1, 'skipped_seen': 16, 'submitted': 1}
+LLM today $0.24/1.5 · total $9.73/40.0 · X est. total $81.44/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 108; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
