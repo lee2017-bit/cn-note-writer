@@ -1,0 +1,22 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 9, 6.1 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2136974580053102757, referenced post 2136827329980862841 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 7, 8, 11, 15, 16, 18] (of 20)
+20 fetched, 1 to research, submit budget 1
+--- Post 2137035750864736279
+POST lang=ja chars=822 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.015
+DRAFT '仙台初売りの景品上限は「半額（最大10万円）」ではなく、公正取引委員会の特例でも取引価額の10分の2（5万円以下）です。2007年の改正で全国の上限も10分の2になり、現在の特例は500円以下の景品に限り10分の2を超えられる点にとどまります。 https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%88%9D%E5%A3%B2%E3%82%8A https://www.sankei.com/article/20141228-QMNPW5ZQBRM4JHG2OFZXB3IWMY/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=0.33199095726013184
+ALT '公正取引委員会が旧仙台藩域の初売りに認める特例は、景品を取引価額の10分の2（5万円以下）までとするもので、「半額（最大10万円）」ではありません。2007年に全国の上限も10分の2に引き上げられ、今は500円以下の景品について10分の2を超えられるのみです。 https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%88%9D%E5%A3%B2%E3%82%8A https://www.sankei.com/article/20141228-QMNPW5ZQBRM4JHG2OFZXB3IWMY/' score=0.5984692573547363
+SUBMITTED note 2137108491793736167
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'skipped_old_post': 7, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.14/1.5 · total $9.63/40.0 · X est. total $80.64/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 105; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
