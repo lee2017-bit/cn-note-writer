@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 14, 5.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 10, 18] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2137216102849474734
+POST lang=pt chars=216 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137232148365214151
+POST lang=ca chars=96 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "El símbol visual dels ARMY, el fandom de BTS, és el cor lila (💜) i la frase «I purple you», que V va encunyar el novembre de 2016. L'esvàstica és un símbol nazi i no té cap relació amb aquest fandom. https://www.joongang.co.kr/article/23601580 https://www.dictionary.com/culture/emoji/purple-heart-emoji" tags=['factual_error'] date_check=not time-sensitive
+DRAFT failed (contains an emoji); using the alternative version "L'esvàstica no és l'emblema dels ARMY: des del 2016 el fandom de BTS fa servir el cor lila i «I purple you», el color que V va associar amb el seu afecte pels fans. L'esvàstica és un símbol nazi aliè al fandom. https://www.joongang.co.kr/article/23601580 https://www.dictionary.com/culture/emoji/purple-heart-emoji"
+claim_opinion_score=-2.423696279525757
+REWRITE "L'esvàstica no és l'emblema dels ARMY: BTS va explicar que el fandom fa servir el cor lila i el lema «I purple you», que V va popularitzar el 2016; l'esvàstica és un símbol nazi. https://www.joongang.co.kr/article/23601580 https://www.dictionary.com/culture/emoji/purple-heart-emoji" score=-3.278773069381714
+REJECTED score <= -0.7
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 3, 'skipped_seen': 14, 'skipped_sensitive': 1}
+LLM today $0.27/1.5 · total $9.76/40.0 · X est. total $81.74/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 109; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
