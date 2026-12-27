@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 15, 5.6 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 6, 9, 10, 18] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2137258700243149096
+POST lang=pt chars=241 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'Segundo o ge (22/12/2026), não havia contato oficial entre Palmeiras e Fluminense por Martinelli, e o Flu via a venda como "última opção". O UOL (23/12) apurou que o clube só o negocia acima de 20 milhões de euros e não a outro time brasileiro. https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/em-meio-ao-interesse-do-palmeiras-fluminense-prioriza-a-permanencia-de-martinelli.ghtml https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/fluminense-tem-condicoes-para-vender-meias-na-mira-do-palmeiras.ghtm' tags=['missing_important_context', 'factual_error'] date_check=search date
+claim_opinion_score=1.536415696144104
+ALT 'O Fluminense não tinha contato oficial com o Palmeiras por Martinelli até 22/12/2026 (ge) e só aceitaria negociá-lo acima de 20 milhões de euros, sem vendê-lo a outro clube brasileiro (UOL, 23/12). O volante é tratado como "última opção" de venda. https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/em-meio-ao-interesse-do-palmeiras-fluminense-prioriza-a-permanencia-de-martinelli.ghtml https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/fluminense-tem-condicoes-para-vender-meias-na-mira-do-palmeiras.ghtm' score=1.647923707962036
+SUBMIT 403 AI-note limit (post age 3.6h)
+--- Post 2137238835322868172
+POST lang=zh chars=389 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.009
+REFUSAL DATE GATE: time-sensitive claim, source 2025-12-28 is 364 days older than the post
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'skipped_old_post': 5, 'skipped_seen': 13, 'submit_403_ai_note_limit': 1}
+LLM today $0.31/1.5 · total $9.80/40.0 · X est. total $82.14/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 110; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
