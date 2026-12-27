@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137266768842481819",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2137232480541315302",
+      "text": "The quoted post is a Maldives President's Office announcement that Mohamed Hussain Shareef resigned as Chief Government Spokesperson and was appointed Ambassador-at-Large by President Mohamed Muizzu on 27 December 2026. It is not from President Trump. https://edition.mv/news/56933 https://standard.mv/mundhu-steps-down-as-government-spokesperson-returns-to-diplomacy/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137217625918775449",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

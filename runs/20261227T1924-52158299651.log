@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 6}
+Adaptive threshold: week 3 live notes 11, 5.7 days left, daily limit 10, remaining quota 6 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 17] (of 20)
+20 fetched, 5 to research, submit budget 6
+--- Post 2137245883011850287
+POST lang=en chars=134 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2136904825505710302
+POST lang=en chars=50 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137232480541315302
+POST lang=en chars=65 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT "The quoted post is a Maldives President's Office announcement that Mohamed Hussain Shareef resigned as Chief Government Spokesperson and was appointed Ambassador-at-Large by President Mohamed Muizzu on 27 December 2026. It is not from President Trump. https://edition.mv/news/56933 https://standard.mv/mundhu-steps-down-as-government-spokesperson-returns-to-diplomacy/" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.5437655448913574
+ALT "On 27 December 2026 the Maldives President's Office announced Mohamed Hussain Shareef's resignation as Chief Government Spokesperson and his appointment as Ambassador-at-Large by President Mohamed Muizzu. The quoted text is that announcement, not a Trump message. https://edition.mv/news/56933 https://standard.mv/mundhu-steps-down-as-government-spokesperson-returns-to-diplomacy/" score=-1.459882736206055
+SUBMITTED note 2137266768842481819
+--- Post 2137199903214391335
+POST lang=en chars=2542 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.009
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137188179170013597
+POST lang=es chars=1825 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.010
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 11}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_old_post': 1, 'skipped_seen': 14, 'submitted': 1}
+LLM today $0.24/1.5 · total $9.73/40.0 · X est. total $81.34/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 107; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
