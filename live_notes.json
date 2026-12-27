@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137048380987625832",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2136939065916203020",
+      "text": "El Il-76 del Ministerio de Emergencias ruso (RA-76429) que parti\u00f3 de Mosc\u00fa y par\u00f3 en Bengasi el 24 de diciembre vol\u00f3 despu\u00e9s a Bamako, Mal\u00ed, seg\u00fan Flightradar24, no a Cuba. https://www.flightradar24.com/data/flights/sum9621",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137015290223300973",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
