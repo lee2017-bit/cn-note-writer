@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 17, 5.3 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2137012042129387967, referenced post 2136802163762638867 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 5, 7, 9, 11, 15, 19] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2137235256654905505
+POST lang=en chars=58 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137382260840230997
+POST lang=en chars=96 links=0 media=0 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL SKIP SENSITIVE
+--- Post 2137351983833235781
+POST lang=es chars=234 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT 'El vídeo no muestra sirenas antiaéreas en La Habana: recoge a los bomberos tras el derrumbe de la fachada del antiguo hotel Gran Vía, en Zulueta, La Habana Vieja, el 25 de diciembre de 2026. Las sirenas antiaéreas documentadas suenan en Guantánamo. https://www.newtral.es/bulo-sirenas-antiaereas-la-habana-derrumbe/20261227/ https://www.diariolibre.com/mundo/america-latina/2026/12/25/cuba-se-prepara-posible-ataque-de-ee-uu-con-sirenas-y-simulacros/3758450' tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=2.48937463760376
+ALT 'Las sirenas antiaéreas que se han documentado estos días suenan en Guantánamo, no en La Habana. El vídeo difundido muestra a los bomberos llegando tras el derrumbe de la fachada del antiguo hotel Gran Vía, en la calle Zulueta de La Habana Vieja, el 25 de diciembre de 2026. https://www.newtral.es/bulo-sirenas-antiaereas-la-habana-derrumbe/20261227/ https://www.diariolibre.com/mundo/america-latina/2026/12/25/cuba-se-prepara-posible-ataque-de-ee-uu-con-sirenas-y-simulacros/3758450' score=2.531491994857788
+SUBMITTED note 2137404233267962034
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_old_post': 6, 'skipped_seen': 11, 'submitted': 1}
+LLM today $0.10/1.5 · total $9.91/40.0 · X est. total $83.84/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 113; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

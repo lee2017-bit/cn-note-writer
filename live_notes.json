@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137404233267962034",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2137351983833235781",
+      "text": "Las sirenas antia\u00e9reas que se han documentado estos d\u00edas suenan en Guant\u00e1namo, no en La Habana. El v\u00eddeo difundido muestra a los bomberos llegando tras el derrumbe de la fachada del antiguo hotel Gran V\u00eda, en la calle Zulueta de La Habana Vieja, el 25 de diciembre de 2026. https://www.newtral.es/bulo-sirenas-antiaereas-la-habana-derrumbe/20261227/ https://www.diariolibre.com/mundo/america-latina/2026/12/25/cuba-se-prepara-posible-ataque-de-ee-uu-con-sirenas-y-simulacros/3758450",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137382738533736466",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
