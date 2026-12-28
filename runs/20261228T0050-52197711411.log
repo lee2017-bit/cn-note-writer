@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 16, 5.5 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 11, 13, 14] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2137289461079650521
+POST lang=en chars=80 links=0 media=2 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NO NOTE NEEDED
+--- Post 2137328105832185935
+POST lang=en chars=3073 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.003
+DRAFT "Research on estrangement finds adult children most often cite a parent's own conduct—abuse, neglect, or feeling unaccepted—as the reason for the break, not ordinary family imperfection. A 2019 UCL study lists abuse, poor parenting and betrayal as the main reasons. https://en.wikipedia.org/wiki/Family_estrangement https://discovery.ucl.ac.uk/id/eprint/10087439/" tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.4320844411849976
+ALT "Adult children who cut off a parent most often cite that parent's conduct—abuse, neglect, or feeling unaccepted—rather than ordinary family flaws, surveys show. A 2019 UCL study similarly names abuse, poor parenting and betrayal as the main reasons. https://en.wikipedia.org/wiki/Family_estrangement https://discovery.ucl.ac.uk/id/eprint/10087439/" score=-1.617661952972412
+REWRITE "The post's claim that most estranged adult children come from regular, imperfect families is not supported by a 2019 UCL study, which found abuse, poor parenting and betrayal among the main reasons they cite for estrangement. https://en.wikipedia.org/wiki/Family_estrangement https://discovery.ucl.ac.uk/id/eprint/10087439/" score=-2.4507904052734375
+REJECTED score <= -0.7
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_old_post': 5, 'skipped_seen': 13}
+LLM today $0.04/1.5 · total $9.85/40.0 · X est. total $82.84/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 111; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
