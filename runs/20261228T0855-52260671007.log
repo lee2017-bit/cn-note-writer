@@ -1,0 +1,47 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 19, 5.1 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 19)
+19 fetched, 7 to research, submit budget 1
+--- Post 2137448257811038520
+POST lang=en chars=335 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.001 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137402673519640836
+POST lang=en chars=255 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137433668310257907
+POST lang=en chars=109 links=1 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT "X's complimentary Premium promotions are tied to the account and appear in X notifications or inside the app at x.com; they are not claimed by completing follow/repost/Telegram tasks on an outside site. The linked page is on deed.page, not an X domain. https://www.positioniseverything.net/x-is-giving-complimentary-premium-subscriptions-to-accounts-2/" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=1.6468493938446045
+ALT "The offer page linked here sits on deed.page rather than x.com, and X's own complimentary Premium offers show up in an account's notifications or in the app, not through follow/repost/Telegram tasks on outside sites. https://www.positioniseverything.net/x-is-giving-complimentary-premium-subscriptions-to-accounts-2/" score=1.8760348558425903
+SUBMITTED note 2137472152349651260
+--- Post 2137311602919755902
+POST lang=und chars=235 links=0 media=1 alt_text=0
+--- Post 2137367625504051459
+POST lang=es chars=266 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT 'En la entrevista con NBC emitida el 8 de junio de 2026, fue Trump quien llamó «corrupta o estúpida» a la periodista Kristen Welker y dio por terminada la entrevista. No consta que ella le llamara estúpido a la cara. https://www.rtve.es/play/videos/programa/trump-levanta-entrevista-increpar-periodista/17106270/ https://cnnespanol.cnn.com/2026/06/08/eeuu/video/trump-abandona-entrevista-nbc-trax' tags=['factual_error', 'manipulated_media'] date_check=not time-sensitive
+claim_opinion_score=-3.8180108070373535
+ALT 'La periodista Kristen Welker no llamó estúpido a Trump: en la entrevista de NBC del 8 de junio de 2026, Trump la increpó («o eres corrupta o eres estúpida») y abandonó el encuentro. https://www.rtve.es/play/videos/programa/trump-levanta-entrevista-increpar-periodista/17106270/ https://cnnespanol.cnn.com/2026/06/08/eeuu/video/trump-abandona-entrevista-nbc-trax' score=-1.0659074783325195
+REWRITE 'Kristen Welker no llamó estúpido a Trump; según NBC, en la entrevista del 8 de junio de 2026 fue Trump quien le dijo «o eres corrupta o eres estúpida» y abandonó el encuentro. https://www.rtve.es/play/videos/programa/trump-levanta-entrevista-increpar-periodista/17106270/ https://cnnespanol.cnn.com/2026/06/08/eeuu/video/trump-abandona-entrevista-nbc-trax' score=-1.0811433792114258
+REJECTED score <= -0.7
+--- Post 2137417833931813331
+POST lang=en chars=165 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.010 arm text images 0
+REFUSAL DATE GATE: breaking-news post, source 2026-12-27 predates it
+--- Post 2137357856496132368
+POST lang=en chars=209 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.010 arm text images 0
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 6} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 15}
+
+Counts: {'arm:image': 1, 'arm:text': 5, 'date_check:not time-sensitive': 2, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 3, 'rejected:score': 1, 'skipped_budget_full': 1, 'skipped_no_media': 6, 'skipped_old_post': 6, 'submitted': 1}
+LLM today $0.16/1.5 · total $9.97/40.0 · X est. total $84.13/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 115; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
