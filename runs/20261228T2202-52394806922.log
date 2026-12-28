@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 22, 4.6 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2137661749272695178
+POST lang=en chars=210 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137604980895023314
+POST lang=en chars=294 links=0 media=4 alt_text=0
+backend exa searches 1 cost $0.005 arm text images 0
+DRAFT 'TPUSA told Fox News it removed 19 adults from AmericaFest and its subsidized hotel rooms after disruptions during JD Vance’s speech, not a dozen students; it said zero were minors and some were removed late at night when they returned. https://www.dailywire.com/news/tpusa-19-hecklers-removed-from-event-space-hotel-rooms-during-americafest https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-1.5367811918258667
+ALT 'According to TPUSA, 19 adults—zero minors—were removed from AmericaFest and its subsidized hotel rooms after disruptions during JD Vance’s speech; some were removed late at night when they returned, not a dozen students at midnight. https://www.dailywire.com/news/tpusa-19-hecklers-removed-from-event-space-hotel-rooms-during-americafest https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms' score=-1.573117971420288
+REWRITE 'TPUSA told Fox News it removed 19 adults, not a dozen students, from AmericaFest and its subsidized hotel rooms after disruptions during JD Vance’s speech; it said none were minors and some were removed late at night when they returned. https://www.dailywire.com/news/tpusa-19-hecklers-removed-from-event-space-hotel-rooms-during-americafest https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms' score=-1.4842190742492676
+REJECTED score <= -0.7
+--- Post 2137650232896942259
+POST lang=en chars=174 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT 'Ana Navarro did not defend Trump\'s Cuba airstrikes. In her Dec. 28 video she called them "a little anti-climactic," doubted Cuba could attack the U.S., and called the strike a distraction from Trump\'s political losses. https://thereport.be/article?u=https%3A%2F%2Ftwitchy.com%2Fsamj%2F2026%2F12%2F28%2Feven-ana-navarro-knows-how-awful-cuban-has-been-watch-n2435821 https://www.thedailybeast.com/obsessed/ana-navarro-exposes-real-reason-for-trumps-cuba-attack' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.4758002758026123
+ALT 'In her Dec. 28 video, Ana Navarro called the Cuba strikes "a little anti-climactic," questioned whether Cuba could attack the U.S., and said the operation distracted from Trump\'s political losses; she did not defend the airstrikes. https://thereport.be/article?u=https%3A%2F%2Ftwitchy.com%2Fsamj%2F2026%2F12%2F28%2Feven-ana-navarro-knows-how-awful-cuban-has-been-watch-n2435821 https://www.thedailybeast.com/obsessed/ana-navarro-exposes-real-reason-for-trumps-cuba-attack' score=-1.369156837463379
+REWRITE 'Ana Navarro did not defend the Cuba airstrikes; in her Dec. 28 video, she called them "a little anti-climactic," questioned whether Cuba could attack the U.S., and said the operation distracted from Trump\'s political losses. https://thereport.be/article?u=https%3A%2F%2Ftwitchy.com%2Fsamj%2F2026%2F12%2F28%2Feven-ana-navarro-knows-how-awful-cuban-has-been-watch-n2435821 https://www.thedailybeast.com/obsessed/ana-navarro-exposes-real-reason-for-trumps-cuba-attack' score=-2.225303649902344
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 9}
+
+Counts: {'arm:text': 3, 'date_check:not time-sensitive': 2, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 2, 'skipped_no_media': 9, 'skipped_old_post': 2, 'skipped_seen': 6}
+LLM today $0.24/1.5 · total $10.05/40.0 · X est. total $85.03/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 117; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
