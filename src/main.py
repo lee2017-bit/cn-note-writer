@@ -235,6 +235,12 @@ def old_post_ok(age_h: float, free_slots: int, week_short: bool) -> bool:
     return age_h < float(os.getenv("MAX_POST_HOURS", "24")) and free_slots >= int(os.getenv("OLD_POST_FREE_SLOTS", "4"))
 
 
+def media_rule_ok(pwc: PostWithContext, week_short: bool) -> bool:
+    """During the image experiment (src/media.py) the few daily slots go to posts with photos or videos, so that both
+    halves get more notes. Other posts are used only when the week may end below 35 notes. MEDIA_ONLY=0 ends this."""
+    return bool(pwc.post.media) or week_short or os.getenv("MEDIA_ONLY", "1") != "1"
+
+
 WEEK0 = datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc)  # Dec 11 AoE: scoring weeks start here
 
 
@@ -395,6 +401,9 @@ def main() -> None:
             continue
         if not test_mode and not old_post_ok(_age_h(pwc), run.submit_budget, run.week_short):
             run.count("skipped_old_post")  # not marked seen: it may still be used if slots open up
+            continue
+        if not test_mode and not media_rule_ok(pwc, run.week_short):
+            run.count("skipped_no_media")  # not marked seen, for the same reason
             continue
         candidates.append(pwc)
     # Newest first: fresh posts pass far more often and other AI writers fill them quickly

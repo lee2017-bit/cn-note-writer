@@ -99,3 +99,43 @@ def test_half_is_recorded_and_log_has_no_post_content(monkeypatch, capsys):
         assert (r["arm"] == "image") == asked[r["post_id"]] == bool(r["images_read"])
     assert run.counts["arm:image"] + run.counts["arm:text"] == 20
     assert "huge fire" not in capsys.readouterr().out + str(run.results)
+
+
+def test_posts_without_media_wait_unless_the_week_is_short(monkeypatch):
+    plain = post()
+    plain.post.media = []
+    assert main.media_rule_ok(post(), False) and main.media_rule_ok(post("video"), False)
+    assert not main.media_rule_ok(plain, False) and main.media_rule_ok(plain, True)
+    monkeypatch.setenv("MEDIA_ONLY", "0")
+    assert main.media_rule_ok(plain, False)
+
+
+def _live_run(monkeypatch, tmp_path, posts, short):
+    """main() in live mode with stubbed X calls; returns the ids it researched and the ids it marked as seen."""
+    asked, seen = [], []
+    for name, value in (("_check_setup", lambda: None), ("get_quota", lambda: {"can_write_notes": True, "remaining_quota": 5}),
+                        ("get_posts_eligible_for_notes", lambda **kw: posts), ("_week_short", lambda led: short),
+                        ("load_seen", lambda: set()), ("save_seen", lambda s: seen.extend(sorted(s))),
+                        ("append_results", lambda *a: None)):
+        monkeypatch.setattr(main, name, value)
+    monkeypatch.setattr("ledger.LEDGER_PATH", tmp_path / "ledger.json")
+    monkeypatch.setattr("ledger.STATE_DIR", tmp_path)
+    monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
+    monkeypatch.setattr(main.research, "BUDGET_OK", None)
+    monkeypatch.setenv("TEST_MODE", "auto")
+    monkeypatch.setattr(sys, "argv", ["main.py", "--no-link-check"])
+
+    def write(pwc, read_images=False):
+        asked.append(pwc.post.post_id)
+        return NoteResult(refusal="NOT ENOUGH EVIDENCE")
+    monkeypatch.setattr(main, "research_post_and_write_note", write)
+    main.main()
+    return sorted(asked), seen
+
+
+@pytest.mark.parametrize("short,want", [(False, ["1"]), (True, ["1", "2"])])
+def test_whole_run_leaves_posts_without_media_for_later(monkeypatch, tmp_path, capsys, short, want):
+    a, b = post(pid="1"), post(pid="2")
+    b.post.media = []
+    assert _live_run(monkeypatch, tmp_path, [a, b], short) == (want, want)
+    assert ("'skipped_no_media': 1" in capsys.readouterr().out) == (not short)

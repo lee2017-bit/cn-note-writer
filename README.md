@@ -42,7 +42,9 @@ in `src/main.py`). All rules apply to every post.
 **Reading images, an experiment from December 28, 2026 (`src/media.py`):** posts with photos or videos are split in two halves by a
 hash of the post id. In one half the same model also sees the pictures (for a video, the preview frame); in the other half
 the writer works as described above. The half is stored in `results.jsonl` (`arm`), so that the ratings of the two halves
-can be compared at the end of the contest. Nobody chooses posts or notes. `IMAGE_ARM=0` turns the images off.
+can be compared at the end of the contest. Nobody chooses posts or notes. `IMAGE_ARM=0` turns the images off. While the experiment
+runs, posts without photos or videos are left out, so that the few daily slots go to the comparison; they are used again
+when two days or less are left in a scoring week that is still below 35 notes (`MEDIA_ONLY=0` ends this).
 
 Before that, a trial on December 25-26 (commit 8b4b7ea, results in `shadow.jsonl` on the `results` branch, nothing submitted)
 had failed the accuracy limit fixed beforehand: two independent AI reviewers found 5 and 6 of 12 drafts wrong, against a
