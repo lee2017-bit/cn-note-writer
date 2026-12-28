@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137339757394833720",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2137264511455310301",
+      "text": "No such interview has been reported: the Dec. 8, 2026 statement signed by both Pink and Hart called the divorce uncontested and non-dramatic, with no mention of cheating, scams or withheld money. https://www.billboard.com/music/music-news/pink-carey-hart-divorce-statement-this-wasnt-sudden-1236398795/ https://abcnews.com/GMA/Culture/pink-announces-end-marriage-carey-hart-after-20/story?id=130540852",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137308199866827191",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

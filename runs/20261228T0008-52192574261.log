@@ -1,0 +1,53 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 15, 5.5 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 18] (of 20)
+20 fetched, 9 to research, submit budget 2
+--- Post 2137310095356936513
+POST lang=en chars=71 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137277889510789614
+POST lang=en chars=34 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137322782560276551
+POST lang=en chars=278 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137288749331431595
+POST lang=en chars=133 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2137269690946789633
+POST lang=fr chars=271 links=1 media=0 alt_text=0
+backend exa searches 0 cost $0.001
+REFUSAL SKIP SENSITIVE
+--- Post 2137264511455310301
+POST lang=en chars=662 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.002
+DRAFT 'Pink and Carey Hart announced their split in a joint statement on Dec. 8, 2026, describing it as amicable and saying they remain friends and family. No interview or statement accused him of infidelity or financial deception. https://www.billboard.com/music/music-news/pink-carey-hart-divorce-statement-this-wasnt-sudden-1236398795/ https://abcnews.com/GMA/Culture/pink-announces-end-marriage-carey-hart-after-20/story?id=130540852' tags=['factual_error', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.02653352916240692
+ALT 'No such interview has been reported: the Dec. 8, 2026 statement signed by both Pink and Hart called the divorce uncontested and non-dramatic, with no mention of cheating, scams or withheld money. https://www.billboard.com/music/music-news/pink-carey-hart-divorce-statement-this-wasnt-sudden-1236398795/ https://abcnews.com/GMA/Culture/pink-announces-end-marriage-carey-hart-after-20/story?id=130540852' score=0.6811786890029907
+SUBMITTED note 2137339757394833720
+--- Post 2137230494827938156
+POST lang=en chars=404 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003
+REFUSAL NO NOTE NEEDED
+--- Post 2137248292312653873
+POST lang=pt chars=264 links=0 media=0 alt_text=0
+backend exa searches 2 cost $0.003
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137317792298996153
+POST lang=en chars=302 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.010
+REFUSAL DATE GATE: time-sensitive claim, source 2024-01-24 is 1068 days older than the post
+Search calls this run: {'exa': 7} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 16}
+
+Counts: {'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 4, 'refusal:SKIP SENSITIVE': 1, 'skipped_old_post': 5, 'skipped_seen': 6, 'submitted': 1}
+LLM today $0.03/1.5 · total $9.84/40.0 · X est. total $82.64/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 111; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
