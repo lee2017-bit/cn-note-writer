@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 21, 4.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 18] (of 20)
+20 fetched, 5 to research, submit budget 3
+--- Post 2137606526999081259
+POST lang=en chars=51 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137606536088445092
+POST lang=en chars=247 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137501338791489856
+POST lang=en chars=66 links=0 media=10 alt_text=0
+backend exa searches 0 cost $0.001 arm image images 2
+REFUSAL NO NOTE NEEDED
+--- Post 2137650547599765832
+POST lang=es chars=82 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137637473836474536
+POST lang=es chars=136 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT 'El supuesto aterrizaje de un avión militar chino en Cuba es una versión no confirmada: según los reportes del 28 de diciembre de 2026, ni China, ni Cuba ni EE. UU. han emitido declaración alguna y no se halló registro, imágenes ni comunicado oficial que la respalde. La difusión proviene de una cuenta de redes sociales. https://en.haberler.com/bomb-claim-a-chinese-plane-landed-in-cuba-while-2367467/ https://www.yeniakit.com.tr/haber/cin-artik-sadece-uyarmiyor-saldiri-oncesi-kubaya-gizemli-ucus-2041306.html' tags=['disputed_claim_as_fact', 'missing_important_context'] date_check=search date
+DRAFT failed (too long (324 chars, each URL counted as 1)); using the alternative version 'Ningún gobierno ha confirmado el aterrizaje de un avión militar chino en Cuba que el post da por hecho; los reportes indican que no existe registro, imágenes ni declaración oficial, y la versión circula a partir de una cuenta de redes sociales. https://en.haberler.com/bomb-claim-a-chinese-plane-landed-in-cuba-while-2367467/ https://www.yeniakit.com.tr/haber/cin-artik-sadece-uyarmiyor-saldiri-oncesi-kubaya-gizemli-ucus-2041306.html'
+claim_opinion_score=0.9356064796447754
+SUBMITTED note 2137660043868639562
+Search calls this run: {'exa': 5} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'arm:image': 2, 'arm:text': 3, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_no_media': 7, 'skipped_old_post': 2, 'skipped_seen': 6, 'submitted': 1}
+LLM today $0.23/1.5 · total $10.04/40.0 · X est. total $84.83/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 117; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

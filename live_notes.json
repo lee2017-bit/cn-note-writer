@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137660043868639562",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2137637473836474536",
+      "text": "Ning\u00fan gobierno ha confirmado el aterrizaje de un avi\u00f3n militar chino en Cuba que el post da por hecho; los reportes indican que no existe registro, im\u00e1genes ni declaraci\u00f3n oficial, y la versi\u00f3n circula a partir de una cuenta de redes sociales. https://en.haberler.com/bomb-claim-a-chinese-plane-landed-in-cuba-while-2367467/ https://www.yeniakit.com.tr/haber/cin-artik-sadece-uyarmiyor-saldiri-oncesi-kubaya-gizemli-ucus-2041306.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137581675546595336",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
