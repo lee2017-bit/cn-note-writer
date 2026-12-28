@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137382738533736466",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2137347941681774847",
+      "text": "No statement from Kendall Jenner about Bucky Irving or Baker Mayfield has been reported. Coverage of Irving's cryptic late-December 2026 posts about his NFL future makes no mention of Jenner, Mayfield or any cheating allegation. https://www.foxnews.com/outkick-sports/bucky-irving-states-hell-never-play-buccaneers-again-latest-cryptic-post-nfl-future https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137339757394833720",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

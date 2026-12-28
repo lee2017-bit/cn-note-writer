@@ -1,0 +1,34 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 16, 5.4 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2137012042129387967, referenced post 2136802163762638867 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 6, 11, 14, 19, 20] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2137361369691308366
+POST lang=en chars=431 links=0 media=0 alt_text=0
+backend exa searches 1 cost $0.002
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137347941681774847
+POST lang=en chars=303 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004
+DRAFT "No statement from Kendall Jenner about Bucky Irving or Baker Mayfield has been reported. Coverage of Irving's cryptic late-December 2026 posts about his NFL future makes no mention of Jenner, Mayfield or any cheating allegation. https://www.foxnews.com/outkick-sports/bucky-irving-states-hell-never-play-buccaneers-again-latest-cryptic-post-nfl-future https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever" tags=['factual_error', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=0.5938867330551147
+ALT "Reports on Bucky Irving's cryptic social media posts about his NFL future in late December 2026 do not mention Kendall Jenner or Baker Mayfield, and no such response from Jenner has been reported. https://www.foxnews.com/outkick-sports/bucky-irving-states-hell-never-play-buccaneers-again-latest-cryptic-post-nfl-future https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever" score=-0.27585509419441223
+SUBMITTED note 2137382738533736466
+--- Post 2137287898290413904
+POST lang=en chars=246 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004
+DRAFT 'DOJ files show publicist Peggy Siegal asked Cursed Child producer Colin Callender for opening-night tickets, not J.K. Rowling, and Epstein was turned away at the door in April 2018. Rowling denies ever meeting or communicating with him. https://www.snopes.com/news/2026/02/06/jk-rowling-epstein-files/ https://variety.com/2026/theater/global/jk-rowling-denies-inviting-epstein-to-harry-potter-opening-1236651650/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.9310462474822998
+ALT 'Rowling says she never met, communicated with or invited Epstein; DOJ emails show publicist Peggy Siegal obtained Cursed Child opening tickets from producer Colin Callender, and Epstein was refused entry at the April 2018 event. https://www.snopes.com/news/2026/02/06/jk-rowling-epstein-files/ https://variety.com/2026/theater/global/jk-rowling-denies-inviting-epstein-to-harry-potter-opening-1236651650/' score=-2.3741140365600586
+REWRITE 'J.K. Rowling did not invite Jeffrey Epstein to the 2018 Cursed Child opening; DOJ files show publicist Peggy Siegal asked producer Colin Callender for tickets, and Epstein was turned away at the door. Rowling denies meeting or communicating with him. https://www.snopes.com/news/2026/02/06/jk-rowling-epstein-files/ https://variety.com/2026/theater/global/jk-rowling-denies-inviting-epstein-to-harry-potter-opening-1236651650/' score=-1.489692211151123
+REJECTED score <= -0.7
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_old_post': 6, 'skipped_seen': 11, 'submitted': 1}
+LLM today $0.08/1.5 · total $9.89/40.0 · X est. total $83.44/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 112; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
