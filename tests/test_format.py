@@ -153,7 +153,7 @@ def test_rewrite_keeps_links(monkeypatch):
 
 def test_public_log_has_no_post_text(monkeypatch, capsys):
     monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
-    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
+    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc, read_images=False: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
     r = main.Run(True, True, 5, -1.5, False)
     post = Post(post_id="77", author_id="2", created_at=datetime(2026, 12, 21, tzinfo=timezone.utc), text="A private sentence",
                 media=[], lang="en", links=[{"url": "https://example.com/linked"}])
@@ -186,7 +186,7 @@ def test_old_post_rule(age, free, short, want):
 
 def test_old_post_is_skipped_but_not_marked_seen(monkeypatch):
     monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
-    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
+    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc, read_images=False: NoteResult(refusal="NOT ENOUGH EVIDENCE"))
     old = PostWithContext(post=Post(post_id="88", author_id="2", created_at=datetime.now(timezone.utc) - timedelta(hours=15), text="x", media=[]))
     for test_mode, budget, researched in ((False, 3, False), (False, 4, True), (True, 3, True)):
         r = main.Run(test_mode, True, budget, -0.7, False)

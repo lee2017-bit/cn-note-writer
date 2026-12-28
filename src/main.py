@@ -25,6 +25,7 @@ from data_models import NoteResult, PostWithContext
 from guard import check_note_text, extract_urls, sensitive_reason
 from ledger import Ledger, append_results, load_seen, save_seen
 from language import mismatch
+from media import image_arm
 import research
 from note_writer import llm_util
 from note_writer.write_note import research_post_and_write_note, rewrite_note
@@ -95,7 +96,8 @@ class Run:
                     log.append(f"SKIPPED old post ({_age_h(pwc):.1f}h, {self.submit_budget} slots left)")
                     return  # not marked seen: it may still be used if slots open up
                 self.seen.add(post_id)
-            result: NoteResult = research_post_and_write_note(pwc)
+            arm = image_arm(post_id, pwc.post.media)
+            result: NoteResult = research_post_and_write_note(pwc, read_images=arm == "image")
             with _lock:
                 self.ledger.add_llm(result.cost_usd)
                 pm = pwc.post.public_metrics or {}
@@ -108,13 +110,17 @@ class Run:
                                                          .total_seconds() / 3600, 2),
                                      "lang": pwc.post.lang,
                                      "media": len(pwc.post.media), "links": len(pwc.post.links),
+                                     "arm": arm, "images_read": result.images_read, "media_origin": result.media_origin,
                                      "note_requests": len(pwc.note_request_suggestions or []),
                                      "suggested_sources": sum(int(x.get("count", 1) or 1) for x in
                                                               (pwc.suggested_source_links_with_counts or [])),
                                      "replies": pm.get("reply_count"), "quotes": pm.get("quote_count"),
                                      "reposts": pm.get("retweet_count"), "likes": pm.get("like_count"),
                                      "views": pm.get("impression_count")})
-            log.append(f"backend {result.backend} searches {result.search_calls} cost ${result.cost_usd:.3f}")
+            log.append(f"backend {result.backend} searches {result.search_calls} cost ${result.cost_usd:.3f}"
+                       + (f" arm {arm} images {result.images_read}" if arm else ""))
+            if arm:
+                self.count(f"arm:{arm}")
 
             if result.error:
                 self.count("error")

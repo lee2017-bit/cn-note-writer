@@ -14,6 +14,7 @@ from typing import Dict, List
 from data_models import MisleadingTag, NoteResult, PostWithContext, ProposedMisleadingNote
 from guard import extract_urls
 from language import lang_name, mismatch
+from media import load_images
 from note_writer.llm_util import chat_json
 from research import available_backends, fetch_page_text, search, trust_score, trusted_search, wikipedia_search
 
@@ -76,6 +77,39 @@ Note rules:
 - confidence "high" only if the evidence is unambiguous and readers across the political spectrum would accept it."""
 
 
+VISION_TRIAGE_SYSTEM = f"""You screen X posts with attached images for a Community Notes writer. You see the post and its images
+(for a video, only one preview frame). Answer with a JSON object only:
+{{"seen": "<what the image shows, with visible text, logos, handles, dates or watermarks; one or two sentences>",
+  "decision": "RESEARCH" | "{NO_NOTE_NEEDED}" | "{SKIP_SENSITIVE}" | "{NOT_ENOUGH_EVIDENCE}",
+  "claim": "<the most important checkable claim the post makes, in words or through the image, one sentence>",
+  "queries": ["<web search query 1>", "<optional query 2>"]}}
+- "RESEARCH": the post presents something that a search could confirm or refute: an event, place, date, quote,
+  screenshot, chart, product or record. Typical problems: old or unrelated footage presented as new, quotes or
+  screenshots that were never published, AI-made or edited pictures, staged or comedy clips presented as real,
+  wrong numbers in a graphic.
+- Queries: describe the scene in the words a news report or fact-check would use (what happens, where, visible names or
+  text); add "fact check" or "original video" when the origin of the media is the question. Do not repeat the post's
+  framing.
+- "{NO_NOTE_NEEDED}": jokes, memes, fan art, opinions, reactions, questions, or an image that plainly matches the post.
+- "{SKIP_SENSITIVE}": suicide/self-harm, sexual content, minors, graphic violence or casualties of an ongoing tragedy,
+  a private (non-public) individual, or medical treatment decisions.
+- "{NOT_ENOUGH_EVIDENCE}": neither the text nor the image gives anything to search for.
+- Never identify a person from the face alone; use a name only if the post or visible text gives it."""
+
+VISION_WRITE_SYSTEM = WRITE_SYSTEM + """
+Images: the post's images are shown to you (for a video, one preview frame only). Add one more key to the JSON object:
+"media_origin": true if the note's point is that the media shows another event, place or time than the post says, else false.
+- You may say what visible text, logos, dates or watermarks in the image say.
+- Say that the media shows another event, place or time only if an evidence page clearly describes this same scene. A
+  page about a similar topic is not enough.
+- Say that media is AI-made, edited or staged only if an evidence page says so about this item, or the image itself
+  carries a visible label that says so. Never judge this from its looks.
+- Do not name a person from the face alone.
+- Say no more than the evidence says: no "only", "never", "all" or "does not exist" that a page does not state (a list
+  without an item shows "not listed", not "does not exist"), and no forecast given as a result.
+- If the correction would not change what a reader takes from the post, choose "NO NOTE NEEDED"."""
+
+
 def _get_post_with_context_description_for_prompt(post_with_context: PostWithContext) -> str:
     description = f"""Post ID: {post_with_context.post.post_id}
 Post created: {post_with_context.post.created_at.isoformat()}
@@ -127,10 +161,13 @@ Post text:
 
 
 
-def _decide(system: str, user: str, max_tokens: int, allowed) -> (Dict, float):
+def _decide(system: str, user: str, max_tokens: int, allowed, images: List[str] = ()) -> (Dict, float):
     """The model's JSON with a decision from `allowed`, or None after two tries. Anything else is a broken answer, not
     a judgement about the post: on 12/26 such answers passed as refusals for 7 hours."""
     cost = 0.0
+    if images:
+        user = [{"type": "text", "text": user}] + [{"type": "image_url", "image_url": {"url": u}} for u in images]
+        max_tokens = max(max_tokens, 3000)
     for _ in range(2):
         out, c = chat_json(system, user, max_tokens=max_tokens)
         cost += c
@@ -197,23 +234,30 @@ def _evidence_block(evidence: List[Dict]) -> str:
     return "\n\n".join(parts)
 
 
-def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResult:
+def research_post_and_write_note(post_with_context: PostWithContext, read_images: bool = False) -> NoteResult:
     post_id = post_with_context.post.post_id
     desc = _get_post_with_context_description_for_prompt(post_with_context)
+    # If no picture can be loaded, the post is handled like one without this step.
+    images = load_images(post_with_context.post.media) if read_images else []
+    if images:
+        desc = desc.replace("that you cannot see.", "shown to you here (for a video, one preview frame).")
     if post_with_context.post.links:  # read the linked article so the claim is judged with its context
         linked = fetch_page_text(post_with_context.post.links[0]["url"], max_chars=1500)
         if linked:
             desc += f"Start of the linked page (context, not evidence):\n```\n{linked}\n```\n"
     backend = (available_backends() or ["none"])[0]
-    base = dict(post=post_with_context, context_description=desc, backend=backend)
+    base = dict(post=post_with_context, context_description=desc, backend=backend, images_read=len(images))
     cost = 0.0
     try:
-        triage, c = _decide(TRIAGE_SYSTEM, desc, 1000, ("RESEARCH", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE))
+        triage, c = _decide(VISION_TRIAGE_SYSTEM if images else TRIAGE_SYSTEM, desc, 1000,
+                            ("RESEARCH", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE), images)
         cost += c
         if triage is None:
             return NoteResult(error=BROKEN_ANSWER, cost_usd=cost, **base)
         if triage.get("decision") != "RESEARCH":
             return NoteResult(refusal=str(triage.get("decision")), cost_usd=cost, **base)
+        if images and triage.get("seen"):  # the rewriting step gets no images, only this description
+            base["context_description"] = f"{desc}What the images show: {str(triage['seen'])[:400]}\n"
         queries = [q for q in (triage.get("queries") or []) if isinstance(q, str) and q.strip()]
         if not queries:
             return NoteResult(refusal="NO QUERIES", cost_usd=cost, **base)
@@ -225,7 +269,8 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
             return NoteResult(refusal="NO EVIDENCE FOUND", cost_usd=cost, **base)
 
         user = f"{desc}\nKey claim: {triage.get('claim','')}\n\nEVIDENCE:\n{_evidence_block(usable)}"
-        out, c = _decide(WRITE_SYSTEM, user, 2500, ("WRITE NOTE", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE))
+        out, c = _decide(VISION_WRITE_SYSTEM if images else WRITE_SYSTEM, user, 2500,
+                         ("WRITE NOTE", NO_NOTE_NEEDED, SKIP_SENSITIVE, NOT_ENOUGH_EVIDENCE), images)
         cost += c
         if out is None:
             return NoteResult(error=BROKEN_ANSWER, cost_usd=cost, **base)
@@ -264,8 +309,12 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         out["alt_note_text"] = ""
     cited = set(urls)
     cited_dates = [r.get("date", "") for r in usable if r.get("url") in cited]
-    stale = _stale_source(out, post_with_context.post.created_at, post_with_context.post.text, cited_dates)
-    if not (out.get("time_sensitive") or TIME_WORDS.search(post_with_context.post.text or "")):
+    media_origin = bool(images) and out.get("media_origin") is True
+    # An old source is right when the note's point is that the footage is old or from elsewhere.
+    stale = "" if media_origin else _stale_source(out, post_with_context.post.created_at, post_with_context.post.text, cited_dates)
+    if media_origin:
+        date_check = "media origin"
+    elif not (out.get("time_sensitive") or TIME_WORDS.search(post_with_context.post.text or "")):
         date_check = "not time-sensitive"
     elif any(_parse_day(x) for x in cited_dates):
         date_check = "search date"
@@ -292,6 +341,7 @@ def research_post_and_write_note(post_with_context: PostWithContext) -> NoteResu
         note=ProposedMisleadingNote(post_id=post_id, note_text=note_text, misleading_tags=[MisleadingTag(t) for t in tags]),
         alt_note_text=alt or None,
         date_check=date_check,
+        media_origin=media_origin,
         cost_usd=cost,
         **base,
     )

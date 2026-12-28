@@ -73,4 +73,6 @@ class NoteResult(BaseModel):
     error: Optional[str] = None
     post: Optional[PostWithContext] = None
     context_description: Optional[str] = None
-    date_check: Optional[str] = None  # how the date gate passed: "not time-sensitive", "search date", "model date only"
+    images_read: int = 0  # pictures shown to the model (video: one preview frame)
+    media_origin: bool = False  # the note's point is that the media shows another event, place or time
+    date_check: Optional[str] = None  # how the date gate passed: "not time-sensitive", "search date", "model date only", "media origin"
