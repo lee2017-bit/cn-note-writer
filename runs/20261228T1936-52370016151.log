@@ -1,0 +1,67 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 21, 4.7 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2137319169532023104, referenced post 2137303958741762219 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 13 to research, submit budget 1
+--- Post 2137598747370569991
+POST lang=en chars=68 links=0 media=2 alt_text=0
+backend exa searches 0 cost $0.001 arm image images 2
+REFUSAL NO NOTE NEEDED
+--- Post 2137581811098100153
+POST lang=en chars=586 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2137611742398058899
+POST lang=en chars=2136 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL DATE GATE: breaking-news post, source 2026-12-22 predates it
+--- Post 2137573384640696418
+POST lang=qme chars=60 links=0 media=2 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137588622002192735
+POST lang=en chars=303 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2137577011195650386
+POST lang=es chars=166 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137581692776742968
+POST lang=en chars=156 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+REFUSAL DATE GATE: time-sensitive claim, source 2026-09-16 is 103 days older than the post
+--- Post 2137522703775223904
+POST lang=en chars=68 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137569732815425903
+POST lang=en chars=282 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL DATE GATE: time-sensitive claim, source 2025-08-08 is 507 days older than the post
+--- Post 2137479268263440423
+POST lang=zxx chars=47 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2137564972280647716
+POST lang=en chars=468 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.005 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137489540084285906
+POST lang=en chars=461 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 2
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-13 is 45 days older than the post
+--- Post 2137502856316084325
+POST lang=in chars=50 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 11} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 22}
+
+Counts: {'arm:image': 9, 'arm:text': 4, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 4, 'refusal:NO NOTE NEEDED': 6, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_no_media': 4, 'skipped_old_post': 3}
+LLM today $0.21/1.5 · total $10.02/40.0 · X est. total $84.33/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 116; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
