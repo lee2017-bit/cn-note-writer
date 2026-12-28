@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137581675546595336",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2137546540294242626",
+      "text": "No military response was announced: Cuba's government said it would \"respond forcefully\" to any further aggression in self-defense and that it had acted with prudence to avoid a military escalation after Monday's U.S. strikes. https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/ https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137472152349651260",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

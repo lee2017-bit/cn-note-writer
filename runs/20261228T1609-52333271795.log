@@ -1,0 +1,53 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 20, 4.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 12 to research, submit budget 1
+--- Post 2137564151488643190
+POST lang=en chars=502 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137546540294242626
+POST lang=en chars=91 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT 'Cuba said it would "respond forcefully" to any further U.S. aggression in legitimate self-defense, while stressing it had acted with "prudence" to avoid military escalation. It did not announce a military response to Monday\'s strikes. https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/ https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=0.18921351432800293
+ALT 'No military response was announced: Cuba\'s government said it would "respond forcefully" to any further aggression in self-defense and that it had acted with prudence to avoid a military escalation after Monday\'s U.S. strikes. https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/ https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks' score=0.5702571868896484
+SUBMITTED note 2137581675546595336
+--- Post 2137530775650115819
+POST lang=en chars=2984 links=0 media=2 alt_text=0
+--- Post 2137522620908163261
+POST lang=es chars=57 links=0 media=1 alt_text=0
+--- Post 2137497713205768639
+POST lang=en chars=59 links=0 media=1 alt_text=0
+--- Post 2137495046664393150
+POST lang=en chars=296 links=0 media=1 alt_text=0
+--- Post 2137465755885252870
+POST lang=tr chars=56 links=0 media=1 alt_text=0
+--- Post 2137452898082595117
+POST lang=fr chars=325 links=0 media=1 alt_text=0
+--- Post 2137444004518080540
+POST lang=en chars=179 links=0 media=1 alt_text=0
+--- Post 2137556797422526496
+POST lang=en chars=180 links=1 media=1 alt_text=1
+backend exa searches 2 cost $0.004 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137550730709840301
+POST lang=pt chars=332 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT 'João Klauss iniciou sua formação nas categorias de base do Internacional, de 2007 a 2011, passando depois pelo Juventude e só então pela base do Grêmio, entre o sub-15 e o sub-19. Ele foi revelado pelo Tricolor, mas não começou na base gremista. https://pt.wikipedia.org/wiki/Jo%C3%A3o_Klauss https://www.mlssoccer.com/players/joao-klauss/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=1.6475660800933838
+ALT 'Klauss foi revelado pelo Grêmio, clube que defendeu do sub-15 ao sub-19, porém sua trajetória na base começou no Internacional (2007–2011), seguida pelo Juventude. Ele não iniciou na base gremista, como afirma o post. https://pt.wikipedia.org/wiki/Jo%C3%A3o_Klauss https://www.mlssoccer.com/players/joao-klauss/' score=0.0953557938337326
+--- Post 2137537780238459257
+POST lang=fr chars=288 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 6} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 10}
+
+Counts: {'arm:image': 2, 'arm:text': 3, 'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_budget_full': 8, 'skipped_no_media': 4, 'skipped_old_post': 4, 'submitted': 1}
+LLM today $0.17/1.5 · total $9.98/40.0 · X est. total $84.23/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 116; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
