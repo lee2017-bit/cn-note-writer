@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137420270415556762",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137294361490518352",
+      "text": "NFL teams drafted Drew Allar in the third round in 2026, three rounds ahead of Will Howard, a 2025 sixth-round pick; that contradicts the claim that every scout ranked Howard higher. https://www.cbssports.com/nfl/news/ben-roethlisberger-drew-allar-steelers-will-howard/ https://en.wikipedia.org/wiki/Drew_Allar",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137404233267962034",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
