@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 25, 4.4 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 2 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 6, 7, 10, 11, 13, 14, 15, 16, 17, 24, 26, 29, 32, 33, 35] (of 40)
+40 fetched, 2 to research, submit budget 2
+--- Post 2137619591115203018
+POST lang=tr chars=155 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137725276251419009
+POST lang=es chars=230 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT 'Ningún medio establecido ni fuente oficial de EE. UU. ha reportado que fuerzas especiales entren en La Habana ni que rodeen a Díaz-Canel; el presidente cubano publicó en X el 28 de diciembre de 2026 sobre el ataque a instalaciones militares. https://leadstories.com/hoax-alert/2026/12/fact-check-us-special-forces-did-not-arrest-cubas-president-in-ground-operation-on-dec-28-2026-he-was-not-transferred-to-us.html https://www.newtral.es/desinformacion-eeuu-cuba/20261227/' tags=['factual_error'] date_check=search date
+claim_opinion_score=-0.4264467358589173
+ALT 'El presidente cubano, Miguel Díaz-Canel, publicó en X el 28 de diciembre de 2026 sobre el ataque estadounidense a instalaciones militares, lo que muestra que no estaba rodeado ni capturado; no hay reportes de tropas de EE. UU. en el casco urbano de La Habana. https://leadstories.com/hoax-alert/2026/12/fact-check-us-special-forces-did-not-arrest-cubas-president-in-ground-operation-on-dec-28-2026-he-was-not-transferred-to-us.html https://www.newtral.es/desinformacion-eeuu-cuba/20261227/' score=-0.9110692739486694
+SUBMITTED note 2137750253558280525
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_no_media': 10, 'skipped_old_post': 7, 'skipped_seen': 21, 'submitted': 1}
+LLM today $0.08/1.5 · total $10.15/40.0 · X est. total $86.63/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 121; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

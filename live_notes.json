@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137750253558280525",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137725276251419009",
+      "text": "Ning\u00fan medio establecido ni fuente oficial de EE. UU. ha reportado que fuerzas especiales entren en La Habana ni que rodeen a D\u00edaz-Canel; el presidente cubano public\u00f3 en X el 28 de diciembre de 2026 sobre el ataque a instalaciones militares. https://leadstories.com/hoax-alert/2026/12/fact-check-us-special-forces-did-not-arrest-cubas-president-in-ground-operation-on-dec-28-2026-he-was-not-transferred-to-us.html https://www.newtral.es/desinformacion-eeuu-cuba/20261227/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137745038277009892",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
