@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 29, 3.9 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 12, 14, 15, 17] (of 20)
+20 fetched, 2 to research, submit budget 1
+--- Post 2137863557559861276
+POST lang=en chars=103 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137868460269183136
+POST lang=ja chars=55 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.008 arm image images 2
+DRAFT '画像の字幕に「コーグ」「ニューブマスター69」とある通り、これは『アベンジャーズ／エンドゲーム』のニューアスガルドでトールとコーグが登場する場面です。シャン・チーのMCU初登場は2021年公開の『シャン・チー／テン・リングスの伝説』です。 https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%BB%E3%83%81%E3%83%BC/%E3%83%86%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B9%E3%81%AE%E4%BC%9D%E8%AA%AC' tags=['factual_error'] date_check=media origin
+claim_opinion_score=0.4285799562931061
+ALT 'シャン・チーのMCU初登場は2021年公開の『シャン・チー／テン・リングスの伝説』であり、『アベンジャーズ／エンドゲーム』ではありません。画像は字幕に「コーグ」「ニューブマスター69」と表示された、ニューアスガルドでのトールとコーグの場面です。 https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%BB%E3%83%81%E3%83%BC/%E3%83%86%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B9%E3%81%AE%E4%BC%9D%E8%AA%AC' score=0.4853728413581848
+SUBMITTED note 2137913981561942101
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_no_media': 6, 'skipped_old_post': 3, 'skipped_seen': 9, 'submitted': 1}
+LLM today $0.21/1.5 · total $10.28/40.0 · X est. total $89.44/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 125; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
