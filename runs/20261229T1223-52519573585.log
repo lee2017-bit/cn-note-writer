@@ -1,0 +1,33 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 28, 4.0 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 20)
+20 fetched, 3 to research, submit budget 2
+--- Post 2137829990129442896
+POST lang=en chars=1704 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.005 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137780165635678498
+POST lang=en chars=1793 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT 'Trump did not call Macron "soon to be the former President of France" or say France "has absolutely nothing to do with Cuba." His Truth Social reply told Macron to "focus on the French Revolution... not Cuba" and asked why France would care about something "90 miles from our Border." https://www.bbc.com/news/articles/ckeddn7gq3d1o https://www.yahoo.com/news/world/articles/macron-calls-us-strikes-cuba-192314970.html' tags=['factual_error'] date_check=search date
+DRAFT failed (too long (288 chars, each URL counted as 1)); using the alternative version 'In his Truth Social response, Trump said Macron should "focus on the French Revolution... not Cuba" and asked why France would care about something "90 miles from our Border." He never called Macron "soon to be the former President of France." https://www.bbc.com/news/articles/ckeddn7gq3d1o https://www.yahoo.com/news/world/articles/macron-calls-us-strikes-cuba-192314970.html'
+claim_opinion_score=-2.7551989555358887
+REWRITE 'Trump did not call Macron “soon to be the former President of France” in his Truth Social response; his post told Macron to “focus on the French Revolution... not Cuba” and asked why France would care about a country “90 miles from our Border.” https://www.bbc.com/news/articles/ckeddn7gq3d1o https://www.yahoo.com/news/world/articles/macron-calls-us-strikes-cuba-192314970.html' score=-2.244016170501709
+REJECTED score <= -0.7
+--- Post 2137835428451385373
+POST lang=pt chars=686 links=0 media=4 alt_text=0
+backend exa searches 2 cost $0.003 arm text images 0
+DRAFT 'O Instagram não permite, por padrão, baixar vídeos de outros usuários pelo aplicativo — só o próprio autor pode salvar o conteúdo que publicou. A restrição vale para qualquer vídeo, independentemente do tema, e não é específica de conteúdos sobre eleições. https://cincodias.elpais.com/smartlife/2022/10/24/lifestyle/1666623705_615994.html' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.1839026510715485
+ALT 'A impossibilidade de salvar o vídeo no aplicativo do Instagram não decorre do conteúdo eleitoral: por padrão, a plataforma não permite baixar vídeos de outras contas, apenas os do próprio usuário. A limitação vale para qualquer publicação. https://cincodias.elpais.com/smartlife/2022/10/24/lifestyle/1666623705_615994.html' score=-0.9881651401519777
+SUBMITTED note 2137887154231746578
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'arm:text': 3, 'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_no_media': 2, 'skipped_old_post': 11, 'skipped_seen': 4, 'submitted': 1}
+LLM today $0.17/1.5 · total $10.25/40.0 · X est. total $88.94/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 124; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

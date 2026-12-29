@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137887154231746578",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2137835428451385373",
+      "text": "O Instagram n\u00e3o permite, por padr\u00e3o, baixar v\u00eddeos de outros usu\u00e1rios pelo aplicativo \u2014 s\u00f3 o pr\u00f3prio autor pode salvar o conte\u00fado que publicou. A restri\u00e7\u00e3o vale para qualquer v\u00eddeo, independentemente do tema, e n\u00e3o \u00e9 espec\u00edfica de conte\u00fados sobre elei\u00e7\u00f5es. https://cincodias.elpais.com/smartlife/2022/10/24/lifestyle/1666623705_615994.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137823561347924201",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
