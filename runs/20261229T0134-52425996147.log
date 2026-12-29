@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 23, 4.4 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 7, 10, 13, 14, 16] (of 20)
+20 fetched, 3 to research, submit budget 3
+--- Post 2137611284241916222
+POST lang=zxx chars=23 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137631361158787144
+POST lang=en chars=71 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+--- Post 2137610509725958519
+POST lang=en chars=126 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.008 arm image images 1
+DRAFT 'This video was posted in May 2018 by the daughter of a 96-year-old woman patted down at Washington Dulles International Airport, not at Portland (PDX), and the woman was 96, not 100. https://www.cbsnews.com/news/tsa-agents-search-96-year-old-woman-wheelchair-dulles-airport-outside-washington/' tags=['factual_error'] date_check=media origin
+claim_opinion_score=-0.35722365975379944
+ALT "According to CBS News, the pat-down shown took place at Washington Dulles International Airport in May 2018 and involved a 96-year-old woman, not a 100-year-old at Portland's PDX. https://www.cbsnews.com/news/tsa-agents-search-96-year-old-woman-wheelchair-dulles-airport-outside-washington/" score=-0.2659413516521454
+SUBMITTED note 2137723958506234108
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 6}
+
+Counts: {'arm:image': 2, 'arm:text': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_no_media': 6, 'skipped_seen': 11, 'submitted': 1}
+LLM today $0.05/1.5 · total $10.12/40.0 · X est. total $86.03/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 119; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2137723958506234108",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137610509725958519",
+      "text": "According to CBS News, the pat-down shown took place at Washington Dulles International Airport in May 2018 and involved a 96-year-old woman, not a 100-year-old at Portland's PDX. https://www.cbsnews.com/news/tsa-agents-search-96-year-old-woman-wheelchair-dulles-airport-outside-washington/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137713015873028268",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
