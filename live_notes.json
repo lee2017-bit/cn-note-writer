@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137945214744453345",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2137903967728538086",
+      "text": "The reported spouse-coverage cuts involve about 3,000 Disneyland hotel workers in union contract talks, not 200,000 people. Disney's total global workforce was 203,280 in FY25, close to the figure the post cites. https://www.cbsnews.com/losangeles/news/disneyland-hotel-workers-authorize-strike-over-healthcare-cuts/ https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137913981561942101",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

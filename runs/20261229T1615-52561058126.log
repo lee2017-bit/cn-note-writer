@@ -1,0 +1,53 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 30, 3.8 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 11 to research, submit budget 1
+--- Post 2137919731629736164
+POST lang=en chars=877 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137903967728538086
+POST lang=en chars=246 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004 arm image images 1
+DRAFT "The reported spouse-coverage cuts involve about 3,000 Disneyland hotel workers in union contract talks, not 200,000 people. Disney's total global workforce was 203,280 in FY25, close to the figure the post cites. https://www.cbsnews.com/losangeles/news/disneyland-hotel-workers-authorize-strike-over-healthcare-cuts/ https://en.wikipedia.org/wiki/The_Walt_Disney_Company" tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=0.0953657254576683
+ALT 'Disney employed 203,280 people worldwide in FY25, roughly the 200,000 figure cited, while the spouse-coverage cuts reported in December 2026 cover about 3,000 Disneyland hotel workers in contract negotiations. https://www.cbsnews.com/losangeles/news/disneyland-hotel-workers-authorize-strike-over-healthcare-cuts/ https://en.wikipedia.org/wiki/The_Walt_Disney_Company' score=-1.7337092161178589
+SUBMITTED note 2137945214744453345
+--- Post 2137868736522567781
+POST lang=de chars=83 links=0 media=1 alt_text=0
+--- Post 2137866244573290893
+POST lang=en chars=108 links=0 media=1 alt_text=0
+--- Post 2137842955817762863
+POST lang=es chars=126 links=0 media=1 alt_text=0
+--- Post 2137825821746491724
+POST lang=ja chars=104 links=0 media=1 alt_text=0
+--- Post 2137801967602655708
+POST lang=en chars=743 links=0 media=1 alt_text=0
+--- Post 2137786073824809185
+POST lang=en chars=279 links=0 media=1 alt_text=0
+--- Post 2137886659807215968
+POST lang=en chars=281 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137899575138496674
+POST lang=es chars=327 links=0 media=4 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 2
+REFUSAL NO NOTE NEEDED
+--- Post 2137907050206081248
+POST lang=pl chars=206 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.013 arm image images 1
+DRAFT 'Wybór pięciu sędziów TK przez Sejm VII kadencji w 2015 r. zapoczątkował kryzys, ale TK uznał trzech z nich za wybranych zgodnie z konstytucją, a dwóch – nie. Prezydent Duda nie odebrał przyrzeczenia od żadnego, a PiS wybrał nowych pięciu sędziów i zmienił ustawy o TK. https://pl.wikipedia.org/wiki/Kryzys_wok%C3%B3%C5%82_Trybuna%C5%82u_Konstytucyjnego_w_Polsce https://en.wikipedia.org/wiki/Polish_Constitutional_Tribunal_crisis_(2015%E2%80%932016)' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-2.7657642364501953
+ALT 'TK uznał trzech z pięciu sędziów wybranych w 2015 r. przez Sejm VII kadencji za wybranych zgodnie z konstytucją, a dwóch – nie. Prezydent Duda nie odebrał przyrzeczenia od żadnego z nich, a PiS wybrał własnych pięciu sędziów i zmienił ustawy o TK. https://pl.wikipedia.org/wiki/Kryzys_wok%C3%B3%C5%82_Trybuna%C5%82u_Konstytucyjnego_w_Polsce https://en.wikipedia.org/wiki/Polish_Constitutional_Tribunal_crisis_(2015%E2%80%932016)' score=-2.6350557804107666
+REWRITE 'Trybunał Konstytucyjny orzekł 3 grudnia 2015 r., że trzech z pięciu sędziów wybranych przez Sejm VII kadencji wybrano zgodnie z konstytucją, a dwóch – nie. Prezydent Duda nie przyjął przyrzeczenia od żadnego z nich, a PiS wybrał pięciu sędziów i zmienił ustawy o TK. https://pl.wikipedia.org/wiki/Kryzys_wok%C3%B3%C5%82_Trybuna%C5%82u_Konstytucyjnego_w_Polsce https://en.wikipedia.org/wiki/Polish_Constitutional_Tribunal_crisis_(2015%E2%80%932016)' score=-2.482938289642334
+REJECTED score <= -0.7
+Search calls this run: {'exa': 7} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 13}
+
+Counts: {'arm:image': 3, 'arm:text': 2, 'date_check:not time-sensitive': 2, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 1, 'rejected:score': 1, 'skipped_budget_full': 6, 'skipped_no_media': 1, 'skipped_old_post': 8, 'submitted': 1}
+LLM today $0.24/1.5 · total $10.31/40.0 · X est. total $89.54/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 126; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
