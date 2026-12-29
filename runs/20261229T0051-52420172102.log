@@ -1,0 +1,37 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 3 live notes 22, 4.5 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 9, 16, 17] (of 20)
+20 fetched, 4 to research, submit budget 4
+--- Post 2137550889049075892
+POST lang=ja chars=123 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137611144290533449
+POST lang=en chars=167 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2137680438114083168
+POST lang=en chars=300 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT 'Fact-checks found no evidence Angel Reese made these remarks: the clip, which spread from a parody account in May 2026, fabricated the OnlyFans quote along with the "$81,000" and "best player in the WNBA" lines attributed to her. https://hardwoodheroics.com/wnba-fans-fake-angel-reese-quote-onlyfans/ https://poprant.indiatimes.com/trending/fact-check-is-angel-reese-joining-onlyfans-wnba-star-goes-viral-after-salary-ultimatum-amid-transfer-to-atlanta-dream/articleshow/131206625.html' tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=0.9854236841201782
+ALT 'The OnlyFans quote attributed to Angel Reese is fabricated, according to fact-checks published in May 2026; no interview, video or post from Reese supports the claim that she discussed joining the platform because of her WNBA salary. https://hardwoodheroics.com/wnba-fans-fake-angel-reese-quote-onlyfans/ https://poprant.indiatimes.com/trending/fact-check-is-angel-reese-joining-onlyfans-wnba-star-goes-viral-after-salary-ultimatum-amid-transfer-to-atlanta-dream/articleshow/131206625.html' score=1.0046464204788208
+SUBMITTED note 2137713015873028268
+--- Post 2137675623904493601
+POST lang=en chars=158 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT "The Dec 28, 2026 march in Havana was convened by the Cuban government and led by President Miguel Díaz-Canel in military uniform, alongside the prime minister and foreign minister, to protest a U.S. airstrike on the capital's port. It was a state-organized rally, not a spontaneous anti-Trump uprising. https://efe.com/english/latest-news/2026-12-28/diaz-canel-in-military-uniform-demonstrates-with-thousands/" tags=['missing_important_context'] date_check=search date
+DRAFT failed (too long (304 chars, each URL counted as 1)); using the alternative version "Cuba's government organized the Dec 28, 2026 demonstration in Havana and President Miguel Díaz-Canel headed it in military uniform to condemn a U.S. airstrike on the port; the post presents this official mobilization as a spontaneous anti-Trump protest. https://efe.com/english/latest-news/2026-12-28/diaz-canel-in-military-uniform-demonstrates-with-thousands/"
+claim_opinion_score=-1.584223985671997
+REWRITE "The Dec. 28, 2026 Havana demonstration was organized by Cuba's government, not a spontaneous anti-Trump protest. Reuters reported President Miguel Díaz-Canel led it in military uniform to condemn a U.S. airstrike on a port. https://efe.com/english/latest-news/2026-12-28/diaz-canel-in-military-uniform-demonstrates-with-thousands/" score=-1.68717622756958
+REJECTED score <= -0.7
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'arm:image': 2, 'arm:text': 2, 'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'rejected:score': 1, 'skipped_no_media': 6, 'skipped_seen': 10, 'submitted': 1}
+LLM today $0.03/1.5 · total $10.11/40.0 · X est. total $85.83/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 118; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok

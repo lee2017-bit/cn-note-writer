@@ -1,5 +1,22 @@
 [
   {
+    "id": "2137713015873028268",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2137680438114083168",
+      "text": "The OnlyFans quote attributed to Angel Reese is fabricated, according to fact-checks published in May 2026; no interview, video or post from Reese supports the claim that she discussed joining the platform because of her WNBA salary. https://hardwoodheroics.com/wnba-fans-fake-angel-reese-quote-onlyfans/ https://poprant.indiatimes.com/trending/fact-check-is-angel-reese-joining-onlyfans-wnba-star-goes-viral-after-salary-ultimatum-amid-transfer-to-atlanta-dream/articleshow/131206625.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137660043868639562",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
