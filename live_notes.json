@@ -1,5 +1,21 @@
 [
   {
+    "id": "2138029133250842668",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137963858530844794",
+      "text": "\u062c\u0645\u0644\u0647 \u00ab\u062a\u0648 \u0631\u0626\u06cc\u0633\u200c\u062c\u0645\u0647\u0648\u0631 \u062e\u06cc\u0644\u06cc \u0627\u062d\u0645\u0642\u06cc \u0647\u0633\u062a\u06cc\u00bb \u0648 \u00ab\u0628\u0627 \u062a\u0648 \u062d\u0631\u0641 \u0646\u0645\u06cc\u200c\u0632\u0646\u0645\u00bb \u062f\u0631 \u06af\u0632\u0627\u0631\u0634\u200c\u0647\u0627 \u0646\u0642\u0644 \u0646\u0634\u062f\u0647 \u0627\u0633\u062a. \u0633\u06cc\u200c\u0628\u06cc\u200c\u0627\u0633 \u0646\u06cc\u0648\u0632 \u06af\u0632\u0627\u0631\u0634 \u062f\u0627\u062f \u0646\u0627\u0646\u0633\u06cc \u06a9\u0648\u0631\u062f\u0633 \u062f\u0631 \u06f2\u06f7 \u0646\u0648\u0627\u0645\u0628\u0631 \u06f2\u06f0\u06f2\u06f5 \u062f\u0631\u0628\u0627\u0631\u0647 \u0628\u0631\u0631\u0633\u06cc \u067e\u06cc\u0634\u06cc\u0646\u0647 \u0645\u0647\u0627\u062c\u0631\u0627\u0646 \u0627\u0641\u063a\u0627\u0646 \u0627\u0632 \u062a\u0631\u0627\u0645\u067e \u067e\u0631\u0633\u06cc\u062f \u0648 \u062a\u0631\u0627\u0645\u067e \u0627\u0648 \u0631\u0627 \u00ab\u0622\u062f\u0645 \u0627\u062d\u0645\u0642\u00bb \u062e\u0648\u0627\u0646\u062f. https://www.bbc.com/persian/articles/c1j9gwkp7wyo https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2137945214744453345",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

@@ -1,0 +1,30 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 31, 3.6 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 9, 10, 11, 13, 14, 15, 16, 17, 19] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2138025878366151105
+POST lang=en chars=383 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137945739732918479
+POST lang=en chars=1704 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2137963858530844794
+POST lang=fa chars=160 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT 'ترامپ در نشست خبری ۲۷ نوامبر ۲۰۲۵ در مارالاگو به نانسی کوردس، خبرنگار زن سی\u200cبی\u200cاس، گفت «آیا احمقی؟ آدم احمقی هستی». اما در گزارش\u200cها پاسخی از او با مضمون «تو رئیس\u200cجمهور خیلی احمقی هستی» نقل نشده و جمله\u200cای با مضمون «با تو حرف نمی\u200cزنم» هم از ترامپ ثبت نشده است. https://www.bbc.com/persian/articles/c1j9gwkp7wyo https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.9639742374420166
+ALT 'بر اساس گزارش\u200cها، نانسی کوردس خبرنگار سی\u200cبی\u200cاس در ۲۷ نوامبر ۲۰۲۵ درباره بررسی پیشینه مهاجران افغان از ترامپ پرسید و ترامپ او را «آدم احمق» خواند؛ اما پاسخ «تو رئیس\u200cجمهور خیلی احمقی هستی» از سوی او و جمله «با تو حرف نمی\u200cزنم» از سوی ترامپ در گزارش\u200cها نیامده است. https://www.bbc.com/persian/articles/c1j9gwkp7wyo https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting' score=-0.7376800775527954
+REWRITE 'جمله «تو رئیس\u200cجمهور خیلی احمقی هستی» و «با تو حرف نمی\u200cزنم» در گزارش\u200cها نقل نشده است. سی\u200cبی\u200cاس نیوز گزارش داد نانسی کوردس در ۲۷ نوامبر ۲۰۲۵ درباره بررسی پیشینه مهاجران افغان از ترامپ پرسید و ترامپ او را «آدم احمق» خواند. https://www.bbc.com/persian/articles/c1j9gwkp7wyo https://www.pbs.org/newshour/politics/watch-are-you-stupid-trump-rebuffs-reporters-question-on-afghan-resettlement-vetting' score=-0.6689481735229492
+SUBMITTED note 2138029133250842668
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 8}
+
+Counts: {'arm:image': 2, 'arm:text': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'skipped_no_media': 7, 'skipped_old_post': 4, 'skipped_seen': 6, 'submitted': 1}
+LLM today $0.27/1.5 · total $10.34/40.0 · X est. total $89.74/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 127; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
