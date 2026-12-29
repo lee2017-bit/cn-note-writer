@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 28, 4.0 days left, daily limit 10, remaining quota 2 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19] (of 19)
+19 fetched, 2 to research, submit budget 2
+--- Post 2137834041240101107
+POST lang=en chars=679 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2137854780575748402
+POST lang=en chars=166 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003 arm image images 1
+DRAFT "As of Dec 29, 2026, HBO reported the series drew 46.8 million global viewers in its first three days, the biggest series premiere in HBO and HBO Max history and nearly 20 million more than House of the Dragon's previous record of 28.8 million. https://www.bbc.com/news/articles/cqvggpd4z5dvo https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626" tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-2.5916450023651123
+ALT "The premiere's 46.8 million global viewers in three days made it HBO's biggest series launch ever, nearly 20 million above the previous record of 28.8 million set by House of the Dragon, Skydance said on Dec 29, 2026. https://www.bbc.com/news/articles/cqvggpd4z5dvo https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626" score=-3.0592544078826904
+REWRITE 'The claim of disappointing viewing figures is contradicted by HBO, which reported the Harry Potter series drew 46.8 million global viewers in its first three days—the biggest premiere in HBO and HBO Max history. https://www.bbc.com/news/articles/cqvggpd4z5dvo https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626' score=-2.6284568309783936
+REJECTED score <= -0.7
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'rejected:score': 1, 'skipped_no_media': 2, 'skipped_old_post': 13, 'skipped_seen': 2}
+LLM today $0.16/1.5 · total $10.24/40.0 · X est. total $88.84/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 6 of 123; last 20 notes: 0 helpful, 0 not helpful; not helpful in the last 5 / 10 rated: 5 / 6
+health: ok
