@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138112672105459932",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2138067542967042145",
+      "text": "Reporting identifies the hotel as a Miami-area La Quinta franchise. Wyndham said it is independently owned, the remote setup is not brand-approved, and standards require a staff member at the front desk at all times; no firing of US workers was confirmed. https://nypost.com/2025/08/05/business/major-hotel-chain-faces-backlash-for-allegedly-outsourcing-check-ins-to-india/ https://www.miaminewtimes.com/news/la-quinta-investigating-miamis-viral-remote-receptionist-23748941/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138091680305914245",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

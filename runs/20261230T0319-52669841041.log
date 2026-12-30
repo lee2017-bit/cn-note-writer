@@ -1,0 +1,57 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 34, 3.4 days left, daily limit 10, remaining quota 1 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17] (of 20)
+20 fetched, 11 to research, submit budget 1
+--- Post 2138106666767839417
+POST lang=pt chars=75 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2138072054700318802
+POST lang=en chars=87 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138064450720825619
+POST lang=en chars=838 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138004934398456161
+POST lang=en chars=93 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2138067542967042145
+POST lang=en chars=221 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT 'Reporting identifies the hotel as a Miami-area La Quinta franchise. Wyndham said it is independently owned, the remote setup is not brand-approved, and standards require a staff member at the front desk at all times; no firing of US workers was confirmed. https://nypost.com/2025/08/05/business/major-hotel-chain-faces-backlash-for-allegedly-outsourcing-check-ins-to-india/ https://www.miaminewtimes.com/news/la-quinta-investigating-miamis-viral-remote-receptionist-23748941/' tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=0.7138681411743164
+ALT "Wyndham says its standards require a team member at the front desk at all times and that the Miami La Quinta's remote check-in setup is not brand-approved; the hotel is an independently owned franchise, and no firing of American staff has been confirmed. https://nypost.com/2025/08/05/business/major-hotel-chain-faces-backlash-for-allegedly-outsourcing-check-ins-to-india/ https://www.miaminewtimes.com/news/la-quinta-investigating-miamis-viral-remote-receptionist-23748941/" score=-0.04007713124155998
+SUBMITTED note 2138112672105459932
+--- Post 2138002124848185476
+POST lang=ar chars=48 links=0 media=1 alt_text=0
+--- Post 2137955219967533125
+POST lang=en chars=200 links=0 media=1 alt_text=0
+--- Post 2137947692672188672
+POST lang=en chars=177 links=1 media=1 alt_text=0
+--- Post 2138017184484081986
+POST lang=en chars=77 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138028334365970667
+POST lang=en chars=1295 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2138003326390428047
+POST lang=en chars=123 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+DRAFT 'The photo is from an earlier Aspen trip, not December 2026: Just Jared published images of Cannon and Carey holding hands while walking through Aspen, Colorado, on December 21, 2009, and the pair made similar Aspen outings in December 2011. https://www.justjared.com/2009/12/22/mariah-carey-is-cold-in-colorado/ https://www.justjared.com/2011/12/24/mariah-carey-nick-cannon-aspen-holiday-shopping-spree/' tags=['outdated_information', 'missing_important_context'] date_check=media origin
+claim_opinion_score=0.6819654703140259
+ALT 'Just Jared photographed Cannon and Carey holding hands while walking through Aspen, Colorado, on December 21, 2009, and again during their December 2011 Aspen trips, so the picture shown dates from one of those earlier visits rather than the evening before this post. https://www.justjared.com/2009/12/22/mariah-carey-is-cold-in-colorado/ https://www.justjared.com/2011/12/24/mariah-carey-nick-cannon-aspen-holiday-shopping-spree/' score=0.2039836198091507
+Search calls this run: {'exa': 7} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 14}
+
+Counts: {'arm:image': 5, 'arm:text': 3, 'date_check:media origin': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 3, 'refusal:NOT ENOUGH EVIDENCE': 3, 'skipped_budget_full': 4, 'skipped_no_media': 2, 'skipped_old_post': 3, 'skipped_seen': 4, 'submitted': 1}
+LLM today $0.06/1.5 · total $10.40/40.0 · X est. total $90.03/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 7 of 130; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 5 / 7
+health: ok
