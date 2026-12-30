@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138144309887025173",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2138102271703753129",
+      "text": "The cited study found adolescents at both the high and low ends of the intelligence distribution were less likely to have had sex, and the chart's peak is near the average score (90\u2013100), not below it. It measures intercourse among teens, not attraction. https://www.cpc.unc.edu/resources/publications/bib/1323/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138118110624305432",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

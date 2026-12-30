@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 36, 3.3 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 5, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17] (of 19)
+19 fetched, 2 to research, submit budget 1
+--- Post 2138090426796257628
+POST lang=en chars=50 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138102271703753129
+POST lang=en chars=223 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT 'The chart shows odds of ever having had intercourse among teens, not attraction, and it peaks near the average score (90–100), not below it. The study it cites found teens at both the high and low ends of the intelligence distribution were less likely to have had sex. https://www.cpc.unc.edu/resources/publications/bib/1323/' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.328418493270874
+ALT "The cited study found adolescents at both the high and low ends of the intelligence distribution were less likely to have had sex, and the chart's peak is near the average score (90–100), not below it. It measures intercourse among teens, not attraction. https://www.cpc.unc.edu/resources/publications/bib/1323/" score=0.05907781794667244
+SUBMITTED note 2138144309887025173
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_no_media': 6, 'skipped_old_post': 6, 'skipped_seen': 5, 'submitted': 1}
+LLM today $0.07/1.5 · total $10.42/40.0 · X est. total $90.51/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 8 of 132; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 8
+health: ok
