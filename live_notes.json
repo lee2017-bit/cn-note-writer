@@ -1,5 +1,21 @@
 [
   {
+    "id": "2138118110624305432",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2137955219967533125",
+      "text": "Jeffrey Epstein died on Aug. 10, 2019; the New York City medical examiner ruled his death a suicide by hanging, Reuters reported. No evidence ties Hillary Clinton's brother to Epstein's death. https://www.factcheck.org/2019/08/the-epstein-connections-fueling-conspiracy-theories/ https://politifact.com/article/2019/aug/12/theres-no-evidence-clintons-were-involved-jeffrey/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138112672105459932",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
