@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 36, 3.3 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 17] (of 19)
+19 fetched, 2 to research, submit budget 1
+--- Post 2138001283290370055
+POST lang=en chars=89 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL SKIP SENSITIVE
+--- Post 2137979441099984942
+POST lang=en chars=95 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT 'Kai Cenat confirmed the July 3, 2024 fireworks explosion was a staged prank with MrBeast: it happened on a scale replica of his room built in a field, not in his house, and no house was destroyed. https://www.cbc.ca/kidsnews/post/kai-cenat-reveals-that-he-and-mrbeast-staged-live-fireworks-prank https://www.tubefilter.com/2024/07/05/kai-cenat-mrbeast-firework-prank/' tags=['factual_error', 'missing_important_context'] date_check=media origin
+claim_opinion_score=0.6993591785430908
+ALT "The fireworks went off on a replica of Cenat's stream room built in a field, not in his actual house. Cenat and MrBeast revealed the next day that the whole explosion was a staged prank. https://www.cbc.ca/kidsnews/post/kai-cenat-reveals-that-he-and-mrbeast-staged-live-fireworks-prank https://www.tubefilter.com/2024/07/05/kai-cenat-mrbeast-firework-prank/" score=1.019771933555603
+SUBMIT 403 AI-note limit (post age 10.6h)
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_no_media': 5, 'skipped_old_post': 7, 'skipped_seen': 5, 'submit_403_ai_note_limit': 1}
+LLM today $0.07/1.5 · total $10.41/40.0 · X est. total $90.42/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 8 of 131; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 8
+health: ok
