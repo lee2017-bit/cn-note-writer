@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 8, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 37, 2.9 days left, daily limit 10, remaining quota 2 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 17, 19] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2138240788328816660
+POST lang=en chars=144 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138199013690138956
+POST lang=en chars=562 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT 'The footage shows a pre-planned fight between two rival groups at a kabaddi tournament in Alvaston, Derby, in August 2023; seven men were jailed over it in November 2024. It is not a new or general scene of violence in the British countryside. https://www.bbc.co.uk/news/articles/cd6vg7ewpexo https://www.bbc.com/news/articles/crgkyej201eo' tags=['missing_important_context', 'outdated_information'] date_check=media origin
+claim_opinion_score=-0.4183786809444427
+ALT 'Seven men were jailed in November 2024 over the armed violence in this video, a pre-planned fight between rival groups at a kabaddi tournament in Alvaston, Derby, in August 2023. The post presents that 2023 footage as a current picture of the UK. https://www.bbc.co.uk/news/articles/cd6vg7ewpexo https://www.bbc.com/news/articles/crgkyej201eo' score=-0.3150811493396759
+SUBMITTED note 2138264761653678184
+Search calls this run: {'exa': 3} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'arm:image': 2, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_no_media': 6, 'skipped_old_post': 7, 'skipped_seen': 5, 'submitted': 1}
+LLM today $0.12/1.5 · total $10.46/40.0 · X est. total $91.96/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 8 of 133; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 8
+health: ok
