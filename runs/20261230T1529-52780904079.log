@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 39, 2.9 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 18, 20] (of 20)
+20 fetched, 3 to research, submit budget 1
+--- Post 2138267952814202950
+POST lang=en chars=101 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2138171763569942812
+POST lang=zh chars=54 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+REFUSAL DATE GATE: time-sensitive claim, source 2025-08-08 is 509 days older than the post
+--- Post 2138125221605609663
+POST lang=en chars=301 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+DRAFT 'The video is Indonesian navy footage of the crew of the submarine KRI Nanggala singing the song "Sampai Jumpa" as a farewell, filmed weeks before the vessel sank off Bali in April 2021 with all 53 aboard. It does not show a captain\'s mast on a nuclear submarine. https://www.bbc.com/news/world-asia-56893700 https://www.cbsnews.com/news/missing-submarine-indonesia-crew-singing-video/' tags=['factual_error', 'missing_important_context'] date_check=media origin
+claim_opinion_score=1.598673939704895
+ALT 'Indonesian navy video released in April 2021 shows the crew of the KRI Nanggala, commanded by Heri Oktavian, singing "Sampai Jumpa" before the submarine sank off Bali and all 53 on board died — not a sailor at captain\'s mast on a nuclear submarine. https://www.bbc.com/news/world-asia-56893700 https://www.cbsnews.com/news/missing-submarine-indonesia-crew-singing-video/' score=1.307610034942627
+SUBMITTED note 2138296482541269214
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:image': 2, 'arm:text': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_no_media': 6, 'skipped_old_post': 7, 'skipped_seen': 4, 'submitted': 1}
+LLM today $0.14/1.5 · total $10.48/40.0 · X est. total $92.56/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 8 of 135; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 8
+health: ok

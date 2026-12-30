@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138296482541269214",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2138125221605609663",
+      "text": "The video is Indonesian navy footage of the crew of the submarine KRI Nanggala singing the song \"Sampai Jumpa\" as a farewell, filmed weeks before the vessel sank off Bali in April 2021 with all 53 aboard. It does not show a captain's mast on a nuclear submarine. https://www.bbc.com/news/world-asia-56893700 https://www.cbsnews.com/news/missing-submarine-indonesia-crew-singing-video/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138275414074409069",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
