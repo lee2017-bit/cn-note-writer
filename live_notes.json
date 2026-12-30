@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138091680305914245",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "outdated_information",
+        "missing_important_context"
+      ],
+      "post_id": "2138012686407659931",
+      "text": "El v\u00eddeo no es material de \u00faltima hora: es un fragmento de la retransmisi\u00f3n de Canal Caribe de la Marcha de las Antorchas del 27 de enero de 2026 en La Habana, seg\u00fan VerificaRTVE. No muestra una protesta ni una marcha ocurrida en diciembre de 2026. https://www.rtve.es/noticias/20261229/no-marea-humana-contra-ataque-eeuu-cuba-tradicional-marcha-antorchas-cubana-enero/17377846.shtml",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138075909596827838",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
