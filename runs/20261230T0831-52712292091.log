@@ -1,0 +1,35 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 9, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 37, 3.1 days left, daily limit 10, remaining quota 1 -> score > -0.4 (quota nearly used)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2137836056506724724, referenced post 2137637989249650887 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (of 20)
+20 fetched, 5 to research, submit budget 1
+--- Post 2138144203620364688
+POST lang=en chars=91 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138133688802296207
+POST lang=ja chars=76 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL SKIP SENSITIVE
+--- Post 2138041067266269617
+POST lang=en chars=91 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2138172604137742681
+POST lang=en chars=103 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138092709172666784
+POST lang=in chars=1653 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 7}
+
+Counts: {'arm:image': 1, 'arm:text': 4, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 3, 'refusal:SKIP SENSITIVE': 1, 'skipped_no_media': 7, 'skipped_old_post': 8}
+LLM today $0.08/1.5 · total $10.43/40.0 · X est. total $90.61/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 1, not helpful 8 of 132; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 5 / 8
+health: ok
