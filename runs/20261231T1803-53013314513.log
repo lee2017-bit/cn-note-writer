@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 43, 1.7 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 9, 10, 15, 16, 17, 19, 20] (of 20)
+20 fetched, 2 to research, submit budget 2
+--- Post 2138617165670420643
+POST lang=en chars=226 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT "This footage is from Rabat's El Yassoufia district on the evening of 25 December 2020, when a truck carrying alcohol overturned and residents took the cargo, according to H24info's report of 26 December 2020. It is not a recent incident ahead of this New Year. https://h24info.ma/videos/videos-attroupement-a-rabat-apres-le-renversement-dun-camion-transportant-de-lalcool/ http://www.alqalamlhor.com/2020/12/blog-post_243.html" tags=['outdated_information', 'missing_important_context'] date_check=media origin
+REJECTED HTTP 429 for http://www.alqalamlhor.com/2020/12/blog-post_243.html
+--- Post 2138658831882162365
+POST lang=en chars=281 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+DRAFT 'The man filming arrived at the mosque in camouflage and a bulletproof vest, and the encounter came weeks after the Dec. 11, 2026 shooting at a Milwaukee mosque, which prompted heightened security at houses of worship. https://thenerdstash.com/illinois-man-shows-up-to-mosque-in-bulletproof-vest-weeks-after-milwaukee-shooting-complains-about-armed-guard-typical-racist-behavior/' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-2.0605759620666504
+ALT 'Weeks after the Dec. 11, 2026 Milwaukee mosque shooting led mosques to tighten security, the man filming arrived in camouflage and a bulletproof vest and questioned the armed guard about his rifle. https://thenerdstash.com/illinois-man-shows-up-to-mosque-in-bulletproof-vest-weeks-after-milwaukee-shooting-complains-about-armed-guard-typical-racist-behavior/' score=-3.26450252532959
+REWRITE 'The video does not show a masked mosque guard with an assault rifle; its preview frame shows a person in a dark uniform and yellow-green vest beside a white van, with no rifle or mosque signage visible. https://thenerdstash.com/illinois-man-shows-up-to-mosque-in-bulletproof-vest-weeks-after-milwaukee-shooting-complains-about-armed-guard-typical-racist-behavior/' score=-2.258573532104492
+REJECTED score <= -0.3
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:image': 2, 'date_check:media origin': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'rejected:score': 1, 'rejected:text_or_link': 1, 'skipped_no_media': 4, 'skipped_old_post': 6, 'skipped_seen': 8}
+LLM today $0.21/1.5 · total $10.69/40.0 · X est. total $96.51/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 138; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
