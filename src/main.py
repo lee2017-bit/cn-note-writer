@@ -364,6 +364,7 @@ def main() -> None:
         left = int(quota.get("remaining_quota", 0)) if quota.get("can_write_notes") else 0
         left = min(left, int(os.getenv("LIVE_MAX_PER_DAY", 65)) - run.ledger.submitted_today(False))
         print(f"Quota: {quota}")
+        run.ledger.data["daily_limit"] = int(quota.get("daily_writing_limit") or 10)  # for src/health.py
     run.submit_budget = max(0, min(run.submit_budget, left))
     if not test_mode and os.getenv("ADAPTIVE_THRESHOLD", "1") == "1":
         run.min_score = _adaptive_threshold(run.ledger, left, run.min_score,

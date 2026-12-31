@@ -221,6 +221,10 @@ def test_health():
     assert "no note for 10 h" in causes(FakeLedger(live_times=late), good)
     full = [(now - timedelta(hours=11 + i)).isoformat() for i in range(38)]  # the day's quota is used up: waiting is normal
     assert "no note for 10 h" not in causes(FakeLedger(live_times=full), good)
+    cut = late[:5] + [(now - timedelta(hours=26 + 3 * i)).isoformat() for i in range(33)]  # X cut the limit to 5: all used
+    assert "no note for 10 h" in causes(FakeLedger(live_times=cut), good)
+    assert "no note for 10 h" not in causes(FakeLedger(live_times=cut, daily_limit=5), good)
+    assert "no note for 10 h" in causes(FakeLedger(live_times=cut[:2] + cut[5:], daily_limit=5), good)
     assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "error"}] * 5) == ["model answers"]
     assert causes(FakeLedger(live_times=ok_times), good + [{"outcome": "error"}] * 4) == []
     assert causes(FakeLedger(live_times=ok_times, grok_total=41), good) == ["total LLM cap"]

@@ -40,7 +40,8 @@ def find_problems(ledger: Ledger, rows: List[dict], now: datetime) -> List[Tuple
 
     # Slots stay open for hours although posts come in: twice (12/23, 12/26) something had quietly stopped the drafts.
     used = sum(now - t <= timedelta(hours=24) for t in times)
-    if times and timedelta(hours=10) < now - times[-1] <= timedelta(hours=24) and used <= 7:
+    # X sometimes cuts the daily limit to 5 or 2; then long gaps are normal.
+    if times and timedelta(hours=10) < now - times[-1] <= timedelta(hours=24) and used <= 0.7 * d.get("daily_limit", 10):
         out.append(("no note for 10 h", f"Last live note {times[-1]:%m-%d %H:%M} UTC, only {used} in 24 h."))
 
     last = [r for r in rows if not r.get("test_mode") and not r.get("dry_run")][-12:]
