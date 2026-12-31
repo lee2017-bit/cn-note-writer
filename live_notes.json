@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138681611126460884",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "misinterpreted_satire",
+        "factual_error"
+      ],
+      "post_id": "2138633535367868605",
+      "text": "The $44 million USAID grant story originated on the satirical Facebook page America's Last Line of Defense, which labels its posts as satire; there is no House ethics committee finding that Sanders received such a grant. https://leadstories.com/hoax-alert/2025/08/fact-check-sanders-did-not-get-44-million-usaid-grant-in-2016.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138639651623580081",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
