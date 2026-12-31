@@ -1,0 +1,42 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 40, 2.3 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 19)
+19 fetched, 6 to research, submit budget 1
+--- Post 2138457507005915411
+POST lang=en chars=64 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL SKIP SENSITIVE
+--- Post 2138331883234812000
+POST lang=en chars=276 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2138315861349855430
+POST lang=en chars=302 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2138330800034898335
+POST lang=ja chars=148 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138429930799251544
+POST lang=en chars=124 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138412700212367598
+POST lang=en chars=96 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+DRAFT 'The rounds in the photo are far larger than 5.56×45mm NATO, the standard AR-15 cartridge, which is 57.4 mm (2.26 in) long overall with a 5.7 mm bullet diameter. Standard AR-15s fire 5.56×45mm NATO or .223 Remington, not cartridges of this size. https://en.wikipedia.org/wiki/5.56x45mm_NATO' tags=['factual_error', 'missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.7967298030853271
+ALT 'A standard AR-15 fires 5.56×45mm NATO (or .223 Remington), a cartridge measuring 57.4 mm (2.26 in) overall with a 5.7 mm bullet; the cartridges shown in the hand are visibly much larger than that. https://en.wikipedia.org/wiki/5.56x45mm_NATO' score=-0.9976710081100464
+REWRITE 'The cartridges shown are not 5.56×45mm NATO or .223 Remington, the standard AR-15 rounds; SAAMI lists .223 Remington with a 5.7 mm bullet and 57.4 mm overall length, much smaller than the pictured rounds. https://en.wikipedia.org/wiki/5.56x45mm_NATO' score=-0.4069651663303375
+REJECTED score <= -0.3
+Search calls this run: {'exa': 4} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 11}
+
+Counts: {'arm:image': 3, 'arm:text': 3, 'date_check:not time-sensitive': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 2, 'refusal:NOT ENOUGH EVIDENCE': 2, 'refusal:SKIP SENSITIVE': 1, 'rejected:score': 1, 'skipped_no_media': 5, 'skipped_old_post': 8}
+LLM today $0.02/1.5 · total $10.50/40.0 · X est. total $92.66/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 135; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: [('no note for 10 h', 'Last live note 12-30 15:29 UTC, only 4 in 24 h.')]
