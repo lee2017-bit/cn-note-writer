@@ -1,0 +1,26 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 2, 'remaining_quota': 3}
+Adaptive threshold: week 3 live notes 42, 1.8 days left, daily limit 5, remaining quota 3 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 7, 8, 12, 16, 17, 19] (of 19)
+19 fetched, 2 to research, submit budget 3
+--- Post 2138635465053925636
+POST lang=en chars=215 links=0 media=2 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+REFUSAL DATE GATE: time-sensitive claim, source 2026-11-12 is 49 days older than the post
+--- Post 2138662446755905598
+POST lang=en chars=167 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT 'Police told DNA the man arrested at Strasbourg Cathedral on 31 Dec 2026 was "European in appearance", born in 1975 and not previously known for radicalisation; his shout of "Allah akbar" triggered a panic and evacuation of the building. https://www.dna.fr/faits-divers-justice/2026/12/31/un-homme-crie-dans-la-cathedrale-l-individu-interpelle-notre-dame-evacuee-et-le-perimetre-boucle https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale' tags=['missing_important_context'] date_check=search date
+claim_opinion_score=-2.652320623397827
+ALT 'The panic at Strasbourg Cathedral on 31 Dec 2026 followed a man shouting "Allah akbar"; police described him to DNA as "European in appearance", born in 1975 and not known for radicalisation, and he was taken into custody. https://www.dna.fr/faits-divers-justice/2026/12/31/un-homme-crie-dans-la-cathedrale-l-individu-interpelle-notre-dame-evacuee-et-le-perimetre-boucle https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale' score=-1.828101634979248
+REWRITE "The post does not mention that police told DNA the man who shouted 'Allah akbar' at Strasbourg Cathedral was 'European in appearance,' born in 1975 and not known for radicalisation; he was taken into custody. https://www.dna.fr/faits-divers-justice/2026/12/31/un-homme-crie-dans-la-cathedrale-l-individu-interpelle-notre-dame-evacuee-et-le-perimetre-boucle https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale" score=-1.9840528964996336
+REJECTED score <= -0.3
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:text': 2, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'rejected:score': 1, 'skipped_no_media': 4, 'skipped_old_post': 5, 'skipped_seen': 8}
+LLM today $0.18/1.5 · total $10.66/40.0 · X est. total $96.11/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 137; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
