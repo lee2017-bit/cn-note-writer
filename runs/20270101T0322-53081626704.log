@@ -1,0 +1,27 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 44, 1.4 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+For post 2138706925445435711, referenced post 2138664497619324988 not found in posts_by_id; skipping.
+New posts at feed positions [1, 2, 3, 6, 10, 12, 13, 14, 17] (of 19)
+19 fetched, 3 to research, submit budget 1
+--- Post 2138783255495131567
+POST lang=en chars=435 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138738895718126054
+POST lang=en chars=157 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138821796891652111
+POST lang=en chars=251 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL DATE GATE: time-sensitive claim, source date unknown ('unknown')
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:text': 3, 'new_post_in_lower_half_of_feed': 1, 'refusal:DATE GATE': 1, 'refusal:NOT ENOUGH EVIDENCE': 2, 'skipped_no_media': 2, 'skipped_old_post': 4, 'skipped_seen': 10}
+LLM today $0.05/1.5 · total $10.83/40.0 · X est. total $99.21/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 139; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
