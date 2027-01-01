@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139045716639031571",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2138989994538643761",
+      "text": "The 20 injuries (six serious) in Montataire came from an explosion during a traditional New Year's bonfire, according to the Oise prefecture and AFP; police are investigating the cause and have not attributed it to a bomb or to migrant gangs. https://www.dw.com/es/fuerte-explosi%C3%B3n-de-hoguera-de-a%C3%B1o-nuevo-en-francia-deja-20-heridos/a-80329520 https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139014653908815872",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

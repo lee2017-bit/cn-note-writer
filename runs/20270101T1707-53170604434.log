@@ -1,0 +1,67 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 47, 0.8 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 19)
+19 fetched, 14 to research, submit budget 1
+--- Post 2139024774231728390
+POST lang=en chars=775 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139025044735238380
+POST lang=en chars=566 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139043992646074565
+POST lang=en chars=261 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2139030791980007642
+POST lang=en chars=84 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138968437149880424
+POST lang=fr chars=985 links=0 media=2 alt_text=0
+backend exa searches 2 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138949424306864533
+POST lang=en chars=341 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138989994538643761
+POST lang=en chars=230 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.003 arm image images 1
+DRAFT "French authorities said the explosion in Montataire occurred during a traditional New Year's bonfire, not a bomb set off by migrant gangs, and that the cause is still under investigation. 20 people were injured, six seriously. https://www.dw.com/es/fuerte-explosi%C3%B3n-de-hoguera-de-a%C3%B1o-nuevo-en-francia-deja-20-heridos/a-80329520 https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html" tags=['factual_error', 'missing_important_context'] date_check=search date
+claim_opinion_score=-0.4195588529109955
+ALT "The 20 injuries (six serious) in Montataire came from an explosion during a traditional New Year's bonfire, according to the Oise prefecture and AFP; police are investigating the cause and have not attributed it to a bomb or to migrant gangs. https://www.dw.com/es/fuerte-explosi%C3%B3n-de-hoguera-de-a%C3%B1o-nuevo-en-francia-deja-20-heridos/a-80329520 https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html" score=-0.190694198012352
+SUBMITTED note 2139045716639031571
+--- Post 2138925018285490571
+POST lang=th chars=146 links=0 media=1 alt_text=0
+--- Post 2138904335140704262
+POST lang=en chars=254 links=0 media=1 alt_text=0
+--- Post 2138897794551464412
+POST lang=en chars=2000 links=0 media=1 alt_text=0
+--- Post 2138892944698650699
+POST lang=zxx chars=49 links=0 media=1 alt_text=0
+--- Post 2138958859150700743
+POST lang=ko chars=342 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT '바바 반가가 2027년에 질병으로 초인적 능력이 생기고 금값이 25~40% 오른다고 예언했다는 주장은 그녀가 직접 남긴 기록이 아니라 조카와 추종자들을 통해 퍼진 이야기입니다. 스카이 히스토리는 2027년 예언으로 도는 이런 내용 중 실제로 반가의 것인지 확인하기 어려운 것이 많다고 전합니다. https://www.history.co.uk/articles/baba-vanga-predictions-2027' tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=1.8277993202209473
+ALT '스카이 히스토리에 따르면 2027년 예언으로 유통되는 내용 가운데 실제로 바바 반가가 한 것인지 확인하기 어려운 것이 많습니다. 반가는 예언을 직접 기록으로 남기지 않았고, 조카와 추종자들을 통해 전해진 이야기가 대부분입니다. https://www.history.co.uk/articles/baba-vanga-predictions-2027' score=0.07031305134296417
+--- Post 2138941758876586119
+POST lang=en chars=111 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138948192033226877
+POST lang=ja chars=78 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.005 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 16} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 20}
+
+Counts: {'arm:image': 3, 'arm:text': 7, 'date_check:not time-sensitive': 1, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 7, 'skipped_budget_full': 5, 'skipped_no_media': 3, 'skipped_sensitive': 2, 'submitted': 1}
+LLM today $0.19/1.5 · total $10.97/40.0 · X est. total $102.39/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 143; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
