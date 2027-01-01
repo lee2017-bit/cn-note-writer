@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138983577920455096",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "factual_error"
+      ],
+      "post_id": "2138879782104490302",
+      "text": "MacRumors\u306fiOS 27.3.1\u3092\u300ciOS 27\u3078\u306e\u30de\u30a4\u30ca\u30fc\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u300d\u3068\u5831\u3058\u3066\u304a\u308a\u3001Apple\u306e\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3\u6587\u66f8\u304c\u6319\u3052\u308b\u4fee\u6b63\u3082\u8a3c\u660e\u66f8\u691c\u8a3c\u3084WebKit\u306a\u3069\u500b\u5225\u306e\u8106\u5f31\u6027\uff08CVE-2026-114015\u306a\u3069\uff09\u3078\u306e\u5bfe\u5fdc\u3067\u3059\u3002\u914d\u4fe1\u65e5\u306f2026\u5e7412\u670821\u65e5\uff08\u7c73\u56fd\u6642\u9593\uff09\u3067\u3057\u305f\u3002 https://support.apple.com/en-us/150281 https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138921459980349551",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
