@@ -1,0 +1,21 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 3 live notes 44, 1.1 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 4, 7, 8, 9, 10, 11, 12, 13, 15, 17, 19] (of 20)
+20 fetched, 1 to research, submit budget 2
+--- Post 2138804955238760851
+POST lang=ar chars=135 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT 'الفيديو ليس من احتفالات رأس السنة 2026/2027: نسخة منه كانت منشورة على دايلي موشن في 30 يناير 2024 وتُظهر سعوديين ينتظرون ألعاباً نارية لم تُطلق. المشهد نفسه وُثّق في الرياض ليلة رأس السنة 2025. https://www.dailymotion.com/video/x8rxba1 https://riyadh.lovin.co/p/riyadh-s-nye-laughs-and-adventures-a-spectacular-start-to-the-new-year' tags=['outdated_information', 'missing_important_context'] date_check=media origin
+claim_opinion_score=1.7744895219802856
+ALT 'المشهد يعود إلى سنة سابقة وليس إلى 31 ديسمبر 2026؛ الفيديو كان متاحاً على دايلي موشن منذ 30 يناير 2024، ووثّقت تقارير مشابهة انتظار سكان الرياض لألعاب نارية لم تُطلق ليلة رأس السنة 2025. https://www.dailymotion.com/video/x8rxba1 https://riyadh.lovin.co/p/riyadh-s-nye-laughs-and-adventures-a-spectacular-start-to-the-new-year' score=0.3813363015651703
+SUBMITTED note 2138921459980349551
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 2}
+
+Counts: {'arm:image': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'skipped_no_media': 6, 'skipped_old_post': 6, 'skipped_seen': 7, 'submitted': 1}
+LLM today $0.10/1.5 · total $10.89/40.0 · X est. total $100.81/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 140; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
