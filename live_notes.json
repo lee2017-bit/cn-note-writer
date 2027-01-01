@@ -1,5 +1,22 @@
 [
   {
+    "id": "2138806996841472102",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "misinterpreted_satire"
+      ],
+      "post_id": "2138722944381862180",
+      "text": "The Snape exit story originated with a parody account, not with HBO, Warner Bros. or Essiedu himself. As of Dec 30, 2026, no departure or Season 2 recasting had been confirmed by the network or the actor. https://lumoslore.com/is-paapa-essiedu-leaving-harry-potter-snape-rumour/ https://gulfnews.com/entertainment/harry-potter-reboot-paapa-essiedus-snape-exit-rumours-go-viral-what-we-know-1.500795949",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2138681611126460884",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
