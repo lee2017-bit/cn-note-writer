@@ -1,0 +1,42 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 46, 0.9 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15] (of 19)
+19 fetched, 6 to research, submit budget 1
+--- Post 2138906851286851774
+POST lang=in chars=215 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138897226281971983
+POST lang=ja chars=74 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138832198484758927
+POST lang=en chars=88 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2138963238549401983
+POST lang=en chars=289 links=1 media=1 alt_text=0
+backend exa searches 2 cost $0.003 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2138998702870282617
+POST lang=fr chars=24015 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.008 arm image images 1
+DRAFT "Sur les 398 promesses de campagne 2017-2022 évaluées par Lui Président, 170 ont été tenues, 70 partiellement tenues et 125 non tenues. Cette liste, qui ne recense que les engagements non tenus ou partiels, ne reflète donc pas l'ensemble du bilan. http://www.luipresident.fr/ https://www.aa.com.tr/fr/politique/certaines-nont-jamais-vu-le-jour-les-quatre-cents-promesses-de-macron-/2540042" tags=['missing_important_context'] date_check=not time-sensitive
+claim_opinion_score=-0.7437390089035034
+ALT 'Cette liste ne recense que les engagements non tenus ou partiellement tenus : selon Lui Président, sur 398 promesses du quinquennat 2017-2022, 170 ont été tenues, 70 partiellement et 125 non tenues. http://www.luipresident.fr/ https://www.aa.com.tr/fr/politique/certaines-nont-jamais-vu-le-jour-les-quatre-cents-promesses-de-macron-/2540042' score=-0.3565688133239746
+REWRITE 'Cette liste ne présente que des engagements non tenus, partiellement tenus ou réalisés en retard ; selon Lui Président, sur 398 promesses du quinquennat 2017-2022, 43 % ont été tenues, 18 % partiellement tenues, 31 % non tenues et 8 % étaient inévaluables. http://www.luipresident.fr/ https://www.aa.com.tr/fr/politique/certaines-nont-jamais-vu-le-jour-les-quatre-cents-promesses-de-macron-/2540042' score=-0.8714537620544434
+REJECTED score <= -0.3
+--- Post 2138948800521916552
+POST lang=ja chars=43 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.005 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+Search calls this run: {'exa': 5} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 10}
+
+Counts: {'arm:image': 2, 'arm:text': 4, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 4, 'rejected:score': 1, 'skipped_no_media': 4, 'skipped_old_post': 3, 'skipped_seen': 5, 'skipped_sensitive': 1}
+LLM today $0.15/1.5 · total $10.94/40.0 · X est. total $102.10/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 141; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
