@@ -116,14 +116,19 @@
    "exa": 88,
    "grok": 0.3009890999999999,
    "x": 5.68
+  },
+  "2027-01-01": {
+   "exa": 1,
+   "grok": 0.0022614,
+   "x": 0.1
   }
  },
  "daily_limit": 5,
  "deleted": {
   "2132133490959454224": "2026-12-13T17:00:38+00:00"
  },
- "exa_total": 2013,
- "grok_total": 10.784436200000007,
+ "exa_total": 2014,
+ "grok_total": 10.786697600000007,
  "live_times": [
   "2026-12-16T03:45:01+00:00",
   "2026-12-16T09:00:40+00:00",
@@ -256,7 +261,8 @@
   "2026-12-28 deepseek-ai/DeepSeek-V4.1-Flash-1017": 167,
   "2026-12-29 deepseek-ai/DeepSeek-V4.1-Flash-1017": 154,
   "2026-12-30 deepseek-ai/DeepSeek-V4.1-Flash-1017": 93,
-  "2026-12-31 deepseek-ai/DeepSeek-V4.1-Flash-1017": 179
+  "2026-12-31 deepseek-ai/DeepSeek-V4.1-Flash-1017": 179,
+  "2027-01-01 deepseek-ai/DeepSeek-V4.1-Flash-1017": 2
  },
  "retries": {
   "2136823119625031972": 1,
@@ -289,5 +295,5 @@
   "2026-12-31:live": 3
  },
  "tavily_total": 896,
- "x_total": 98.2449999999989
+ "x_total": 98.34499999999889
 }
