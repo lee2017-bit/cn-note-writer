@@ -95,6 +95,10 @@ class Run:
                     self.counts["skipped_old_post"] = self.counts.get("skipped_old_post", 0) + 1
                     log.append(f"SKIPPED old post ({_age_h(pwc):.1f}h, {self.submit_budget} slots left)")
                     return  # not marked seen: it may still be used if slots open up
+                if not self.test_mode and not request_rule_ok(pwc, self.submit_budget, self.week_short):
+                    self.counts["skipped_no_request"] = self.counts.get("skipped_no_request", 0) + 1
+                    log.append(f"SKIPPED no note request with a reason ({self.submit_budget} slots left)")
+                    return  # not marked seen, for the same reason
                 self.seen.add(post_id)
             arm = image_arm(post_id, pwc.post.media)
             result: NoteResult = research_post_and_write_note(pwc, read_images=arm == "image")
@@ -233,6 +237,12 @@ def old_post_ok(age_h: float, free_slots: int, week_short: bool) -> bool:
     if age_h < float(os.getenv("OLD_POST_HOURS", "12")) or week_short:
         return True
     return age_h < float(os.getenv("MAX_POST_HOURS", "24")) and free_slots >= int(os.getenv("OLD_POST_FREE_SLOTS", "4"))
+
+
+def request_rule_ok(pwc: PostWithContext, free_slots: int, week_short: bool) -> bool:
+    """Where a reader had asked for a note and said why, other writers' notes became helpful on 23% of the posts, against
+    10% without such a request (724 posts, Dec 19-30). So the last slots of the day are kept for those posts."""
+    return bool(pwc.note_request_suggestions) or week_short or free_slots >= int(os.getenv("REQUEST_FREE_SLOTS", "3"))
 
 
 def media_rule_ok(pwc: PostWithContext, week_short: bool) -> bool:
@@ -406,10 +416,13 @@ def main() -> None:
         if not test_mode and not media_rule_ok(pwc, run.week_short):
             run.count("skipped_no_media")  # not marked seen, for the same reason
             continue
+        if not test_mode and not request_rule_ok(pwc, run.submit_budget, run.week_short):
+            run.count("skipped_no_request")  # not marked seen: a request may still come, or slots open up
+            continue
         candidates.append(pwc)
-    # Newest first: fresh posts pass far more often and other AI writers fill them quickly
-    # (403 "number of AI API notes on this post has reached limit").
-    candidates.sort(key=lambda p: int(p.post.post_id), reverse=True)
+    # Posts with a reasoned note request first, then newest first: fresh posts pass far more often and other AI
+    # writers fill them quickly (403 "number of AI API notes on this post has reached limit").
+    candidates.sort(key=lambda p: (bool(p.note_request_suggestions), int(p.post.post_id)), reverse=True)
     candidates = candidates[: args.max_process]
     print(f"New posts at feed positions {new_positions} (of {len(posts)})")
     if new_positions and max(new_positions) > len(posts) // 2:

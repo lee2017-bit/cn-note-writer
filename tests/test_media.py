@@ -110,10 +110,10 @@ def test_posts_without_media_wait_unless_the_week_is_short(monkeypatch):
     assert main.media_rule_ok(plain, False)
 
 
-def _live_run(monkeypatch, tmp_path, posts, short):
+def _live_run(monkeypatch, tmp_path, posts, short, slots=5):
     """main() in live mode with stubbed X calls; returns the ids it researched and the ids it marked as seen."""
     asked, seen = [], []
-    for name, value in (("_check_setup", lambda: None), ("get_quota", lambda: {"can_write_notes": True, "remaining_quota": 5}),
+    for name, value in (("_check_setup", lambda: None), ("get_quota", lambda: {"can_write_notes": True, "remaining_quota": slots}),
                         ("get_posts_eligible_for_notes", lambda **kw: posts), ("_week_short", lambda led: short),
                         ("load_seen", lambda: set()), ("save_seen", lambda s: seen.extend(sorted(s))),
                         ("append_results", lambda *a: None)):
@@ -129,13 +129,34 @@ def _live_run(monkeypatch, tmp_path, posts, short):
         asked.append(pwc.post.post_id)
         return NoteResult(refusal="NOT ENOUGH EVIDENCE")
     monkeypatch.setattr(main, "research_post_and_write_note", write)
+    monkeypatch.setenv("CONCURRENCY", "1")
     main.main()
-    return sorted(asked), seen
+    return asked, seen
 
 
 @pytest.mark.parametrize("short,want", [(False, ["1"]), (True, ["1", "2"])])
 def test_whole_run_leaves_posts_without_media_for_later(monkeypatch, tmp_path, capsys, short, want):
     a, b = post(pid="1"), post(pid="2")
     b.post.media = []
-    assert _live_run(monkeypatch, tmp_path, [a, b], short) == (want, want)
+    asked, seen = _live_run(monkeypatch, tmp_path, [a, b], short)
+    assert sorted(asked) == seen == want
     assert ("'skipped_no_media': 1" in capsys.readouterr().out) == (not short)
+
+
+@pytest.mark.parametrize("slots,short,want", [(1, False, ["2"]), (2, False, ["2"]), (3, False, ["2", "3", "1"]), (1, True, ["2", "3", "1"])])
+def test_posts_with_a_reasoned_request_come_first(monkeypatch, tmp_path, slots, short, want):
+    posts = [post(pid=i) for i in ("1", "2", "3")]
+    posts[1].note_request_suggestions = [{"suggestion_id": "s", "suggestion": "This video is from 2022"}]
+    asked, seen = _live_run(monkeypatch, tmp_path, posts, short, slots)
+    assert asked == want and seen == sorted(want)  # the posts left out are not marked as seen
+
+
+def test_request_rule_follows_the_slots_within_a_run(monkeypatch, capsys):
+    monkeypatch.setattr(main.research, "available_backends", lambda: ["exa"])
+    monkeypatch.setattr(main, "research_post_and_write_note", lambda pwc, read_images=False: NoteResult(refusal="NO NOTE NEEDED"))
+    run = main.Run(False, True, 3, -0.7, False)
+    run.process(post(pid="1"))
+    run.submit_budget = 2  # a note was sent meanwhile
+    run.process(post(pid="2"))
+    assert run.counts["skipped_no_request"] == 1 and "1" in run.seen and "2" not in run.seen
+    assert "huge fire" not in capsys.readouterr().out

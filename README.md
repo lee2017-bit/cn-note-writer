@@ -46,6 +46,11 @@ can be compared at the end of the contest. Nobody chooses posts or notes. `IMAGE
 runs, posts without photos or videos are left out, so that the few daily slots go to the comparison; they are used again
 when two days or less are left in a scoring week that is still below 35 notes (`MEDIA_ONLY=0` ends this).
 
+**Posts with a reasoned note request first, from January 2, 2027 (`request_rule_ok` in `src/main.py`):** readers can ask for a note and
+say why. Posts with such a request are researched first, and the others only while three or more slots are free or the
+week may end below 35 notes. In public data, other writers' notes became helpful on 79 of 351 posts with such a request
+and on 37 of 373 without. The rule is the same for both halves of the image experiment. `REQUEST_FREE_SLOTS=0` lets all posts in again.
+
 Before that, a trial on December 25-26 (commit 8b4b7ea, results in `shadow.jsonl` on the `results` branch, nothing submitted)
 had failed the accuracy limit fixed beforehand: two independent AI reviewers found 5 and 6 of 12 drafts wrong, against a
 limit of 10%. A later blind check with the same strict questions found something wrong in 4 of 10 of this writer's live
