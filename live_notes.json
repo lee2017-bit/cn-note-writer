@@ -1,5 +1,21 @@
 [
   {
+    "id": "2139381815920251023",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context"
+      ],
+      "post_id": "2139292656153076141",
+      "text": "En esa rueda de prensa del 2 de enero de 2027 Mourinho rectific\u00f3: \"No me gust\u00f3 mi expresi\u00f3n\", dijo sobre la 'mano negra', y la sustituy\u00f3 por \"errores del \u00e1rbitro o del VAR\", a\u00f1adiendo que si pod\u00eda borrarla, la borraba. https://elpais.com/deportes/futbol/2027-01-02/mourinho-los-partidos-que-hemos-perdido-los-hemos-perdido-por-errores-del-arbitro-o-del-var.html https://www.cope.es/programas/tiempo-de-juego/noticias/mano-negra-no-me-gusto-partidos-hemos-perdido-hemos-perdido-errores-arbitro-var-20270102_3502660.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139169878389227675",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
