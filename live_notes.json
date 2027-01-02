@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139402797770789325",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "factual_error"
+      ],
+      "post_id": "2139300686135452018",
+      "text": "Video n\u00e0y kh\u00f4ng ph\u1ea3i c\u1ea3nh c\u00f4ng nh\u00e2n b\u1ecb h\u1ed5 t\u1ea5n c\u00f4ng: theo Metro, \u0111\u00e2y l\u00e0 c\u1ea3nh \u1edf v\u01b0\u1eddn qu\u1ed1c gia Jim Corbett, \u1ea4n \u0110\u1ed9, n\u0103m 2017, n\u01a1i nh\u1eefng ng\u01b0\u1eddi \u0111i l\u1ea5y c\u1ee7i \u0111\u00e3 d\u00f9ng m\u00e1y x\u00fac JCB \u0111\u00e8 ch\u1ebft m\u1ed9t con h\u1ed5 t\u1eebng gi\u1ebft hai ng\u01b0\u1eddi. https://metro.co.uk/2017/03/21/workmen-crush-tiger-to-death-with-jcb-after-it-killed-two-people-6523587/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139381815920251023",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
