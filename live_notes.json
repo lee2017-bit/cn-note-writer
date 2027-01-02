@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139418412795175244",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "missing_important_context",
+        "disputed_claim_as_fact"
+      ],
+      "post_id": "2139392944746479692",
+      "text": "The IDF confirmed missiles were fired from Iran toward Israel on Jan 2, 2027, but no official report mentions a submarine launch. The circulating video's authenticity and specific details, including the 50-story building, have not been independently verified. https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/ https://timesofislamabad.com/02-01-2027/watch-iranian-missile-strike-allegedly-hits-tel-aviv-tower/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139402797770789325",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

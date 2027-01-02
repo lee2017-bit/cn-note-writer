@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 7}
+Adaptive threshold: week 4 live notes 2, 6.8 days left, daily limit 10, remaining quota 7 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 8, 12, 15] (of 20)
+20 fetched, 2 to research, submit budget 7
+--- Post 2139414610893578569
+POST lang=en chars=604 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+REFUSAL NO NOTE NEEDED
+--- Post 2139392944746479692
+POST lang=en chars=241 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm text images 0
+DRAFT "The IDF confirmed missiles were fired from Iran toward Israel on Jan 2, 2027, but no official report mentions a submarine launch. The circulating video's authenticity and specific details, including the 50-story building, have not been independently verified. https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/ https://timesofislamabad.com/02-01-2027/watch-iranian-missile-strike-allegedly-hits-tel-aviv-tower/" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=search date
+claim_opinion_score=-0.08878450840711594
+ALT "The video's authenticity and details are unverified, and no report describes a missile launch from a submarine. The IDF said only that it identified missiles launched from Iran toward Israeli territory on Jan 2, 2027. https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/ https://timesofislamabad.com/02-01-2027/watch-iranian-missile-strike-allegedly-hits-tel-aviv-tower/" score=-0.5126210451126099
+SUBMITTED note 2139418412795175244
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:search date': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_no_media': 4, 'skipped_old_post': 2, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.15/1.5 · total $11.12/40.0 · X est. total $105.06/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 147; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
