@@ -1,0 +1,29 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 5, 'remaining_quota': 5}
+Adaptive threshold: week 4 live notes 4, 6.7 days left, daily limit 10, remaining quota 5 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 9, 10, 14] (of 20)
+20 fetched, 3 to research, submit budget 5
+--- Post 2139406644178268514
+POST lang=en chars=84 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2139428860789678492
+POST lang=en chars=626 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm image images 1
+REFUSAL SKIP SENSITIVE
+--- Post 2139266654903414851
+POST lang=zh chars=91 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT '羅素兄弟表示，戲院上映的《復仇者聯盟：末日崛起》就是他們的導演剪輯版，官方並未發行其他加長或導演版本。網上流傳的所謂「被剪片段」多為AI生成的假影片，並非上映版遺漏的正版內容。 https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/ https://kotaku.com/avengers-doomsday-cut-scenes-ending-post-credits-leak-2001011691' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.1861514300107956
+ALT '這段影片並非《復仇者聯盟：末日崛起》的導演剪輯版：導演羅素兄弟稱戲院版就是導演剪輯版，沒有其他版本；而網上所謂「刪減片段」多為AI生成的假影片。 https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/ https://kotaku.com/avengers-doomsday-cut-scenes-ending-post-credits-leak-2001011691' score=0.1927328258752823
+SUBMITTED note 2139444433443500351
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 4}
+
+Counts: {'arm:image': 2, 'arm:text': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:SKIP SENSITIVE': 1, 'skipped_no_media': 5, 'skipped_seen': 12, 'submitted': 1}
+LLM today $0.18/1.5 · total $11.15/40.0 · X est. total $105.56/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 149; last 20 notes: 0 helpful, 2 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
