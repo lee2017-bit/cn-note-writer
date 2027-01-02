@@ -1,0 +1,14 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 3, 'remaining_quota': 2}
+Adaptive threshold: week 4 live notes 0, 6.9 days left, daily limit 5, remaining quota 2 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20] (of 20)
+20 fetched, 0 to research, submit budget 2
+Search calls this run: {} exhausted=[]
+Model calls this run (id named in the responses): {}
+
+Counts: {'new_post_in_lower_half_of_feed': 1, 'skipped_no_media': 6, 'skipped_no_request': 6, 'skipped_old_post': 5, 'skipped_seen': 3}
+LLM today $0.06/1.5 · total $11.04/40.0 · X est. total $103.76/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 144; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: [('no note for 10 h', 'Last live note 01-02 01:20 UTC, only 3 in 24 h.')]
