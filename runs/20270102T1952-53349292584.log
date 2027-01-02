@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 6, 'remaining_quota': 4}
+Adaptive threshold: week 4 live notes 5, 6.7 days left, daily limit 10, remaining quota 4 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 7, 9, 13, 14, 18] (of 20)
+20 fetched, 2 to research, submit budget 4
+--- Post 2139427421334216792
+POST lang=zxx chars=23 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.000 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139430768929829241
+POST lang=en chars=208 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT 'The video shows the June 25, 2019 White House Medal of Honor ceremony for Army Staff Sgt. David Bellavia, whose name tag is visible, not a US Army chief discussing a bombing of Iran. https://www.thebatavian.com/billie-owens/video-army-staff-sgt-david-bellavia-gets-the-congressional-medal-of-honor-at-the-white' tags=['factual_error', 'missing_important_context'] date_check=media origin
+claim_opinion_score=-0.5167988538742065
+ALT "Coverage of the event identifies this footage as the 2019 Medal of Honor ceremony at the White House for Staff Sgt. David Bellavia; it does not show an Army chief describing a bombing of Iran or a Supreme Leader's death. https://www.thebatavian.com/billie-owens/video-army-staff-sgt-david-bellavia-gets-the-congressional-medal-of-honor-at-the-white" score=-0.7665431499481201
+SUBMITTED note 2139449686977351786
+Search calls this run: {'exa': 1} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 3}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:media origin': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NOT ENOUGH EVIDENCE': 1, 'skipped_no_media': 6, 'skipped_old_post': 1, 'skipped_seen': 11, 'submitted': 1}
+LLM today $0.19/1.5 · total $11.16/40.0 · X est. total $105.66/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 150; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok

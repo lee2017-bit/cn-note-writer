@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139449686977351786",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "missing_important_context"
+      ],
+      "post_id": "2139430768929829241",
+      "text": "The video shows the June 25, 2019 White House Medal of Honor ceremony for Army Staff Sgt. David Bellavia, whose name tag is visible, not a US Army chief discussing a bombing of Iran. https://www.thebatavian.com/billie-owens/video-army-staff-sgt-david-bellavia-gets-the-congressional-medal-of-honor-at-the-white",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139444433443500351",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
