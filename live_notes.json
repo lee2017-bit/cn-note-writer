@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139169878389227675",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error",
+        "manipulated_media"
+      ],
+      "post_id": "2139115019295944712",
+      "text": "No such order or proposal exists. Fact-checks of the viral Abdul El-Sayed video found it was generated with OpenAI tools, and no established news outlet reported him calling for churches in Michigan to be demolished. https://dossier.themuslim.company/article/no-churches-ordered-closed-no-biggest-mosque-the-el-sayed/ https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-abdul-el-sayed-saying-he-wants-to-build-the-biggest-mosque-in-the-world-in-michigan.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139045716639031571",
     "info": {
       "classification": "misinformed_or_potentially_misleading",

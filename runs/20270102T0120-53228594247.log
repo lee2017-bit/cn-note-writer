@@ -1,0 +1,63 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 5, 'notes_written_in_past_24_hours': 4, 'remaining_quota': 1}
+Adaptive threshold: week 3 live notes 48, 0.4 days left, daily limit 5, remaining quota 1 -> score > -0.3 (penalty (daily limit cut))
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (of 19)
+19 fetched, 9 to research, submit budget 1
+--- Post 2139151379696623661
+POST lang=en chars=101 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.002 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139136790628073566
+POST lang=en chars=70 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.001 arm text images 0
+REFUSAL NO NOTE NEEDED
+--- Post 2139151525058687398
+POST lang=en chars=246 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.005 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139142123400409239
+POST lang=zxx chars=23 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT "Intersociety's Emeka Umeagbalasi, who produced the 125,000 figure, told the New York Times he often does not verify his data and relies mainly on secondary sources. Other monitors say the Christian toll is far lower and most jihadist victims are Muslims. https://dailytrust.com/the-screwdriver-salesman-behind-us-airstrikes-in-nigeria/ https://www.bbc.com/news/articles/cgqlzkdeeqjo" tags=['missing_important_context', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-4.083466053009033
+ALT "Other monitors put the Christian death toll far lower, and most jihadist victims are Muslims. The 125,000 figure comes from Intersociety's Emeka Umeagbalasi, who told the New York Times he often does not verify his data and relies mainly on secondary sources. https://dailytrust.com/the-screwdriver-salesman-behind-us-airstrikes-in-nigeria/ https://www.bbc.com/news/articles/cgqlzkdeeqjo" score=-3.4560232162475586
+REWRITE "The 125,000 figure is an estimate by Intersociety, not a verified count. The New York Times reported that Intersociety's Emeka Umeagbalasi often does not verify his data and relies mainly on secondary sources. https://dailytrust.com/the-screwdriver-salesman-behind-us-airstrikes-in-nigeria/ https://www.bbc.com/news/articles/cgqlzkdeeqjo" score=-1.248283863067627
+REJECTED score <= -0.3
+--- Post 2139123725442183207
+POST lang=en chars=137 links=0 media=1 alt_text=0
+backend exa searches 2 cost $0.004 arm image images 1
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139007847677743570
+POST lang=en chars=173 links=0 media=1 alt_text=0
+backend exa searches 0 cost $0.001 arm text images 0
+REFUSAL NOT ENOUGH EVIDENCE
+--- Post 2139149243889975513
+POST lang=en chars=1245 links=0 media=18 alt_text=0
+backend exa searches 1 cost $0.007 arm text images 0
+DRAFT "A 332-page New Mexico report released Dec 30, 2026 found no evidence that Epstein's 'baby farm' plan at Zorro Ranch ever went beyond initial conversations and did not identify Shivon Zilis or a successor operation. https://nypost.com/2026/12/31/us-news/investigation-of-jeffrey-epsteins-zorro-ranch-finds-no-evidence-of-baby-farm-and-other-lurid-conspiracies-but-confirms-scores-of-shocking-crimes/" tags=['factual_error'] date_check=search date
+claim_opinion_score=-3.2776880264282227
+ALT "New Mexico's 332-page Zorro Ranch report, released Dec 30, 2026, found no evidence Epstein's 'baby farm' plan progressed beyond initial conversations; it does not identify Shivon Zilis or any successor operation. https://nypost.com/2026/12/31/us-news/investigation-of-jeffrey-epsteins-zorro-ranch-finds-no-evidence-of-baby-farm-and-other-lurid-conspiracies-but-confirms-scores-of-shocking-crimes/" score=-2.42050838470459
+REWRITE "No evidence in New Mexico's 332-page Zorro Ranch report, released Dec. 30, 2026, shows Epstein's 'baby farm' plan progressed beyond initial conversations, and the report does not identify Shivon Zilis or a successor operation. https://nypost.com/2026/12/31/us-news/investigation-of-jeffrey-epsteins-zorro-ranch-finds-no-evidence-of-baby-farm-and-other-lurid-conspiracies-but-confirms-scores-of-shocking-crimes/" score=-3.587653398513794
+REJECTED score <= -0.3
+--- Post 2139115019295944712
+POST lang=en chars=829 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.004 arm image images 1
+DRAFT 'No such order or proposal exists. Fact-checks of the viral Abdul El-Sayed video found it was generated with OpenAI tools, and no established news outlet reported him calling for churches in Michigan to be demolished. https://dossier.themuslim.company/article/no-churches-ordered-closed-no-biggest-mosque-the-el-sayed/ https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-abdul-el-sayed-saying-he-wants-to-build-the-biggest-mosque-in-the-world-in-michigan.html' tags=['factual_error', 'manipulated_media'] date_check=not time-sensitive
+claim_opinion_score=0.2084719091653824
+ALT "The viral Abdul El-Sayed video was generated with OpenAI tools, according to fact-checks, and no established outlet reported any plan to demolish 60% of Michigan's churches; El-Sayed issued no such order. https://dossier.themuslim.company/article/no-churches-ordered-closed-no-biggest-mosque-the-el-sayed/ https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-abdul-el-sayed-saying-he-wants-to-build-the-biggest-mosque-in-the-world-in-michigan.html" score=-0.3120395541191101
+SUBMITTED note 2139169878389227675
+--- Post 2139100768917762343
+POST lang=en chars=176 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm text images 0
+DRAFT "Anthropic has not bought The New York Times: the Times' AI content deal is with Amazon, reported at roughly $20–25 million a year. Anthropic's first news-publisher licensing deal, with the Associated Press, was reported in November 2026. https://tvnewscheck.com/ai/article/content-sells-but-whos-buying/ https://llmpulse.ai/blog/ai-content-deals-beyond-openai/" tags=['factual_error', 'disputed_claim_as_fact'] date_check=not time-sensitive
+claim_opinion_score=-0.29779568314552307
+ALT "The New York Times' AI licensing agreement is with Amazon, reportedly worth $20–25 million annually, not with Anthropic. Anthropic signed almost no publisher deals and only reached its first news licensing agreement, with the Associated Press, in November 2026. https://tvnewscheck.com/ai/article/content-sells-but-whos-buying/ https://llmpulse.ai/blog/ai-content-deals-beyond-openai/" score=0.05131188780069351
+Search calls this run: {'exa': 9} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 20}
+
+Counts: {'arm:image': 4, 'arm:text': 5, 'date_check:not time-sensitive': 3, 'date_check:search date': 1, 'feed_saturated': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'refusal:NOT ENOUGH EVIDENCE': 4, 'rejected:score': 2, 'skipped_budget_full': 1, 'skipped_no_media': 5, 'skipped_old_post': 4, 'skipped_sensitive': 1, 'submitted': 1}
+LLM today $0.03/1.5 · total $11.01/40.0 · X est. total $102.48/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 144; last 20 notes: 0 helpful, 3 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok
