@@ -1,0 +1,25 @@
+Admission check: can_write_notes=True -> test_mode=False
+Submission threshold: claim_opinion_score > -0.7
+Quota: {'can_write_notes': True, 'daily_writing_limit': 10, 'notes_written_in_past_24_hours': 7, 'remaining_quota': 3}
+Adaptive threshold: week 4 live notes 6, 6.6 days left, daily limit 10, remaining quota 3 -> score > -0.7 (weekly minimum first)
+Fetching up to 20 x 1 eligible posts (test_mode=False)
+New posts at feed positions [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 19] (of 20)
+20 fetched, 2 to research, submit budget 3
+--- Post 2139354831471219176
+POST lang=en chars=181 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.003 arm image images 1
+DRAFT 'In the October 21, 2026 exchange outside the White House, Trump asked the ABC News reporter "Are you a stupid person? Who do you work for?" and then said "You\'re a stupid person." She answered only "ABC News" and did not say "You\'re a very stupid president too." https://www.abs-cbn.com/news/nation/2026/11/18/fact-check-hindi-abs-cbn-reporter-ang-sinabihan-ni-us-president-trump-na-stupid-1456 https://factcheckph.com/fact-check-trump-did-not-call-an-abs-cbn-reporter-a-stupid-person/' tags=['factual_error'] date_check=not time-sensitive
+claim_opinion_score=-0.8415278196334839
+ALT 'The clip shows no comeback from the reporter: she replied only "ABC News" when Trump asked who she worked for, and Trump\'s remarks were "Are you a stupid person?" and "You\'re a stupid person and by the way, your network is the worst of all." https://www.abs-cbn.com/news/nation/2026/11/18/fact-check-hindi-abs-cbn-reporter-ang-sinabihan-ni-us-president-trump-na-stupid-1456 https://factcheckph.com/fact-check-trump-did-not-call-an-abs-cbn-reporter-a-stupid-person/' score=-0.2318955957889557
+SUBMITTED note 2139465174163538014
+--- Post 2139386414257287188
+POST lang=en chars=175 links=0 media=1 alt_text=0
+backend exa searches 1 cost $0.008 arm text images 0
+REFUSAL NO NOTE NEEDED
+Search calls this run: {'exa': 2} exhausted=[]
+Model calls this run (id named in the responses): {'deepseek-ai/DeepSeek-V4.1-Flash-1017': 5}
+
+Counts: {'arm:image': 1, 'arm:text': 1, 'date_check:not time-sensitive': 1, 'new_post_in_lower_half_of_feed': 1, 'refusal:NO NOTE NEEDED': 1, 'skipped_no_media': 8, 'skipped_old_post': 3, 'skipped_seen': 7, 'submitted': 1}
+LLM today $0.20/1.5 · total $11.17/40.0 · X est. total $105.96/450.0 · tavily today 0 · asknews total 172
+ratings: helpful 2, not helpful 9 of 151; last 20 notes: 0 helpful, 1 not helpful; not helpful in the last 5 / 10 rated: 4 / 8
+health: ok

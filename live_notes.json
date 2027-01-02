@@ -1,5 +1,21 @@
 [
   {
+    "id": "2139465174163538014",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "factual_error"
+      ],
+      "post_id": "2139354831471219176",
+      "text": "The clip shows no comeback from the reporter: she replied only \"ABC News\" when Trump asked who she worked for, and Trump's remarks were \"Are you a stupid person?\" and \"You're a stupid person and by the way, your network is the worst of all.\" https://www.abs-cbn.com/news/nation/2026/11/18/fact-check-hindi-abs-cbn-reporter-ang-sinabihan-ni-us-president-trump-na-stupid-1456 https://factcheckph.com/fact-check-trump-did-not-call-an-abs-cbn-reporter-a-stupid-person/",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139449686977351786",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
