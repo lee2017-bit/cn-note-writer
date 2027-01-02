@@ -1,5 +1,22 @@
 [
   {
+    "id": "2139428854615703715",
+    "info": {
+      "classification": "misinformed_or_potentially_misleading",
+      "misleading_tags": [
+        "disputed_claim_as_fact",
+        "missing_important_context"
+      ],
+      "post_id": "2139413926785810617",
+      "text": "Azerbaijan's Foreign Ministry said five drones that entered from Iran were neutralized, while reports of Iranian missile strikes on Azerbaijani sites on 2 January 2027 remained unconfirmed by Iranian or Azerbaijani officials. https://news.am/en/news/1084992 https://intelmapper.com/e/tg_supernova_plus_64566.html",
+      "trustworthy_sources": true
+    },
+    "scoring_status": {
+      "has_access": false
+    },
+    "status": "needs_more_ratings"
+  },
+  {
     "id": "2139418412795175244",
     "info": {
       "classification": "misinformed_or_potentially_misleading",
